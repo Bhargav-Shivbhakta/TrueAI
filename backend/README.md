@@ -8,11 +8,57 @@ Accounts, payments and hours only. It never stores audio, transcripts, resumes, 
 pip install -e ".[backend]"
 export TRUEAI_SECRET_KEY=<32+ random characters>
 export TRUEAI_DATABASE_URL=postgresql+pg8000://user:pass@host/db   # SQLite by default
+export TRUEAI_ELIGIBILITY_KEY=<32+ random bytes, different from TRUEAI_SECRET_KEY>
+export TRUEAI_PUBLIC_BASE_URL=https://<where this backend is reached>
 export STRIPE_SECRET_KEY=sk_test_...      # test mode only: live keys are refused
 export STRIPE_WEBHOOK_SECRET=whsec_...
 alembic -c backend/alembic.ini upgrade head
 uvicorn backend.app:app_from_env --factory
 ```
+
+## Environment variables
+
+The server reads the environment as production unless `TRUEAI_ENV=development`. Startup stops with a plain
+error if a required setting is wrong.
+
+| Variable | Default | What it does |
+| --- | --- | --- |
+| `TRUEAI_SECRET_KEY` | required, 32+ characters | pepper for code hashes |
+| `TRUEAI_ELIGIBILITY_KEY` | required in production, 32+ bytes, not equal to the secret key | HMAC key for the free-mock eligibility code (below). Keep it outside the database and never rotate it, or everyone becomes eligible again |
+| `TRUEAI_PUBLIC_BASE_URL` | required in production: plain `https://` address, no query; dev default `http://localhost:8000` | Stripe returns people to `<base>/checkout/done` and `<base>/checkout/cancelled` |
+| `TRUEAI_ENV` | `production` | `development` allows the dev defaults above and derives an eligibility key from the secret key |
+| `TRUEAI_REFUND_GRACE_DAYS` | `7` | a refund can be asked for while the pass is open and this many days after it ends |
+| `TRUEAI_MIN_AI_COST_PER_HOUR_USD` | `1.26` | refund floor: AI cost counted per hour of live use at least this much |
+| `TRUEAI_MIN_AI_COST_PER_HOUR_MOCK_USD` | `0.54` | same for mock interviews |
+| `TRUEAI_DATABASE_URL`, `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | see above | as before |
+
+The two floors are capped at the $3.11 live-hour AI cost target (`docs/QUALITY_METRICS.md`). The checkout
+return URL variables `TRUEAI_CHECKOUT_SUCCESS_URL` and `TRUEAI_CHECKOUT_CANCEL_URL` are gone: set
+`TRUEAI_PUBLIC_BASE_URL` instead.
+
+### Refund floor: where $1.26 and $0.54 come from
+
+`mock_interview/light_hour.py` models a *light, honest* hour from the prices in `mock_interview/pricing.py`
+and rounds up to the cent.
+
+| | Live hour | Mock hour |
+| --- | --- | --- |
+| Speech-to-text | both speakers: 2 x 60 min x $0.0077 = $0.924 | one speaker: $0.462 |
+| Voice | not used | on the device: $0 |
+| Haiku 5.5 | 120 question checks (1,500 cached + 150 new input tokens, 10 output) and 12 cache writes: $0.0065 | 40 follow-ups (3,000 cached + 400 new, 120 output) and 12 cache writes: $0.0097 |
+| Opus 5.5 | 15 answers (6,000 cached + 800 new input tokens, 250 output) and 6 cache writes: $0.321 | one debrief (10,000 input, 1,200 output): $0.064 |
+| Total | $1.2515, floor **$1.26** (target $3.11) | $0.5357, floor **$0.54** |
+
+Per session the refund counts `max(reported cost, speech-to-text floor, hours x floor)`, in proportion for
+part hours. A session counts as mock only if every record of it (report and leases) says mock.
+
+### Free-mock eligibility
+
+`free_mock_eligibility(email_key PRIMARY KEY, created_at)` holds HMAC-SHA256 under `TRUEAI_ELIGIBILITY_KEY` of
+the email (lowercase, trimmed, `+tag` removed; for gmail.com/googlemail.com also dots removed and googlemail
+mapped to gmail). No account link, no email. It is inserted in the same commit as the claim and kept when the
+account is deleted. A give-back (under 2 minutes) removes it again. Accounts that claimed before migration 0005
+have no row; deleting such an account lets that person claim once more.
 
 Email (`TRUEAI_EMAIL_PROVIDER`) and provider-key minting are not wired yet: see `emailer.py` and `credentials.py`.
 
@@ -22,12 +68,14 @@ Email (`TRUEAI_EMAIL_PROVIDER`) and provider-key minting are not wired yet: see 
 | --- | --- |
 | GET /health | liveness |
 | POST /auth/request-code, /auth/verify-code, /auth/sign-out | email one-time code sign-in |
-| DELETE /account | delete everything except payment records |
+| DELETE /account | delete everything except payment records and the eligibility code; 409 `pass_open` while a pass is open (ask for the refund first) |
+| GET /privacy | the privacy text |
 | GET /passes/terms | price, hours, days and the refund formula, shown before payment |
-| POST /passes/checkout | start Stripe Checkout (needs the terms version just read) |
+| POST /passes/checkout | start Stripe Checkout (needs the terms version just read); 409 while a pass is active or a checkout can still be paid |
+| GET /checkout/done, /checkout/cancelled (no /v1) | the two plain pages Stripe returns to; no account data, no scripts |
 | POST /stripe/webhook | signed, idempotent; activates the pass |
 | GET /passes/current, /hours | pass and hours left |
 | POST /usage | report one finished session (idempotent per session id) |
 | GET /free-mock; POST /free-mock/claim, /free-mock/finish | the free 15-minute mock |
-| GET /refunds/quote; POST /refunds | refund = paid - AI cost of hours used |
+| GET /refunds/quote; POST /refunds | refund = paid - AI cost of hours used, with the per-kind breakdown; open while the pass is and for 7 days after |
 | POST /session/credentials | check pass and hours, return short-lived provider credentials |

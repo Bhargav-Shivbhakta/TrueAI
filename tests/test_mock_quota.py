@@ -1,7 +1,15 @@
 import pytest
 
 from mock.fakes import FakeFastLLM, FakeTopLLM
-from mock.pricing import HAIKU_5_5, OPUS_5_5, TTS_USD_PER_1K_CHARS, llm_cost_usd
+from mock.pricing import (
+    FLUX_TTS_USD_PER_1K_CHARS,
+    HAIKU_5_5,
+    OPUS_5_5,
+    STT_USD_PER_MINUTE,
+    TTS_USD_PER_1K_CHARS,
+    llm_cost_usd,
+    worst_case_llm_usd,
+)
 from mock.quota import (
     FREE_MINUTES,
     CostMeter,
@@ -82,3 +90,27 @@ def test_two_llms_are_tracked_separately():
     m.sync_llm(fast)
     m.sync_llm(top)
     assert m.llm_usd == pytest.approx(HAIKU_5_5.output + OPUS_5_5.output)
+
+
+def test_prices_checked_2026_12_17():
+    assert (HAIKU_5_5.input, HAIKU_5_5.output, HAIKU_5_5.cache_read, HAIKU_5_5.cache_write) == (0.10, 0.50, 0.01, 0.125)
+    assert (OPUS_5_5.input, OPUS_5_5.output) == (4.0, 20.0)
+    assert STT_USD_PER_MINUTE == 0.0077 and FLUX_TTS_USD_PER_1K_CHARS == 0.045
+
+
+def test_haiku_long_prompt_tier_is_five_times_every_rate():
+    short = {"input_tokens": 100_000, "output_tokens": 1_000}
+    assert llm_cost_usd("claude-haiku-5-5", short) == pytest.approx((100_000 * 0.10 + 1_000 * 0.50) / 1e6)
+    # 100,001 prompt tokens counting cache reads and writes: everything at 5x, output included
+    long = {"input_tokens": 50_000, "cache_read_input_tokens": 40_000, "cache_creation_input_tokens": 10_001,
+            "output_tokens": 1_000}
+    base = (50_000 * 0.10 + 40_000 * 0.01 + 10_001 * 0.125 + 1_000 * 0.50) / 1e6
+    assert llm_cost_usd("claude-haiku-5-5", long) == pytest.approx(5 * base)
+    assert llm_cost_usd("claude-opus-5-5", long) == pytest.approx(
+        (50_000 * 4 + 40_000 * 0.2 + 10_001 * 5 + 1_000 * 20) / 1e6)  # no tier for Opus
+
+
+def test_worst_case_is_never_below_the_real_bill():
+    prompt = "x" * 12_000  # about 3,000 real tokens
+    real = llm_cost_usd("claude-opus-5-5", {"input_tokens": 3_000, "output_tokens": 800})
+    assert worst_case_llm_usd("claude-opus-5-5", len(prompt), 800) >= real

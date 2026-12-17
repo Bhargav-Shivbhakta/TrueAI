@@ -24,11 +24,15 @@ include = ["copilot_core*", "live*", "mock_interview*", "backend*"]
 
 [tool.setuptools.package-data]
 live = ["grounding_model.json"]
+"mock_interview._kokoro" = ["LICENSE-kokoro-Apache-2.0.txt"]
 backend = ["alembic.ini", "migrations/*.py", "migrations/versions/*.py"]
 
 [tool.ruff]
 line-length = 120
 target-version = "py310"
+
+# Vendored Apache-2.0 code from kokoro 0.9.4 keeps its upstream style so a diff against upstream stays small.
+extend-exclude = ["mock_interview/_kokoro"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "RUF"]
@@ -39,7 +43,7 @@ extend-immutable-calls = ["fastapi.Depends"]
 
 [tool.coverage.run]
 source = ["copilot_core", "live", "mock_interview", "backend"]
-omit = ["tools/*", "live/audio_windows.py", "live/capture_os.py"]  # OS capture: tested by hand on Windows and macOS
+omit = ["tools/*", "live/audio_windows.py", "live/capture_os.py", "mock_interview/_kokoro/*"]  # OS capture: tested by hand on Windows and macOS
 
 [tool.coverage.report]
 fail_under = 80

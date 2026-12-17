@@ -95,7 +95,7 @@ def test_a_released_claim_frees_the_code_only_for_its_own_account(env):
 
 def test_claim_and_code_are_one_transaction(env):
     """If the code insert fails the claim must not stay behind, and the other way round."""
-    h, a = env.sign_in("p@example.com")
+    h, _ = env.sign_in("p@example.com")
     with env.app.state.session_factory() as db:
         from backend.db import utcnow
         db.add(m.FreeMockEligibility(email_key=eligibility_key(env.settings.eligibility_key_bytes, "p@example.com"),

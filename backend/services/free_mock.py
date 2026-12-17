@@ -11,16 +11,22 @@ from mock_interview.quota import FREE_MINUTES, QuotaError, claim_free_session
 
 from ..config import FREE_GIVE_BACK_UNDER_SECONDS, MAX_FREE_GIVE_BACKS
 from ..db import Clock
+from ..eligibility import eligibility_key
 from ..errors import ApiError
-from ..models import Account, CredentialLease, FreeMockClaim
+from ..models import Account, CredentialLease, FreeMockClaim, FreeMockEligibility
 
 
 class DbQuotaStore:
-    """Each call uses its own short session, so it is safe from many threads. The claim is one INSERT whose
-    primary key is the account id: the database lets exactly one of two simultaneous claims through."""
+    """Each call uses its own short session, so it is safe from many threads. The claim and the eligibility code
+    go in together in one commit; the primary keys (account id, and the code of the email) let the database let
+    exactly one of two simultaneous claims through, even from two addresses of the same person."""
 
-    def __init__(self, factory: sessionmaker[Session], clock: Clock):
-        self._factory, self._clock = factory, clock
+    def __init__(self, factory: sessionmaker[Session], clock: Clock, eligibility_secret: bytes):
+        self._factory, self._clock, self._secret = factory, clock, eligibility_secret
+
+    def _code(self, db: Session, account_id: str) -> str | None:
+        email = db.execute(select(Account.email).where(Account.id == account_id)).scalar_one_or_none()
+        return None if email is None else eligibility_key(self._secret, email)
 
     def is_verified(self, account_id: str) -> bool:
         with self._factory() as db:
@@ -29,12 +35,19 @@ class DbQuotaStore:
 
     def free_session_used(self, account_id: str) -> bool:
         with self._factory() as db:
-            return db.get(FreeMockClaim, account_id) is not None
+            if db.get(FreeMockClaim, account_id) is not None:
+                return True
+            code = self._code(db, account_id)
+            return code is not None and db.get(FreeMockEligibility, code) is not None
 
     def try_claim_free_session(self, account_id: str, session_id: str, minutes: int) -> bool:
         with self._factory() as db:
-            db.add(FreeMockClaim(account_id=account_id, session_id=session_id, minutes=minutes,
-                                 claimed_at=self._clock()))
+            code = self._code(db, account_id)
+            if code is None:
+                return False
+            now = self._clock()
+            db.add(FreeMockClaim(account_id=account_id, session_id=session_id, minutes=minutes, claimed_at=now))
+            db.add(FreeMockEligibility(email_key=code, created_at=now))
             try:
                 db.commit()
             except IntegrityError:
@@ -42,10 +55,18 @@ class DbQuotaStore:
                 return False
             return True
 
+    def _release(self, db: Session, account_id: str, session_id: str) -> int:
+        """Delete this account's claim and, with it, its eligibility code. Only the claim's owner frees the code."""
+        code = self._code(db, account_id)
+        released = db.execute(delete(FreeMockClaim).where(
+            FreeMockClaim.account_id == account_id, FreeMockClaim.session_id == session_id)).rowcount
+        if released and code is not None:
+            db.execute(delete(FreeMockEligibility).where(FreeMockEligibility.email_key == code))
+        return released
+
     def release_free_session(self, account_id: str, session_id: str) -> None:
         with self._factory() as db:
-            db.execute(delete(FreeMockClaim).where(FreeMockClaim.account_id == account_id,
-                                                   FreeMockClaim.session_id == session_id))
+            self._release(db, account_id, session_id)
             db.commit()
 
     def first_lease_at(self, account_id: str, session_id: str):
@@ -60,8 +81,7 @@ class DbQuotaStore:
             counted = db.execute(update(Account).where(
                 Account.id == account_id, Account.free_mock_give_backs < MAX_FREE_GIVE_BACKS)
                 .values(free_mock_give_backs=Account.free_mock_give_backs + 1)).rowcount
-            released = counted and db.execute(delete(FreeMockClaim).where(
-                FreeMockClaim.account_id == account_id, FreeMockClaim.session_id == session_id)).rowcount
+            released = counted and self._release(db, account_id, session_id)
             if not released:
                 db.rollback()
                 return False

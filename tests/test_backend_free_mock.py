@@ -39,7 +39,7 @@ def test_finish_with_wrong_session_id(env):
 
 def test_free_mock_race_only_one_wins(env):
     _, account_id = env.sign_in()
-    store = DbQuotaStore(env.app.state.session_factory, env.clock)
+    store = DbQuotaStore(env.app.state.session_factory, env.clock, env.settings.eligibility_key_bytes)
     results, barrier = [], threading.Barrier(12)
 
     def go(i):
@@ -70,7 +70,7 @@ def test_free_mock_race_through_http(env):
 def test_unverified_account_cannot_claim(env):
     from backend import models as m
     from backend.db import utcnow
-    store = DbQuotaStore(env.app.state.session_factory, env.clock)
+    store = DbQuotaStore(env.app.state.session_factory, env.clock, env.settings.eligibility_key_bytes)
     with env.app.state.session_factory() as db:
         db.add(m.Account(id="u1", email="u@example.com", created_at=utcnow()))
         db.commit()

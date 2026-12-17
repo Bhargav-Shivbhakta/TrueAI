@@ -102,6 +102,14 @@ class FreeMockClaim(Base):
     claimed_at: Mapped[datetime] = mapped_column(UTCDateTime)
 
 
+class FreeMockEligibility(Base):
+    """Survives account deletion, on purpose: it is how a second free mock is refused. email_key is an HMAC of the
+    normalised email under a secret kept outside the database (backend/eligibility.py). No account id, no email."""
+    __tablename__ = "free_mock_eligibility"
+    email_key: Mapped[str] = mapped_column(String(64), primary_key=True)
+    created_at: Mapped[datetime] = mapped_column(UTCDateTime)
+
+
 class Refund(Base):
     """The unique pass_id is what allows one refund per pass."""
     __tablename__ = "refunds"

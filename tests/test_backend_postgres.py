@@ -82,6 +82,25 @@ def test_free_mock_claim_race(pg_env):  # pragma: no cover
     assert sorted(codes) == [200] + [409] * 7
 
 
+def test_free_mock_claim_race_between_two_addresses_of_one_person(pg_env):  # pragma: no cover
+    h1, _ = pg_env.sign_in("some.one@gmail.com")
+    h2, _ = pg_env.sign_in("someone+x@googlemail.com")
+    heads = [h1, h2] * 4
+    codes = _race(8, lambda i: TestClient(pg_env.app).post(
+        "/v1/free-mock/claim", headers=heads[i], json={"session_id": f"s{i}"}).status_code)
+    assert sorted(codes) == [200] + [409] * 7
+    with pg_env.app.state.session_factory() as db:
+        assert db.execute(select(func.count()).select_from(m.FreeMockEligibility)).scalar_one() == 1
+
+
+def test_free_mock_eligibility_survives_account_deletion_on_postgres(pg_env):  # pragma: no cover
+    h, _ = pg_env.sign_in("gone@example.com")
+    assert pg_env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": "m1"}).status_code == 200
+    assert pg_env.client.delete("/v1/account", headers=h).status_code == 204
+    h2, _ = pg_env.sign_in("gone@example.com")
+    assert pg_env.client.post("/v1/free-mock/claim", headers=h2, json={"session_id": "m2"}).status_code == 409
+
+
 def test_refund_race_one_stripe_call(pg_env):  # pragma: no cover
     h, _ = pg_env.sign_in()
     pg_env.buy_pass(h)

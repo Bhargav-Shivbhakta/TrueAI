@@ -63,7 +63,7 @@ def create_app(settings: Settings, *, stripe: StripeGateway, email: EmailSender 
     app.state.minter = minter or UnconfiguredCredentialMinter()
     app.state.engine = engine
     app.state.session_factory = make_session_factory(engine)
-    app.state.quota_store = DbQuotaStore(app.state.session_factory, clock)
+    app.state.quota_store = DbQuotaStore(app.state.session_factory, clock, settings.eligibility_key_bytes)
     app.state.ip_limiter = IpLimiter()
     app.state.signer = signer
     app.include_router(router)

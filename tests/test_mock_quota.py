@@ -1,3 +1,5 @@
+import threading
+
 import pytest
 
 from mock.fakes import FakeFastLLM, FakeTopLLM
@@ -114,3 +116,38 @@ def test_worst_case_is_never_below_the_real_bill():
     prompt = "x" * 12_000  # about 3,000 real tokens
     real = llm_cost_usd("claude-opus-5-5", {"input_tokens": 3_000, "output_tokens": 800})
     assert worst_case_llm_usd("claude-opus-5-5", len(prompt), 800) >= real
+
+
+def test_two_sessions_started_at_once_get_one_free_session_between_them():
+    store = InMemoryQuotaStore(verified={"a"})
+    store.free_session_used = lambda _a: False  # a stale read must not matter: the claim itself decides
+    gate = threading.Barrier(8)
+    real_verified = store.is_verified
+
+    def verified_together(account):
+        gate.wait()  # every thread reaches the claim at the same moment
+        return real_verified(account)
+
+    store.is_verified = verified_together
+    wins, losses = [], []
+
+    def go(i):
+        try:
+            claim_free_session(store, "a", f"s{i}")
+            wins.append(i)
+        except FreeSessionUsed:
+            losses.append(i)
+
+    threads = [threading.Thread(target=go, args=(i,)) for i in range(8)]
+    for th in threads:
+        th.start()
+    for th in threads:
+        th.join()
+    assert len(wins) == 1 and len(losses) == 7
+
+
+def test_meter_headroom_and_stt_cost():
+    m = CostMeter(cap_usd=1.0)
+    m.add_tts("x" * 10_000)  # $0.30
+    assert m.headroom_usd() == pytest.approx(0.70)
+    assert CostMeter.stt_cost(60) == pytest.approx(STT_USD_PER_MINUTE)

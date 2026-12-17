@@ -220,7 +220,7 @@ class Interviewer:
         budget = min(self.cfg.max_answer_s, self.remaining() - self.cfg.wrapup_reserve_s)
         self._emit(ev.LISTENING, max_s=round(budget, 1))
         start = self.elapsed()
-        res = self.listener.listen(max(budget, 0.0))
+        res = self.listener.listen(max(budget, 0.0), start_s=start)
         self.meter.add_stt(res.listened_s)
         self.result.turns.append(Turn("candidate", "answer", res.text, start, self.elapsed(), self._qi))
         self.result.answers.append(Answer(self._qi, self._current_prompt, self._current_is_followup,

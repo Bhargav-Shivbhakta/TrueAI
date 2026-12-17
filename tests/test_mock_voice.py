@@ -107,3 +107,22 @@ def test_listener_time_limit_and_empty_stream():
     assert cut.cut_off and cut.text == ""
     assert lis.listen(100).text == "late words"
     assert lis.listen(100).text == ""  # stream over: silence
+
+
+def test_answer_time_limit_runs_from_the_end_of_the_question():
+    """Bug: the limit ran from the end of the previous answer, so the interviewer's own speaking time was
+    taken out of the candidate's answer time."""
+    events = [ev("First answer.", 0.0, 2.0),
+              ev("I started by profiling", 30.0, 33.0), ev("the slow query.", 34.0, 36.0)]  # asked from 5 to 25 s
+    lis = TranscriptListener(events, silence_s=3.0)
+    assert lis.listen(60).text == "First answer."
+    second = lis.listen(15, start_s=25.0)  # 15 s to answer, starting when the question ended
+    assert not second.cut_off and second.text == "I started by profiling the slow query."
+    assert second.listened_s == pytest.approx(36.0 + 3.0 - 5.0)  # billed from when the stream was last read
+
+
+def test_words_said_over_the_end_of_the_question_are_kept():
+    events = [ev("Sure, so", 9.0, 10.5), ev("I would start with the logs.", 11.0, 13.0)]
+    lis = TranscriptListener(events, silence_s=3.0)
+    res = lis.listen(30, start_s=10.0)   # the interviewer finished at 10 s; the candidate began at 9 s
+    assert res.text == "Sure, so I would start with the logs."

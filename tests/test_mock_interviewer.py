@@ -254,7 +254,7 @@ def test_stt_and_tts_are_metered():
 
 def test_listener_protocol_result_is_used_for_speaking_time():
     class Fixed:
-        def listen(self, max_s):
+        def listen(self, max_s, start_s=None):
             return ListenResult("I led the work and cut costs by 20 percent.", 7.5, 10.0)
 
     clock = FakeClock()

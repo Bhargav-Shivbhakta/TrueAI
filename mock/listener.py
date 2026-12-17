@@ -24,7 +24,10 @@ class ListenResult:
 
 
 class Listener(Protocol):
-    def listen(self, max_s: float) -> ListenResult: ...
+    def listen(self, max_s: float, start_s: float | None = None) -> ListenResult:
+        """Wait for one answer. start_s: session time the interviewer stopped speaking (None: carry on from
+        the end of the previous answer). The answer may hold words said over the end of the question."""
+        ...
 
 
 class TranscriptListener:
@@ -39,10 +42,12 @@ class TranscriptListener:
         self._carry: TranscriptEvent | None = None
         self._cursor = start_at  # session time of the end of the previous listen
 
-    def listen(self, max_s: float) -> ListenResult:
+    def listen(self, max_s: float, start_s: float | None = None) -> ListenResult:
         seg = UtteranceSegmenter(pause=self.silence_s)
         first, last = None, None
-        deadline = self._cursor + max_s
+        opened = self._cursor  # the stream has been open (and billed) since the end of the previous answer
+        listen_from = max(self._cursor, start_s) if start_s is not None else self._cursor
+        deadline = listen_from + max_s  # the time limit runs from the end of the question, not the last answer
         text = ""
         cut = False
         while True:
@@ -66,7 +71,8 @@ class TranscriptListener:
             flushed = seg.flush_all()
             text = flushed[0].text if flushed else ""
         spoken = 0.0 if first is None or last is None else max(0.0, last - first)
-        end = min(deadline, (last if last is not None else self._cursor) + self.silence_s) if not cut else deadline
-        listened = max(0.0, end - self._cursor)
+        end = min(deadline, max(listen_from, last if last is not None else listen_from) + self.silence_s) \
+            if not cut else deadline
+        listened = max(0.0, end - opened)
         self._cursor = end
         return ListenResult(text.strip(), spoken, listened, cut_off=cut)

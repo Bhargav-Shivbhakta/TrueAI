@@ -115,7 +115,7 @@ class ScriptedListener:
     def __init__(self, clock: FakeClock, answers=CANNED_ANSWERS, silence_s: float = 3.0):
         self.clock, self.answers, self.silence_s, self.i = clock, answers, silence_s, 0
 
-    def listen(self, max_s: float) -> ListenResult:
+    def listen(self, max_s: float, start_s: float | None = None) -> ListenResult:
         text, spoken = self.answers[self.i % len(self.answers)]
         self.i += 1
         needed = spoken + self.silence_s

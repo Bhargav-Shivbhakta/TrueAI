@@ -11,6 +11,7 @@ from fastapi.testclient import TestClient
 
 from backend.app import create_app
 from backend.config import Settings
+from backend.credentials import FakeCredentialMinter
 from backend.emailer import FakeEmailSender
 from backend.stripe_gateway import FakeStripeGateway, sign_payload
 
@@ -31,8 +32,9 @@ class FakeClock:
 class Env:
     def __init__(self, tmp_path):
         self.clock, self.email, self.stripe = FakeClock(), FakeEmailSender(), FakeStripeGateway()
+        self.minter = FakeCredentialMinter()
         self.settings = Settings(secret_key=SECRET, database_url=f"sqlite:///{tmp_path / 'test.db'}")
-        self.app = create_app(self.settings, stripe=self.stripe, email=self.email,
+        self.app = create_app(self.settings, stripe=self.stripe, email=self.email, minter=self.minter,
                               clock=self.clock, create_tables=True)
         self.client = TestClient(self.app)
 

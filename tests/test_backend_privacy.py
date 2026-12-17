@@ -37,6 +37,7 @@ def test_bodies_with_content_fields_are_rejected(env, field):
     env.buy_pass(h)
     posts = [
         ("/v1/usage", {"session_id": "s1", "kind": "live", "seconds": 5, "ai_cost_usd": 0.1}),
+        ("/v1/session/credentials", {"session_id": "s1", "kind": "live"}),
         ("/v1/free-mock/claim", {"session_id": "s1"}),
         ("/v1/free-mock/finish", {"session_id": "s1", "seconds_used": 5}),
         ("/v1/passes/checkout", {"accepted_terms_version": "x"}),

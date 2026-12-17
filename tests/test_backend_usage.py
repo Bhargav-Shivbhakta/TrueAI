@@ -13,6 +13,22 @@ def test_usage_is_idempotent_per_session(env):
     assert r3["hours_left_seconds"] == 49 * 3600
 
 
+def test_cap_enforced_on_session_start(env):
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    body = {"session_id": "s9", "kind": "live"}
+    assert env.client.post("/v1/session/credentials", headers=h, json=body).status_code == 200
+    for i in range(4):
+        env.usage(h, f"big{i}", 12 * 3600, 5)
+    env.usage(h, "b", 2 * 3600 - 1, 5)
+    ok = env.client.post("/v1/session/credentials", headers=h, json=body)
+    assert ok.status_code == 200 and ok.json()["max_seconds"] == 1
+    env.usage(h, "c", 1, 0)
+    r = env.client.post("/v1/session/credentials", headers=h, json=body)
+    assert r.status_code == 402 and "50 hours" in r.json()["error"]["message"]
+    assert env.client.get("/v1/hours", headers=h).json()["hours_left_seconds"] == 0
+
+
 def test_usage_without_pass_rejected_but_free_mock_allowed(env):
     h, _ = env.sign_in()
     assert env.usage(h, "s1", 60, 0.1).status_code == 402
@@ -42,3 +58,35 @@ def test_bad_usage_values_rejected(env):
     for bad in ({"seconds": -1}, {"seconds": 10**7}, {"ai_cost_usd": -1}, {"session_id": "bad id!"}, {"kind": "x"}):
         body = {"session_id": "s", "kind": "live", "seconds": 10, "ai_cost_usd": 0.1, **bad}
         assert env.client.post("/v1/usage", headers=h, json=body).status_code == 422
+
+
+def test_credentials_flow_and_failures(env):
+    h, _ = env.sign_in()
+    body = {"session_id": "s1", "kind": "live"}
+    assert env.client.post("/v1/session/credentials", headers=h, json=body).status_code == 402  # no pass
+    env.buy_pass(h)
+    r = env.client.post("/v1/session/credentials", headers=h, json=body).json()
+    assert {c["provider"] for c in r["credentials"]} == {"deepgram", "anthropic"}
+    assert {c["provider"]: c["expires_in_seconds"] for c in r["credentials"]} == {"deepgram": 60, "anthropic": 300}
+    assert r["lease_seconds"] == 300 and r["renew_after_seconds"] == 240
+    assert env.minter.minted == ["s1"]
+    env.client.post("/v1/auth/sign-out", headers=h)
+    assert env.client.post("/v1/session/credentials", headers=h, json=body).status_code == 401
+
+
+def test_credentials_unconfigured_minter(env):
+    from backend.credentials import UnconfiguredCredentialMinter
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    env.app.state.minter = UnconfiguredCredentialMinter()
+    r = env.client.post("/v1/session/credentials", headers=h, json={"session_id": "s", "kind": "mock"})
+    assert r.status_code == 503
+
+
+def test_free_mock_credentials_need_the_claim(env):
+    h, _ = env.sign_in()
+    body = {"session_id": "f1", "kind": "free_mock"}
+    assert env.client.post("/v1/session/credentials", headers=h, json=body).status_code == 403
+    env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": "f1"})
+    r = env.client.post("/v1/session/credentials", headers=h, json=body)
+    assert r.status_code == 200 and r.json()["max_seconds"] == 900

@@ -8,11 +8,13 @@ from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 
-from .api.routes import router
+from .api.routes import router, wellknown
 from .config import Settings
+from .credentials import CredentialMinter, UnconfiguredCredentialMinter
 from .db import Base, Clock, make_engine, make_session_factory, utcnow
 from .emailer import EmailSender, UnconfiguredEmailSender
 from .errors import ApiError
+from .jwt_signer import JwtSigner
 from .middleware import RequestGuard
 from .services.free_mock import DbQuotaStore
 from .stripe_gateway import StripeGateway
@@ -43,18 +45,22 @@ def _error(status: int, code: str, message: str) -> JSONResponse:
 
 
 def create_app(settings: Settings, *, stripe: StripeGateway, email: EmailSender | None = None,
-               clock: Clock = utcnow, create_tables: bool = False) -> FastAPI:
+               minter: CredentialMinter | None = None, clock: Clock = utcnow, signer: JwtSigner | None = None,
+               create_tables: bool = False) -> FastAPI:
     app = FastAPI(title="TrueAI backend", docs_url=None, redoc_url=None, openapi_url=None)  # no public API docs
     engine = make_engine(settings.database_url)
     if create_tables:  # tests; production uses `alembic upgrade head`
         Base.metadata.create_all(engine)
     app.state.settings, app.state.clock, app.state.stripe = settings, clock, stripe
     app.state.email = email or UnconfiguredEmailSender()
+    app.state.minter = minter or UnconfiguredCredentialMinter()
     app.state.engine = engine
     app.state.session_factory = make_session_factory(engine)
     app.state.quota_store = DbQuotaStore(app.state.session_factory, clock)
     app.state.ip_limiter = IpLimiter()
+    app.state.signer = signer
     app.include_router(router)
+    app.include_router(wellknown)
     app.add_middleware(RequestGuard, max_body_bytes=settings.max_body_bytes)  # no CORS middleware: desktop client only
 
     @app.exception_handler(ApiError)
@@ -73,8 +79,11 @@ def create_app(settings: Settings, *, stripe: StripeGateway, email: EmailSender 
 
 def app_from_env() -> FastAPI:  # pragma: no cover - run with: uvicorn backend.app:app_from_env --factory
     from .config import ConfigError
+    from .minters import build_minter
     from .stripe_gateway import StripeSdkGateway
     s = Settings.from_env()
     if not s.stripe_secret_key:
         raise ConfigError("Set STRIPE_SECRET_KEY (a test-mode key).")
-    return create_app(s, stripe=StripeSdkGateway(s.stripe_secret_key, s.stripe_webhook_secret))
+    minter, signer = build_minter(s)
+    return create_app(s, stripe=StripeSdkGateway(s.stripe_secret_key, s.stripe_webhook_secret), minter=minter,
+                      signer=signer)

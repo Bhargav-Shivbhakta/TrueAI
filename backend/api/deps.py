@@ -9,6 +9,7 @@ from ..errors import ApiError
 from ..models import Account
 from ..services.auth import Auth
 from ..services.free_mock import FreeMock
+from ..services.leases import Leases
 from ..services.passes import Passes
 from ..services.refunds import Refunds
 from ..services.usage import Usage
@@ -42,6 +43,10 @@ class Ctx:
     def usage(self) -> Usage:
         return Usage(self.db, self.state.clock)
 
+    @property
+    def leases(self) -> Leases:
+        s = self.state
+        return Leases(self.db, s.settings, s.clock, s.minter)
 
     @property
     def refunds(self) -> Refunds:

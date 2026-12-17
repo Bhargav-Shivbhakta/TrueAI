@@ -1,6 +1,10 @@
 """All HTTP endpoints. Handlers stay thin; the rules live in backend/services."""
 
+from datetime import timedelta
+
 from fastapi import APIRouter, Depends, Request
+
+from mock_interview.quota import FREE_MINUTES
 
 from ..config import FREE_GIVE_BACK_UNDER_SECONDS
 from ..emailer import EmailNotConfigured
@@ -8,6 +12,7 @@ from ..errors import ApiError
 from ..models import Account
 from ..schemas import (
     CheckoutBody,
+    CredentialsBody,
     FreeMockClaimBody,
     FreeMockFinishBody,
     RequestCodeBody,
@@ -15,7 +20,7 @@ from ..schemas import (
     VerifyCodeBody,
 )
 from ..services.passes import terms_payload
-from ..services.usage import hours_left
+from ..services.usage import hours_left, require_hours
 from .deps import Ctx, bearer, current_account, get_ctx
 
 router = APIRouter(prefix="/v1")
@@ -30,6 +35,26 @@ def _hours_json(ctx: Ctx, account_id: str) -> dict:
     return {"has_pass": True, "hours_left_seconds": h.left_seconds, "hours_cap_seconds": h.cap_seconds,
             "expires_at": p.expires_at.isoformat()}
 
+
+wellknown = APIRouter()
+
+
+@wellknown.get("/.well-known/jwks.json")
+def jwks(request: Request):
+    signer = request.app.state.signer
+    if signer is None:
+        raise ApiError(404, "not_found", "Not found.")
+    return signer.jwks()
+
+
+@wellknown.get("/.well-known/openid-configuration")
+def openid_configuration(request: Request):
+    s = request.app.state.settings
+    if request.app.state.signer is None or not s.oidc_issuer:
+        raise ApiError(404, "not_found", "Not found.")
+    return {"issuer": s.oidc_issuer, "jwks_uri": s.oidc_issuer.rstrip("/") + "/.well-known/jwks.json",
+            "id_token_signing_alg_values_supported": ["ES256"], "subject_types_supported": ["public"],
+            "response_types_supported": ["id_token"]}
 
 
 @router.get("/health", tags=["health"])
@@ -141,3 +166,23 @@ def refund_quote(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current
 @router.post("/refunds")
 def request_refund(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
     return ctx.refunds.request(account.id, ctx.passes.active_pass(account.id))
+
+
+# ---- provider credentials -------------------------------------------------------------------------------
+
+@router.post("/session/credentials")
+def session_credentials(body: CredentialsBody, request: Request, ctx: Ctx = Depends(get_ctx),
+                        account: Account = Depends(current_account)):
+    if body.kind == "free_mock":
+        if ctx.state.quota_store.claim_session_id(account.id) != body.session_id:
+            raise ApiError(403, "no_free_mock", "Start your free mock interview first, then ask again.")
+        max_seconds = FREE_MINUTES * 60
+    else:
+        max_seconds = require_hours(ctx.db, ctx.passes.active_pass(account.id)).left_seconds
+    creds, req = ctx.leases.issue(account.id, body.session_id)
+    lease_s = ctx.state.settings.lease_seconds
+    expires = req.now + timedelta(seconds=lease_s)
+    return {"session_id": body.session_id, "max_seconds": max_seconds, "lease_seconds": lease_s,
+            "renew_after_seconds": lease_s - 60, "expires_at": expires.isoformat(),
+            "credentials": [{"provider": c.provider, "token": c.token, "expires_in_seconds": c.expires_in_seconds,
+                             "details": c.details} for c in creds]}

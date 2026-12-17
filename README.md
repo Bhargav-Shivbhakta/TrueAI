@@ -76,3 +76,5 @@ One-time setup (creates a private repo, pushes this code, turns on auto-merge, p
 ```
 
 After that, every change goes through a pull request. CI runs the tests on Windows, macOS and Linux. When the `ci-passed` check is green, the PR squash-merges by itself and the branch is deleted. If a test fails, nothing merges. Dependabot opens weekly dependency PRs, which auto-merge the same way.
+
+Quality targets for the Live engine: [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).

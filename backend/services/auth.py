@@ -12,7 +12,7 @@ from ..config import Settings
 from ..db import Clock
 from ..emailer import EmailSender
 from ..errors import ApiError
-from ..models import Account, AuthSession, LoginCode, Payment
+from ..models import Account, AuthSession, LoginCode, Pass, Payment
 from ..security import hash_code, hash_token, new_code, new_id, new_token, same
 
 MAX_CODES_PER_HOUR = 5
@@ -116,7 +116,12 @@ class Auth:
         self.db.commit()
 
     def delete_account(self, account: Account) -> None:
-        """Remove everything about the person. Payment rows stay for tax law, with the account link cut."""
+        """Remove everything about the person. Payment rows stay for tax law, with the account link cut.
+        Not while a pass is open: deleting would cut off the refund they are owed, so they ask for it first."""
+        if self.db.execute(select(Pass.id).where(Pass.account_id == account.id, Pass.status == "active",
+                                                 Pass.expires_at > self.clock()).limit(1)).first():
+            raise ApiError(409, "pass_open", "You still have an open pass. Ask for your refund first (it ends "
+                           "the pass and shows you the amount), then delete your account.")
         self.db.execute(update(Payment).where(Payment.account_id == account.id).values(account_id=None))
         self.db.execute(delete(LoginCode).where(LoginCode.email == account.email))
         self.db.execute(delete(Account).where(Account.id == account.id))  # cascades to sessions, passes, usage...

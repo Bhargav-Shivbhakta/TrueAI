@@ -1,13 +1,15 @@
 """The $250 three-week pass: terms text, Stripe Checkout, webhook activation, and the active-pass lookup."""
 
+import math
 from dataclasses import dataclass
 from datetime import timedelta
 
-from sqlalchemy import select, update
+from sqlalchemy import func, select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from ..config import (
+    CHECKOUT_LIFETIME_MINUTES,
     MIN_AI_COST_PER_HOUR_MOCK_USD,
     MIN_AI_COST_PER_HOUR_USD,
     PASS_DAYS,
@@ -72,11 +74,13 @@ class Passes:
             raise ApiError(409, "terms_changed", "The pass terms have changed. Read them again before paying.")
         if self.active_pass(account.id) is not None:
             raise ApiError(409, "already_active", "You already have an active pass.")
+        self._refuse_while_checkout_open(account.id)
         pass_id = new_id()
         try:
             co = self.stripe.create_checkout(account_id=account.id, pass_id=pass_id, amount_cents=PASS_PRICE_CENTS,
                                              success_url=self.settings.checkout_success_url,
-                                             cancel_url=self.settings.checkout_cancel_url)
+                                             cancel_url=self.settings.checkout_cancel_url,
+                                             expires_in_minutes=CHECKOUT_LIFETIME_MINUTES)
         except StripeFailure as e:
             raise ApiError(502, "payment_unavailable", "Payments are unavailable right now. Try again soon. "
                            "You haven't been charged.") from e
@@ -85,6 +89,20 @@ class Passes:
                          created_at=self.clock()))
         self.db.commit()
         return co
+
+    def _refuse_while_checkout_open(self, account_id: str) -> None:
+        """One checkout at a time: a pending pass can still be paid for CHECKOUT_LIFETIME_MINUTES, and two paid
+        checkouts would be two passes. After that Stripe no longer accepts it, so a new one may start."""
+        now = self.clock()
+        newest = self.db.execute(select(func.max(Pass.created_at)).where(
+            Pass.account_id == account_id, Pass.status == "pending")).scalar_one()
+        if newest is None:
+            return
+        left = newest + timedelta(minutes=CHECKOUT_LIFETIME_MINUTES) - now
+        if left.total_seconds() > 0:
+            minutes = max(1, math.ceil(left.total_seconds() / 60))
+            raise ApiError(409, "checkout_pending", "You already started a checkout. Finish paying in the tab you "
+                           f"opened, or wait {minutes} minute{'' if minutes == 1 else 's'} and start again.")
 
     def active_pass(self, account_id: str) -> Pass | None:
         now = self.clock()

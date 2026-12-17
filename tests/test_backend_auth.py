@@ -101,6 +101,7 @@ def test_delete_account_removes_everything_but_payments(env):
     env.usage(h, "s1", 600, 0.5)
     env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": "m1"})
     env.client.post("/v1/session/credentials", headers=h, json={"session_id": "m1", "kind": "free_mock"})
+    env.clock.advance(days=22)  # an open pass blocks deletion; this one has ended
     assert env.client.delete("/v1/account", headers=h).status_code == 204
     from backend import models as m
     with env.app.state.session_factory() as db:

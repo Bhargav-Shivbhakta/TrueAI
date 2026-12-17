@@ -8,6 +8,7 @@ from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 
+from .api.checkout_pages import router as checkout_pages
 from .api.routes import router, wellknown
 from .config import Settings
 from .credentials import CredentialMinter, UnconfiguredCredentialMinter
@@ -68,6 +69,7 @@ def create_app(settings: Settings, *, stripe: StripeGateway, email: EmailSender 
     app.state.signer = signer
     app.include_router(router)
     app.include_router(wellknown)
+    app.include_router(checkout_pages)
     app.add_middleware(RequestGuard, max_body_bytes=settings.max_body_bytes)  # no CORS middleware: desktop client only
 
     @app.exception_handler(ApiError)

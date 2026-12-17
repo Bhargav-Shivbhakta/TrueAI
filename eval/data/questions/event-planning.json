@@ -1,0 +1,68 @@
+{
+  "area": "event-planning",
+  "title": "Event and meeting planning",
+  "soc": "13-0000",
+  "sources": [
+    {"title": "Event Planner Interview Questions (Indeed for Employers)", "url": "https://www.indeed.com/hire/interview-questions/event-planner"},
+    {"title": "Event Planner Interview Questions (Workable)", "url": "https://resources.workable.com/event-planner-interview-questions"},
+    {"title": "What to Know About Cancellation and Attrition (MPI Chicago Area Chapter)", "url": "https://www.mpi.org/chapters/chicago-area/chapter-news/single-blog/c-c-articles/2018/06/26/what-to-know-about-cancellation-and-attrition"},
+    {"title": "What Is a Banquet Event Order? (Cvent)", "url": "https://cvent.com/en/blog/events/banquet-event-order"},
+    {"title": "Food and Beverage Tips (Geological Society of America section manual)", "url": "https://www.geosociety.org/GSA/GSA/Section_Manual/Budgets/fbTips.aspx"},
+    {"title": "Weather Delays, Canceled Flights and Force Majeure: What Meeting Planners Should Know (Benchmark Resorts & Hotels)", "url": "https://www.benchmarkresortsandhotels.com/meetings-events/stories/weather-delays-canceled-flights-force-majeure-what-meeting-planners-should-know/"}
+  ],
+  "topics": [
+    "client needs assessment and event goals",
+    "venue and site selection",
+    "hotel contracts: room blocks, attrition and cancellation",
+    "food and beverage: BEOs, guarantees, service charges and minimums",
+    "budget management and recovering from overruns",
+    "vendor selection and vendor relationships",
+    "running several events at once and last-minute changes",
+    "onsite problem-solving, technical failures and contingency plans",
+    "event technology and registration tools",
+    "measuring event success"
+  ],
+  "notes": "Event interviews test detail and calm under pressure through scenarios like headcount swings, vendor no-shows and AV failures, plus the money side of hotel contracts that new planners often miss. Corporate and association roles lean on contracts and registration; wedding and social roles lean on client handling and day-of timelines.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between an attrition clause and a cancellation clause in a hotel contract?",
+      "Your hotel contract blocks 50 rooms a night for two nights and requires you to pick up at least 90 percent of the block or pay the shortfall at the group rate. Only 35 rooms a night picked up. At a $289 group rate, what's the attrition charge?",
+      "What is a banquet event order, and what should you check on one before signing it?",
+      "How does a food and beverage guarantee work, and what happens if fewer people show up than you guaranteed?",
+      "What factors matter most when choosing a venue for a 300-person, two-day association conference?",
+      "Besides the menu price, what costs do you need to build into a catering budget at a hotel?",
+      "How would you build a run of show for a wedding reception that starts at 6 p.m.?",
+      "What metrics would you use to measure whether a corporate user conference was a success?"
+    ],
+    "hypothetical": [
+      "A client doubles the expected attendance for a banquet one week out. How would you respond?",
+      "If invitations had already gone out with the wrong date on them, how would you fix it?",
+      "The keynote speaker's laptop won't connect to the projector five minutes before the session. What do you do?",
+      "Suppose a client complains that the caterer was rude to guests. How would you handle the client and the vendor?",
+      "A hurricane is forecast to hit the host city three days before your conference. How would you work with the hotel on options?",
+      "If the bride's mother and the bride wanted completely different things for the reception, how would you handle it?",
+      "Imagine registration is tracking 30 percent below your room block six weeks out. What would you do?",
+      "How do you keep three events in the same month on track when they all need decisions this week?"
+    ],
+    "views": [
+      "What types of events do you most enjoy planning, and which do you not?",
+      "Would you rather work with an overbearing client or a hands-off client?",
+      "Are you prepared to work evenings, weekends and long days on site during events?",
+      "Are you comfortable traveling for site visits and events about one week a month?",
+      "Do you plan to pursue the CMP or another industry certification?",
+      "What do you think is the biggest change in how people want to attend events now?",
+      "Which event design trends do you think are overused right now?",
+      "What salary range are you looking for in this coordinator role?"
+    ],
+    "experience": [
+      "Tell me about a time you had to deal with a last-minute change on the day of an event.",
+      "Have you planned multiple events at the same time? How did you prioritize?",
+      "What event planning and registration tools have you used, such as Cvent?",
+      "Tell me about a time you went over budget on an event and how you corrected it.",
+      "How many events did you plan last year, and what was the largest attendance?",
+      "Have you negotiated a hotel contract yourself? What concessions did you get?",
+      "What was the attendee satisfaction score at your most recent conference?",
+      "Tell me about an event that fell short of its goals. What did you learn?"
+    ]
+  }
+}

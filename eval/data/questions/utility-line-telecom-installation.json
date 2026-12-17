@@ -1,0 +1,66 @@
+{
+  "area": "utility-line-telecom-installation",
+  "title": "Utility line and telecom installation",
+  "soc": "49-0000",
+  "sources": [
+    {"title": "Seattle City Light Powerlines: Q&A with City Light's pre-apprentice lineworkers", "url": "https://powerlines.seattle.gov/2017/04/21/qa-with-city-lights-pre-apprentice-lineworkers/"},
+    {"title": "LG&E and KU: Pre-employment testing (EEI CAST for transmission and distribution)", "url": "https://lge-ku.com/careers/getting-started/pre-employment-testing"},
+    {"title": "OSHA eTool: Electric power generation, transmission and distribution (29 CFR 1910.269)", "url": "https://www.osha.gov/etools/electric-power"},
+    {"title": "O*NET OnLine: Electrical power-line installers and repairers (49-9051.00)", "url": "https://www.onetonline.org/link/summary/49-9051.00"},
+    {"title": "The Fiber Optic Association: Tech topic, testing fiber optic cable plants", "url": "https://FoA.org/tech/guides/TT3.pdf"},
+    {"title": "O*NET OnLine: Security and fire alarm systems installers (49-2098.00)", "url": "https://www.onetonline.org/link/summary/49-2098.00"}
+  ],
+  "topics": [
+    "pole climbing, aerial lifts and working at heights",
+    "de-energizing, protective grounding and the equipotential zone",
+    "minimum approach distances and insulating protective equipment",
+    "mechanical aptitude and math from prints (EEI CAST)",
+    "transformers, meters and distribution basics",
+    "fiber optic installation and testing (OLTS, OTDR, connector cleaning)",
+    "alarm and security system wiring, testing and customer consultation",
+    "storm restoration, crew teamwork and CDL requirements"
+  ],
+  "notes": "Utility hiring usually runs through an aptitude test such as the EEI CAST, a climbing or physical evaluation and then a panel interview that hammers on safety around energized lines and working as a crew. Telecom and alarm installers get asked more about testing their work and dealing with customers in their homes.",
+  "questions": {
+    "knowledge": [
+      "What is an equipotential zone, and why do you set grounds to create one?",
+      "After testing a line dead, in what order do you install and remove protective grounds, and why?",
+      "What does minimum approach distance mean under OSHA 1910.269, and what does it depend on?",
+      "What maximum use voltage is a Class 2 rubber glove rated for, and why do you air-test gloves before each use?",
+      "A 25 kVA single-phase transformer is fed at 7,200 volts. Roughly what's the full-load primary current?",
+      "What's the difference between testing a fiber link with an optical loss test set and with an OTDR, and why doesn't the OTDR replace the loss test?",
+      "Why should you inspect and clean a fiber connector before testing, even if it had a dust cap on?",
+      "How would you wire an end-of-line resistor on a supervised alarm zone, and what does the panel detect with it?"
+    ],
+    "hypothetical": [
+      "If you climbed a pole and found the butt was more rotted than the sounding test showed, what would you do?",
+      "Suppose the crew lead wants to skip grounding because the line was opened at the recloser and tagged. What would you do?",
+      "A customer comes out during a big outage and yells at you for not restoring their street first. How would you respond?",
+      "If a homeowner asked you to skip the central-station test signal because they were in a hurry, how would you handle it?",
+      "Imagine you're pulling fiber and hit a crushed section of conduit halfway down the run. What would you do?",
+      "How do you keep yourself and your crew safe on the sixteenth hour of a storm restoration shift?",
+      "If your groundman sent up the wrong tool twice in a row, how would you handle it?",
+      "What would you do if a customer wanted a security camera aimed straight into the neighbor's backyard?"
+    ],
+    "views": [
+      "What drew you to line work?",
+      "Are you willing to be on call for storm restoration, including mutual-aid trips out of state?",
+      "Are you comfortable working at heights in rain, wind and cold?",
+      "Are you willing to get your Class A CDL within your first six months?",
+      "Would you rather work overhead distribution, underground or transmission?",
+      "What's your view on running fiber aerially on existing poles versus burying it?",
+      "How long do you expect it to take you to top out as a journeyman, and what's your plan to get there?",
+      "What starting wage are you expecting?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Have you completed a lineworker pre-apprenticeship or climbing school?",
+      "Do you hold a CDL, and what class?",
+      "Which step of the apprenticeship are you at right now?",
+      "Which fusion splicers or fiber test sets have you used?",
+      "Tell me about a time you brought a safety concern to your foreman.",
+      "How many alarm systems were you installing a week in your last job?",
+      "What was the longest storm deployment you've been on, and what was your role?"
+    ]
+  }
+}

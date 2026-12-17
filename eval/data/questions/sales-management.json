@@ -1,0 +1,86 @@
+{
+  "area": "sales-management",
+  "title": "Sales management and leadership",
+  "soc": "11-0000",
+  "sources": [
+    {
+      "title": "Sales Manager Interview Questions (Workable)",
+      "url": "https://resources.workable.com/sales-manager-interview-questions"
+    },
+    {
+      "title": "10 Essential Sales Manager Interview Questions (Toptal)",
+      "url": "https://www.toptal.com/sales/sales-managers/interview-questions"
+    },
+    {
+      "title": "19 Sales Manager Interview Questions (Built In)",
+      "url": "https://builtin.com/articles/sales-manager-interview-questions-11662"
+    },
+    {
+      "title": "Pipeline Coverage: How to Calculate It (Salesforce)",
+      "url": "https://www.salesforce.com/blog/sales/pipeline-coverage/?bc=OTH"
+    },
+    {
+      "title": "Configure Sales Forecasting in Salesforce: forecast categories (Salesforce Trailhead)",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/sales-forecasting/configure-sales-forecasting-in-salesforce"
+    },
+    {
+      "title": "What Is a Sales Decelerator? Accelerators and decelerators in sales compensation (Salesforce)",
+      "url": "https://www.salesforce.com/blog/sales/decelerator/"
+    }
+  ],
+  "topics": [
+    "coaching and developing reps (call reviews, deal reviews, ride-alongs)",
+    "diagnosing and managing underperformance",
+    "hiring reps and onboarding to shorten ramp time",
+    "pipeline inspection and forecast accuracy",
+    "pipeline coverage, win rate and sales-cycle math",
+    "setting quotas, territories and sales strategy",
+    "leading and lagging sales metrics",
+    "motivation, compensation and team culture",
+    "conflict resolution and managing former peers",
+    "alignment with marketing, product and customer success"
+  ],
+  "notes": "Interviewers care less about the candidate's own selling and more about whether they can multiply results through other people: forecasting a number they don't personally close, coaching, hiring and handling underperformers. Many questions probe the jump from top rep to manager.",
+  "questions": {
+    "knowledge": [
+      "Your team's win rate is 25 percent and the sales cycle is about a quarter long. How much pipeline coverage do you need against the quarterly number, and why is a flat 3x rule misleading?",
+      "What's the difference between a leading and a lagging sales metric? Give me two examples of each that you'd put on a team dashboard.",
+      "When you inspect a rep's pipeline, what tells you it's healthy rather than just big?",
+      "What's the difference between a commit, a best case and a pipeline category in a forecast call?",
+      "How would you design territories for a team of eight field reps covering three states with very uneven account density?",
+      "What should a structured 30-60-90 day onboarding plan for a new rep include?",
+      "What are accelerators and decelerators in a sales compensation plan, and what behavior is each meant to drive?",
+      "What are the common ways to split a team quota into individual rep quotas, and why do many sales leaders over-assign so the rep quotas add up to more than the team number?"
+    ],
+    "hypothetical": [
+      "Your top performer has started missing team meetings and is rude to newer reps, but she's at 140 percent of quota. What do you do?",
+      "If a rep had been sandbagging deals into next quarter to protect his accelerator, how would you handle it once you found out?",
+      "Imagine you're promoted to manage the team you've been selling on for three years, including your closest friend. How would you handle the first month?",
+      "Two weeks before quarter end, your team is forecasting 78 percent of the number. What would you do?",
+      "Suppose two reps both claim the same account and each says they sourced it. How do you resolve it?",
+      "How do you decide when a rep on a performance plan should be let go rather than given more time?",
+      "If marketing insisted its leads were good and your reps insisted they were junk, how would you get to the truth?",
+      "What would you focus on in your first 90 days as regional sales director for us?"
+    ],
+    "views": [
+      "Why do you want to move from carrying a bag to managing people?",
+      "What do you think motivates salespeople beyond the commission check?",
+      "What makes a coaching session with a rep actually useful, in your view?",
+      "What do you think separates a good sales manager from a great one?",
+      "What's your view on stack-ranking reps publicly on a leaderboard?",
+      "Are you comfortable with a role where 30 percent of the time is travel across the region?",
+      "What are your expectations for base salary and on-target earnings in this role?",
+      "Six months from now, how would you want us to judge whether hiring you was the right call?"
+    ],
+    "experience": [
+      "Tell me about a time your team missed its number. What did you do afterward?",
+      "Walk me through how you turned around an underperforming rep.",
+      "How many people reported to you, and what was the team's quota attainment last year?",
+      "How would your top performer describe you as a manager?",
+      "How accurate was your quarterly forecast compared with what actually closed?",
+      "Tell me about a sales process change you made and what it did to the numbers.",
+      "Tell me about a rep you hired who didn't work out. What did you learn from it?",
+      "Have you ever created training material or a sales playbook for a team?"
+    ]
+  }
+}

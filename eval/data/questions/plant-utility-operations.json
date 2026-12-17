@@ -1,0 +1,66 @@
+{
+  "area": "plant-utility-operations",
+  "title": "Water, power and plant operations",
+  "soc": "51-0000",
+  "sources": [
+    {"title": "Association of Boards of Certification (via Maine CDC Drinking Water Program): Water treatment need-to-know criteria", "url": "https://www.maine.gov/dhhs/mecdc/environmental-health/dwp/wrt/documents/ABCtreatmentNeedToKnow.pdf"},
+    {"title": "NYC Department of Buildings / CPS HR: High Pressure Boiler Operating Engineer candidate information bulletin", "url": "https://www.cpshr.us/wp-content/uploads/fbf2d486-e3c3-48a4-8f9c-0b61c7e3da5b.pdf"},
+    {"title": "LG&E and KU: Pre-employment testing (EEI POSS for power plant operators)", "url": "https://lge-ku.com/careers/getting-started/pre-employment-testing"},
+    {"title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Water and wastewater treatment plant and system operators", "url": "https://www.bls.gov/ooh/production/water-and-wastewater-treatment-plant-and-system-operators.htm"},
+    {"title": "Oregon Health Authority Drinking Water Services: Operator math sheet (chemical feed, lbs/day)", "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATORCERTIFICATION/SMALLWATERSYSTEMS/Documents/Advanced/OperatorMath.pdf"}
+  ],
+  "topics": [
+    "disinfection and chlorine chemistry (residuals, breakpoint, CT)",
+    "coagulation, flocculation, sedimentation and filtration",
+    "process control math and chemical dosage calculations",
+    "laboratory sampling and analysis (turbidity, pH, residual, jar tests)",
+    "regulatory compliance and honest reporting (40 CFR 141)",
+    "pumps, valves, chemical feeders and instrumentation",
+    "boiler operation: low-water cutoffs, blowdown, feedwater and deaerators",
+    "plant safety: chemical handling, confined space, lockout/tagout",
+    "reading gauges, tables and graphs on shift (EEI POSS)"
+  ],
+  "notes": "Operator hiring is tied to state or city licensing, so interviews check the grade of license held and test exam-style process math and chemistry. Panels care a lot about how an operator reacts alone on a night shift to an alarm, a chemical leak or a compliance problem.",
+  "questions": {
+    "knowledge": [
+      "How many pounds per day of chlorine do you need to dose 3 MGD at 2.5 mg/L?",
+      "What is CT in disinfection, and what conditions change the CT you need to reach?",
+      "What does a jar test tell you, and how would you run one to set your coagulant dose?",
+      "What's the difference between free and combined chlorine, and what is breakpoint chlorination?",
+      "Why does filter effluent turbidity matter so much, and what does rising headloss tell you about a filter?",
+      "What does a low-water cutoff do on a steam boiler, and how is it tested?",
+      "Why do you blow down a boiler, and what's the difference between surface and bottom blowdown?",
+      "In a steam power plant, what do the condenser and the deaerator each do?"
+    ],
+    "hypothetical": [
+      "If the chlorine residual leaving the clearwell dropped below the minimum overnight, what would you do?",
+      "Suppose you smell chlorine walking past the ton-container room. What do you do?",
+      "If you found out the last shift had logged a turbidity reading they never actually took, how would you handle it?",
+      "Imagine the gauge glass shows no water and the low-water cutoff hasn't tripped. What would you do?",
+      "A SCADA alarm says a high-service pump tripped during peak demand. How would you respond in the first ten minutes?",
+      "How do you handle shift turnover when the operator you're relieving is in a hurry to leave?",
+      "If a supervisor asked you to hold off reporting a permit exceedance until Monday, what would you do?",
+      "What would you do if you were told to enter a wet well and the gas monitor was past its calibration date?"
+    ],
+    "views": [
+      "What drew you to water treatment?",
+      "Are you willing to work rotating 12-hour shifts, including nights and holidays?",
+      "Are you willing to earn your Grade II treatment license before the end of probation?",
+      "Should plants push toward remote monitoring and automation, or keep operators on site around the clock?",
+      "Would you rather work in drinking water, wastewater or a power plant?",
+      "Are you okay being called back in during a main break or a plant upset?",
+      "Where do you want to be in five years: chief operator, maintenance or something else?",
+      "What pay range are you expecting?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "What grade of operator certification do you hold, and in which state?",
+      "Which SCADA or HMI systems have you worked on?",
+      "How big was the plant you ran, in million gallons per day?",
+      "Tell me about a process upset you handled on your shift.",
+      "Do you hold a boiler operator or stationary engineer license?",
+      "Which chemicals were you responsible for feeding at your last plant?",
+      "What would your shift supervisor say about your logbook entries?"
+    ]
+  }
+}

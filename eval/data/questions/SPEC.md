@@ -39,6 +39,9 @@ Rulings made during review:
   despite the "would": they ask about the candidate's real record.
 - "When did you first decide to become X?" is `experience` (a fact from their past); "What drew you to X?" is
   `views` (why).
+- "This job involves X. Can you perform those duties, with or without reasonable accommodation?" is `views`,
+  like other logistics.
+- "Why are you leaving / why did you leave your last job?" is `views`: it asks for reasons, like motivation.
 - Avoid "which tool do you prefer working with": it assumes hands-on use. Ask an opinion ("What's your view on X
   versus Y?") for `views`, or ask what they used for `experience`.
 

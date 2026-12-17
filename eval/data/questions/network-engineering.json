@@ -35,7 +35,7 @@
     "hypothetical": [
       "Users in one VLAN can reach the internet but not a server in another VLAN. How would you troubleshoot it?",
       "If a BGP session to one of your ISPs had been flapping all morning, what would you check first?",
-      "Suppose you have to push an ACL change to 200 switches tonight. How would you plan it so you don't lock yourself out?",
+      "Suppose you have to push an ACL change to 200 switches tonight and a senior engineer wants to push it to all of them at once instead of in batches. How would you handle that?",
       "What would you do if a change you made during a maintenance window took down a branch office's WAN link?",
       "How do you decide when to escalate a circuit problem to the carrier?",
       "Imagine an application team asks you to open an any-any firewall rule to fix their issue. How would you respond?",

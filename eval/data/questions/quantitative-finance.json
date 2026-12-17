@@ -1,0 +1,66 @@
+{
+  "area": "quantitative-finance",
+  "title": "Quantitative finance",
+  "soc": "15-0000",
+  "sources": [
+    {"title": "Jane Street: Interviewing at Jane Street", "url": "https://www.janestreet.com/join-jane-street/interviewing/"},
+    {"title": "Jane Street: Trading interviews", "url": "https://www.janestreet.com/trading-interviews/"},
+    {"title": "Exponent (aced.io): Quant researcher interview guide", "url": "https://www.aced.io/blog/quant-researcher-interview-guide"},
+    {"title": "Street of Walls: Quant job interview questions and answers", "url": "https://streetofwalls.com/finance-training-courses/quantitative-hedge-fund-training/quant-interview-questions-answers/"},
+    {"title": "techinterview.org: Options pricing for quant interviews (Black-Scholes, Greeks, put-call parity)", "url": "https://www.techinterview.org/post/3233474555/options-pricing-quant-interviews/"}
+  ],
+  "topics": [
+    "probability, expected value and brainteasers",
+    "statistics and estimation (correlation, hypothesis testing)",
+    "stochastic processes and calculus",
+    "options pricing: put-call parity, Black-Scholes and the Greeks",
+    "market making and estimation under uncertainty",
+    "backtesting, overfitting and lookahead bias",
+    "alpha signals, factors and the Sharpe ratio",
+    "coding under time pressure (Python, C++)",
+    "collaborative problem solving and 'why this firm'"
+  ],
+  "notes": "Quant interviews are dominated by live problem solving: probability puzzles, mental math, market-making games and coding, with the interviewer watching how you reason and ask questions rather than whether you know finance. Researcher loops add statistics, ML and a research case; trader loops add quick estimation and betting judgment.",
+  "questions": {
+    "knowledge": [
+      "You flip a fair coin until you get two heads in a row. What's the expected number of flips?",
+      "State put-call parity for a European option on a non-dividend-paying stock, and explain how you'd trade it if it were violated.",
+      "Without a calculator, roughly what's a one-year at-the-money call worth on a $100 stock with 20 percent vol and zero rates?",
+      "Two return series each have a correlation of 0.8 with a third series. What's the lowest possible correlation between the two?",
+      "How would you design a backtest that avoids lookahead bias and survivorship bias?",
+      "How do you annualize a Sharpe ratio computed from daily returns, and what assumption does that rely on?",
+      "Using Itô's lemma, what is d(W_t squared) for a standard Brownian motion?",
+      "Write a function that computes a rolling mean over a price series in O(n) time."
+    ],
+    "hypothetical": [
+      "Suppose a junior researcher shows you a momentum backtest with a Sharpe of 4 and wants to present it to the PM tomorrow. What would you tell them?",
+      "If you found out a strategy you'd put into production had been using data that arrived after its timestamp, what would you do?",
+      "Imagine a teammate presented a signal you had found as their own idea in the weekly research meeting. How would you handle it?",
+      "How do you decide when to stop working on a signal that isn't panning out?",
+      "A PM wants your model in production by Friday, but you think the out-of-sample period is too short. How would you handle it?",
+      "If the execution system you support started sending duplicate orders at the open, what would you do first?",
+      "What would you do if a model's live performance drifted well below its backtest over three months and the PM wanted to keep running it at full size?",
+      "Suppose a trader asks you to change a risk limit directly in the code without going through review. How would you respond?"
+    ],
+    "views": [
+      "What drew you to quant finance rather than big tech or academia?",
+      "Would you rather be a quant researcher or a quant trader, and why?",
+      "What's your view on whether machine learning really beats linear models on low signal-to-noise return data?",
+      "Are you comfortable with a pay structure where much of your compensation is a performance bonus?",
+      "Are you willing to sign a non-compete with a garden-leave period?",
+      "Which markets interest you most: equities, futures, options or something else?",
+      "Are you authorized to work in the US, or will you need visa sponsorship now or in the future?",
+      "What questions do you have for us about how research ideas make it into production here?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Walk me through a research project on your resume, from hypothesis to result.",
+      "What was the out-of-sample Sharpe on that strategy?",
+      "What's the largest C++ or Python codebase you've worked in, and which part of it did you own?",
+      "Tell me about a research decision you got wrong.",
+      "Have you traded options or futures, whether in a job, a competition or your own account?",
+      "How large was the dataset in your thesis, and how did you clean it?",
+      "Have you competed in math olympiads, the Putnam or Kaggle competitions?"
+    ]
+  }
+}

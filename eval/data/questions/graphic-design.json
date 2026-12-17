@@ -3,9 +3,30 @@
   "title": "Graphic and visual design",
   "soc": "27-0000",
   "sources": [
-    {"title": "Workable: Graphic Designer interview questions", "url": "https://resources.workable.com/graphic-designer-interview-questions"},
-    {"title": "Toptal: 15 Essential Graphic Design Interview Questions", "url": "https://www.toptal.com/designers/graphic/interview-questions"},
-    {"title": "Coursera: 10 Graphic Design Interview Questions + How to Answer Them", "url": "https://www.coursera.org/articles/graphic-design-interview-questions"}
+    {
+      "title": "Workable: Graphic Designer interview questions",
+      "url": "https://resources.workable.com/graphic-designer-interview-questions"
+    },
+    {
+      "title": "Toptal: 15 Essential Graphic Design Interview Questions",
+      "url": "https://www.toptal.com/designers/graphic/interview-questions"
+    },
+    {
+      "title": "Coursera: 10 Graphic Design Interview Questions + How to Answer Them",
+      "url": "https://www.coursera.org/articles/graphic-design-interview-questions"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Graphic Designers",
+      "url": "https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm"
+    },
+    {
+      "title": "W3C WAI: Understanding WCAG 2.1 SC 1.4.3 Contrast (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html"
+    },
+    {
+      "title": "Mixam: Standard black vs rich black",
+      "url": "https://mixam.com/support/standardvsrichblack"
+    }
   ],
   "topics": [
     "typography (kerning, tracking, leading, hierarchy)",

@@ -3,10 +3,30 @@
   "title": "Bookkeeping, billing and payroll",
   "soc": "43-0000",
   "sources": [
-    {"title": "Workable: Bookkeeper interview questions", "url": "https://resources.workable.com/bookkeeper-interview-questions"},
-    {"title": "Fit Small Business: Bookkeeper interview questions and assessment test", "url": "https://fitsmallbusiness.com/bookkeeper-interview-questions-test/"},
-    {"title": "Robert Half: Best payroll interview questions to ask job candidates", "url": "https://www.roberthalf.com/us/en/insights/landing-job/best-payroll-interview-questions-to-ask-job-candidates"},
-    {"title": "Purdue Global: Common interview questions for medical billing and coding", "url": "https://www.purdueglobal.edu/blog/health-sciences/common-interview-questions-medical-billing-coding/"}
+    {
+      "title": "Workable: Bookkeeper interview questions",
+      "url": "https://resources.workable.com/bookkeeper-interview-questions"
+    },
+    {
+      "title": "Fit Small Business: Bookkeeper interview questions and assessment test",
+      "url": "https://fitsmallbusiness.com/bookkeeper-interview-questions-test/"
+    },
+    {
+      "title": "Robert Half: Best payroll interview questions to ask job candidates",
+      "url": "https://www.roberthalf.com/us/en/insights/landing-job/best-payroll-interview-questions-to-ask-job-candidates"
+    },
+    {
+      "title": "Purdue Global: Common interview questions for medical billing and coding",
+      "url": "https://www.purdueglobal.edu/blog/health-sciences/common-interview-questions-medical-billing-coding/"
+    },
+    {
+      "title": "AAPC Coding Alert: Remember, rejected doesn't equal denied",
+      "url": "https://aapc.com/codes/coding-newsletters/my-urology-coding-alert/reader-questions-remember-rejected-doesnt-equal-denied-174715-article"
+    },
+    {
+      "title": "US Department of Labor, Fact Sheet #23: Overtime pay requirements of the FLSA",
+      "url": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+    }
   ],
   "topics": [
     "double-entry fundamentals and the accounting equation",
@@ -37,7 +57,7 @@
       "Suppose your manager asks you to hold some expenses until next month so this quarter looks better. How would you respond?",
       "How do you handle month-end close when receipts from the field are still missing?",
       "Imagine payroll has to be submitted in two hours and the timeclock export is missing one department's hours. What would you do?",
-      "If a large claim was denied for missing prior authorization, how would you go about getting it paid?",
+      "If you found that a provider had been billing a code the documentation didn't support, what would you do?",
       "A long-time client is 90 days past due and keeps saying the check is in the mail. How would you follow up?",
       "What would you do if a patient called upset about a bill they believed insurance should have covered?"
     ],

@@ -3,11 +3,34 @@
   "title": "Carpentry and general construction",
   "soc": "47-0000",
   "sources": [
-    {"title": "Workable: Carpenter interview questions", "url": "https://resources.workable.com/carpenter-interview-questions"},
-    {"title": "JLC (Journal of Light Construction): A hiring test for carpenters", "url": "https://www.jlconline.com/how-to/interiors/a-hiring-test-for-carpenters_o"},
-    {"title": "NCCER: Carpentry curriculum (craft catalog)", "url": "https://www.nccer.org/craft-catalog/carpentry/"},
-    {"title": "Workable: Real-life construction foreman interview questions", "url": "https://resources.workable.com/real-life-construction-foreman-interview-questions"},
-    {"title": "OSHA: Focus Four hazards (construction outreach training)", "url": "https://osha.gov/training/outreach/construction/focus-four"}
+    {
+      "title": "Workable: Carpenter interview questions",
+      "url": "https://resources.workable.com/carpenter-interview-questions"
+    },
+    {
+      "title": "JLC (Journal of Light Construction): A hiring test for carpenters",
+      "url": "https://www.jlconline.com/how-to/interiors/a-hiring-test-for-carpenters_o"
+    },
+    {
+      "title": "NCCER: Carpentry curriculum (craft catalog)",
+      "url": "https://www.nccer.org/craft-catalog/carpentry/"
+    },
+    {
+      "title": "Workable: Construction worker interview questions",
+      "url": "https://resources.workable.com/construction-worker-interview-questions"
+    },
+    {
+      "title": "OSHA: Focus Four hazards (construction outreach training)",
+      "url": "https://osha.gov/training/outreach/construction/focus-four"
+    },
+    {
+      "title": "OSHA 29 CFR 1926.501: Duty to have fall protection",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.501"
+    },
+    {
+      "title": "JLC: Stair stringers, calculation and layout",
+      "url": "https://www.jlconline.com/training-the-trades/stair-stringers-calculation-and-layout_o"
+    }
   ],
   "topics": [
     "reading construction plans and blueprints",
@@ -18,9 +41,9 @@
     "tools, materials and fasteners",
     "jobsite safety and OSHA Focus Four hazards (falls, struck-by, caught-in, electrocution)",
     "speaking up about unsafe coworkers",
-    "crew leadership, scheduling and working with superintendents"
+    "teamwork, taking direction and physically demanding work on a crew"
   ],
-  "notes": "Carpentry interviews often include practical checks like print reading, layout math, stair calculations and tool and material identification, alongside a hard look at safety habits. Site supervisor and foreman interviews shift toward running crews, coordinating subs and enforcing safety.",
+  "notes": "Carpentry and laborer interviews often include practical checks like print reading, layout math, stair calculations and tool and material identification, alongside a hard look at safety habits. Laborer interviews add tool and equipment experience, physical stamina and working as part of a crew.",
   "questions": {
     "knowledge": [
       "What does 'NTS' mean on a set of plans, and how do you find a drawing's scale?",
@@ -35,20 +58,20 @@
     "hypothetical": [
       "What would you do if a coworker wasn't tied off while working on a roof?",
       "If you realized you had cut a whole stack of studs an inch short, what would you do?",
-      "Suppose the superintendent wants framing to start before the foundation inspection has been signed off. How would you handle it?",
-      "How do you handle a crew member who keeps showing up late?",
+      "Suppose your lead tells the crew to start framing on a foundation you know hasn't passed inspection. How would you handle it?",
+      "How do you handle it when you're asked to run a tool you haven't been trained on?",
       "Imagine the window delivered for a framed opening doesn't match the size on the drawings. What would you do?",
       "If your safety harness restricted your movement on a difficult cut, what would you do?",
-      "Two subcontractors both need the same part of the site on the same morning. How would you sort it out?",
-      "What would you do if heavy rain was forecast for the day you planned to pour a slab?"
+      "If you noticed a laborer about to climb into a deep trench that had no shoring or trench box, what would you do?",
+      "Suppose you're setting slab forms and see the stakes on one side pulling loose just as the concrete truck arrives. What would you do?"
     ],
     "views": [
       "Why do you want to work in construction?",
-      "Do you prefer rough framing or finish carpentry?",
+      "Are you more interested in rough framing or finish carpentry?",
       "Are you okay working outdoors in heat, cold and rain?",
       "Are you available for 6 a.m. starts and occasional Saturdays?",
-      "Would you like to move into a foreman or superintendent role down the road?",
-      "What do you like most about working on a crew?",
+      "Would you like to work toward a journeyman or lead carpenter role down the road?",
+      "What appeals to you about working on a crew rather than on your own?",
       "What hourly rate are you looking for?",
       "Are you willing to travel to job sites outside the metro area?"
     ],
@@ -56,11 +79,11 @@
       "Tell me about yourself.",
       "How long have you been doing carpentry, and has it been residential, commercial or both?",
       "Do you have your OSHA 10 or OSHA 30 card?",
-      "What was the biggest project you've worked on, and how many people were on the crew?",
+      "What was the biggest project you've worked on, and how big was the crew?",
       "Tell me about a time you disagreed with instructions from a foreman.",
       "Have you done concrete formwork, and what kind?",
       "Tell me about a time you coached an apprentice or new laborer.",
-      "On the last job you worked that ran behind schedule, what caused the delay?"
+      "Which power tools and equipment have you run on a job site, such as a framing nailer, plate compactor or skid steer?"
     ]
   }
 }

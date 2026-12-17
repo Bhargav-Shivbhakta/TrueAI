@@ -4,13 +4,17 @@
   "soc": "13-0000",
   "sources": [
     {"title": "Supply Chain Analyst Interview Questions (Teal)", "url": "https://www.tealhq.com/interview-questions/supply-chain-analyst"},
-    {"title": "Procurement Manager interview questions and answers (Workable)", "url": "https://resources.workable.com/procurement-manager-interview-questions"},
-    {"title": "Supply Chain Analyst Interview Questions and How to Answer Them (Coursera)", "url": "https://www.coursera.org/articles/supply-chain-analyst-interview-questions"}
+    {"title": "10+ Proven Procurement Manager Interview Questions [+Answers] (Workable)", "url": "https://resources.workable.com/procurement-manager-interview-questions"},
+    {"title": "Supply Chain Analyst Interview Questions and How to Answer Them (Coursera)", "url": "https://www.coursera.org/articles/supply-chain-analyst-interview-questions"},
+    {"title": "Information Distortion in a Supply Chain: The Bullwhip Effect (Stanford Graduate School of Business)", "url": "https://www.gsb.stanford.edu/faculty-research/publications/information-distortion-supply-chain-bullwhip-effect"},
+    {"title": "Economic Order Quantity (EOQ) Defined (NetSuite)", "url": "https://www.netsuite.com/portal/resource/articles/inventory-management/economic-order-quantity-eoq.shtml"},
+    {"title": "SAFETY STOCK ANALYSIS: Inventory Management Models: A Tutorial (NC State Supply Chain Resource Cooperative)", "url": "https://scm.ncsu.edu/scm-articles/article/safety-stock-analysis-inventory-management-models-a-tutorial"},
+    {"title": "RFI vs. RFP vs. RFQ: How they differ and which is best for you (TechTarget)", "url": "https://www.techtarget.com/it-strategy/tip/RFI-vs-RFP-vs-RFQ-How-they-differ-and-which-is-best-for-you"}
   ],
   "topics": [
-    "demand forecasting",
-    "inventory management: safety stock, service level, ABC analysis",
-    "the purchasing process and purchase orders",
+    "demand forecasting and the bullwhip effect",
+    "inventory math: EOQ, safety stock, service level, ABC analysis",
+    "the purchasing process: requisitions, purchase orders, RFI/RFQ/RFP",
     "supplier selection, evaluation and scorecards",
     "negotiation and cost reduction",
     "supply chain risk management and disruptions",
@@ -43,7 +47,7 @@
     ],
     "views": [
       "What interests you about supply chain work?",
-      "Do you prefer the strategic sourcing side or the planning and analytics side, and why?",
+      "Are you more interested in strategic sourcing or in planning and analytics, and why?",
       "Are you comfortable spending time on the warehouse floor and visiting supplier sites?",
       "Are you willing to be on call for urgent shipment problems outside normal hours?",
       "Do you plan to pursue a certification such as APICS CPIM, CSCP or ISM's CPSM?",

@@ -1,0 +1,69 @@
+{
+  "area": "postal-service",
+  "title": "Postal service",
+  "soc": "43-0000",
+  "sources": [
+    {"title": "USPS Careers: Postal Exams (Virtual Entry Assessments 474 to 477)", "url": "https://about.usps.com/careers/how-to-apply/exams.htm"},
+    {"title": "USPS Careers: Top Jobs (City Carrier Assistant, Rural Carrier Associate, Mail Handler Assistant, PSE clerks)", "url": "https://about.usps.com/careers/career-opportunities/top-jobs.htm"},
+    {"title": "USPS Newsroom (May 28, 2026): Postal Service names top cities and states for dog attacks on mail carriers", "url": "https://about.usps.com/newsroom/local-releases/wi/2026/0528-top-cities-states-dog-attacks-on-mail-carriers.htm"},
+    {"title": "USPS FAQ: USPS Mail Requiring a Signature (Accountable Mail)", "url": "https://faq.usps.com/articles/FAQ/USPS-Mail-Requiring-a-Signature-Accountable-Mail"},
+    {"title": "InterviewPrep: USPS Mail Carrier Interview Questions", "url": "https://interviewprep.org/usps-mail-carrier-interview-questions/"},
+    {"title": "USPS Handbook EL-312, Employment and Placement, section 621: Preemployment Interview (duties, hours including overtime, holidays and weekends, job-site visit)", "url": "https://about.usps.com/handbooks/el312/el312c6_009.htm"},
+    {"title": "USPS: Standard Forward Mail (change-of-address forwarding periods)", "url": "https://www.usps.com/manage/forward.htm"},
+    {"title": "USPS FAQ: Mail Forwarding Options", "url": "https://faq.usps.com/articles/Knowledge/Mail-Forwarding-Options"}
+  ],
+  "topics": [
+    "dog safety and personal safety on the route",
+    "mail security, theft and tampering",
+    "customer service for missing, late or damaged mail",
+    "casing mail in delivery sequence, accountable mail and forwarding",
+    "physical demands: lifting up to 70 pounds and working in all weather",
+    "time management and finishing the route on schedule",
+    "availability for weekends, holidays and on-call relief work",
+    "driving, vehicles and handheld scanners",
+    "the Virtual Entry Assessment hiring process"
+  ],
+  "notes": "Postal hiring is driven by the online Virtual Entry Assessment, so the interview itself is usually short and practical: supervisors confirm availability for weekends and holidays, the ability to lift and walk in all weather, a driving record, and how the candidate would handle dogs, upset customers and mail security.",
+  "questions": {
+    "knowledge": [
+      "What are carriers trained to do before entering a yard where there might be a dog?",
+      "If a loose dog keeps a carrier from safely reaching a house, what can the Postal Service do about delivery to that address?",
+      "Why do carriers case mail in delivery sequence before they leave the station?",
+      "What is accountable mail, like certified or registered mail, and what has to happen before it counts as delivered?",
+      "After a customer files a permanent change of address, how long is First-Class Mail forwarded, how long are magazines and other periodicals forwarded, and what happens to their mail once forwarding ends?",
+      "How would you lift and carry a 70-pound tray of mail without hurting your back?",
+      "How would you protect yourself from heat illness on a walking route in July?",
+      "What is postage due, and how does a carrier collect it from a customer?"
+    ],
+    "hypothetical": [
+      "A customer's dog charged at you yesterday, and today the owner tells you it's harmless and to just walk up. What would you do?",
+      "How would you handle a customer who is upset that a package shows as delivered but they never got it?",
+      "What would you do if you suspected someone had been stealing mail from a cluster box unit on your route?",
+      "If a package arrived at your case torn open and leaking, what would you do?",
+      "It's 4 p.m., you have two hours of route left, and you just learned you're expected back by 5:30. What do you do?",
+      "Suppose your scanner died halfway through your route. How would you handle the rest of your deliveries?",
+      "A coworker on the dock tells you to skip the safety check on a powered cart to save time. How do you respond?",
+      "How do you handle a long line at the retail window when a customer starts yelling about the wait?"
+    ],
+    "views": [
+      "Why do you want to work for the Postal Service?",
+      "Can you work weekends and holidays, including Sunday package delivery?",
+      "This job requires lifting up to 70 pounds and walking in all weather. Are you able to do that, with or without reasonable accommodation?",
+      "As an RCA you might be guaranteed only one day a week but need to be available for up to six. Does that work for you?",
+      "Would you be willing to use your own vehicle on a rural route if a postal vehicle isn't available?",
+      "Would you rather work out on a route or inside a processing plant, and why?",
+      "Do you plan to bid on a full-time regular route once you're eligible?",
+      "What do you think makes a mail carrier trusted by the people on their route?"
+    ],
+    "experience": [
+      "Describe your past customer service experience.",
+      "Do you have a valid driver's license and a safe driving record?",
+      "What experience do you have working outdoors in all kinds of weather?",
+      "Have you used a handheld scanner or GPS device on a previous job?",
+      "Tell me about a time you had to adapt to a sudden schedule change.",
+      "Have you driven a delivery van or a right-hand-drive vehicle before?",
+      "How many stops were on your delivery route at your last job?",
+      "How would your last supervisor rate your attendance?"
+    ]
+  }
+}

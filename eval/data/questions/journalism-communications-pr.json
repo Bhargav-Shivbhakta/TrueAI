@@ -3,10 +3,30 @@
   "title": "Journalism, communications and PR",
   "soc": "27-0000",
   "sources": [
-    {"title": "Workable: Journalist/Reporter interview questions", "url": "https://resources.workable.com/journalist-reporter-interview-questions"},
-    {"title": "Workable: Communications Specialist interview questions", "url": "https://resources.workable.com/communications-specialist-interview-questions"},
-    {"title": "Teal: Public Relations Specialist Interview Questions", "url": "https://www.tealhq.com/interview-questions/public-relations-specialist"},
-    {"title": "SPJ Code of Ethics (copy hosted by UTEP Student Publications)", "url": "https://www.utep.edu/student-affairs/student-publications/publications/journalism-ethics1/journalism-ethics.html"}
+    {
+      "title": "Workable: Journalist/Reporter interview questions",
+      "url": "https://resources.workable.com/journalist-reporter-interview-questions"
+    },
+    {
+      "title": "Workable: Communications Specialist interview questions",
+      "url": "https://resources.workable.com/communications-specialist-interview-questions"
+    },
+    {
+      "title": "Teal: Public Relations Specialist Interview Questions",
+      "url": "https://www.tealhq.com/interview-questions/public-relations-specialist"
+    },
+    {
+      "title": "Society of Professional Journalists: SPJ Code of Ethics",
+      "url": "https://www.spj.org/spj-code-of-ethics/"
+    },
+    {
+      "title": "Santa Clara University: On or Off the Record? Journalism Sourcing 101",
+      "url": "https://www-archive.scu.edu/illuminate/thought-leaders/kurt-wagner-12/on-or-off-the-record-journalism-sourcing-101.html"
+    },
+    {
+      "title": "The Open University Business School: Why AVEs are the wrong answer (Barcelona Principles)",
+      "url": "https://business-school.open.ac.uk/alumni/professional-knowledge-bank/why-aves-are-wrong-answer"
+    }
   ],
   "topics": [
     "news judgment and pitching original story ideas",
@@ -24,7 +44,7 @@
   "questions": {
     "knowledge": [
       "What is the inverted pyramid, and why do news stories and press releases use it?",
-      "What's the difference between 'off the record,' 'on background' and 'not for attribution'?",
+      "What's the difference between 'off the record,' 'on background' and 'deep background,' and why do you settle the terms with a source before the conversation starts?",
       "What is a holding statement, and what should it say in the first hour of a crisis?",
       "Why do most PR measurement standards reject advertising value equivalency, and what should be measured instead?",
       "How would you build a media list for a B2B fintech product launch?",

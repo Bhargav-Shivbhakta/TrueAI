@@ -5,7 +5,10 @@
   "sources": [
     {"title": "Toast: Interview Questions for Line Cook Candidates", "url": "https://pos.toasttab.com/blog/on-the-line/line-cook-interview-questions"},
     {"title": "Workable: Sous Chef interview questions and answers", "url": "https://resources.workable.com/sous-chef-interview-questions"},
-    {"title": "ServSafe: ServSafe Manager - What You'll Learn", "url": "https://www.servsafe.com/ServSafe-Manager/What-Youll-Learn"}
+    {"title": "ServSafe: ServSafe Manager - What You'll Learn", "url": "https://www.servsafe.com/ServSafe-Manager/What-Youll-Learn"},
+    {"title": "University of Minnesota Extension: Keep food safe with time and temperature control", "url": "https://extension.umn.edu/food-service/keep-food-safe-time-and-temperature-control"},
+    {"title": "Texas DSHS: Cooling methods fact sheet (PDF)", "url": "https://www.dshs.texas.gov/sites/default/files/foodestablishments/pdf/GuidanceDocs/1-3CoolingMethodsFactSheet.pdf"},
+    {"title": "Alabama Department of Public Health: Food temperature chart (PDF)", "url": "https://www.alabamapublichealth.gov/foodsafety/assets/temperaturechart.pdf"}
   ],
   "topics": [
     "food safety: time and temperature control, cross-contamination, cooling and reheating",

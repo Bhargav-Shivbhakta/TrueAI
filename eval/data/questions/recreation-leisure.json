@@ -1,0 +1,68 @@
+{
+  "area": "recreation-leisure",
+  "title": "Recreation, amusement and attractions",
+  "soc": "39-0000",
+  "sources": [
+    {"title": "American Camp Association, Camping Magazine: Thurber's 14 screening questions for camp staff (worksheet)", "url": "https://www.acacamps.org/sites/default/files/resource_library/camping_magazine/thurber-14-questions-table-worksheet.pdf"},
+    {"title": "University of Houston Campus Recreation: American Red Cross Lifeguarding course fact sheet", "url": "https://www.uh.edu/recreation/aquatics/_files/lifeguard_fact_sheet.pdf"},
+    {"title": "O*NET OnLine: Amusement and recreation attendants (39-3091.00)", "url": "https://www.onetonline.org/link/summary/39-3091.00"},
+    {"title": "O*NET OnLine: Recreation workers (39-9032.00)", "url": "https://www.onetonline.org/link/summary/39-9032.00"},
+    {"title": "American Heart Association: Summary of high-quality CPR components for BLS providers", "url": "https://cpr.heart.org/-/media/CPR2-Files/Course-Materials/2020-BLS/2020-Course-Materials/Summary-of-HighQuality-CPR-Components-for-BLS-Providers_ucm_506678.pdf"},
+    {"title": "Utah State University Campus Recreation: Aquatics lightning policy", "url": "https://www.usu.edu/campusrec/files/aquatics/Aquatics-Lightning-Policy.pdf"},
+    {"title": "National Weather Service: Lightning safety for sports and recreation", "url": "https://www.weather.gov/safety/lightning-sports"}
+  ],
+  "topics": [
+    "child protection: boundaries, limit-setting and spotting grooming behavior",
+    "role-modeling and age-appropriate relationships with campers",
+    "lifeguard prerequisites, surveillance and scanning, rotations",
+    "water rescues, spinal injury care and emergency action plans",
+    "first aid, CPR and AED",
+    "weather safety",
+    "enforcing rules, height and safety requirements and handling unruly guests",
+    "planning and leading activities for different ages",
+    "customer service and guest information"
+  ],
+  "notes": "Camp and youth-program interviews are built to screen for child safety: they probe boundaries, limit-setting and how a candidate would spot or report concerning adult behavior. Aquatics and attraction interviews focus on certifications, vigilance and enforcing rules with guests who push back.",
+  "questions": {
+    "knowledge": [
+      "What's in the Red Cross lifeguarding timed event, and what's the time limit?",
+      "How do you scan a zone of surveillance, and why do lifeguards rotate stations?",
+      "What's the difference between a distressed swimmer and an active drowning victim, and how do you tell them apart?",
+      "What compression rate and depth do you use for adult CPR?",
+      "When would you suspect a head, neck or spinal injury in the water, and how does it change the rescue?",
+      "What are some warning signs of grooming that camp staff should watch for in another adult?",
+      "When a group runs from 6- to 12-year-olds, what makes an activity age-appropriate for both ends of that range?",
+      "At an outdoor pool, how long after the last thunder or lightning do you wait before letting swimmers back in, and what restarts the wait?"
+    ],
+    "hypothetical": [
+      "If a camper told you something and asked you to promise not to tell anyone, what would you do?",
+      "Suppose you saw another counselor alone in a cabin with a single camper. What would you do?",
+      "A parent keeps letting a weak swimmer go into the deep end. How would you handle it?",
+      "A guest who is clearly under the height requirement insists on riding the coaster. How would you respond?",
+      "Imagine a swimmer goes under in your zone while your backup guard is on break. What do you do?",
+      "How do you get a group of kids who are bouncing off the walls to listen to you?",
+      "If a camper had been homesick for three days and wasn't eating, what would you do?",
+      "What would you do if the ride you were operating made an unusual noise in the middle of a cycle?"
+    ],
+    "views": [
+      "What drew you to working at a summer camp?",
+      "Are you comfortable living on site all summer with one day off a week?",
+      "Are you willing to get your lifeguard certification before the season starts?",
+      "Which age group of campers would you most like to have in your cabin, and why?",
+      "What do you think makes a great camp counselor?",
+      "Are you available to work weekends and holidays through Labor Day?",
+      "What do you hope to get out of this summer?",
+      "Why did you leave your last job?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Is your Red Cross lifeguarding certification current, and when does it expire?",
+      "Describe a time you had to set a limit with a child.",
+      "Have you ever made a rescue?",
+      "What kind of pool or waterfront did you guard at, and how many guards were on each shift?",
+      "How many campers were in your cabin last summer?",
+      "Tell me about an activity you planned and led for a group.",
+      "What would your last supervisor say about how you handle a rowdy group?"
+    ]
+  }
+}

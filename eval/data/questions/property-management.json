@@ -1,0 +1,66 @@
+{
+  "area": "property-management",
+  "title": "Property and community association management",
+  "soc": "11-0000",
+  "sources": [
+    {"title": "Property Manager Interview Questions (Teal)", "url": "https://www.tealhq.com/interview-questions/property-manager"},
+    {"title": "CAM Reference Guide (National Apartment Association Education Institute)", "url": "https://naahq.org/sites/default/files/2024-09/CAMV2%20Reference%20Guide_0.pdf"},
+    {"title": "Responsibilities of a Community Manager (Community Associations Institute)", "url": "https://hoaresources.caionline.org/responsibilities-of-a-community-manager"},
+    {"title": "HUD Announces Key Fair Housing Updates (National Apartment Association)", "url": "https://naahq.org/news/hud-announces-key-fair-housing-updates"},
+    {"title": "HUD Rescinds Emotional Support Animal Guidance (Holland & Knight, June 2026)", "url": "https://www.hklaw.com/en/insights/publications/2026/06/hud-rescinds-emotional-support-animal-guidance"}
+  ],
+  "topics": [
+    "rent collection, delinquency and late-paying residents",
+    "leasing, marketing vacant units and resident screening",
+    "fair housing compliance and reasonable accommodation requests",
+    "maintenance, emergency response and vendor management",
+    "budgeting, variance tracking and owner reporting",
+    "property financial metrics (NOI, economic vs physical occupancy, operating expense ratio, renewal rate)",
+    "resident retention and renewals",
+    "security deposits, inspections and notice rules",
+    "community association management: board relations, assessments, reserves and meetings"
+  ],
+  "notes": "Property manager interviews mix resident relations and maintenance emergencies with owner-facing financial reporting and fair housing risk, so expect both 'a resident is yelling about a leak' scenarios and NOI math. Community association roles add working for a volunteer board that sets policy while the manager carries it out.",
+  "questions": {
+    "knowledge": [
+      "A property has effective gross income of $1.2 million and operating expenses of $540,000. What's the NOI and the operating expense ratio?",
+      "What's the difference between physical occupancy and economic occupancy, and why can a community be 96 percent occupied and still be underperforming?",
+      "All 200 units at a community are leased at an average of $1,740 a month, but market rent is $1,800. What's the monthly loss to lease, and what does a growing loss to lease tell you?",
+      "How do you calculate a community's renewal percentage, and what's a reasonable way to raise it?",
+      "Walk me through what a good unit turn, from move-out inspection to make-ready, should look like.",
+      "What should consistent, fair-housing-compliant resident screening criteria include?",
+      "In a homeowners association, what's the difference between the board's role and the community manager's role?",
+      "What is a reserve study, and why does it matter when you draft an association's annual budget?"
+    ],
+    "hypothetical": [
+      "A resident who's always paid on time is now two months behind and says she lost her job. What would you do?",
+      "It's 2 a.m. and a pipe has burst in a third-floor unit, with water coming through the ceiling below. Walk me through your next hour.",
+      "A resident with no visible disability asks to keep an emotional support animal in a no-pets building. How would you handle the request, given that HUD has withdrawn its 2020 assistance-animal guidance?",
+      "If you found out a leasing agent had been telling families with kids that the upstairs units were unavailable, what would you do?",
+      "The owner wants a 12 percent renewal increase, but your market survey supports about 5 percent. How would you handle it?",
+      "Suppose the HVAC vendor you'd used for years turned in an invoice for work your maintenance tech says never happened. How would you respond?",
+      "At an HOA annual meeting, a homeowner starts shouting at the board about a special assessment. What do you do?",
+      "If a resident disputes the deductions from their security deposit, how would you handle it?"
+    ],
+    "views": [
+      "Why do you want to work in property management?",
+      "How do you think a manager should balance resident satisfaction with the owner's return?",
+      "Would you rather manage a single large conventional community or a portfolio of smaller properties?",
+      "Are you comfortable being on the after-hours emergency rotation one week a month?",
+      "Are you willing to work Saturdays during peak leasing season?",
+      "Do you plan to pursue a credential such as the CAM, CPM or CMCA?",
+      "What do you think makes residents decide to renew?",
+      "What questions do you have about the portfolio or our ownership group?"
+    ],
+    "experience": [
+      "How many units or doors have you managed, and what was the occupancy when you left?",
+      "Which property management systems have you worked in, such as Yardi, RealPage or AppFolio?",
+      "Tell me about a time you had to enforce a policy a resident disagreed with.",
+      "Tell me about a time you had to deliver bad news to an owner.",
+      "What was your delinquency rate at the end of last year?",
+      "Have you worked directly with an HOA or condo board? Tell me about a difficult board meeting.",
+      "Tell me about a time you coordinated vendors on a large repair or capital project.",
+      "Do you hold a real estate or community manager license in this state?"
+    ]
+  }
+}

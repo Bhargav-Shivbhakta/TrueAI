@@ -3,9 +3,22 @@
   "title": "Emergency medical services",
   "soc": "29-0000",
   "sources": [
-    {"title": "Monster: Sample EMT Interview Questions and Answers", "url": "https://www.monster.com/career-advice/article/emt-interview-questions"},
-    {"title": "Workable: Paramedic Interview Questions", "url": "https://resources.workable.com/paramedic-interview-questions"},
-    {"title": "Chron: Oral Interview Questions for EMS", "url": "https://work.chron.com/oral-interview-questions-ems-24151.html"}
+    {
+      "title": "Monster: Sample EMT Interview Questions and Answers",
+      "url": "https://www.monster.com/career-advice/article/emt-interview-questions"
+    },
+    {
+      "title": "Workable: Paramedic Interview Questions",
+      "url": "https://resources.workable.com/paramedic-interview-questions"
+    },
+    {
+      "title": "Chron: Oral Interview Questions for EMS",
+      "url": "https://work.chron.com/oral-interview-questions-ems-24151.html"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: EMTs and Paramedics",
+      "url": "https://www.bls.gov/ooh/healthcare/emts-and-paramedics.htm"
+    }
   ],
   "topics": [
     "patient assessment and treatment (fractures, burns, seizures, hypothermia, overdose)",
@@ -21,7 +34,7 @@
   "notes": "EMS hiring often uses an oral board panel with scenario questions on ethics and chain of command plus clinical treatment questions, alongside a skills or scenario test; panels judge whether a candidate acts or escalates appropriately.",
   "questions": {
     "knowledge": [
-      "Walk me through your primary assessment of an unresponsive adult.",
+      "Walk me through the steps of a primary assessment on an unresponsive adult.",
       "What does START triage look at, and how would you tag a walking patient versus one breathing 34 times a minute?",
       "What are the components of high-quality CPR for an adult?",
       "How do you manage a suspected opioid overdose, and why does supporting ventilation come before waiting for naloxone to work?",
@@ -36,7 +49,7 @@
       "A police officer wants you to transport a patient who is refusing and appears to have decision-making capacity. What would you do?",
       "You're first on scene at a three-car crash with six patients. What do you do first?",
       "Suppose you found out after a call that your partner had given the wrong medication and didn't report it. What would you do?",
-      "How would you move a 400-pound patient out of a second-floor apartment with a narrow stairwell?",
+      "You're called to a 400-pound patient in a second-floor apartment with a narrow stairwell. They're stable but in pain, and the lift-assist crew is 40 minutes out. Would you wait or move them now with what you have, and how would you decide?",
       "A family member on scene becomes hostile and blocks your access to the patient. How would you respond?",
       "How do you handle the stress after a bad pediatric call?"
     ],

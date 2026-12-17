@@ -3,8 +3,9 @@
   "title": "Management consulting",
   "soc": "13-0000",
   "sources": [
-    {"title": "Interview Type: Case (Northeastern University Career Design)", "url": "https://careers.northeastern.edu/resources/interview-type-case/"},
-    {"title": "McKinsey Interview Overview: Case, PEI, What to Expect (WashU Olin McKelvey Connect)", "url": "https://mckelveyconnect.washu.edu/blog/2025/01/31/mckinsey-interview-overview-case-pei-what-to-expect/"}
+    {"title": "Interview Type: Case (Northeastern University Experiential Education and Career Development)", "url": "https://careers.northeastern.edu/resources/interview-type-case/"},
+    {"title": "McKinsey Interview Overview: Case, PEI, & What to Expect (WashU McKelvey Industry Connect)", "url": "https://mckelveyconnect.washu.edu/blog/2025/01/31/mckinsey-interview-overview-case-pei-what-to-expect/"},
+    {"title": "Management Consulting and the Interview Process (Yale Office of Career Strategy)", "url": "https://cdn.ocs.yale.edu/wp-content/uploads/sites/77/2021/07/Consulting-and-the-Interview-Process-Overview-4.pdf"}
   ],
   "topics": [
     "market sizing and estimation",

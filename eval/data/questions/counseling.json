@@ -1,0 +1,67 @@
+{
+  "area": "counseling",
+  "title": "Counseling",
+  "soc": "21-0000",
+  "sources": [
+    {"title": "American School Counselor Association: Sample interview questions", "url": "https://schoolcounselor.org/About-School-Counseling/Careers-in-School-Counseling/Sample-Interview-Questions"},
+    {"title": "2U Career Network: Mental health counseling sample interview questions", "url": "https://careernetwork.2u.com/resources/mental-health-counseling-sample-interview-questions"},
+    {"title": "Teal: Mental Health Counselor interview questions", "url": "https://www.tealhq.com/interview-questions/mental-health-counselor"},
+    {"title": "SAMHSA TIP 35: Enhancing Motivation for Change in Substance Use Disorder Treatment (updated 2019, NCBI Bookshelf)", "url": "https://www.ncbi.nlm.nih.gov/books/NBK571071/"},
+    {"title": "NAADAC: National Certified Addiction Counselor, Level I (NCAC I) exam content", "url": "https://www.naadac.org/ncac-i"}
+  ],
+  "topics": [
+    "theoretical orientation and modalities (CBT, DBT, motivational interviewing, trauma-informed care)",
+    "suicide risk assessment and safety planning",
+    "confidentiality, its limits and professional boundaries",
+    "intake and diagnostic assessment (DSM-5, PHQ-9, GAD-7)",
+    "treatment planning and measuring outcomes",
+    "client engagement, readiness to change and resistant clients",
+    "cultural competence and humility",
+    "school counseling program (ASCA National Model, using data, collaboration with families and teachers)",
+    "caseload management and supervision",
+    "substance use counseling (screening and assessment, treatment planning, relapse, court-mandated clients)"
+  ],
+  "notes": "Counseling interviews are dominated by ethics and safety scenarios (suicidal disclosures, confidentiality with minors, boundaries) and by the candidate's theoretical orientation; school counseling panels add the ASCA National Model and working with teachers and parents.",
+  "questions": {
+    "knowledge": [
+      "What are the stages of change, and how should a client's stage shape your first few sessions?",
+      "What do the PHQ-9 and GAD-7 measure, and how do they fit into treatment planning?",
+      "Walk me through the elements of a thorough suicide risk assessment.",
+      "How would you distinguish an adjustment disorder from a normal stress response using DSM-5 criteria?",
+      "What are the four components of the ASCA National Model?",
+      "Explain the core principles of motivational interviewing.",
+      "What's the difference between CBT and DBT, and for which presentations is DBT usually indicated?",
+      "How does a school counselor's role differ from a school psychologist's and a school social worker's?"
+    ],
+    "hypothetical": [
+      "A middle schooler tells you they've been thinking about killing themselves and makes you promise not to tell their parents. What do you do?",
+      "If a client revealed that they had relapsed last weekend and hidden it from their probation officer, how would you respond in session?",
+      "How do you build rapport with a client who was court-mandated and doesn't want to be there?",
+      "Suppose a parent demands to know everything their 16-year-old said in counseling. How would you handle it?",
+      "Imagine a client you've seen for three months isn't improving with your current approach. What would you do?",
+      "If a teacher kept pulling a student out of your small-group sessions for test prep, how would you handle it?",
+      "A client invites you to their graduation party. What would you do?",
+      "Your caseload is 400 students, and two crises come in during the week college applications are due. How would you prioritize?"
+    ],
+    "views": [
+      "Why did you choose counseling as a career?",
+      "Which client populations are you most interested in working with?",
+      "Which theoretical orientation do you identify with most, and why?",
+      "Are you available to run evening family sessions twice a month?",
+      "Are you planning to pursue full licensure once you finish your supervised hours?",
+      "What are your salary expectations?",
+      "Why do you want to work at this school in particular?",
+      "What questions do you have about clinical supervision here?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Tell me about an ethical dilemma you faced and how you handled it.",
+      "Describe a disagreement you had with a supervisor and how it was resolved.",
+      "What's the most challenging therapeutic skill you've had to develop?",
+      "What diversity and cultural competence training have you completed, and what did you take from it?",
+      "How many clients were on your caseload during your internship?",
+      "Are you licensed as a professional counselor in this state?",
+      "How did that group end up doing by the end of the semester?"
+    ]
+  }
+}

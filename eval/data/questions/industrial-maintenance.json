@@ -3,8 +3,14 @@
   "title": "Industrial and facilities maintenance",
   "soc": "49-0000",
   "sources": [
-    {"title": "UTI: Industrial maintenance technician interview questions and answers", "url": "https://www.uti.edu/blog/industrial-maintenance/industrial-maintenance-technician-interview-questions"},
-    {"title": "MaintainX: Top interview questions for maintenance technicians", "url": "https://www.getmaintainx.com/blog/top-interview-questions-for-maintenance-technicians"}
+    {
+      "title": "UTI: Industrial maintenance technician interview questions and answers",
+      "url": "https://www.uti.edu/blog/industrial-maintenance/industrial-maintenance-technician-interview-questions"
+    },
+    {
+      "title": "MaintainX: Top interview questions for maintenance technicians",
+      "url": "https://www.getmaintainx.com/blog/top-interview-questions-for-maintenance-technicians"
+    }
   ],
   "topics": [
     "preventive versus predictive maintenance",
@@ -41,7 +47,7 @@
     ],
     "views": [
       "Why do you want to work in industrial maintenance?",
-      "What type of work do you like doing most: electrical, mechanical or controls?",
+      "Which side of maintenance interests you most: electrical, mechanical or controls?",
       "What makes you want to leave your current job?",
       "Are you able to work rotating shifts and take weekend on-call?",
       "Are you comfortable working in a hot, loud plant environment?",

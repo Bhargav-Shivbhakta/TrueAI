@@ -1,6 +1,6 @@
 {
   "area": "beauty-cosmetology",
-  "title": "Beauty and cosmetology",
+  "title": "Beauty, spa and massage",
   "soc": "39-0000",
   "sources": [
     {
@@ -14,38 +14,50 @@
     {
       "title": "California Board of Barbering and Cosmetology: Article 12, Health and Safety regulations",
       "url": "https://www.barbercosmo.ca.gov/laws_regs/art12.shtml"
+    },
+    {
+      "title": "Pacific College of Health and Science: Massage therapist interview questions and answers",
+      "url": "https://www.pacificcollege.edu/news/blog/2021/12/30/massage-therapist-interview-questions-answers"
+    },
+    {
+      "title": "New York State Education Department, Office of the Professions: Precautions for massage/bodywork therapy",
+      "url": "https://www.op.nysed.gov/professions/massage-therapy/precautions-massagebodywork-therapy"
+    },
+    {
+      "title": "U.S. FDA: Hair dyes",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/hair-dyes"
     }
   ],
   "topics": [
-    "client consultation and managing expectations",
-    "technical specialties: color and color correction, cutting, skin care, hair removal, nails",
+    "client consultation, new-client intake and assessment, and managing expectations",
+    "technical specialties: color and color correction, cutting, skin care, hair removal, nails, massage techniques",
     "sanitation and disinfection under state board rules",
-    "client safety: contraindications, allergies, and when to refer to a dermatologist",
+    "client safety: contraindications and massage precautions, allergies, and when to refer to a physician or dermatologist",
     "client retention and rebooking",
     "retail recommendations and upselling add-on services",
     "time management and running on schedule",
-    "handling unhappy clients",
+    "handling unhappy or inappropriate clients",
     "booking software and salon technology",
     "continuing education and professional development"
   ],
-  "notes": "Beauty interviews mix portfolio and technique talk with the business side salons care about (rebooking, retail, keeping to schedule); because licensed services are regulated by state boards, interviewers also expect solid sanitation, disinfection and client-safety knowledge.",
+  "notes": "Beauty, spa and massage interviews mix portfolio and technique talk with the business side salons care about (rebooking, retail, keeping to schedule); because licensed services are regulated by state boards, interviewers also expect solid sanitation, disinfection and client-safety knowledge; massage therapist interviews add training in specific modalities, new-client assessment and contraindications.",
   "questions": {
     "knowledge": [
       "What type of disinfectant is required for non-electrical implements like combs and nippers, and what has to happen before a tool goes into it?",
       "Which nail implements can be disinfected and reused, and which have to be thrown away after one client?",
       "What's the difference between level and tone in hair color?",
-      "Why is a patch test done before a permanent hair color or lash tint service?",
+      "Why is a patch test done before a permanent hair color service, and why can't that same dye be used on a client's eyebrows or lashes?",
       "Walk me through how to neutralize hair that has turned brassy orange after lightening.",
       "What are common contraindications for waxing or a chemical peel?",
       "How would you approach a facial for excessively oily, acne-prone skin, and at what point does it become a referral to a dermatologist?",
-      "How should a whirlpool pedicure spa be cleaned and disinfected between clients?"
+      "What's the difference between a local and a general contraindication for massage? Give an example of each."
     ],
     "hypothetical": [
       "A new client wants a style you know won't suit their hair type. How would you handle the consultation?",
       "You're running 15 minutes behind and your next client is already waiting. What do you do?",
       "What would you do if a client showed up for their appointment with what looked like pink eye?",
       "Suppose a client you'd colored last week came back saying it faded and asked for a refund. How would you respond?",
-      "How do you handle a client who tells you they buy all their products online?",
+      "Halfway through a deep tissue massage, a client asks for more pressure, but they're tensing up and holding their breath. What would you do?",
       "If you noticed an irregular mole on a client's scalp during a service, what would you say?",
       "Imagine a client mentions halfway through a brow wax that they're on isotretinoin. What do you do?",
       "A co-worker keeps reusing nail buffers between clients. How would you address it?"
@@ -56,7 +68,7 @@
       "Do you prefer commission, booth rental or hourly pay, and why?",
       "Are you available to work evenings and Saturdays, when we're busiest?",
       "Where do you see yourself in three to five years: behind the chair, educating, or owning a salon?",
-      "Which trends in the beauty industry are you most excited about right now?",
+      "Which massage modalities would you most like to offer clients here, and why?",
       "If you could specialize in only one service, which would you choose?",
       "How do you feel about recommending retail products to clients?"
     ],
@@ -68,7 +80,7 @@
       "Describe a time a client was unhappy with their results. How did you keep them as a client?",
       "Is your license current, and in which state was it issued?",
       "What was your rebooking rate at your last salon?",
-      "What's the most recent training or certification you completed, and how have you used it?"
+      "Which massage modalities are you trained in, and how many hours did your massage program include?"
     ]
   }
 }

@@ -3,10 +3,22 @@
   "title": "Automotive service and repair",
   "soc": "49-0000",
   "sources": [
-    {"title": "UTI: Entry-level auto mechanic jobs interview prep guide", "url": "https://www.uti.edu/blog/tips/auto-mechanic-job-prep"},
-    {"title": "Hireology: 10 interview questions to ask auto technician candidates", "url": "https://hireology.com/blog/10-interview-questions-to-ask-auto-technician-candidates"},
-    {"title": "ASE: Automobile and light truck certification tests (A1-A9)", "url": "https://ase.com/?p=2385"},
-    {"title": "ASE: Medium-heavy truck certification tests (T1-T8)", "url": "https://ase.com/tests/t1-t8/"}
+    {
+      "title": "UTI: Entry-level auto mechanic jobs interview prep guide",
+      "url": "https://www.uti.edu/blog/tips/auto-mechanic-job-prep"
+    },
+    {
+      "title": "Hireology: 10 interview questions to ask auto technician candidates",
+      "url": "https://hireology.com/blog/10-interview-questions-to-ask-auto-technician-candidates"
+    },
+    {
+      "title": "ASE: Automobile and light truck certification tests (A1-A9)",
+      "url": "https://ase.com/?p=2385"
+    },
+    {
+      "title": "ASE: Medium-heavy truck certification tests (T1-T8)",
+      "url": "https://ase.com/tests/t1-t8/"
+    }
   ],
   "topics": [
     "step-by-step diagnostic process (verify the concern, check basics, use service information)",
@@ -43,7 +55,7 @@
     ],
     "views": [
       "Why do you want to work as an automotive technician?",
-      "Which vehicle systems do you most enjoy working on?",
+      "Which vehicle systems interest you most?",
       "Would you rather be paid flat rate or hourly, and why?",
       "Are you able to work Saturdays?",
       "Are you willing to keep investing in your own tools?",

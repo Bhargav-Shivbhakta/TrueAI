@@ -3,10 +3,46 @@
   "title": "UX, UI and product design",
   "soc": "27-0000",
   "sources": [
-    {"title": "Toptal: 15 Essential UX Design Interview Questions", "url": "https://www.toptal.com/designers/ux/interview-questions"},
-    {"title": "Toptal: 14 Essential Product Design Interview Questions", "url": "https://www.toptal.com/designers/product-design/interview-questions"},
-    {"title": "Coursera: UX Designer Interview Questions and Answers", "url": "https://www.coursera.org/articles/ux-designer-interview-questions-and-answers"},
-    {"title": "Teal: UX Designer Interview Questions", "url": "https://www.tealhq.com/interview-questions/ux-designer"}
+    {
+      "title": "Toptal: 15 Essential UX Design Interview Questions",
+      "url": "https://www.toptal.com/designers/ux/interview-questions"
+    },
+    {
+      "title": "Toptal: 14 Essential Product Design Interview Questions",
+      "url": "https://www.toptal.com/designers/product-design/interview-questions"
+    },
+    {
+      "title": "Coursera: UX Designer Interview Questions and Answers",
+      "url": "https://www.coursera.org/articles/ux-designer-interview-questions-and-answers"
+    },
+    {
+      "title": "Teal: UX Designer Interview Questions",
+      "url": "https://www.tealhq.com/interview-questions/ux-designer"
+    },
+    {
+      "title": "Robert Half: 20 UX designer interview questions to ask candidates",
+      "url": "https://www.roberthalf.com/us/en/insights/hiring-help/20-ux-designer-interview-questions-to-ask-candidates"
+    },
+    {
+      "title": "Nielsen Norman Group: 10 Usability Heuristics for User Interface Design",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    {
+      "title": "Nielsen Norman Group: Card Sorting vs. Tree Testing",
+      "url": "https://www.nngroup.com/articles/card-sorting-tree-testing-differences/"
+    },
+    {
+      "title": "W3C WAI: Understanding WCAG 2.1 SC 1.4.3 Contrast (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html"
+    },
+    {
+      "title": "W3C WAI: Understanding WCAG 2.1 SC 2.1.1 Keyboard",
+      "url": "https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html"
+    },
+    {
+      "title": "Adobe Spectrum: Design tokens",
+      "url": "https://spectrum.adobe.com/page/design-tokens"
+    }
   ],
   "topics": [
     "end-to-end design process (research, wireframes, prototypes, testing, iteration)",

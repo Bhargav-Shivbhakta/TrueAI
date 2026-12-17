@@ -3,8 +3,22 @@
   "title": "Electricians",
   "soc": "47-0000",
   "sources": [
-    {"title": "Electrical Training ALLIANCE (IBEW/NECA): The Application Process for apprenticeship", "url": "https://www.electricaltrainingalliance.org/SamplePage/ApplyingforApprenticeship"},
-    {"title": "Jobber Academy: Electrician interview questions with example answers", "url": "https://www.getjobber.com/academy/electrical/electrician-interview-questions/"}
+    {
+      "title": "Electrical Training ALLIANCE (IBEW/NECA): The Application Process for apprenticeship",
+      "url": "https://www.electricaltrainingalliance.org/SamplePage/ApplyingforApprenticeship"
+    },
+    {
+      "title": "Jobber Academy: Electrician interview questions with example answers",
+      "url": "https://www.getjobber.com/academy/electrical/electrician-interview-questions/"
+    },
+    {
+      "title": "EC&M: NEC branch-circuit overcurrent protection (210.20(A), continuous loads)",
+      "url": "https://www.ecmweb.com/national-electrical-code/article/20900335/nec-branch-circuit-overcurrent-protection"
+    },
+    {
+      "title": "Schneider Electric: Residential GFCI protection, an NEC guide for electricians (210.8)",
+      "url": "https://blog.se.com/homes/2026/08/04/residential-gfci-protection-nec-guide/"
+    }
   ],
   "topics": [
     "National Electrical Code: conductor sizing, overcurrent protection, grounding and bonding",
@@ -25,7 +39,7 @@
       "What's the difference between grounding and bonding?",
       "Where does the NEC require GFCI protection in a dwelling unit? Name as many locations as you can.",
       "What's the difference between NM-B, UF-B and THHN/THWN, and where is each one used?",
-      "How would you size the breaker for a circuit that carries a continuous load, and why does the 125 percent rule matter?",
+      "How would you size the breaker for a branch circuit that carries a continuous load, one running three hours or more, and why does the 125 percent rule matter?",
       "Walk me through how to verify a circuit is de-energized before you put your hands on it.",
       "Why is the neutral bonded to ground at the service disconnect but kept separate in a subpanel?"
     ],

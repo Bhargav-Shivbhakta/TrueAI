@@ -4,9 +4,11 @@
   "soc": "13-0000",
   "sources": [
     {"title": "30 BSA Analyst Interview Questions and Answers (InterviewPrep)", "url": "https://interviewprep.org/bsa-analyst-interview-questions/"},
-    {"title": "FFIEC BSA/AML Examination Manual: Suspicious Activity Reporting", "url": "https://bsaaml.ffiec.gov/manual/AssessingComplianceWithBSARegulatoryRequirements/04"},
-    {"title": "FFIEC BSA/AML Examination Manual: Assessing the BSA/AML Compliance Program", "url": "https://bsaaml.ffiec.gov/manual/AssessingTheBSAAMLComplianceProgram/01"},
-    {"title": "Risk Analyst interview questions and answers (Workable)", "url": "https://resources.workable.com/risk-analyst-interview-questions"}
+    {"title": "FFIEC BSA/AML Assessing Compliance with BSA Regulatory Requirements - Suspicious Activity Reporting", "url": "https://bsaaml.ffiec.gov/manual/AssessingComplianceWithBSARegulatoryRequirements/04"},
+    {"title": "FFIEC BSA/AML Assessing the BSA/AML Compliance Program", "url": "https://bsaaml.ffiec.gov/manual/AssessingTheBSAAMLComplianceProgram/01"},
+    {"title": "11+ Proven Risk Analyst Interview Questions [+Answers] (Workable)", "url": "https://resources.workable.com/risk-analyst-interview-questions"},
+    {"title": "FFIEC BSA/AML Assessing Compliance with BSA Regulatory Requirements - Currency Transaction Reporting", "url": "https://bsaaml.ffiec.gov/manual/AssessingComplianceWithBSARegulatoryRequirements/05"},
+    {"title": "Definition of capital in Basel III - Executive Summary (Bank for International Settlements)", "url": "https://www.bis.org/fsi/fsisummaries/defcap_b3.htm"}
   ],
   "topics": [
     "BSA/AML compliance program components (internal controls, independent testing, BSA officer, training)",
@@ -38,7 +40,7 @@
       "Suppose a customer asks you directly whether their account is under investigation. What would you say?",
       "If you realized an alert you had closed last month as a false positive was actually suspicious, what would you do?",
       "How do you handle a backlog of 300 alerts when the team is short-staffed?",
-      "Imagine a new customer's name partially matches an entry on the OFAC SDN list. How would you work the alert?",
+      "Imagine a new customer's name partially matches an OFAC SDN entry, and the branch manager insists it's obviously someone else and wants the account opened today. How would you respond?",
       "If you noticed during a risk assessment that a control your team had relied on for years wasn't actually operating, what would you do?",
       "Suppose a business unit wants to launch a product in a high-risk jurisdiction next month. How would you advise them?"
     ],
@@ -46,7 +48,7 @@
       "What drew you to financial crimes compliance?",
       "Do you plan to pursue the CAMS certification or another credential?",
       "What do you think is the biggest emerging money laundering risk right now?",
-      "Do you prefer investigations work or policy and program work?",
+      "Are you more interested in investigations work or in policy and program work?",
       "Are you comfortable in a role where you'll spend most of the day reviewing alerts?",
       "Are you open to working an early shift to cover the morning wire queue?",
       "How do you see the balance between compliance and supporting business growth?",

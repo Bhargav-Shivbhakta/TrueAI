@@ -3,10 +3,34 @@
   "title": "Video, photo and media production",
   "soc": "27-0000",
   "sources": [
-    {"title": "Coursera: 12 Common Video Editor Interview Questions", "url": "https://www.coursera.org/articles/video-editor-interview-questions"},
-    {"title": "Teal: Videographer Interview Questions", "url": "https://www.tealhq.com/career-paths/videographer-interview-questions"},
-    {"title": "Teal: Photographer Interview Questions", "url": "https://www.tealhq.com/interview-questions/photographer"},
-    {"title": "Jobicy: Video Editor Interview Questions, Tasks, and Tips", "url": "https://jobicy.com/prep/video-editor"}
+    {
+      "title": "Coursera: 12 Common Video Editor Interview Questions",
+      "url": "https://www.coursera.org/articles/video-editor-interview-questions"
+    },
+    {
+      "title": "Teal: Videographer Interview Questions",
+      "url": "https://www.tealhq.com/career-paths/videographer-interview-questions"
+    },
+    {
+      "title": "Teal: Photographer Interview Questions",
+      "url": "https://www.tealhq.com/interview-questions/photographer"
+    },
+    {
+      "title": "Jobicy: Video Editor Interview Questions, Tasks, and Tips",
+      "url": "https://jobicy.com/prep/video-editor"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Film and Video Editors and Camera Operators",
+      "url": "https://www.bls.gov/ooh/media-and-communication/film-and-video-editors-and-camera-operators.htm"
+    },
+    {
+      "title": "City College of San Francisco Video Production Handbook (LibreTexts): Frame Rate and Shutter Speed",
+      "url": "https://human.libretexts.org/Courses/City_College_of_San_Francisco/Video_Production_Handbook_I/07%3A_Camera_Functions/7.11%3A_Frame_Rate_and_Shutter_Speed"
+    },
+    {
+      "title": "Apple: Apple ProRes White Paper",
+      "url": "https://www.apple.com/euro/final-cut-pro/f/generic/docs/Apple_ProRes_White_Paper.pdf"
+    }
   ],
   "topics": [
     "editing workflow (ingest, rough cut, fine cut, picture lock, export)",
@@ -22,7 +46,7 @@
   "notes": "Interviews revolve around a reel or portfolio and often a paid or timed practical test (cut a promo from supplied footage, build a mix), so knowledge questions are concrete and technical: codecs, scopes, exposure, audio, and how to protect footage.",
   "questions": {
     "knowledge": [
-      "What's the difference between color correction and color grading, and which scopes do you rely on for each?",
+      "What's the difference between color correction and color grading, and which video scopes are typically used for each?",
       "Explain the exposure triangle: what aperture, shutter speed and ISO each control, and what each one costs you.",
       "Why would you cut with proxies, and what do you have to watch for when you relink to the camera originals?",
       "What's the 180-degree shutter rule, and what shutter speed does it give you at 24 frames per second?",
@@ -42,7 +66,7 @@
       "Say the music you cut the whole piece to turned out not to be licensed for commercial use. What would you do?"
     ],
     "views": [
-      "Which editing platform do you prefer, and why?",
+      "What's your view on Premiere Pro versus DaVinci Resolve for a small in-house video team?",
       "What kinds of projects excite you most: commercials, documentary or social content?",
       "What did you think of the brand film we released this year?",
       "Are you comfortable with early call times and occasional travel for shoots?",

@@ -1,0 +1,67 @@
+{
+  "area": "social-work",
+  "title": "Social work and case management",
+  "soc": "21-0000",
+  "sources": [
+    {"title": "NASW Career Center: Common interview questions", "url": "https://www.socialworkers.org/Careers/Career-Center/Kickstart-Your-Job-Hunt/Interviewing-Tips/Common-Interview-Questions"},
+    {"title": "NASW Standards for Social Work Case Management", "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Standards-for-Social-Work-Case-Management"},
+    {"title": "NASW Code of Ethics: Social workers' ethical responsibilities to clients", "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients"},
+    {"title": "Child Welfare Information Gateway: Mandated reporting", "url": "https://www.childwelfare.gov/topics/responding/reporting/mandated/"},
+    {"title": "Child Welfare Information Gateway: Mandatory reporters of child abuse and neglect (State Statutes Series, copy hosted by Stockton University)", "url": "https://www2.stockton.edu/child-welfare-education-institute/bcwep/documents/child-welfare-course/mandatory_reporters_of_can-state-statues_2015.pdf"}
+  ],
+  "topics": [
+    "ethics: self-determination, confidentiality and its limits, dual relationships",
+    "strengths-based, ongoing client assessment",
+    "service planning with measurable objectives and monitoring",
+    "advocacy and linking clients to community resources",
+    "interdisciplinary and interorganizational collaboration",
+    "documentation and record keeping",
+    "cultural and linguistic competence",
+    "mandated reporting of child abuse and neglect",
+    "caseload sustainability, shifting priorities and supervision",
+    "referral and termination of services"
+  ],
+  "notes": "Social work interviews lean heavily on ethics scenarios (self-determination, confidentiality, dual relationships, mandated reporting) and on fit with the agency and population; NASW advises short answers and expects questions about supervision.",
+  "questions": {
+    "knowledge": [
+      "What does client self-determination mean under the NASW Code of Ethics, and when can a social worker limit it?",
+      "Under the NASW Code, when may a social worker disclose confidential information without consent, and how much should be shared?",
+      "What goes into a strengths-based assessment, and how does it differ from a deficits-focused intake?",
+      "How would you write a measurable service-plan objective for a client whose goal is stable housing?",
+      "What is a dual relationship, and why is it harder to avoid in a small rural community?",
+      "Social workers are mandated reporters, and states word the threshold differently, such as 'reasonable cause to suspect' or 'reason to believe.' Do you need proof of abuse before you report, and who decides whether abuse actually happened?",
+      "What does the NASW Code say about ending services with a client who still needs help?",
+      "Walk me through the sections of a progress note in SOAP or DAP format."
+    ],
+    "hypothetical": [
+      "A client turns down the housing placement you spent weeks securing. What do you do?",
+      "If an adult client told you on a home visit that their partner had hit them last week but asked you not to tell anyone, how would you respond?",
+      "How do you handle a disagreement with a client's psychiatrist about the treatment plan?",
+      "Suppose you run into a current client at a community event in the small town where you both live. How would you handle it?",
+      "You're asked to build a resource list for clients in a neighborhood where you have no relationships. How would you start?",
+      "Imagine your caseload jumps from 25 to 40 after a colleague leaves. How would you keep anything critical from slipping?",
+      "If a teenager on your caseload disclosed that a parent had left them without food for days and begged you not to call anyone, how would you handle the conversation?",
+      "Your supervisor tells you to close a case you believe the family still needs. What would you do?"
+    ],
+    "views": [
+      "Why this agency, and why this population?",
+      "What drew you to social work?",
+      "What kind of supervision helps you do your best work?",
+      "Are you available for on-call rotations and occasional evening home visits?",
+      "Where do you see your career in three, five and ten years?",
+      "Are you planning to pursue your LCSW?",
+      "How do you feel about the amount of documentation this job requires?",
+      "What questions do you have about supervision and case consultation here?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "What experience do you have working with this population?",
+      "Do you hold a current LSW or LCSW license?",
+      "Tell me about a time you were juggling a full caseload and a sudden crisis came up.",
+      "How large was your caseload in your last position?",
+      "Walk me through how you developed a case plan for a client with complex needs.",
+      "Describe an ethical dilemma you faced in practice and how you resolved it.",
+      "What happened with that family after the case was closed?"
+    ]
+  }
+}

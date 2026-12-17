@@ -54,7 +54,7 @@
     ],
     "views": [
       "Why mobile rather than web or backend work?",
-      "Do you prefer SwiftUI or UIKit for new screens, and why?",
+      "What's your view on building new screens in SwiftUI versus UIKit?",
       "What's your opinion of cross-platform frameworks like Flutter and React Native?",
       "In your view, what makes a mobile app feel good to use?",
       "Are you open to joining the on-call rotation during app launches?",
@@ -65,7 +65,7 @@
     "experience": [
       "Walk me through an app you've shipped to the App Store or Google Play.",
       "What was the crash-free session rate before and after your fix?",
-      "Are you comfortable owning both the iOS and Android codebases?",
+      "Have you been the main owner of an iOS and an Android codebase at the same time?",
       "Tell me about the hardest memory leak you've tracked down.",
       "How many monthly active users did the app have?",
       "Which crash reporting and analytics tools did your team use?",

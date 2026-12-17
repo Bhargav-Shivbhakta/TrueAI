@@ -1,26 +1,31 @@
 {
   "area": "food-service-hospitality",
-  "title": "Restaurant service and bartending",
+  "title": "Restaurant service, counter and bartending",
   "soc": "35-0000",
   "sources": [
     {"title": "7shifts: Bar interview questions", "url": "https://www.7shifts.com/blog/bar-interview-questions/"},
     {"title": "WebstaurantStore: Restaurant Server and Host Interview Questions", "url": "https://www.webstaurantstore.com/article/64/restaurant-server-and-host-interview-questions.html"},
-    {"title": "Indeed for Employers: Restaurant Manager Interview Questions", "url": "https://au.indeed.com/hire/interview-questions/restaurant-manager"},
-    {"title": "Workable: Barista interview questions", "url": "https://resources.workable.com/barista-interview-questions"}
+    {"title": "Indeed for Employers (US): Crew Member Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/crew-member"},
+    {"title": "Snagajob: Restaurant Crew Member interview questions", "url": "https://www.snagajob.com/career/restaurant-crew-member/interview-questions"},
+    {"title": "Workable: Barista interview questions", "url": "https://resources.workable.com/barista-interview-questions"},
+    {"title": "California ABC: Checking identification (licensee education)", "url": "https://www.abc.ca.gov/education/licensee-education/checking-identification"},
+    {"title": "California ABC: Signs of intoxication (licensee education)", "url": "https://abc.ca.gov/education/licensee-education/intoxication"},
+    {"title": "Oregon Department of Agriculture: Handwashing fact sheet (Food Code) (PDF)", "url": "https://oregon.gov/oda/Documents/Publications/FoodSafety/HandwashingFactSheet.pdf"},
+    {"title": "Oregon Department of Agriculture: Food Code gloves fact sheet (PDF)", "url": "https://oregon.gov/oda/Documents/Publications/FoodSafety/FoodCodeGlovesFactSheet10.pdf"}
   ],
   "topics": [
     "hospitality and guest service",
     "responsible alcohol service: ID checks and intoxicated guests",
     "drink and menu knowledge, including cocktails and espresso drinks",
-    "staying calm and multitasking during high-volume rushes",
+    "staying calm and multitasking during rushes, including counter and drive-thru lines",
     "upselling without being pushy",
-    "teamwork with servers, barbacks and kitchen",
+    "teamwork with servers, barbacks, crew and kitchen",
     "honesty and accountability, including theft by co-workers",
-    "availability for nights, weekends and holidays",
-    "POS systems",
-    "budgeting, labor and revenue for restaurant managers"
+    "availability for nights, weekends, holidays and early openings",
+    "POS and register use, order accuracy and basic food-handler hygiene",
+    "host stand: greeting, seating rotation and quoting wait times"
   ],
-  "notes": "Front-of-house interviews are quick and personality-driven, but bar roles reliably include responsible-service scenarios (fake IDs, cutting off intoxicated guests) and a drink-knowledge check; availability for nights and weekends is asked almost every time.",
+  "notes": "Front-of-house and counter interviews are quick and personality-driven; counter and drive-thru crew are asked about order accuracy, angry customers and register use, hosts about waits and seating, and bar roles reliably include responsible-service scenarios (fake IDs, cutting off intoxicated guests) and a drink-knowledge check; availability for nights and weekends is asked almost every time.",
   "questions": {
     "knowledge": [
       "What forms of ID are generally acceptable for alcohol service, and what do you check on them?",
@@ -29,8 +34,8 @@
       "What's the difference between a latte, a cappuccino and a flat white?",
       "What does a well-pulled espresso shot look like, and what would you adjust if it were running too fast?",
       "When do you shake a cocktail and when do you stir it, and why?",
-      "How do you calculate the pour cost of a cocktail?",
-      "What is prime cost in a restaurant, and why do managers watch it so closely?"
+      "When do food handlers have to wash their hands and change gloves while working the counter?",
+      "Why do hosts rotate parties through the servers' sections, and what besides whose turn it is should affect where a party gets seated?"
     ],
     "hypothetical": [
       "How would you handle an intoxicated guest who wants another drink?",
@@ -39,28 +44,28 @@
       "The bar is three deep and a regular waves you over to order first. How do you decide who to serve?",
       "If a guest said their steak was overcooked after they'd already eaten half of it, how would you handle it?",
       "How do you handle a guest who is upset about a long wait for a table?",
-      "A server calls out halfway through a Saturday dinner shift. How would you cover the floor as the manager on duty?",
+      "At the drive-thru window, a customer says their order is wrong and there are ten cars behind them. What do you do?",
       "Imagine a guest asks you about a wine on the list that you know nothing about. What do you do?"
     ],
     "views": [
       "Why do you want to work at this bar?",
       "What does great hospitality mean to you?",
-      "How do you feel about working late nights and weekends?",
+      "How do you feel about working late nights, early-morning openings and weekends?",
       "Are you comfortable working under a tip-pooling arrangement?",
       "How do you feel about upselling guests?",
       "What would make you stay with a restaurant for several years?",
-      "What kind of restaurant culture do you want to work in?",
+      "Would you rather work the register, the drive-thru window or the host stand, and why?",
       "If you could set your own schedule, how many shifts a week would you want?"
     ],
     "experience": [
       "Tell me about your previous bartending experience.",
       "What POS systems have you used?",
-      "What's your experience with high-volume service?",
+      "At your last host job, how did you keep track of the waitlist on a busy night?",
       "Tell me about a time you went above and beyond for a guest.",
       "How many tables did you usually carry in a section at your last job?",
       "Do you have a current responsible beverage service or food handler card?",
       "Describe a time you had to cut someone off. What happened?",
-      "As a manager, what's the biggest positive impact you've had on a restaurant's sales or costs?"
+      "Have you taken orders on a drive-thru headset before, and how did you keep orders accurate when it got busy?"
     ]
   }
 }

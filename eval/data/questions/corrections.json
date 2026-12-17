@@ -1,0 +1,69 @@
+{
+  "area": "corrections",
+  "title": "Corrections and probation",
+  "soc": "33-0000",
+  "sources": [
+    {"title": "Rhode Island Department of Corrections: Correctional Officer Applicant Success Guide", "url": "https://doc.ri.gov/sites/g/files/xkgbur681/files/documents/administration/Training-Academy/Correctional-Officer-Applicant-Success-Guide.pdf"},
+    {"title": "Arizona Department of Corrections: Preparing for Your Oral Board Interview", "url": "https://corrections.az.gov/correctional-officer-careers/central-promotional-register/preparing-your-oral-board-interview"},
+    {"title": "Indeed for Employers: Correctional Officer Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/correctional-officer"},
+    {"title": "U.S. District Court, Northern District of Iowa: United States Probation Officer position description (CL-25/27/28)", "url": "https://www.ianp.uscourts.gov/sites/ianp/files/CL25_27_28_United%20States%20Probation%20Officer.pdf"},
+    {"title": "TalentLyft: Probation Officer Interview Questions", "url": "https://talentlyft.com/en/resources/probation-officer-interview-question"},
+    {"title": "PREA Resource Center: Standard 115.15, Limits to cross-gender viewing and searches", "url": "https://www.prearesourcecenter.org/sites/default/files/library/115.15.pdf"},
+    {"title": "Public Safety Canada (Bonta and Andrews, 2007): Risk-need-responsivity model for offender assessment and rehabilitation", "url": "https://www.publicsafety.gc.ca/cnt/rsrcs/pblctns/rsk-nd-rspnsvty/index-en.aspx"}
+  ],
+  "topics": [
+    "inmate supervision, counts and facility security procedures",
+    "contraband searches and shakedowns",
+    "professional boundaries, integrity and resisting manipulation",
+    "de-escalation and handling refusals of direct orders",
+    "PREA standards on searches and cross-gender supervision",
+    "report writing and documenting incidents",
+    "stress tolerance and judgment under provocation",
+    "probation risk assessment (risk, need, responsivity) and case planning",
+    "responding to probation violations, drug testing and chain of custody",
+    "working with people with mental illness or addiction"
+  ],
+  "notes": "Corrections hiring relies on structured oral boards read word for word by a panel, scored on judgment, integrity and stress tolerance rather than department procedure; questions probe manipulation by inmates and peer misconduct, and probation interviews add caseload, risk assessment and violation decisions.",
+  "questions": {
+    "knowledge": [
+      "Under the PREA standards, what does an officer of the opposite gender have to do before entering a housing unit?",
+      "Why can't staff search a transgender or intersex inmate just to determine their genital status, and how is that information obtained instead?",
+      "What are the risk, need and responsivity principles in community supervision?",
+      "Why does putting low-risk probationers into intensive treatment often do little to reduce reoffending, and what does that mean for how supervision levels are set?",
+      "What goes into a presentence investigation report, and what is the court using it for?",
+      "Walk me through how a formal count works and what happens when the count doesn't clear.",
+      "How would you plan a shakedown of a housing unit so contraband can't be passed or flushed before officers reach it?",
+      "Why does chain of custody matter for a urinalysis sample, and how is it kept intact from collection to the lab?"
+    ],
+    "hypothetical": [
+      "An inmate you've gotten along with for months asks you to mail a letter for him on your way home. What do you do?",
+      "What would you do if you saw a fellow officer taunting an inmate who was already in restraints?",
+      "An inmate refuses a direct order to return to his cell for lockdown. Walk us through your steps.",
+      "If you noticed tools were missing at the end of an inmate work crew's shift, what would you do?",
+      "Suppose an inmate quietly told you another inmate had been threatening him for his commissary. How would you handle it?",
+      "A colleague reports that one of your probationers skipped court-ordered community service, but the probationer shows you a signed log saying it was completed. How do you sort it out?",
+      "Your probationer has tested positive for methamphetamine three times in two months but has kept a steady job. What would you recommend to the court?",
+      "How do you stay calm when an inmate is shouting insults at you to get a reaction?"
+    ],
+    "views": [
+      "Why do you want to be a correctional officer?",
+      "What did you think of the facility tour?",
+      "In your view, what is the main purpose of corrections: punishment, public safety or rehabilitation?",
+      "Officers here are often held over for mandatory overtime, including holidays. Are you able to work that kind of schedule?",
+      "How should an officer balance strict enforcement of the rules with treating inmates with dignity?",
+      "Would you rather supervise a juvenile caseload or an adult caseload, and why?",
+      "If the opening we offered you were at a facility three hours from here, would you be willing to relocate?",
+      "What draws you to probation work rather than working inside a facility?"
+    ],
+    "experience": [
+      "Tell me about a time you used your observation skills to spot a problem before it got worse.",
+      "Describe a report you have written, and list the steps you followed.",
+      "What experience do you have working with people who have a mental illness?",
+      "Tell me about your most difficult client and how you handled it.",
+      "Have you completed a corrections academy, or do you hold a state corrections officer certification?",
+      "How many cases were on your caseload at your last agency?",
+      "What was the outcome for that client after you referred them to treatment?",
+      "How would your coworkers describe the way you handle stress?"
+    ]
+  }
+}

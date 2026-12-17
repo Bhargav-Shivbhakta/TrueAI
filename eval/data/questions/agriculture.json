@@ -3,14 +3,20 @@
   "title": "Agriculture and farm work",
   "soc": "45-0000",
   "sources": [
-    {"title": "Top 30 Farm Manager Interview Questions and Answers (How2Become)", "url": "https://www.how2become.com/farm-manager-interview-questions/"},
-    {"title": "Farm Manager Interview Questions (Betterteam)", "url": "https://www.betterteam.com/farm-manager-interview-questions"},
+    {"title": "Farm Manager Interview Questions & Answers | Interview Guide (How2Become)", "url": "https://www.how2become.com/farm-manager-interview-questions/"},
+    {"title": "Interview Questions for Farm Managers (Betterteam)", "url": "https://www.betterteam.com/farm-manager-interview-questions"},
     {"title": "Agricultural Workers, Occupational Outlook Handbook (U.S. Bureau of Labor Statistics)", "url": "https://www.bls.gov/ooh/farming-fishing-and-forestry/agricultural-workers.htm"},
-    {"title": "Agricultural Worker Protection Standard (U.S. EPA)", "url": "https://www.epa.gov/pesticide-worker-safety/agricultural-worker-protection-standard-wps"}
+    {"title": "Agricultural Worker Protection Standard (U.S. EPA)", "url": "https://www.epa.gov/pesticide-worker-safety/agricultural-worker-protection-standard-wps"},
+    {"title": "Integrated Pest Management (IPM) Principles (U.S. EPA)", "url": "https://www.epa.gov/safepestcontrol/integrated-pest-management-ipm-principles"},
+    {"title": "Preemergence Herbicide Application Timings: Pros and Cons (Iowa State University Extension)", "url": "https://crops.extension.iastate.edu/cropnews/2020/04/preemergence-herbicide-application-timings-pros-and-cons"},
+    {"title": "Boom Sprayers 1/128th Method of Calibration: A Quick and Easy Method (UNH Extension)", "url": "https://extension.unh.edu/resource/boom-sprayers-1128th-method-calibration-quick-easy-method-fact-sheet"},
+    {"title": "Overview of Mastitis (University of Maryland Extension)", "url": "https://extension.umd.edu/resource/overview-mastitis"},
+    {"title": "Pre-Operational Checks for Tractors (Penn State Extension)", "url": "https://extension.psu.edu/pre-operational-checks-for-tractors"},
+    {"title": "Irrigation scheduling checkbook method (University of Minnesota Extension)", "url": "https://extension.umn.edu/irrigation/irrigation-scheduling-checkbook-method"}
   ],
   "topics": [
     "planting, irrigation and harvest scheduling",
-    "pest, weed and disease control",
+    "integrated pest management, herbicide timing and crop rotation",
     "pesticide safety and the Worker Protection Standard (REIs, PPE, application exclusion zones)",
     "livestock care and animal health",
     "operating and maintaining farm machinery",

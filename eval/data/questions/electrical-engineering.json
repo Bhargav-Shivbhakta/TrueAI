@@ -53,7 +53,7 @@
       "What does phase margin tell you about a feedback loop, and how do you read it off a Bode plot?"
     ],
     "hypothetical": [
-      "Suppose a conveyor motor trips its overload every afternoon but runs fine in the mornings. How would you track down the cause?",
+      "Suppose a conveyor motor trips its overload every afternoon, and the shift supervisor asks you to just raise the overload setting so production can keep running. What would you do?",
       "If you discovered after release that a component you had selected was going end-of-life, how would you handle it?",
       "Suppose your design fails radiated emissions testing at 150 MHz a week before certification. How would you approach it?",
       "How do you decide when a schematic is ready to go to layout?",

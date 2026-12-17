@@ -1,0 +1,65 @@
+{
+  "area": "nonprofit-community-programs",
+  "title": "Nonprofit and community programs",
+  "soc": "21-0000",
+  "sources": [
+    {"title": "Indeed for Employers: Program Coordinator interview questions", "url": "https://www.indeed.com/hire/interview-questions/program-coordinator"},
+    {"title": "Massachusetts DPH: Considerations for organizations recruiting for a school-based health center community health worker", "url": "https://www.mass.gov/doc/considerations-for-organizations-recruiting-for-a-sbhc-community-health-worker/download"},
+    {"title": "Community Health Worker Core Consensus (C3) Project: CHW roles and skills", "url": "https://secure.iot.in.gov/health/cdpc/files/CHW-Core-Consensus.pdf"}
+  ],
+  "topics": [
+    "program planning, launch and event logistics",
+    "monitoring, evaluation and collecting participant feedback",
+    "budgeting and prioritizing when funds are short",
+    "grant writing and securing outside funding",
+    "outreach and promoting programs",
+    "assessing social needs and linking people to resources (SNAP, WIC, care coordination)",
+    "cultural and linguistic competence and health equity",
+    "health education for people with low health literacy",
+    "documentation and record keeping",
+    "building trust with community members and partners"
+  ],
+  "notes": "Interviews for coordinators, CHWs and outreach workers focus on mission fit, lived or community connection, and practical judgment about scarce resources; employers often present a case scenario about a client's unmet social needs.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between program outputs and outcomes? Give me an example of each for a food-access program.",
+      "What are the main sections of a typical grant proposal?",
+      "What's the difference between SNAP and WIC, and who is eligible for WIC?",
+      "How would you design an outreach plan to reach families with limited English proficiency in a neighborhood that's new to our organization?",
+      "What is the teach-back method, and why is it useful with clients who have low health literacy?",
+      "According to the C3 Project, what are the core roles of a community health worker?",
+      "Walk me through how to build a line-item budget for a 12-week after-school workshop series.",
+      "What areas does a health-related social needs screening usually cover?"
+    ],
+    "hypothetical": [
+      "Halfway through the grant year, the funder cuts your budget by 20%. How would you decide what to keep?",
+      "If you found out a partner organization had been double-counting participants in the numbers they sent for your grant report, what would you do?",
+      "How do you handle a community member who distrusts our organization and won't return your calls?",
+      "A 15-year-old in the program keeps falling asleep in sessions and tells you they're hungry most mornings. What would you do?",
+      "Suppose sign-ups for a free workshop are three times what your funding covers. How would you handle the waitlist fairly?",
+      "Imagine a program you just launched has very low turnout after the first month. What would you try?",
+      "Your venue cancels two days before a community health fair. What do you do?",
+      "If a client asked you for medical advice that's beyond your scope as a community health worker, how would you respond?"
+    ],
+    "views": [
+      "Why do you want to work for this organization's mission?",
+      "What first got you interested in community work?",
+      "Are there any groups you would feel uncomfortable working with?",
+      "Are you comfortable working some evenings and Saturdays for community events?",
+      "What does health equity mean to you?",
+      "Where do you want your career to be in five years?",
+      "Are you planning to complete CHW certification within your first year?",
+      "What questions do you have about our programs or our funding?"
+    ],
+    "experience": [
+      "Tell me about yourself and your work in community programs.",
+      "Tell me about a program you launched. What were the biggest challenges?",
+      "Have you written or contributed to a grant proposal? What was the outcome?",
+      "What's the biggest contribution you've made to a program?",
+      "How many participants did that program serve in its first year?",
+      "Which tools have you used to track participants and outcomes?",
+      "This role serves a mostly Spanish-speaking community. Are you fluent in Spanish?",
+      "Tell me about a time you built trust with a community group or partner that was wary of your organization."
+    ]
+  }
+}

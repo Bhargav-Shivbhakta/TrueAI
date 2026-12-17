@@ -3,11 +3,50 @@
   "title": "Sports coaching and athletics operations",
   "soc": "27-0000",
   "sources": [
-    {"title": "NFHS: Interview Questions for Coaches in Education-Based Athletics", "url": "https://nfhs.org/stories/interview-questions-for-coaches-in-education-based-athletics"},
-    {"title": "Digital Record Board: Coaching Interview Questions - What Athletic Directors Need to Know", "url": "https://digitalrecordboard.com/blog/coaching-interview-questions-what-athletic-directors-need-to-know/"},
-    {"title": "University of Kansas Online Sport Management: How to Nail Your Sports Interview", "url": "https://onlinesportmanagement.ku.edu/community/job-interview-tips"},
-    {"title": "O*NET OnLine: Coaches and Scouts (27-2022.00)", "url": "https://www.onetonline.org/link/summary/27-2022.00"},
-    {"title": "MegaInterview: Coach and Scout interview questions", "url": "https://megainterview.com/careers/entertainment-and-sports/coach-scout/"}
+    {
+      "title": "NFHS: Interview Questions for Coaches in Education-Based Athletics",
+      "url": "https://nfhs.org/stories/interview-questions-for-coaches-in-education-based-athletics"
+    },
+    {
+      "title": "Digital Record Board: Coaching Interview Questions - What Athletic Directors Need to Know",
+      "url": "https://digitalrecordboard.com/blog/coaching-interview-questions-what-athletic-directors-need-to-know/"
+    },
+    {
+      "title": "University of Kansas Online Sport Management: How to Nail Your Sports Interview",
+      "url": "https://onlinesportmanagement.ku.edu/community/job-interview-tips"
+    },
+    {
+      "title": "O*NET OnLine: Coaches and Scouts (27-2022.00)",
+      "url": "https://www.onetonline.org/link/summary/27-2022.00"
+    },
+    {
+      "title": "MegaInterview: Coach and Scout interview questions",
+      "url": "https://megainterview.com/careers/entertainment-and-sports/coach-scout/"
+    },
+    {
+      "title": "American Baseball Coaches Association (ABCA): Quick Pitch - MLB Talent Evaluators",
+      "url": "https://www.abca.org/magazine/magazine/2013-1-Winter/Quick_Pitch_MLB_Talent_Evaluators.aspx"
+    },
+    {
+      "title": "FanGraphs: Scouting Explained - The 20-80 Scouting Scale",
+      "url": "https://blogs.fangraphs.com/scouting-explained-the-20-80-scouting-scale"
+    },
+    {
+      "title": "University of Michigan Careers: Director of Basketball Operations (job posting)",
+      "url": "https://careers.umich.edu/node/280761"
+    },
+    {
+      "title": "Korey Stringer Institute (UConn): Emergency Action Plans",
+      "url": "https://koreystringer.institute.uconn.edu/eap/"
+    },
+    {
+      "title": "CDC HEADS UP: Concussion fact sheet for high school coaches (hosted by IHSAA)",
+      "url": "https://www.iahsaa.org/wp-content/uploads/2025/09/Coach_concussion_modified.pdf"
+    },
+    {
+      "title": "NFHS: Supporting High Schools, State Associations to Determine Eligibility, Transfer Rules",
+      "url": "https://nfhs.org/stories/supporting-high-schools-state-associations-to-determine-eligibility-transfer-rules"
+    }
   ],
   "topics": [
     "coaching philosophy and the place of winning in education-based athletics",

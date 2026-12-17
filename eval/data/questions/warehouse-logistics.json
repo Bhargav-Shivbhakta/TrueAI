@@ -14,6 +14,10 @@
     {
       "title": "OSHA: Powered Industrial Trucks (Forklifts)",
       "url": "https://www.osha.gov/powered-industrial-trucks"
+    },
+    {
+      "title": "OSHA: 29 CFR 1910.178, Powered industrial trucks (operator training in paragraph (l))",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178"
     }
   ],
   "topics": [
@@ -47,7 +51,7 @@
       "What would you do if you saw a coworker who was riding on the forks to reach a high shelf?",
       "Imagine a truck shows up with no packing slip or paperwork. How would you handle receiving it?",
       "How do you handle it when you're pushed to hit a pick rate you think isn't safe?",
-      "If your count doesn't match the system during a cycle count, what are your next steps?",
+      "Your recount still doesn't match the system, and your lead tells you to just adjust the quantity so the count can close. What would you do?",
       "During peak season, how do you prioritize when three leads give you different urgent tasks?"
     ],
     "views": [

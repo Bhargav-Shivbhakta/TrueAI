@@ -10,6 +10,7 @@ answer drift from the candidate's real profile. The answer writer's tense rule i
 
 import argparse
 import json
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path

@@ -1,0 +1,66 @@
+{
+  "area": "paraeducator-teaching-assistant",
+  "title": "K-12 teaching assistants and paraprofessionals",
+  "soc": "25-0000",
+  "sources": [
+    {"title": "Simply Special Ed: 50 Interview Questions to Ask a Paraprofessional", "url": "https://www.simplyspecialed.com/50-interview-questions-to-ask-a-paraprofessional/"},
+    {"title": "University of Minnesota Institute on Community Integration: Employing, Developing, and Directing Special Education Paraprofessionals in Inclusive Education Programs (appendix: research interview protocols on paraprofessional roles, direction, training and over-assistance)", "url": "https://ici.umn.edu/products/spedpara/appendix.html"},
+    {"title": "Texas Education Agency: Title I, Part A Requirements for Paraprofessionals", "url": "https://tea.texas.gov/data-reports/grants/essa-program/title-i-part-requirements-paraprofessionals"},
+    {"title": "Massachusetts DESE: Paraprofessional requirements (names the ETS ParaPro and Pearson FOCSI as approved assessments)", "url": "https://www.doe.mass.edu/edeffectiveness/paraprofessional.html"},
+    {"title": "ETS: About the ParaPro Assessment (for score users)", "url": "https://parapro.ets.org/score-users/score-users-about.html"},
+    {"title": "Kelly Education: Common Interview Questions for Substitute Teachers", "url": "https://www.mykelly.com/common-interview-questions-for-substitute-teachers"}
+  ],
+  "topics": [
+    "working under the direction of the lead or special education teacher",
+    "behavior support: de-escalation, meltdowns and behavior intervention plans",
+    "carrying out IEPs and collecting progress and behavior data",
+    "avoiding over-assistance and building student independence",
+    "student dignity, personal care and boundaries",
+    "assistive technology and supporting non-verbal communication",
+    "Title I paraprofessional qualifications and permitted duties",
+    "substitute teaching: missing lesson plans and classroom management"
+  ],
+  "notes": "Paraprofessional and substitute interviews are usually short building-level interviews with a principal and the supervising teacher; they focus on taking direction, staying patient with challenging behavior and following an IEP or lesson plan someone else wrote, rather than on designing instruction.",
+  "questions": {
+    "knowledge": [
+      "Under ESSA, what qualifications does an instructional paraprofessional in a Title I program need beyond a high school diploma?",
+      "Which instructional duties can a Title I paraprofessional perform, and under whose supervision?",
+      "What is a behavior intervention plan, and what part does a paraprofessional usually play in carrying it out?",
+      "What is ABC data, and how would you record it after a student incident?",
+      "How do you take frequency data versus duration data on a student's behavior?",
+      "Why can it backfire when an aide sits right next to the same student all day, and what does fading support look like?",
+      "What's the difference between a low-tech and a high-tech AAC system for a non-verbal student?",
+      "What is positive reinforcement in behavior support, and how is it different from bribing a student?"
+    ],
+    "hypothetical": [
+      "A student with autism starts melting down when the fire alarm goes off for a drill. What would you do?",
+      "What would you do if you disagreed with how the lead teacher wanted you to handle a student's behavior?",
+      "If the teacher you were covering for had left no lesson plan, what would you do with the class?",
+      "As a substitute, how would you handle a student who challenges your authority in front of the class?",
+      "A student hits you during a transition in the hallway. What do you do in the moment, and what do you do afterward?",
+      "Suppose a parent volunteer asked you how a classmate was doing on his IEP goals. What would you say?",
+      "The student you support one-on-one keeps asking you to just write the answers for them. How do you respond?",
+      "How do you split your time when the teacher needs you with a reading group and your assigned student also needs you?"
+    ],
+    "views": [
+      "Why do you want to be a paraprofessional?",
+      "Which age group or grade level would you most like to work with?",
+      "Some students in this program need help with toileting, feeding or transfers. Are you comfortable providing that kind of personal care?",
+      "Are you willing to complete the state educational aide certification within your first year?",
+      "As a substitute, are there any subjects you would rather not be assigned to cover?",
+      "What do you think is the most important part of a paraprofessional's job?",
+      "This position follows the student calendar and isn't paid over the summer. Does that work for you?",
+      "Are you planning to go on to become a certified teacher?"
+    ],
+    "experience": [
+      "What experience do you have working with children with disabilities, and with which disabilities?",
+      "Have you ever carried out a behavior intervention plan for a student?",
+      "Do you have an associate degree or 48 college credits, or have you passed a paraprofessional assessment like the ParaPro?",
+      "Tell me about a time you calmed down a student who was very upset.",
+      "Have you ever taken part in an IEP meeting?",
+      "Talk about a time you had to provide structure and routine for a group of children.",
+      "Which grade levels were in the classrooms you supported last year?",
+      "How would the teacher you worked with last year describe you?"
+    ]
+  }
+}

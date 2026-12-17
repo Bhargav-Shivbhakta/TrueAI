@@ -1,0 +1,69 @@
+{
+  "area": "respiratory-therapy",
+  "title": "Respiratory therapy",
+  "soc": "29-0000",
+  "sources": [
+    {"title": "Indeed for Employers: Respiratory Therapist Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/respiratory-therapist"},
+    {"title": "Host Healthcare: 25 Common Respiratory Therapist Interview Questions", "url": "https://www.hosthealthcare.com/blog/25-common-respiratory-therapist-interview-questions/"},
+    {"title": "AARC: Behavioral Interview Questions (Tips for New Grads)", "url": "https://c.aarc.org/career/career_advice/tips_for_new_grads/behavioral.cfm"},
+    {"title": "BLS Occupational Outlook Handbook: Respiratory Therapists", "url": "https://www.bls.gov/ooh/healthcare/respiratory-therapists.htm"},
+    {"title": "ATS/ERS: Standardization of Spirometry 2019 Update", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/"},
+    {"title": "StatPearls (NCBI Bookshelf): Ventilator Weaning", "url": "https://www.ncbi.nlm.nih.gov/books/NBK430712/"},
+    {"title": "Annals of Thoracic Medicine (2016): Rapid Shallow Breathing Index", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4966218"}
+  ],
+  "topics": [
+    "mechanical ventilation modes and ventilator setup",
+    "weaning readiness and spontaneous breathing trials",
+    "noninvasive ventilation (BiPAP and CPAP)",
+    "arterial blood gas interpretation",
+    "aerosol and inhaler therapy, humidification and bronchospasm",
+    "pulmonary function testing and spirometry quality",
+    "patient and family education and delivering bad news",
+    "collaboration and conflict with RTs, nurses and physicians",
+    "protocol adherence, documentation and confidentiality",
+    "credentials (CRT, RRT, state licensure) and shift coverage"
+  ],
+  "notes": "RT interviews mix bedside clinical checks (vent modes, weaning, BiPAP versus CPAP, inhaler devices, ABGs) with heavy behavioral screening on teamwork with nurses and physicians, protocol lapses and reliability; credential status (CRT versus RRT) and 24/7 shift coverage come up early.",
+  "questions": {
+    "knowledge": [
+      "Explain the difference between HFA, DPI and SMI inhalers, and which patients have trouble using a DPI.",
+      "What's the difference between pressure-controlled and volume-controlled ventilation, and what happens to each when the patient's compliance drops?",
+      "How does BiPAP work, how is it different from CPAP, and when would you choose one over the other?",
+      "How do you decide a patient is ready for a spontaneous breathing trial, and how do you calculate the rapid shallow breathing index?",
+      "Room air ABG: pH 7.28, PaCO2 58, HCO3 26. Interpret it for me.",
+      "What can happen to a ventilated patient if humidification is inadequate?",
+      "In a spirometry session, what makes a maneuver acceptable and what makes the session repeatable under the ATS/ERS standards?",
+      "How would you set up the ventilator for a newly intubated adult, step by step?"
+    ],
+    "hypothetical": [
+      "A patient on BiPAP is anxious and keeps pulling the mask off. What would you do?",
+      "If you noticed that another RT had skipped a ventilator check but charted it anyway, what would you do?",
+      "A daughter disagrees with your assessment that her mother needs BiPAP tonight. How would you handle it?",
+      "You and another RT disagree about whether a patient is ready to extubate. How would you resolve it?",
+      "Suppose you get two STAT ABG requests and an ED intubation page at the same time. How would you prioritize?",
+      "How do you handle starting at a new facility where you don't know anyone or the ventilator fleet?",
+      "How might you talk with a family after their father fails his breathing trial again?",
+      "A physician orders a nebulizer treatment you don't think is indicated. How would you approach it?"
+    ],
+    "views": [
+      "Why did you become a respiratory therapist?",
+      "What do you consider the most important part of a respiratory therapist's job?",
+      "Are you comfortable working nights, weekends, holidays and on-call shifts?",
+      "What are you looking for in your next role?",
+      "What does patient-centered care mean to you?",
+      "Do you prefer working on your own or alongside other providers?",
+      "If we hire you as a CRT, are you willing to earn your RRT within the first year?",
+      "Are you open to floating between the adult ICU and the step-down units?"
+    ],
+    "experience": [
+      "What is the most challenging respiratory condition you have treated, and what treatment approach did you use?",
+      "Have you ever changed a process or procedure to improve patient outcomes?",
+      "Are you an RRT or a CRT, and is your state license current?",
+      "Which ventilators are you most familiar with?",
+      "Do you have experience with high-flow nasal cannula, inhaled nitric oxide or heliox?",
+      "Tell me about a time your department worked closely with another department on a project, and what your role was.",
+      "What was the most stressful situation at work in the past year, and how did you cope?",
+      "How many ventilated patients were typically on your assignment in your last job?"
+    ]
+  }
+}

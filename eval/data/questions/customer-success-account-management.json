@@ -3,8 +3,10 @@
   "title": "Customer success and account management",
   "soc": "13-0000",
   "sources": [
-    {"title": "Customer Success Manager Interview Questions (HubSpot Blog)", "url": "https://blog.hubspot.com/service/customer-success-manager-interview-questions"},
-    {"title": "Customer Success Manager Interview Questions (Teal)", "url": "https://www.tealhq.com/interview-questions/customer-success-manager"}
+    {"title": "27 Customer Success Interview Questions to Ask Your Next Candidate (HubSpot)", "url": "https://blog.hubspot.com/service/customer-success-manager-interview-questions"},
+    {"title": "Customer Success Manager Interview Questions (Teal)", "url": "https://www.tealhq.com/interview-questions/customer-success-manager"},
+    {"title": "Net Revenue Retention: How to Calculate NRR with Benchmarks (Gainsight)", "url": "https://www.gainsight.com/glossary/entry/net-retention/"},
+    {"title": "What is customer (logo) churn? (Sage)", "url": "https://www.sage.com/en-us/blog/glossary/what-is-customer-logo-churn/"}
   ],
   "topics": [
     "customer onboarding and time to value",
@@ -16,7 +18,7 @@
     "communicating bad news and outages",
     "advocating for customers with internal teams",
     "managing and prioritizing a portfolio of accounts",
-    "retention metrics and customer lifetime value"
+    "retention metrics (GRR, NRR, logo vs. revenue churn) and customer lifetime value"
   ],
   "notes": "CS and account management interviews focus on how candidates protect and grow recurring revenue: retention math, reading usage signals, and handling at-risk or angry customers, usually with role-play style scenarios.",
   "questions": {

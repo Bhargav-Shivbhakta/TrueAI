@@ -4,7 +4,7 @@
   "soc": "13-0000",
   "sources": [
     {"title": "Business Analyst Interview Questions and Answers (Simplilearn)", "url": "https://www.simplilearn.com/business-analyst-interview-questions-article"},
-    {"title": "Describe the Elicitation knowledge area of the BABOK and its key tasks (Modern Analyst interview questions)", "url": "https://modernanalyst.com/Careers/InterviewQuestions/tabid/128/ID/1256/Describe-the-Elicitation-knowledge-area-of-the-BABOK-and-its-key-tasks-BABOK-v20.aspx"}
+    {"title": "Describe the Elicitation knowledge area of the BABOK and its key tasks (BABOK v2.0)? (Modern Analyst)", "url": "https://modernanalyst.com/Careers/InterviewQuestions/tabid/128/ID/1256/Describe-the-Elicitation-knowledge-area-of-the-BABOK-and-its-key-tasks-BABOK-v20.aspx"}
   ],
   "topics": [
     "requirements elicitation techniques (interviews, workshops, observation, prototyping)",
@@ -42,7 +42,7 @@
     ],
     "views": [
       "What drew you to business analysis rather than project management or software development?",
-      "Do you prefer working in Agile or waterfall environments, and why?",
+      "What's your view on when waterfall still makes more sense than Agile?",
       "What do you think is the most important skill for a business analyst?",
       "Are you comfortable working directly with both executives and front-line users?",
       "Are you interested in earning the CBAP or another IIBA certification?",

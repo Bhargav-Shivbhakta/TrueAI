@@ -3,10 +3,22 @@
   "title": "Customer service and call centers",
   "soc": "43-0000",
   "sources": [
-    {"title": "Workable: Customer Service Representative interview questions", "url": "https://resources.workable.com/customer-service-representative-interview-questions"},
-    {"title": "Zendesk: Customer service interview questions and answers", "url": "https://www.zendesk.com/dk/blog/customer-service/support/customer-service-interview-questions/"},
-    {"title": "Monster: Sample call center interview questions and answers", "url": "https://www.monster.com/career-advice/interviewing/call-center-interview-questions"},
-    {"title": "TechTarget: What is first call resolution (FCR)?", "url": "https://www.techtarget.com/enterprise-software/definition/What-is-first-call-resolution-FCR"}
+    {
+      "title": "Workable: Customer Service Representative interview questions",
+      "url": "https://resources.workable.com/customer-service-representative-interview-questions"
+    },
+    {
+      "title": "Zendesk: Customer service interview questions and answers",
+      "url": "https://www.zendesk.com/dk/blog/customer-service/support/customer-service-interview-questions/"
+    },
+    {
+      "title": "Monster: Sample call center interview questions and answers",
+      "url": "https://www.monster.com/career-advice/interviewing/call-center-interview-questions"
+    },
+    {
+      "title": "TechTarget: What is first call resolution (FCR)?",
+      "url": "https://www.techtarget.com/enterprise-software/definition/What-is-first-call-resolution-FCR"
+    }
   ],
   "topics": [
     "empathy and active listening",
@@ -46,7 +58,7 @@
       "What does great customer service mean to you?",
       "What keeps you motivated in a job where many calls are similar?",
       "Are you able to work rotating shifts, including weekends and some holidays?",
-      "Do you prefer phone, chat or email support, and why?",
+      "Which channel appeals to you most: phone, chat or email, and why?",
       "How do you feel about being measured on metrics like handle time and CSAT?",
       "When would you be available to start the new-hire training class?",
       "What would you like to be doing two years from now?"

@@ -1,0 +1,70 @@
+{
+  "area": "environmental-health-safety",
+  "title": "Environmental health and safety",
+  "soc": "19-0000",
+  "sources": [
+    {"title": "ASSP: Hiring the Right OSH Professional (includes interview guide)", "url": "https://assp.org/docs/default-source/asspdoc/hiring_right_osh_professional.pdf"},
+    {"title": "Betterteam: Industrial Hygienist Interview Questions", "url": "https://betterteam.com/industrial-hygienist-interview-questions"},
+    {"title": "OSHA: Injury and Illness Recordkeeping and Reporting Requirements", "url": "https://www.osha.gov/recordkeeping"},
+    {"title": "OSHA 29 CFR 1904.7: General Recording Criteria", "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.7"},
+    {"title": "OSHA 29 CFR 1904.32: Annual Summary", "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.32"},
+    {"title": "OSHA 29 CFR 1910.146: Permit-Required Confined Spaces", "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146"},
+    {"title": "OSHA: Occupational Noise Exposure", "url": "https://www.osha.gov/noise"},
+    {"title": "BLS: How to Compute Nonfatal Incidence Rates (200,000-hour base)", "url": "https://www.bls.gov/iif/overview/compute-nonfatal-incidence-rates.htm"}
+  ],
+  "topics": [
+    "OSHA recordkeeping (300 Log, 300A, recordability, severe injury reporting)",
+    "safety metrics (incidence rates, leading and lagging indicators)",
+    "OSHA regulations (General Duty Clause, hazard communication, confined spaces)",
+    "hazard recognition and the hierarchy of controls",
+    "industrial hygiene exposure assessment (noise, SDS, monitoring programs)",
+    "inspections, audits and accident investigation to root cause",
+    "safety training design and effectiveness",
+    "safety culture, employee involvement and management support",
+    "business case and ROI for safety",
+    "certifications (OSHA 30, ASP, CSP, CIH)"
+  ],
+  "notes": "EHS interviews test regulatory precision (what is recordable, posting and reporting deadlines, permit-space rules) alongside influence: getting managers to fund controls, fixing a weak safety culture and coaching rather than only writing people up; industrial hygiene roles add exposure monitoring and when to stop work.",
+  "questions": {
+    "knowledge": [
+      "How do you calculate a total recordable incident rate from the OSHA 300 Log, and where does the 200,000 in the formula come from?",
+      "Which work-related injuries must be recorded on the OSHA 300 Log, and is a cut treated with a bandage and ice recordable?",
+      "When does the 300A summary have to be posted, and what must be reported to OSHA within 8 hours versus 24 hours?",
+      "What is the OSHA General Duty Clause, and when does it come into play?",
+      "Walk me through the hierarchy of controls using a solvent degreasing operation as the example.",
+      "What makes a confined space permit-required, and in what order do you test the atmosphere before entry?",
+      "A worker's dosimetry in a general industry plant comes back at 87 dBA as an 8-hour TWA. What does OSHA require, and how does the NIOSH recommendation differ?",
+      "How would you design a safety training program so you can verify it was actually effective?"
+    ],
+    "hypothetical": [
+      "How would you respond to an employee who reports that a coworker only wears head protection when you're in the area?",
+      "If several employees told you that safety had become an afterthought under the last plant manager, what steps would you take?",
+      "How would you make the case to leadership to invest in new machine guarding?",
+      "In which situations would you consider it necessary to order a suspension of operations?",
+      "During a walkthrough you see a maintenance tech reaching into a machine that hasn't been locked out. What would you do?",
+      "A supervisor wants to close an incident investigation as soon as the worker admits they skipped a step. How would you respond?",
+      "How do you keep employees involved in the safety program across three shifts?",
+      "Suppose senior management keeps putting off a low-probability, high-impact risk until later. How would you overcome that?"
+    ],
+    "views": [
+      "What drew you to environmental health and safety?",
+      "What role do you think safety professionals should play in corporate sustainability?",
+      "Do you agree that more or better training is usually the best fix for a safety problem?",
+      "What's your view on leading versus lagging indicators for measuring safety performance?",
+      "Which certification are you working toward next: ASP, CSP or CIH?",
+      "Are you comfortable splitting your week between three facilities, with some overnight travel?",
+      "Are you available for after-hours call-outs when there's a spill or a serious incident?",
+      "What would you like to know about how our safety committee works?"
+    ],
+    "experience": [
+      "Do you hold an OSHA 30 card or any BCSP certifications?",
+      "In performing safety inspections, what did you do when you found an employee violating a safety policy?",
+      "How did you use the information collected during your safety audits?",
+      "What approaches have you used to get senior management involved in supporting safety?",
+      "Could you give an example from a past role where you managed an exposure or biological monitoring program?",
+      "How have you provided technical expertise on safety data sheets in previous positions?",
+      "What was the recordable rate at your last site when you started, and where was it when you left?",
+      "How many employees were covered by the safety program you ran?"
+    ]
+  }
+}

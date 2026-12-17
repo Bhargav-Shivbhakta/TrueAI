@@ -3,9 +3,12 @@
   "title": "Accounting and audit",
   "soc": "13-0000",
   "sources": [
-    {"title": "20 Common Accounting Interview Questions and How to Prepare for Them (Intuit)", "url": "https://www.intuit.com/blog/life-at-intuit/intuit-experts/accounting-job-interview-questions/"},
+    {"title": "20 Accounting Interview Questions & How to Prepare (Intuit)", "url": "https://www.intuit.com/blog/life-at-intuit/intuit-experts/accounting-job-interview-questions/"},
     {"title": "10 Common Interview Questions for Auditors (Forage)", "url": "https://www.theforage.com/blog/interview-questions/interview-questions-for-auditors"},
-    {"title": "9 Accounting Interview Questions + How to Prepare Answers (Coursera)", "url": "https://www.coursera.org/articles/accounting-interview-questions"}
+    {"title": "9 Accounting Interview Questions + How to Prepare Answers (Coursera)", "url": "https://www.coursera.org/articles/accounting-interview-questions"},
+    {"title": "AS 2105: Consideration of Materiality in Planning and Performing an Audit (PCAOB)", "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2105"},
+    {"title": "Tracing definition (AccountingTools)", "url": "https://www.accountingtools.com/articles/tracing"},
+    {"title": "Deferred Tax Liability (or Asset): How It's Created in Accounting (Corporate Finance Institute)", "url": "https://corporatefinanceinstitute.com/resources/accounting/deferred-tax-liability-asset/"}
   ],
   "topics": [
     "accrual vs. cash accounting and GAAP",
@@ -14,7 +17,7 @@
     "month-end close and cut-off",
     "how the three financial statements connect",
     "internal controls and segregation of duties",
-    "audit process: planning, fieldwork, reporting, follow-up, vouching",
+    "audit process and procedures: planning, materiality, vouching and tracing, reporting and follow-up",
     "tax accounting: deferred tax assets and liabilities, temporary differences",
     "ERP systems, Excel and automation",
     "ethical judgment and communicating findings to clients"
@@ -29,7 +32,7 @@
       "In an audit, what's the difference between vouching and tracing, and which assertion does each one test?",
       "How would you design the controls over vendor payments so that one employee can't set up a fake vendor and pay it?",
       "What causes a deferred tax liability? Give me an example of a temporary difference between book and tax.",
-      "How is overall materiality typically set for a financial statement audit, and why is performance materiality set lower?"
+      "How is overall materiality typically set for a financial statement audit, and why is performance materiality (tolerable misstatement under PCAOB standards) set lower?"
     ],
     "hypothetical": [
       "If your bank reconciliation showed the general ledger cash balance $3,200 higher than the bank statement and you couldn't find the reason, what would you do?",

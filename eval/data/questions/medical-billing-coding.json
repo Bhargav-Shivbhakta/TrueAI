@@ -1,0 +1,75 @@
+{
+  "area": "medical-billing-coding",
+  "title": "Medical billing, coding and health information",
+  "soc": "43-0000",
+  "sources": [
+    {"title": "Indeed for Employers: Medical Coder Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/medical-coder"},
+    {"title": "Purdue Global: Common Interview Questions for Medical Billing and Coding", "url": "https://www.purdueglobal.edu/blog/health-sciences/common-interview-questions-medical-billing-coding/"},
+    {"title": "AAPC Forums: Common Interview Questions (CPC-A thread with hiring managers)", "url": "https://www.aapc.com/discuss/threads/common-interview-questions-all-cpc-a-might-find-this-useful.102867/post-296824"},
+    {"title": "Monster Hiring: How to Interview a Medical Billing Specialist", "url": "https://hiring.monster.com/resources/recruiting-strategies/interviewing-candidates/how-to-interview-medical-billing"},
+    {"title": "CDC/NCHS: ICD-10-CM Official Guidelines for Coding and Reporting FY2026", "url": "https://ftp.cdc.gov/pub/health_statistics/nchs/publications/ICD10CM/2026/ICD-10-CM-October-2025-Guidelines.pdf"},
+    {"title": "AAFP: How to Use Modifier 25", "url": "https://www.aafp.org/practice-operations/billing-and-coding/evaluation-management/how-to-use-modifier-25"},
+    {"title": "CMS: National Correct Coding Initiative (NCCI) Edits", "url": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits"},
+    {"title": "AHIMA/ACDIS: Guidelines for Achieving a Compliant Query Practice (2022 Update)", "url": "https://ahima.org/media/51ufzhgl/20221212_acdis_practice-brief.pdf"},
+    {"title": "BLS Occupational Outlook Handbook: Medical Records Specialists and Health Information Technologists", "url": "https://www.bls.gov/ooh/healthcare/medical-records-and-health-information-technicians.htm"},
+    {"title": "AMA: Office/Outpatient E/M Level Selection and MDM Elements (2021 changes)", "url": "https://www.ama-assn.org/system/files/2020-04/e-m-office-visit-changes.pdf"},
+    {"title": "AAPC: 99202-99215, Office/Outpatient E/M Coding in 2021", "url": "https://www.aapc.com/resources/evaluation-management-coding-changes-2021"},
+    {"title": "CMS: Healthcare Common Procedure Coding System (HCPCS)", "url": "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system"},
+    {"title": "CMS: JW and JZ Modifier Policy HCPCS Codes (J-code drug list)", "url": "https://www.cms.gov/files/document/jw-modifier-and-jz-modifier-policy-hcpcs-codes.pdf"}
+  ],
+  "topics": [
+    "code sets (ICD-10-CM, CPT, HCPCS Level II including J-codes)",
+    "ICD-10-CM guidelines (uncertain diagnoses, Excludes notes)",
+    "modifiers and NCCI edits",
+    "E/M level selection since 2021 (medical decision making or total time)",
+    "compliant physician queries and unclear documentation",
+    "claim denials, appeals and payer programs",
+    "patient balances, collections and difficult callers",
+    "HIPAA confidentiality and release of records",
+    "accuracy, productivity and audits",
+    "EHR and clearinghouse software, certifications and staying current"
+  ],
+  "notes": "Coding and billing interviews often include a short technical screen or test (code-set differences, guideline rules, modifiers, working a denied claim) alongside questions about accuracy rates, productivity and how the candidate handles unclear physician documentation without leading the provider.",
+  "questions": {
+    "knowledge": [
+      "Where do HCPCS Level II codes fit alongside CPT and ICD-10-CM, and when would you report a J-code?",
+      "In an outpatient visit the physician documents \"rule out pneumonia.\" How do you code that, and how would it differ on an inpatient discharge?",
+      "When is modifier 25 appropriate, and does the E/M service need a different diagnosis from the procedure?",
+      "What do NCCI procedure-to-procedure edits and medically unlikely edits each catch?",
+      "What's the difference between an Excludes1 note and an Excludes2 note in ICD-10-CM?",
+      "How would you write a compliant query when the record shows a heart rate of 120, a fever and IV antibiotics but the physician hasn't documented a diagnosis?",
+      "Under the office visit rules in effect since 2021, what determines the level of an established-patient E/M visit, and what role do the history and exam still play?",
+      "Walk me through how you would resolve a denied claim, from reading the remittance to filing an appeal."
+    ],
+    "hypothetical": [
+      "If you discovered that a coworker had been copying last month's codes onto new charts to keep up with productivity, what would you do?",
+      "A physician asks you to add a diagnosis that isn't documented so the claim will pay. How would you respond?",
+      "A patient calls, upset about a bill from an out-of-network anesthesiologist for surgery they had at an in-network hospital. How would you handle the call?",
+      "Suppose the op note is so unclear that you can't tell which procedure was actually performed. What would you do?",
+      "How do you prioritize when you have a backlog of charts and a claim submission deadline today?",
+      "A physician keeps ignoring your queries and the charts are aging. How would you handle it?",
+      "A caller says they're the patient's spouse and asks for a copy of the patient's records. What would you do?",
+      "What would you focus on in your first 30 days on our denials team?"
+    ],
+    "views": [
+      "What motivated you to pursue a career in health care?",
+      "What are your short- and long-term goals?",
+      "Which certification are you planning to earn next: CPC, CCS or RHIT?",
+      "Are you comfortable working to a productivity standard measured in charts per hour?",
+      "Are you open to a fully remote role with occasional on-site audits?",
+      "What three work qualities do you think matter most for a medical coder?",
+      "What's your view on computer-assisted coding and AI coding tools?",
+      "What interests you about coding for an outpatient surgery center rather than a hospital?"
+    ],
+    "experience": [
+      "What coding certifications do you have?",
+      "What medical specialties have you coded for in the past?",
+      "Tell me about the last denied claim you worked. What happened, and how did you resolve it?",
+      "Which insurance programs have you billed: Medicare and our state Medicaid program, or only commercial PPOs?",
+      "Provide an example of a challenging coding scenario you encountered and how you resolved it.",
+      "What was your accuracy rate on your most recent coding audit?",
+      "How long did it take to process one day's worth of patient visits at your last job?",
+      "What EHR software and claims clearinghouse have you used?"
+    ]
+  }
+}

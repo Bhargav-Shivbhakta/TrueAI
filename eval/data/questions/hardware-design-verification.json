@@ -1,0 +1,64 @@
+{
+  "area": "hardware-design-verification",
+  "title": "Chip and hardware design",
+  "soc": "17-0000",
+  "sources": [
+    {"title": "Glassdoor: ASIC design engineer interview questions (candidate reports)", "url": "https://www.glassdoor.com/Interview/asic-design-engineer-interview-questions-SRCH_KO0,20.htm"},
+    {"title": "Glassdoor: Design verification engineer interview questions (candidate reports)", "url": "https://www.glassdoor.com/Interview/design-verification-engineer-interview-questions-SRCH_KO0,28.htm"},
+    {"title": "Nandland: How to get a job in FPGA, part 2: the interview", "url": "https://nandland.com/part-2-the-interview/"},
+    {"title": "Siemens Verification Academy: Coverage Cookbook", "url": "https://verificationacademy.com/cookbook/coverage"}
+  ],
+  "topics": [
+    "digital logic design puzzles (muxes, counters, clock dividers, bit widths)",
+    "Verilog and SystemVerilog coding (blocking versus non-blocking, constraints, randomization)",
+    "UVM testbench architecture and phasing",
+    "functional and code coverage, verification planning and coverage closure",
+    "clock domain crossing and metastability",
+    "static timing: setup, hold and clock gating",
+    "FPGA flow: synthesis, place and route, block RAM, PLLs",
+    "computer architecture basics (caches, pipelines and throughput)"
+  ],
+  "notes": "Chip interviews are whiteboard-heavy: candidates design small circuits on the spot, write RTL or SystemVerilog, and reason about timing and clock crossings. Verification loops add testbench architecture, constrained-random stimulus and coverage, while every loop digs into the candidate's own past blocks in detail.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between blocking and non-blocking assignments in Verilog, and why do you use non-blocking in clocked always blocks?",
+      "Design a divide-by-3 clock divider with a 50 percent duty cycle.",
+      "How many bits do you need to hold A times B plus C when all three are 8-bit unsigned values?",
+      "Why can't you send a multi-bit counter across clock domains by putting a two-flop synchronizer on each bit, and what do asynchronous FIFOs use instead?",
+      "Can a shift register built from back-to-back flip-flops have a hold violation, and what would cause it?",
+      "What's the difference between code coverage and functional coverage, and why isn't 100 percent code coverage enough to sign off?",
+      "In a UVM environment, what do the sequencer, driver and monitor each do, and why does the scoreboard get its data from the monitor rather than the driver?",
+      "How would you write a SystemVerilog constraint so a randomized 32-bit address is word-aligned and stays inside a given memory window?"
+    ],
+    "hypothetical": [
+      "A regression that had been passing for weeks fails on one seed the night before an RTL release, and the designer wants to merge anyway. What would you do?",
+      "Suppose you're at 98 percent functional coverage a week before tape-out and the last bins are hard to hit. What would you do?",
+      "The designer says your checker is wrong and the RTL is right. How would you settle it?",
+      "Imagine your FPGA build misses timing by 200 picoseconds, and the only quick fix is a pipeline stage that adds a cycle of latency another team depends on. How would you handle it?",
+      "How do you handle it when the architects keep changing the spec after your verification plan has been reviewed?",
+      "If a bug showed up in first silicon that verification had missed, how would you run the post-mortem?",
+      "A manager asks you to waive a group of CDC violations to hold the schedule. How would you respond?",
+      "Suppose a customer demo is tomorrow and the design still fails intermittently on the FPGA board while passing in simulation. What would you tell your manager tonight?"
+    ],
+    "views": [
+      "What drew you to hardware rather than software?",
+      "Would you rather do RTL design or verification, and why?",
+      "What's your view on formal verification versus constrained-random simulation for control logic?",
+      "Do you think high-level synthesis will replace hand-written RTL for most blocks?",
+      "Are you okay with long hours during the crunch before tape-out?",
+      "Are you open to relocating to our Austin design center?",
+      "What base salary and equity range are you targeting?",
+      "Are you authorized to work in the US, and will you need visa sponsorship now or in the future?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Walk me through a block you verified, from test plan to coverage sign-off.",
+      "Which simulators and tools have you used, such as VCS, Xcelium, Questa or Vivado?",
+      "Have you been through a tape-out, and what process node was it?",
+      "Tell me about the hardest RTL bug you've found.",
+      "How big was the verification team on that project?",
+      "What was the final functional coverage number when you signed off?",
+      "Have you written SystemVerilog assertions or run formal tools on a real project?"
+    ]
+  }
+}

@@ -5,7 +5,10 @@
   "sources": [
     {"title": "Indeed for Employers: Landscaper Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/landscaper"},
     {"title": "Betterteam: Groundskeeper Interview Questions", "url": "https://betterteam.com/groundskeeper-interview-questions"},
-    {"title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Grounds Maintenance Workers", "url": "https://www.bls.gov/ooh/building-and-grounds-cleaning/grounds-maintenance-workers.htm"}
+    {"title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Grounds Maintenance Workers", "url": "https://www.bls.gov/ooh/building-and-grounds-cleaning/grounds-maintenance-workers.htm"},
+    {"title": "UC IPM (University of California): The one-third rule for mowing", "url": "https://ipm.ucanr.edu/TOOLS/TURF/ESTABLISH/onethird.html"},
+    {"title": "Penn State Extension: Pruning flowering shrubs", "url": "https://extension.psu.edu/pruning-flowering-shrubs"},
+    {"title": "EPA Explains: How to read a pesticide product label", "url": "https://epa.gov/earthday/epa-explainshow-read-pesticide-product-label"}
   ],
   "topics": [
     "hands-on tasks: mowing, edging, planting, pruning, mulching",
@@ -45,10 +48,10 @@
       "Why do you want to work in landscaping?",
       "How do you feel about working outside in heat, cold and rain?",
       "Are you available to work early mornings and Saturdays during peak season?",
-      "If you were in charge of our grounds, what would you change about how the property looks?",
+      "What's your honest opinion of how our grounds look right now?",
       "Would you be interested in getting a pesticide applicator license if we sponsored it?",
       "Do you prefer working on a crew or on your own?",
-      "Which kind of work do you enjoy most: maintenance, installs, hardscape or irrigation?",
+      "Which kind of work would you most like to do here: maintenance, installs, hardscape or irrigation?",
       "What pay and weekly hours are you looking for this season?"
     ],
     "experience": [

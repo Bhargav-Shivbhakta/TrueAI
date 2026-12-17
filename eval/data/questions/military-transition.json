@@ -5,8 +5,17 @@
   "sources": [
     {"title": "7 Sample Interview Questions for Military Veterans (Military.com)", "url": "https://www.military.com/veteran-jobs/career-advice/sample-interview-questions-for-military-veterans.html"},
     {"title": "Interview Tips for Hiring Military Veterans (Monster for Employers)", "url": "https://hiring.monster.com/employer-resources/recruiting-strategies/interviewing-candidates/interview-tips-hire-a-vet"},
-    {"title": "Interviewing a Veteran handout (Ohio Department of Veterans Services)", "url": "https://dam.assets.ohio.gov/image/upload/dvs.ohio.gov/workforce/interviewing-a-veteran-handout.pdf"},
-    {"title": "Military to Civilian Interview Questions: How to Translate Your Experience and Get Hired (Big Interview)", "url": "https://www.biginterview.com/resources/military-to-civilian-interview-questions-how-to-translate-your-experience-and-get-hired"}
+    {"title": "Interviewing a Veteran Reference Guide (Ohio Department of Veterans Services)", "url": "https://dam.assets.ohio.gov/image/upload/dvs.ohio.gov/workforce/interviewing-a-veteran-handout.pdf"},
+    {"title": "Military to Civilian Interview Questions: How to Translate Your Experience and Get Hired (Big Interview)", "url": "https://www.biginterview.com/resources/military-to-civilian-interview-questions-how-to-translate-your-experience-and-get-hired"},
+    {"title": "20 Interview Questions to Ask a Veteran (Indeed for Employers)", "url": "https://www.indeed.com/hire/c/info/interview-questions-to-ask-a-veteran"},
+    {"title": "99 Ultimate Interview Questions for Veterans and Spouses (Military.com)", "url": "https://www.military.com/veteran-jobs/99-ultimate-interview-questions-veterans-and-spouses.html"},
+    {"title": "After-action Reviews: A Simple Yet Powerful Tool (Knowledge at Wharton)", "url": "https://knowledge.wharton.upenn.edu/article/action-reviews-simple-yet-powerful-tool/"},
+    {"title": "Risk Management at a Glance (U.S. Army, Fort Gregg-Adams)", "url": "https://home.army.mil/greggadams/application/files/6117/1042/2428/GWH-Risk-Management-at-a-Glance.pdf"},
+    {"title": "How to know if your security clearance is active, current or expired (ClearanceJobs)", "url": "https://support.clearancejobs.com/security-clearance-faqs/how-to-know-if-your-security-clearance-is-active-current-or-expired"},
+    {"title": "Ready for a New Mission (PMI)", "url": "https://www.pmi.org/learning/library/translating-military-veterans-pm-skills-civilian-job-market-10543"},
+    {"title": "From Service to Strategy: Starting a Career in Project Management (PMI)", "url": "https://www.pmi.org/military/veterans"},
+    {"title": "Project Management Professional (PMP) Certification (PMI)", "url": "https://www.pmi.org/certifications/project-management-pmp"},
+    {"title": "Certified Associate in Project Management (CAPM) Certification (PMI)", "url": "https://www.pmi.org/certifications/certified-associate-capm"}
   ],
   "topics": [
     "translating military roles and jargon into civilian terms",
@@ -14,23 +23,23 @@
     "teamwork and how the candidate credits others",
     "adaptability to change and less structured environments",
     "high-stakes decision-making and problem solving",
-    "training and developing others",
     "managing people, equipment and supplies",
-    "motivation for leaving the military and for the role",
-    "work environment fit and long-term goals",
-    "tools, systems and processes used in service and how they apply to the civilian role"
+    "after-action reviews and risk management applied to civilian work",
+    "security clearance status for cleared roles",
+    "civilian project management vocabulary and certifications (CAPM, PMP)",
+    "motivation for leaving the military, long-term goals and work environment fit"
   ],
-  "notes": "Civilian interviewers want military experience translated into business outcomes without jargon, and knowledge questions usually check how military methods (AARs, risk management, training standards) map onto civilian workplace practice; lawful interviews avoid discharge type, upcoming deployments or Guard/Reserve call-ups, combat history and disabilities.",
+  "notes": "Civilian interviews with veterans are mostly behavioral and ask for military experience translated into business terms without jargon; technical questions come from the job posting, and the knowledge checks that do come up are about translating military concepts (missions, debriefs, AARs, risk management, NCOIC-type roles) into civilian practice, clearance status for cleared roles, and project management basics. Lawful interviews avoid discharge type, upcoming deployments or Guard/Reserve call-ups, combat history and disabilities such as PTSD.",
   "questions": {
     "knowledge": [
-      "In civilian terms, what's the difference between leading and managing?",
-      "What are the main differences between a military chain of command and a matrixed corporate organization?",
-      "What is an after-action review, and how could a business team use one after a failed product launch?",
-      "Explain how a five-step risk management process (identify hazards, assess them, develop controls, implement, supervise) would apply to a warehouse safety program.",
-      "What's the difference between a Secret and a Top Secret clearance, and what's the difference between an active and a current clearance?",
-      "How would you design a two-week training plan to get ten new technicians to the same standard?",
-      "What's the difference between an exempt and a non-exempt position?",
-      "What KPIs would you use to tell whether a maintenance team is performing well?"
+      "How is an after-action review different from a postmortem, and what questions does it take the team through?",
+      "How would the five-step risk management process, from identifying hazards through supervising and evaluating, apply to a warehouse safety program?",
+      "On a probability-and-severity risk matrix, why can a hazard that's unlikely but catastrophic still come out as moderate risk instead of low?",
+      "What's the difference between an active security clearance and a current one, and when does a clearance expire?",
+      "In civilian project management terms, what's the equivalent of a mission, and what's the equivalent of a debrief?",
+      "What's the difference between the CAPM and the PMP certifications, and who is each one meant for?",
+      "A resume says 'NCOIC of a 12-person maintenance section.' How would you translate that line for a civilian hiring manager?",
+      "On a civilian project, what does change control mean, and why does it matter once the plan has been approved?"
     ],
     "hypothetical": [
       "In a civilian job you won't have rank behind your decisions. How would you get a team of peers to follow your plan?",

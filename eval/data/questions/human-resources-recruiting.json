@@ -5,17 +5,23 @@
   "sources": [
     {"title": "39 HR Generalist Interview Questions & How To Answer Them (AIHR)", "url": "https://www.aihr.com/blog/hr-generalist-interview-questions/"},
     {"title": "10 Recruiter Interview Questions: Preparing for Your Next Recruiter Role (Coursera)", "url": "https://www.coursera.org/articles/recruiter-interview-questions"},
-    {"title": "HR Generalist Interview Questions and How to Answer Them (Coursera)", "url": "https://www.coursera.org/articles/hr-generalist-interview-questions"}
+    {"title": "HR Generalist Interview Questions and How to Answer Them (Coursera)", "url": "https://www.coursera.org/articles/hr-generalist-interview-questions"},
+    {"title": "Fact Sheet #28: The Family and Medical Leave Act (U.S. Department of Labor)", "url": "https://www.dol.gov/agencies/whd/fact-sheets/28-fmla"},
+    {"title": "Fact Sheet #17A: Exemption for Executive, Administrative, Professional, Computer & Outside Sales Employees Under the Fair Labor Standards Act (FLSA) (U.S. Department of Labor)", "url": "https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime"},
+    {"title": "Enforcement Guidance on Reasonable Accommodation and Undue Hardship under the ADA (U.S. EEOC)", "url": "https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada"},
+    {"title": "Locate the Right Talent with Basic Boolean Search Tips (SHRM)", "url": "https://shrm.org/topics-tools/news/talent-acquisition/locate-right-talent-basic-boolean-search-tips"},
+    {"title": "Time to Fill and Time to Hire Metrics | Recruiting Metrics FAQ (Workable)", "url": "https://resources.workable.com/tutorial/faq-time-to-fill-hire"},
+    {"title": "Harassment Prevention Guide for California Employers (California Civil Rights Department, 2025)", "url": "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2025/04/Harassment-Prevention-Guide-2025.pdf"}
   ],
   "topics": [
-    "employment law and regulatory compliance",
+    "employment law compliance: FLSA exemptions, FMLA leave, ADA accommodation",
     "harassment and discrimination complaints and investigations",
     "discipline, suspension and termination process",
     "performance management, including 360-degree reviews",
     "drafting and rolling out HR policies",
     "HRIS, applicant tracking and payroll systems",
     "HR metrics, analytics and pay equity",
-    "sourcing and passive-candidate outreach",
+    "sourcing, Boolean search and passive-candidate outreach",
     "partnering with hiring managers and structuring interviews",
     "recruiting metrics: time to fill, cost per hire, quality of hire"
   ],
@@ -46,7 +52,7 @@
       "Do you see yourself staying a generalist, or specializing in something like compensation, employee relations or talent acquisition?",
       "What do you think makes a great candidate experience?",
       "Are you comfortable conducting terminations and delivering difficult news?",
-      "Do you prefer agency recruiting or in-house recruiting, and why?",
+      "Are you more interested in agency recruiting or in-house recruiting, and why?",
       "Are you open to a hybrid schedule with three days a week in the office?",
       "What's your view on using AI tools to screen resumes?",
       "What salary range are you targeting for this role?"

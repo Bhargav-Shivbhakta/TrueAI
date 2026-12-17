@@ -3,8 +3,22 @@
   "title": "Heating, air conditioning and refrigeration",
   "soc": "49-0000",
   "sources": [
-    {"title": "Jobber Academy: HVAC interview questions", "url": "https://www.getjobber.com/academy/hvac/hvac-interview-questions/"},
-    {"title": "US EPA: Types of Section 608 technician certification", "url": "https://www.epa.gov/section608/types-technician-certification"}
+    {
+      "title": "Jobber Academy: HVAC interview questions",
+      "url": "https://www.getjobber.com/academy/hvac/hvac-interview-questions/"
+    },
+    {
+      "title": "US EPA: Types of Section 608 technician certification",
+      "url": "https://www.epa.gov/section608/types-technician-certification"
+    },
+    {
+      "title": "US EPA: Section 608 prohibition on venting refrigerants",
+      "url": "https://www.epa.gov/section608/prohibition-venting-refrigerants"
+    },
+    {
+      "title": "ACHR News: Charging methods for metering devices",
+      "url": "https://achrnews.com/articles/83383-charging-methods-for-metering-devices"
+    }
   ],
   "topics": [
     "refrigeration cycle, refrigerant charge, superheat and subcooling",
@@ -41,7 +55,7 @@
     ],
     "views": [
       "What got you interested in HVAC?",
-      "Do you prefer residential service, commercial service or new installs?",
+      "Are you more interested in residential service, commercial service or new installs?",
       "Are you willing to be on call during heat waves and cold snaps?",
       "Are you comfortable working in hot attics and on rooftops?",
       "Where do you want to take your HVAC career over the next five years?",

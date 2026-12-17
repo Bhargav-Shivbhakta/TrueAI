@@ -1,0 +1,66 @@
+{
+  "area": "athletic-training",
+  "title": "Athletic training",
+  "soc": "29-0000",
+  "sources": [
+    {"title": "NATA: Interviewing Tips for Athletic Training Jobs", "url": "https://www.nata.org/blog/toddc/interviewing-tips-athletic-training-jobs"},
+    {"title": "University of Idaho Athletic Training Program: 5 Important Questions in an Athletic Training Interview", "url": "https://atp.uidaho.edu/blog/check-out-these-5-important-questions-in-an-athletic-training-interview/"},
+    {"title": "Ohio Northern University Polar Careers: Athletic Training Interview Questions", "url": "https://my.onu.edu/sites/default/files/athletic_training_interview_questions_0.pdf"},
+    {"title": "NATA: Exertional Heat Illnesses Position Statement, Executive Summary", "url": "https://www.nata.org/sites/default/files/heat-illness-executive-summary.pdf"},
+    {"title": "NATA Bridge Statement: Management of Sport-Related Concussion (Journal of Athletic Training, 2024)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10976337/"}
+  ],
+  "topics": [
+    "acute injury evaluation, sideline versus clinic",
+    "emergency action plans and first-on-scene emergency care",
+    "exertional heat illness and heat acclimatization",
+    "concussion management, baseline testing and return to sport",
+    "rehabilitation and motivating patients",
+    "injury prevention programs",
+    "communication with coaches, parents and athletes",
+    "setting-specific duties (secondary school, college, clinic, non-athlete patients)",
+    "BOC certification, state licensure and staying current"
+  ],
+  "notes": "Athletic training interviews lean on emergency and sideline scenarios (heat stroke, concussion, an athlete down on the field) and on standing firm with coaches and parents over return-to-play; candidates are also expected to ask setting-specific questions about physicals, hospital distance and who else is on the medical staff.",
+  "questions": {
+    "knowledge": [
+      "What steps would you take to evaluate and treat an inversion ankle sprain on the sideline?",
+      "How does an injury evaluation on the sideline differ from one done in the athletic training clinic?",
+      "What are the two main criteria for diagnosing exertional heat stroke, and what does \"cool first, transport second\" mean in practice?",
+      "Why is rectal temperature the standard for a collapsed athlete in the heat rather than an oral or tympanic reading?",
+      "Walk me through the graduated return-to-sport progression after a concussion, including what happens if symptoms return partway through.",
+      "What role does baseline neurocognitive testing play in concussion management, and is it required?",
+      "How would you design a heat acclimatization schedule for the first five days of preseason football?",
+      "What should a venue-specific emergency action plan include for an off-campus game site?"
+    ],
+    "hypothetical": [
+      "A soccer player goes down after a kick, and the coach is shouting at you to get them back up. What do you do?",
+      "How would you handle a coach who disagrees with your decision to hold an athlete out of a game?",
+      "If an emergency occurred at an away venue and you were the first person on scene, what would you do?",
+      "How would you deal with an athlete who isn't motivated to do their rehab?",
+      "Suppose a starter tells you after the game that they'd had a headache since a hit in the first quarter but didn't report it. What would you do?",
+      "How do you handle a parent who wants their child cleared before the return-to-play progression is finished?",
+      "The performing arts department asks you to start seeing dancers and flute players. Would you approach them any differently from athletes?",
+      "What would you focus on in your first 30 days as the only athletic trainer at a high school?"
+    ],
+    "views": [
+      "What drew you to athletic training?",
+      "What do you think is the biggest challenge you'll face entering this field?",
+      "How would you define a successful patient interaction?",
+      "Do you prefer clear job tasks, or the freedom to direct your own work?",
+      "Are you comfortable covering evening and weekend games and traveling with teams?",
+      "Are you willing to teach a sports medicine class as part of this position?",
+      "What's your view on athletic trainers working as physician extenders in orthopedic clinics?",
+      "What would you like to know about who handles physicals and consent forms here?"
+    ],
+    "experience": [
+      "Please give an example of a time you implemented an injury prevention program.",
+      "What was the outcome of that program?",
+      "Tell me about a time you had a difficult interaction with a patient or a coach. How did you work through it?",
+      "Are you BOC certified, and are you licensed in this state yet?",
+      "How would your preceptors describe you?",
+      "Briefly describe the most significant responsibility you've had in this field so far, and what it taught you.",
+      "Tell me about a time you set a goal for a patient and they did not meet it.",
+      "Which sports did you cover during your clinical rotations, and how many athletes were on your caseload?"
+    ]
+  }
+}

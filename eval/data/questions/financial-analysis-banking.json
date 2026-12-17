@@ -1,52 +1,55 @@
 {
   "area": "financial-analysis-banking",
-  "title": "Financial analysis and banking",
+  "title": "Investment banking, markets and credit analysis",
   "soc": "13-0000",
   "sources": [
-    {"title": "Please Walk Me Through the Three Financial Statements (Wall Street Prep)", "url": "https://www.wallstreetprep.com/knowledge/please-walk-me-through-the-three-financial-statements/"},
+    {"title": "Walk Me Through the Financial Statements | Interview Question (Wall Street Prep)", "url": "https://www.wallstreetprep.com/knowledge/please-walk-me-through-the-three-financial-statements/"},
     {"title": "How to Ace a DCF Analysis in Your Investment Banking Interview (Corporate Finance Institute)", "url": "https://corporatefinanceinstitute.com/resources/careers/interviews/walk-me-through-a-dcf"},
-    {"title": "FP&A Interview Questions (Corporate Finance Institute)", "url": "https://corporatefinanceinstitute.com/resources/career/fpa-interview-questions/"},
-    {"title": "Credit Analyst Interview Questions (Corporate Finance Institute)", "url": "https://corporatefinanceinstitute.com/resources/careers/interviews/credit-analyst-interview-questions/"}
+    {"title": "Credit Analyst Interview Questions - Examples and Guide (Corporate Finance Institute)", "url": "https://corporatefinanceinstitute.com/resources/careers/interviews/credit-analyst-interview-questions/"},
+    {"title": "Equity Research Interview Questions (Corporate Finance Institute)", "url": "https://corporatefinanceinstitute.com/resources/career/equity-research-interview-questions"},
+    {"title": "Sales and Trading Interview Questions: The Full Guide (Mergers & Inquisitions)", "url": "https://mergersandinquisitions.com/sales-and-trading-interview-questions/"},
+    {"title": "Brush Up on Bonds: Interest Rate Changes and Duration (FINRA)", "url": "https://www.finra.org/investors/insights/bonds-interest-rate-changes-duration"}
   ],
   "topics": [
     "three-statement linkages",
     "DCF valuation and unlevered free cash flow",
     "WACC and terminal value (perpetual growth vs. exit multiple)",
     "enterprise value vs. equity value",
-    "comparable companies and precedent transactions",
-    "budgeting vs. forecasting, rolling forecasts and variance analysis",
-    "modeling revenue, operating expenses and working capital",
-    "Excel model structure and error checks",
-    "credit analysis: 5 Cs, leverage and coverage ratios"
+    "comparable companies and valuation multiples (P/E, EV/EBITDA)",
+    "stock pitches and following the markets",
+    "bond math: yield, duration and convexity",
+    "trade ideas, risk limits and stop losses",
+    "credit analysis: 5 Cs, leverage and coverage ratios",
+    "mental math under time pressure"
   ],
-  "notes": "Technical rounds lean hard on accounting and valuation, often with scripted prompts like 'walk me through a DCF'; FP&A interviews focus on forecasting and partnering with business leaders, and credit interviews on repayment capacity and downside risk.",
+  "notes": "Technical rounds lean hard on accounting and valuation, often with scripted prompts like 'walk me through a DCF'; equity research and sales and trading interviews add stock or trade pitches, market awareness and bond math, and credit interviews focus on repayment capacity and downside risk.",
   "questions": {
     "knowledge": [
       "Walk me through the three financial statements and how they link together.",
       "Walk me through a DCF.",
       "Depreciation goes up by $10. Walk me through the impact on all three statements, assuming a 40% tax rate.",
       "How do you get from enterprise value to equity value, and why are cash and debt treated the way they are?",
-      "What's the difference between budgeting and forecasting, and how does a rolling forecast work?",
-      "How would you build the working capital section of a model for a retailer?",
+      "A bond has a modified duration of 6. If yields rise 50 basis points, roughly what happens to its price?",
+      "Why would a software company usually trade at a higher P/E multiple than a grocery chain?",
       "What are the 5 Cs of credit, and which ratios would you look at to judge a borrower's capacity to repay?",
       "Which is usually cheaper for a company, debt or equity, and why?"
     ],
     "hypothetical": [
-      "Suppose marketing spend came in 20% over budget for the quarter. How would you investigate the variance and explain it to the department head?",
+      "Suppose a company you cover with a Buy rating misses earnings and the stock drops 15% in a day. What would you tell clients the next morning?",
       "If you discovered at 1 a.m. that a formula error in the model you sent the MD had overstated EBITDA, what would you do?",
       "Imagine a long-standing client asks for a $10 million loan, but their debt to EBITDA has climbed to 5x. How would you approach the credit decision?",
-      "What would you do if your DCF and your trading comps gave valuation ranges that didn't overlap?",
-      "How do you handle a business leader who pushes back on your forecast because they think it's too conservative?",
+      "If your DCF and your trading comps gave ranges that didn't overlap, and the MD wanted only the higher one in tomorrow's pitch book, what would you do?",
+      "Imagine a trade you pitched to the desk moves against you and hits the stop loss you set. What would you do?",
       "If an associate had given you instructions that contradicted what the VP asked for, how would you handle it?",
-      "You've been asked to cut 10% from next year's operating budget with two days' notice. Where would you start?",
+      "Suppose a borrower's largest customer, about 30% of its revenue, just filed for bankruptcy. How would you reassess the credit?",
       "Suppose a borrower trips its leverage covenant by a small margin. What would you recommend to the credit committee?"
     ],
     "views": [
       "Why investment banking rather than corporate finance or sales and trading?",
       "Which industry or product group are you most interested in, and why?",
-      "Pitch me a stock you think is undervalued right now.",
+      "Which stock do you personally think is undervalued right now, and why?",
       "Are you comfortable with analyst hours, including weekends when a deal is live?",
-      "Where do you see yourself in five years: staying in FP&A or moving toward a controller or CFO track?",
+      "Where do you see yourself in five years: still on the sell side, or at a buy-side fund?",
       "What do you think is the biggest risk for banks if interest rates stay elevated?",
       "When could you start, and are you open to relocating to New York?",
       "What questions do you have for me about the team?"
@@ -54,9 +57,9 @@
     "experience": [
       "Walk me through your resume.",
       "Tell me about a financial model you built from scratch. What was it used for?",
-      "Have you ever presented a variance analysis to senior leadership?",
+      "Have you ever written a credit memo or a stock pitch, whether for a job, a class or an investment club?",
       "What was the size of the largest deal you worked on during your internship?",
-      "How did the forecast you built compare with the actual results?",
+      "What was the outcome of that deal, and did it close?",
       "Which tools have you used besides Excel, for example Capital IQ, FactSet or Bloomberg?",
       "Tell me about a time you recommended against a loan or an investment.",
       "Describe a time you caught a mistake in someone else's numbers before it went out."

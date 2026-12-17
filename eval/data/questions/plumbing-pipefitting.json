@@ -3,10 +3,30 @@
   "title": "Plumbing and pipefitting",
   "soc": "47-0000",
   "sources": [
-    {"title": "Workable: Plumber interview questions", "url": "https://resources.workable.com/plumber-interview-questions"},
-    {"title": "Jobber Academy: Plumbing interview questions", "url": "https://getjobber.com/academy/plumbing/plumbing-interview-questions/"},
-    {"title": "Indeed Career Guide: Interview questions and answers for a pipefitter", "url": "https://ca.indeed.com/career-advice/interviewing/pipefitter-interview-questions"},
-    {"title": "United Association (UA): Pipefitters", "url": "https://ua.org/pipefitters/"}
+    {
+      "title": "Workable: Plumber interview questions",
+      "url": "https://resources.workable.com/plumber-interview-questions"
+    },
+    {
+      "title": "Jobber Academy: Plumbing interview questions",
+      "url": "https://getjobber.com/academy/plumbing/plumbing-interview-questions/"
+    },
+    {
+      "title": "Betterteam: Pipe fitter interview questions",
+      "url": "https://www.betterteam.com/pipe-fitter-interview-questions"
+    },
+    {
+      "title": "United Association (UA): Pipefitters",
+      "url": "https://ua.org/pipefitters/"
+    },
+    {
+      "title": "ICC Building Safety Journal: Plumbing code essentials, relief valve discharge (IPC)",
+      "url": "https://iccsafe.org/building-safety-journal/icc-insights/plumbing-code-essentials-relief-valve-discharge"
+    },
+    {
+      "title": "Archtoolbox: Minimum slope for horizontal drainage pipe (IPC)",
+      "url": "https://archtoolbox.com/pipe-slope"
+    }
   ],
   "topics": [
     "drainage, traps and venting",
@@ -28,7 +48,7 @@
       "What does a backflow preventer protect against, and what's the difference between backpressure and back-siphonage?",
       "What slope is typically required on a 2-inch horizontal drain, and what goes wrong if it's too flat?",
       "How would you diagnose low water pressure throughout a whole house?",
-      "How would you figure the travel on a 45-degree offset with a 10-inch offset?",
+      "How would you figure the travel for a 45-degree offset when the offset is 10 inches?",
       "What is a T&P relief valve on a water heater, and how should its discharge line be run?"
     ],
     "hypothetical": [
@@ -37,13 +57,13 @@
       "What would you do if a customer wanted you to install a fixture they bought online that you knew wasn't code-compliant?",
       "How do you handle a homeowner who hovers and questions every step you take?",
       "Imagine you have three service calls lined up and an emergency burst-pipe call comes in. How would you prioritize?",
-      "If your foreman told you to skip the pressure test because the inspector had already signed off on the rough-in, how would you respond?",
+      "If your foreman told you to skip the pressure test on a rough-in because the inspector wasn't going to check it, how would you respond?",
       "What would you do if you smelled gas as you walked in for a water heater service call?",
       "A run of pipe was cut too short and there's no more material on site. How would you handle it?"
     ],
     "views": [
       "What made you want to go into the pipe trades?",
-      "Do you prefer service work or new construction?",
+      "Are you more interested in service work or new construction?",
       "Are you willing to be in the on-call rotation for nights and weekends?",
       "Are you comfortable working in tight crawl spaces and wet conditions?",
       "What are your long-term goals: journeyman, master, or running your own shop someday?",

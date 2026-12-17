@@ -1,0 +1,65 @@
+{
+  "area": "law",
+  "title": "Law (attorneys)",
+  "soc": "23-0000",
+  "sources": [
+    {"title": "Teal: Attorney interview questions", "url": "https://www.tealhq.com/career-paths/attorney-interview-questions"},
+    {"title": "Yale Law School Career Development Office: Sample interview questions", "url": "https://Law.yale.edu/sites/default/files/area/department/cdo/document/cdo_sample_interview_questions.pdf"},
+    {"title": "Taylor Root: Example interview questions for in-house legal interviews", "url": "https://www.taylorroot.com/career-advice/example-interview-questions-for-in-house-legal-interviews/"},
+    {"title": "Massachusetts Rules of Professional Conduct, Rule 1.7: Conflict of interest, current clients", "url": "https://www.mass.gov/supreme-judicial-court-rules/rules-of-professional-conduct-rule-17-conflict-of-interest-current"}
+  ],
+  "topics": [
+    "legal research and writing (citators, memos, briefs)",
+    "legal analysis of disputes such as contract claims",
+    "litigation procedure (discovery disputes, meet-and-confer, privilege logs, depositions)",
+    "case evaluation and settlement negotiation",
+    "alternative dispute resolution (mediation, arbitration)",
+    "professional responsibility and conflicts of interest",
+    "client communication and managing difficult clients or opposing counsel",
+    "deadlines and caseload prioritization",
+    "in-house risk management, contract drafting and advising the business"
+  ],
+  "notes": "Law firm interviews (especially for students and junior associates) are mostly fit, motivation and behavioral questions about school and past work, while lateral and in-house interviews probe legal judgment, risk advice to the business and specific matters handled.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between mediation and arbitration?",
+      "Under Rule 1.7, when does a concurrent conflict of interest exist, and under what conditions can you still take the representation?",
+      "How do you confirm a case is still good law before citing it, and what do the citator's warning flags mean?",
+      "What belongs on a privilege log, and what's the risk if it's inadequate?",
+      "What's the difference between attorney-client privilege and the work-product doctrine?",
+      "Walk me through the elements of a breach of contract claim.",
+      "How would you evaluate whether a plaintiff's case is worth settling before discovery?",
+      "What's the difference between an indemnification clause and a limitation of liability clause?"
+    ],
+    "hypothetical": [
+      "Opposing counsel won't produce documents or meet and confer, and the partner wants to avoid the cost of motion practice. What do you do?",
+      "If you realized the night before a filing deadline that a case cited in the brief had been overturned, what would you do?",
+      "How do you handle a client who insists on a litigation strategy you think is a mistake?",
+      "Suppose the head of sales wants to sign a customer contract today with uncapped indemnity. How would you advise them?",
+      "Imagine a partner and a senior associate give you conflicting instructions on the same motion with the same deadline. What would you do?",
+      "If you discovered you had missed a discovery deadline, how would you tell the supervising partner and the client?",
+      "Leadership wants to launch a product next week, and you see a moderate regulatory risk. How would you frame your advice?",
+      "If a witness you were preparing for a deposition told you something that contradicted their earlier statement, how would you handle it?"
+    ],
+    "views": [
+      "Why did you go to law school?",
+      "What attracted you to our firm?",
+      "Are you more interested in litigation or transactional work?",
+      "Which of our offices would you consider, and are you open to relocating?",
+      "Are you comfortable with a 1,900-hour annual billable target?",
+      "What draws you to an in-house role rather than law firm practice?",
+      "What are your long-term goals: partnership, in-house or public interest?",
+      "What questions do you have about associate life or pro bono work here?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Describe a challenging case you've worked on.",
+      "Walk me through your research and writing process on your most recent memo.",
+      "Tell me about a time you made a mistake on a matter and how you fixed it.",
+      "Are you admitted to the bar in this state?",
+      "How many depositions have you taken or defended?",
+      "Tell me about a time your legal advice shaped a major business decision.",
+      "What was the outcome of that motion?"
+    ]
+  }
+}

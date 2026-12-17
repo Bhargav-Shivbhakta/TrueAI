@@ -1,0 +1,68 @@
+{
+  "area": "speech-language-pathology",
+  "title": "Speech-language pathology",
+  "soc": "29-0000",
+  "sources": [
+    {"title": "Sacramento State, Communication Sciences and Disorders: Speech Pathology Clinical Interview Questions", "url": "https://csus.edu/college/health-human-services/communication-sciences-disorders/_internal/_documents/advising/speech-pathology-clinical-iinterview-questions.pdf"},
+    {"title": "Illinois Association of School Personnel Administrators: Speech-Language Pathologist Interview Questions", "url": "https://assets.noviams.com/novi-file-uploads/iaspa/pdfs-and-documents/Interview_Questions/104_0_Speech-Language-Pathologist-5d692563.pdf"},
+    {"title": "MAS Medical Staffing: 19 Common Speech Language Pathology Interview Questions", "url": "https://www.masmedicalstaffing.com/blog/19-common-speech-language-pathology-interview-questions/"},
+    {"title": "ASHA: Scope of Practice for the Speech-Language Pathology Assistant (SLPA)", "url": "https://asha.org/policy/slpa-scope-of-practice"},
+    {"title": "ASHA: Roles of the SLPA in School Services", "url": "https://www.asha.org/slp/schools/school-services-frequently-asked-questions/roles-of-the-slpa-in-school-services/"},
+    {"title": "ASHA: Clinical Fellowship", "url": "https://www.asha.org/certification/clinical-fellowship/"}
+  ],
+  "topics": [
+    "motor speech disorders (dysarthria versus apraxia of speech)",
+    "dysphagia assessment (bedside swallow evaluation, modified barium swallow)",
+    "neurogenic and cognitive-communication disorders after stroke and TBI",
+    "formal and informal assessment, evaluation report writing",
+    "assessing bilingual and non-native English speakers",
+    "school service delivery models and teacher collaboration",
+    "counseling families and managing treatment expectations",
+    "SLPA scope and supervision",
+    "clinical fellowship, ASHA CCCs and continuing education",
+    "ethics and conflict with supervisors"
+  ],
+  "notes": "SLP interviews split by setting: school interviews probe service delivery models, caseload, teacher collaboration and evaluating children when standardized tests don't fit, while medical interviews test dysphagia, motor speech and post-stroke cognitive-communication; clinical fellows and supervisors of SLPAs are also asked about supervision and scope.",
+  "questions": {
+    "knowledge": [
+      "How do you tell dysarthria from apraxia of speech during a motor speech evaluation?",
+      "What are the components of a bedside swallow evaluation, and when is a modified barium swallow study warranted instead?",
+      "How would you expect formal and informal test results to differ after a left hemisphere CVA compared with a right hemisphere CVA?",
+      "What components need to be in an evaluation report for it to support eligibility and treatment planning?",
+      "How would you evaluate a child for whom standardized testing has very limited application?",
+      "When assessing a student who is learning English, how do you separate a language difference from a language disorder?",
+      "Under ASHA's SLPA scope of practice, which tasks can an assistant take on and which must stay with the supervising SLP?",
+      "What does ASHA require for the clinical fellowship in terms of length, hours and mentor supervision?"
+    ],
+    "hypothetical": [
+      "A parent tells you speech therapy isn't helping their child at all. How would you respond?",
+      "Suppose your clinical supervisor made a decision about a patient that you believed was unethical. What would you do?",
+      "A classroom teacher doesn't understand your role and is reluctant to have another adult in the room. How would you set up push-in services?",
+      "A family expects their father to speak normally again within a month of a severe stroke. How would you handle that conversation?",
+      "If you learned that an SLPA you supervise had told a parent their child no longer qualified for services, what would you do?",
+      "A patient on a mildly thick liquid diet keeps asking the nurses for thin water. What would you do?",
+      "How do you handle a group session when the students in it have very different goals?",
+      "What would you focus on in your first 30 days as the only SLP in a building?"
+    ],
+    "views": [
+      "What drew you to speech-language pathology?",
+      "Which areas of speech-language pathology interest you most, and why?",
+      "What do you think is the biggest issue facing the field of speech pathology today?",
+      "What are your thoughts on inclusion, and on districts using speech-language pathology assistants?",
+      "Which setting do you want to work in after your clinical fellowship: schools, a hospital or private practice?",
+      "Are you comfortable traveling between three campuses during the week?",
+      "Are you willing to obtain the state's school services credential within your first year?",
+      "What would you like to know about our typical workload and how we measure performance?"
+    ],
+    "experience": [
+      "Do you have your ASHA CCCs?",
+      "Which formal assessment tools have you administered, and with which populations?",
+      "Tell me about a difficult clinical situation and what you learned from it.",
+      "Which service delivery models have you used in schools: pull-out, push-in, classroom-based or consultation?",
+      "What continuing education have you completed in the last year or so?",
+      "How big was the caseload at your last placement, and what was the mix of disorders?",
+      "How would your clinical supervisors describe your report writing?",
+      "Describe your best therapy session."
+    ]
+  }
+}

@@ -18,6 +18,10 @@
     {
       "title": "CNCCookbook: 50 CNC machinist interview questions",
       "url": "https://www.cnccookbook.com/?p=3481"
+    },
+    {
+      "title": "Miller Electric: How to read and understand weld symbols",
+      "url": "https://www.millerwelds.com/resources/article-library/how-to-read-and-understand-weld-symbols"
     }
   ],
   "topics": [
@@ -50,7 +54,7 @@
       "What would you do if you were sent to weld inside a tank and nobody had pulled a confined-space or hot-work permit?",
       "How do you handle it when a program you didn't write crashes a tool on the first run?",
       "Suppose you're asked to weld a material you've never worked with, like duplex stainless. How would you prepare?",
-      "If you start seeing chatter marks and a bad surface finish halfway through a run, what would you check first?",
+      "Halfway through a 300-piece run you start seeing chatter marks, and your lead tells you to keep running and sort the parts later so the order ships today. What would you do?",
       "How do you decide whether to grind out and reweld a defect yourself or flag the part for the inspector?"
     ],
     "views": [

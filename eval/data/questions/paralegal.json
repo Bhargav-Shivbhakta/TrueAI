@@ -1,0 +1,67 @@
+{
+  "area": "paralegal",
+  "title": "Paralegal and legal support",
+  "soc": "23-0000",
+  "sources": [
+    {"title": "NALA (The Paralegal Association): Interview basics", "url": "https://nala.org/wp-content/uploads/2025/07/Interview-Basics.pdf"},
+    {"title": "Clio: 10 paralegal interview questions you need to be ready for", "url": "https://www.clio.com/blog/paralegal-interview-questions/"},
+    {"title": "Teal: Paralegal interview questions", "url": "https://www.tealhq.com/interview-questions/paralegal"},
+    {"title": "Workable: Paralegal interview questions", "url": "https://resources.workable.com/paralegal-interview-questions/"},
+    {"title": "Cornell LII: Federal Rules of Civil Procedure, Rule 6 (computing time, 2016 amendment to 6(d))", "url": "https://www.law.cornell.edu/rules/frcp/rule_6"},
+    {"title": "Cornell LII: Federal Rules of Civil Procedure, Rule 12 (time to serve a responsive pleading)", "url": "https://www.law.cornell.edu/rules/frcp/rule_12"}
+  ],
+  "topics": [
+    "legal research tools (Westlaw, LexisNexis)",
+    "drafting legal documents and checking them for accuracy",
+    "legal terminology and procedure (pleadings, discovery)",
+    "managing multiple deadlines and prioritizing work from several attorneys",
+    "handling confidential information",
+    "electronic discovery and document productions",
+    "trial preparation (trial notebooks, exhibits, witness scheduling)",
+    "case and practice management software",
+    "communicating with clients, attorneys and court staff"
+  ],
+  "notes": "Paralegal interviews stress accuracy, deadline control and discretion more than legal theory; interviewers often probe software and research tools, the documents a candidate has drafted, and whether the candidate plans to stay or head to law school.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a complaint and an answer, and how long does a defendant usually have to answer a federal complaint after service?",
+      "What's the difference between interrogatories, requests for production and requests for admission?",
+      "What goes into a trial notebook?",
+      "Walk me through how to calendar a response deadline in federal court when the motion was served electronically.",
+      "What is Bates numbering, and why is it used in document productions?",
+      "What's the difference between primary and secondary legal sources?",
+      "How would you set up a document review workflow for a large e-discovery production?",
+      "What are the key clauses to check in a standard nondisclosure agreement before it goes to the attorney for signature?"
+    ],
+    "hypothetical": [
+      "Two attorneys hand you urgent assignments due the same afternoon. How do you decide which comes first?",
+      "If you noticed after filing that an exhibit had gone out with a client's Social Security number unredacted, what would you do?",
+      "A frustrated client calls and demands to know whether they're going to win. How would you respond?",
+      "Suppose you're a week out from trial and a key witness says they can't make their scheduled day. What would you do?",
+      "Imagine the firm switches case management software in the middle of trial prep. How would you keep things from falling through the cracks?",
+      "If an attorney asked you to change the date on a document so it looked like it had been sent earlier, how would you handle it?",
+      "You're halfway through Bates-stamping a 5,000-page production due to opposing counsel tomorrow morning, and you notice a range of numbers was skipped. What do you do?",
+      "You realize a deadline was entered wrong on the firm calendar and it's actually tomorrow. What do you do?"
+    ],
+    "views": [
+      "Why do you want to be a paralegal?",
+      "Are you planning to apply to law school?",
+      "What areas of law interest you most?",
+      "Why did you apply to this firm?",
+      "Are you able to stay late during trial weeks?",
+      "What salary are you looking for?",
+      "Are you interested in earning a credential such as NALA's Certified Paralegal?",
+      "What questions do you have about the attorneys and team you'd be supporting?"
+    ],
+    "experience": [
+      "What has your paralegal experience been so far?",
+      "Which online legal research databases have you used?",
+      "Tell me about a time you managed multiple deadlines at once.",
+      "What kinds of legal documents have you drafted?",
+      "What's been your role in trial preparation?",
+      "Describe a situation where you had to deal with a difficult client or attorney.",
+      "Have you worked in Clio, MyCase or another practice management system?",
+      "How large was the document production on that case?"
+    ]
+  }
+}

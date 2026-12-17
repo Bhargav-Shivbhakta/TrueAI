@@ -3,8 +3,14 @@
   "title": "Reception and front office",
   "soc": "43-0000",
   "sources": [
-    {"title": "Workable: Receptionist interview questions", "url": "https://resources.workable.com/receptionist-interview-questions"},
-    {"title": "Monster Hiring: Medical office receptionist sample interview questions", "url": "https://hiring.monster.com/resources/recruiting-strategies/interviewing-candidates/medical-office-receptionist-sample-interview-questions"}
+    {
+      "title": "Workable: Receptionist interview questions",
+      "url": "https://resources.workable.com/receptionist-interview-questions"
+    },
+    {
+      "title": "Monster Hiring: Medical office receptionist sample interview questions",
+      "url": "https://hiring.monster.com/resources/recruiting-strategies/interviewing-candidates/medical-office-receptionist-sample-interview-questions"
+    }
   ],
   "topics": [
     "first impressions and greeting visitors and callers",
@@ -55,7 +61,7 @@
       "How many visitors or patients did you check in on a typical day?",
       "Which scheduling or practice-management software have you used, such as Epic, eClinicalWorks or Dentrix?",
       "Tell me about a time someone pressed you to share confidential information.",
-      "How many lines did the phone system at your last job have?",
+      "Have you been responsible for opening or closing an office on your own?",
       "Did you collect copays or handle cash at your last front desk?",
       "What was the most hectic day you've had at a front desk, and how did it end?"
     ]

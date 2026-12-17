@@ -1,0 +1,65 @@
+{
+  "area": "project-program-management",
+  "title": "Project and program management",
+  "soc": "11-0000",
+  "sources": [
+    {"title": "Simplilearn: Project management interview questions and answers", "url": "https://www.simplilearn.com/project-management-interview-questions-and-answers-article"},
+    {"title": "Project-Management.com: Project manager interview questions and how to prepare", "url": "https://project-management.com/project-manager-interview-questions/"},
+    {"title": "Coursera: Project management interview questions", "url": "https://www.coursera.org/articles/project-management-interview-questions"},
+    {"title": "The Scrum Guide (Schwaber and Sutherland)", "url": "https://scrumguides.org/scrum-guide.html"}
+  ],
+  "topics": [
+    "scope management and change control (scope creep)",
+    "schedule management and critical-path thinking",
+    "risk management (risk vs issue, risk register, RAID log)",
+    "budget management and earned value management",
+    "estimation and decomposition (WBS, three-point/PERT)",
+    "stakeholder analysis and communication (power-interest grid)",
+    "Agile, Scrum and Waterfall delivery (Scrum events and accountabilities)",
+    "project vs program vs portfolio",
+    "team leadership and conflict resolution"
+  ],
+  "notes": "PM interviews test vocabulary from PMI-style practice (EVM, WBS, risk registers) and Scrum alongside scenario questions about slipping vendors, scope creep and difficult sponsors; interviewers listen for scope, team size and budget in every story.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a risk and an issue?",
+      "If planned value is $200,000, earned value is $180,000 and actual cost is $225,000, what are the SPI and CPI, and what do they tell you?",
+      "Walk me through the critical path method. What does zero total float mean for an activity?",
+      "How does three-point PERT estimation work, and what's the formula?",
+      "What are the Scrum events, and what are their maximum timeboxes for a one-month sprint?",
+      "How would you build a work breakdown structure for an office relocation?",
+      "What's the difference between a project, a program and a portfolio?",
+      "What is a power-interest grid, and how does it shape a stakeholder communication plan?"
+    ],
+    "hypothetical": [
+      "A vendor tells you they'll be three weeks late on a deliverable that sits on the critical path. What do you do?",
+      "If you learned a team member had been reporting their tasks as green when they were actually blocked, how would you handle it?",
+      "How do you handle a sponsor who keeps adding requirements after the scope is baselined?",
+      "A team member asks for more time on a task and you have no buffer left. How would you respond?",
+      "Imagine a high-impact risk in your register materializes the week before go-live and leadership wants to launch anyway. What would you do?",
+      "As a scrum master, what would you do if the product owner kept adding work to the sprint after planning?",
+      "Suppose two projects in your program need the same specialist in the same month. How would you decide who gets them?",
+      "If a key stakeholder challenged your approach in front of the steering committee, how would you respond?"
+    ],
+    "views": [
+      "Why project management, and why this organization?",
+      "What kind of project are you most excited to take on next?",
+      "Long term, are you more interested in running single projects or managing a program of related ones?",
+      "Are you planning to pursue a PMP or another certification in the next year?",
+      "How do you feel about traveling to client sites up to 25% of the time?",
+      "What compensation range are you targeting?",
+      "To you, what does success on a project look like beyond on-time and on-budget?",
+      "What questions do you have about how our PMO works?"
+    ],
+    "experience": [
+      "Tell me about your last project: the scope, the team size and the budget.",
+      "Tell me about a time a project went wrong and what you did about it.",
+      "What was your most successful project, and how did you measure success?",
+      "How large was the biggest budget you've been responsible for?",
+      "Which tools have you used to plan and track projects, such as MS Project, Jira or Smartsheet?",
+      "Are you a certified ScrumMaster or a PMP?",
+      "Describe how you resolved a conflict between two people on your team.",
+      "What happened to the schedule after that change request was approved?"
+    ]
+  }
+}

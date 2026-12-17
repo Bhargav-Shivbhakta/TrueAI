@@ -34,17 +34,17 @@
     "hypothetical": [
       "A user calls and says the internet is down, but everyone around them is working fine. How would you troubleshoot it?",
       "How would you calm down a manager who is furious that their laptop crashed right before a big presentation?",
-      "If a user who had locked themselves out three times asked you to reset their password over the phone, how would you verify who they are?",
+      "If a user who had locked themselves out three times got angry when you asked them to verify their identity over the phone, how would you handle it?",
       "How do you prioritize when you have a department-wide email outage, an executive's printer problem and ten password resets in the queue?",
       "Suppose you pushed a Group Policy change and now half the office can't map their network drives. What's your next move?",
       "What would you do if you couldn't solve a ticket and the senior admin was out for the day?",
       "Imagine a user insists on keeping local admin rights on their workstation. How would you handle that conversation?",
-      "If a file server's system drive hit 98% and the alerts kept firing, how would you free up space safely?"
+      "If a file server's system drive hit 98% in the middle of the workday and you weren't allowed to reboot it, what would you do?"
     ],
     "views": [
       "Why do you want to work in IT support?",
       "What do you enjoy most about helping non-technical users?",
-      "Do you prefer working the phones on a help desk or doing hands-on desktop support?",
+      "Would you rather work the phones on a help desk or do hands-on desktop support?",
       "Are you able to work a rotating shift that includes some evenings?",
       "Are you willing to travel between our three branch offices during the week?",
       "Which certification are you planning to go for next, Network+ or something else?",

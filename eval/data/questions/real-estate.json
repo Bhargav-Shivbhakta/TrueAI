@@ -3,9 +3,30 @@
   "title": "Real estate",
   "soc": "41-0000",
   "sources": [
-    {"title": "Teal: Real Estate Agent Interview Questions", "url": "https://www.tealhq.com/interview-questions/real-estate-agent"},
-    {"title": "The CE Shop: Real Estate Interview Questions", "url": "https://www.theceshop.com/agent-essentials/real-estate-agent-encyclopedia/real-estate-interview-questions"},
-    {"title": "National Association of REALTORS: 2025 Code of Ethics and Standards of Practice", "url": "https://www.nar.realtor/about-nar/governing-documents/code-of-ethics/2025-code-of-ethics-standards-of-practice"}
+    {
+      "title": "Teal: Real Estate Agent Interview Questions",
+      "url": "https://www.tealhq.com/interview-questions/real-estate-agent"
+    },
+    {
+      "title": "The CE Shop: Real Estate Interview Questions",
+      "url": "https://www.theceshop.com/agent-essentials/real-estate-agent-encyclopedia/real-estate-interview-questions"
+    },
+    {
+      "title": "National Association of REALTORS: 2025 Code of Ethics and Standards of Practice",
+      "url": "https://www.nar.realtor/about-nar/governing-documents/code-of-ethics/2025-code-of-ethics-standards-of-practice"
+    },
+    {
+      "title": "HUD: Housing Discrimination Under the Fair Housing Act",
+      "url": "https://www.hud.gov/helping-americans/fair-housing-act-overview"
+    },
+    {
+      "title": "U.S. Department of Justice Civil Rights Division: The Fair Housing Act",
+      "url": "https://www.justice.gov/crt/fair-housing-act-1"
+    },
+    {
+      "title": "J.P. Morgan: Cash-on-cash return in real estate",
+      "url": "https://www.jpmorgan.com/insights/real-estate/commercial-term-lending/cash-on-cash-return-cocr-in-real-estate"
+    }
   ],
   "topics": [
     "lead generation and sphere of influence",

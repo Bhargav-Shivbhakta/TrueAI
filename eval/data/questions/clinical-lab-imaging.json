@@ -3,24 +3,44 @@
   "title": "Clinical laboratory and imaging",
   "soc": "29-0000",
   "sources": [
-    {"title": "Yardstick: Medical Laboratory Scientist Interview Questions", "url": "https://www.yardstick.team/interview-questions-by-role/medical-laboratory-scientist"},
-    {"title": "Incredible Health: Most Common Radiologic Technologist Interview Questions", "url": "https://www.incrediblehealth.com/tech/most-common-radiologic-technologist-interview-questions/"},
-    {"title": "ARDMS Ultrasound Jobs: Interview Resources for Sonographers", "url": "https://ultrasoundjobs.ardms.org/website/780662/custompages/interview.cfm"},
-    {"title": "AMN Healthcare: Top Interview Questions for Travel Radiology Technologists", "url": "https://www.amnhealthcare.com/blog/allied/travel/top-interview-questions-for-travel-radiology-technologists/"}
+    {
+      "title": "Yardstick: Medical Laboratory Scientist Interview Questions",
+      "url": "https://www.yardstick.team/interview-questions-by-role/medical-laboratory-scientist"
+    },
+    {
+      "title": "Incredible Health: Most Common Radiologic Technologist Interview Questions",
+      "url": "https://www.incrediblehealth.com/tech/most-common-radiologic-technologist-interview-questions/"
+    },
+    {
+      "title": "ARDMS Ultrasound Jobs: Interview Resources for Sonographers",
+      "url": "https://ultrasoundjobs.ardms.org/website/780662/custompages/interview.cfm"
+    },
+    {
+      "title": "AMN Healthcare: Top Interview Questions for Travel Radiology Technologists",
+      "url": "https://www.amnhealthcare.com/blog/allied/travel/top-interview-questions-for-travel-radiology-technologists/"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Phlebotomists",
+      "url": "https://www.bls.gov/ooh/healthcare/phlebotomists.htm"
+    },
+    {
+      "title": "CLSI: Order of Blood Draw Tubes and Additives",
+      "url": "https://clsi.org/about/blog/order-of-blood-draw-tubes-and-additives/"
+    }
   ],
   "topics": [
     "quality control and instrument troubleshooting",
     "unexpected results and critical-value escalation",
-    "specimen handling and rejection",
+    "patient identification, venipuncture and specimen handling and rejection",
     "radiation safety and ALARA",
     "equipment malfunctions and PACS",
     "explaining procedures to anxious, pediatric and older patients",
     "prioritizing during high patient or specimen volume",
-    "modalities, analyzers and credentials (ARRT, ARDMS)",
+    "modalities, analyzers and credentials (ARRT, ARDMS, phlebotomy certification)",
     "teamwork with providers and other departments",
     "ethics and confidentiality"
   ],
-  "notes": "Lab and imaging interviews test technical precision under time pressure: QC rules, specimen integrity and escalation of critical results for the lab, and radiation or ultrasound safety, positioning and equipment versatility for imaging, often with a scan or skills check.",
+  "notes": "Lab and imaging interviews test technical precision under time pressure: QC rules, specimen integrity and escalation of critical results for the lab, patient ID, order of draw and difficult sticks for phlebotomists, and radiation or ultrasound safety, positioning and equipment versatility for imaging, often with a scan or skills check.",
   "questions": {
     "knowledge": [
       "Which Westgard rules would make you reject an analytical run, and which only serve as a warning?",
@@ -30,14 +50,14 @@
       "Explain ALARA and how time, distance and shielding reduce occupational dose, including the inverse square law.",
       "What are the ACR MRI safety zones, and what screening has to happen before a patient enters Zone IV?",
       "Why should the Doppler angle be kept at 60 degrees or less when measuring velocity in ultrasound?",
-      "Which ABO type is the universal red cell donor, and which is the universal plasma donor?"
+      "Which antecubital vein is the first choice for venipuncture, and why is the basilic vein the last choice?"
     ],
     "hypothetical": [
       "QC is out on your chemistry analyzer, and you've already recalibrated, but it's still out. What would you do next?",
       "You get a critical troponin result and can't reach the ordering provider. How would you handle it?",
       "If you realized that a specimen you had already resulted was mislabeled, what would you do?",
       "Just before a lumbar spine series, a patient tells you she might be pregnant. What would you do?",
-      "The CT scanner goes down in the middle of a trauma activation. How would you respond?",
+      "You arrive to draw an inpatient who has no ID band on, and the patient tells you their name. What would you do?",
       "Suppose an ED physician pushes you to release a result before QC has been verified. What would you say?",
       "How do you handle a shift when STAT orders from the ED, the ICU and the OR all arrive at once?",
       "An anxious pediatric patient won't hold still for an abdominal ultrasound. How would you get diagnostic images?"
@@ -46,7 +66,7 @@
       "Why did you choose clinical laboratory science as a career?",
       "Which modality would you most like to cross-train in, and why?",
       "Are you comfortable rotating to nights and taking weekend call?",
-      "Why are you interested in travel assignments?",
+      "Are you comfortable starting at 4 a.m. for morning draw rounds on the inpatient floors?",
       "What qualities do you think make a successful radiologic technologist?",
       "Do you prefer working in a high-volume core lab or a specialized department like blood bank or microbiology?",
       "What would success look like for you one year into this role?",
@@ -57,7 +77,7 @@
       "Tell me about a time you got an unexpected or unusual result and what you did with it.",
       "Which ARRT or ARDMS credentials do you hold?",
       "Describe a time you troubleshot an instrument problem.",
-      "Tell me about a time you performed a scan and found something unexpected.",
+      "Are you a certified phlebotomy technician, and roughly how many venipunctures and capillary sticks have you done?",
       "Describe a quality issue you identified and how it was resolved.",
       "Which modalities have you performed: X-ray, CT, fluoroscopy or interventional?",
       "How many exams per shift did you typically perform at your last site?"

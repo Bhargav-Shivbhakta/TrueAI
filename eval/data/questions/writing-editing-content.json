@@ -3,9 +3,30 @@
   "title": "Writing, editing and content",
   "soc": "27-0000",
   "sources": [
-    {"title": "Toptal: 10 Essential Copy Editor Interview Questions", "url": "https://www.toptal.com/marketing/copy-editors/interview-questions"},
-    {"title": "Toptal: 10 Essential Copywriter Interview Questions", "url": "https://www.toptal.com/marketing/copywriters/interview-questions"},
-    {"title": "Monster: Sample Technical Writer Interview Questions and Answers", "url": "https://www.monster.com/career-advice/interviewing/technical-writer-interview-questions"}
+    {
+      "title": "Toptal: 10 Essential Copy Editor Interview Questions",
+      "url": "https://www.toptal.com/marketing/copy-editors/interview-questions"
+    },
+    {
+      "title": "Toptal: 10 Essential Copywriter Interview Questions",
+      "url": "https://www.toptal.com/marketing/copywriters/interview-questions"
+    },
+    {
+      "title": "Monster: Sample Technical Writer Interview Questions and Answers",
+      "url": "https://www.monster.com/career-advice/interviewing/technical-writer-interview-questions"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Technical Writers",
+      "url": "https://www.bls.gov/ooh/media-and-communication/technical-writers.htm"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Writers and Authors",
+      "url": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm"
+    },
+    {
+      "title": "University of Minnesota University Marketing: Five differences between AP Style and Chicago Style",
+      "url": "https://umarcomm.umn.edu/blog/2022/11/14/five-differences-between-ap-style-and-chicago-style"
+    }
   ],
   "topics": [
     "style guides (AP Stylebook, Chicago Manual of Style, house style)",
@@ -43,10 +64,10 @@
     ],
     "views": [
       "What kind of writing do you enjoy most?",
-      "Which style guide do you prefer to work in, and why?",
+      "What's your view on a brand bending AP style rules to fit its own voice?",
       "What did you think of the copy on our homepage?",
       "Are you comfortable with occasional evening work around product launches?",
-      "Do you prefer writing long-form or short-form content?",
+      "Would you be open to a role that's split between writing your own pieces and editing other writers?",
       "What are your salary expectations?",
       "Where do you want your writing career to be in five years?",
       "What questions do you have about how our content team works?"

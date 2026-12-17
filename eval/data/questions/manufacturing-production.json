@@ -18,6 +18,10 @@
     {
       "title": "Chron: Production Operator Interview Questions",
       "url": "https://work.chron.com/production-operator-interview-questions-24325.html"
+    },
+    {
+      "title": "OEE.com: Calculating OEE",
+      "url": "https://www.oee.com/calculating-oee/"
     }
   ],
   "topics": [
@@ -70,7 +74,7 @@
       "Walk me through your setup and changeover routine on the last line you ran.",
       "Have you ever made a measurement mistake that let bad parts through? What happened?",
       "What was your typical daily output at your last job, and how did it compare to the target?",
-      "How long were you at your last plant, and why did you leave?",
+      "How long were you at your last plant, and which shift and position did you work there?",
       "What's one change you made at your last job that improved quality or cut down on scrap?"
     ]
   }

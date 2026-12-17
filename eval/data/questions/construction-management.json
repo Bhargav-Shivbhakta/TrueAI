@@ -1,0 +1,67 @@
+{
+  "area": "construction-management",
+  "title": "Construction management, estimating and inspection",
+  "soc": "47-0000",
+  "sources": [
+    {"title": "CMAA: CM core competencies (Standards of Practice subject areas)", "url": "https://cmaanet.org/cm-core-competencies"},
+    {"title": "Workable: Construction manager interview questions", "url": "https://resources.workable.com/construction-manager-interview-questions"},
+    {"title": "Workable: Construction estimator interview questions", "url": "https://resources.workable.com/construction-estimator-interview-questions"},
+    {"title": "ICC: B1 Residential Building Inspector exam content outline", "url": "https://www.iccsafe.org/wp-content/uploads/b1_content.pdf"},
+    {"title": "ICC Building Safety Journal: Ask me anything, your questions about inspections answered", "url": "https://www.iccsafe.org/building-safety-journal/bsj-dives/ask-me-anything-your-questions-about-inspections-and-more-answered-06-24-2026/"},
+    {"title": "MockQuestions: Building inspector interview questions", "url": "https://www.mockquestions.com/position/Building+Inspector/interview/"}
+  ],
+  "topics": [
+    "planning and scheduling (CPM, critical path, recovering a late schedule)",
+    "cost management, budgets and earned value",
+    "contract administration: delivery methods, contract types, change orders, RFIs and submittals",
+    "quantity takeoff, bid preparation and estimating software",
+    "quality control and closeout",
+    "safety management and enforcing site safety",
+    "code inspection: footings, framing, fireblocking, egress and correction notices",
+    "permits, licensing, stop-work orders and inspector ethics",
+    "coordinating owners, architects, engineers and subcontractors"
+  ],
+  "notes": "Interviews here are less about swinging a hammer and more about running the paper and the people: schedules, budgets, contracts and change, plus estimating math for estimators and code-book knowledge and public-facing judgment for inspectors. Inspector panels also probe integrity, since they enforce code against contractors who want to pass.",
+  "questions": {
+    "knowledge": [
+      "On a CPM schedule, what is total float, and what does it mean when an activity has zero float?",
+      "What's the difference between a lump-sum contract, cost-plus with a guaranteed maximum price, and a unit-price contract, and who carries the cost risk in each?",
+      "Explain the difference between an RFI, a submittal and a change order.",
+      "How many cubic yards of concrete does a 100-by-50-foot slab at 6 inches thick need, before waste?",
+      "How would you build a bid on a commercial job from the drawings, from quantity takeoff through overhead, profit and contingency?",
+      "If earned value is below planned value at the monthly review, what does that tell you, and how is the schedule performance index calculated?",
+      "Under the IRC, what does an emergency escape and rescue opening in a sleeping room have to provide?",
+      "What's the difference between fireblocking and draftstopping, and where would you expect to see each on a framing inspection?"
+    ],
+    "hypothetical": [
+      "If a sub told you they had already installed ductwork that doesn't match the approved submittal, what would you do?",
+      "The owner asks your superintendent for a change on site and wants it done by Friday, with nothing in writing. How would you handle it?",
+      "Suppose the steel package is three weeks late and it's on the critical path. What would you do to protect the completion date?",
+      "If a contractor insisted the engineer had approved a framing change that isn't on the stamped plans, how would you handle the inspection?",
+      "What would you do if a contractor offered you tickets to a game the week before their final inspection?",
+      "How do you handle a superintendent and a subcontractor's foreman who are arguing in front of the crew?",
+      "Imagine you found a math error in your bid an hour after it was submitted. What would you do?",
+      "A homeowner gets angry after you fail their deck inspection. How would you walk them through the correction notice?"
+    ],
+    "views": [
+      "What drew you to construction management rather than staying in the field?",
+      "What's your view on design-build versus design-bid-build for public projects?",
+      "Are you comfortable running two or three jobsites at the same time?",
+      "Are you willing to earn your ICC residential building inspector certification within your first year?",
+      "Would you rather work for a general contractor, an owner's rep firm or a city building department?",
+      "Are you available for 6 a.m. site meetings and the occasional weekend pour?",
+      "What salary range are you looking for, and do you expect a truck or vehicle allowance?",
+      "Where do you want to be in five years: project executive, chief estimator or something else?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "What was the largest contract value you've managed, and what was the delivery method?",
+      "Do you hold an ICC certification, and if so, which one?",
+      "Which estimating or scheduling software have you used, such as Primavera P6, Procore, Bluebeam or PlanSwift?",
+      "Tell me about a project that went over budget and what you did to bring it back.",
+      "How did closeout go on your last project, and how long was the punch list?",
+      "Have you ever issued a stop-work order?",
+      "What would your superintendents say about how you run the weekly OAC meeting?"
+    ]
+  }
+}

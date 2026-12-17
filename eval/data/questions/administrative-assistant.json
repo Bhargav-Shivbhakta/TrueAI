@@ -3,9 +3,18 @@
   "title": "Administrative and executive assistance",
   "soc": "43-0000",
   "sources": [
-    {"title": "Workable: Executive Assistant interview questions", "url": "https://resources.workable.com/executive-assistant-interview-questions"},
-    {"title": "IAAP: Certified Administrative Professional (CAP) Body of Knowledge domains", "url": "https://www.iaap-hq.org/page/CAPBOK"},
-    {"title": "IAAP: CAP Certification", "url": "https://iaap-hq.org/page/CAP_Certification"}
+    {
+      "title": "Workable: Executive Assistant interview questions",
+      "url": "https://resources.workable.com/executive-assistant-interview-questions"
+    },
+    {
+      "title": "IAAP: Certified Administrative Professional (CAP) Body of Knowledge domains",
+      "url": "https://www.iaap-hq.org/page/CAPBOK"
+    },
+    {
+      "title": "IAAP: CAP Certification",
+      "url": "https://iaap-hq.org/page/CAP_Certification"
+    }
   ],
   "topics": [
     "prioritization and time management under competing deadlines",
@@ -44,7 +53,7 @@
       "Why do you want to be an executive assistant rather than move into another kind of role?",
       "What kind of executive do you work best with?",
       "Are you comfortable being reachable for occasional evening or weekend requests?",
-      "Which part of administrative work do you enjoy most, and which do you enjoy least?",
+      "What appeals to you most about administrative work, and what appeals to you least?",
       "Where would you like your career to be in five years?",
       "What are your salary expectations for this role?",
       "Are you legally authorized to work in the United States?",

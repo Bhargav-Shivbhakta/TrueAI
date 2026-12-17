@@ -12,6 +12,7 @@ Settings are chosen on that estimate: the most accurate one that keeps experienc
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -32,11 +33,17 @@ MIN_EXPERIENCE_RECALL = 0.96
 
 
 def load():
-    rows = []
+    """Every question once. Universal questions ("Tell me about yourself") repeat across files; keeping the
+    repeats would put the same text in training and in a held-out group and inflate the score."""
+    rows, seen = [], set()
     for path in sorted(QDIR.glob("*.json")):
         d = json.loads(path.read_text(encoding="utf-8"))
         for label, qs in d["questions"].items():
-            rows += [(d["soc"], d["area"], label, q) for q in qs]
+            for q in qs:
+                key = re.sub(r"[^a-z0-9 ]", "", q.lower()).strip()
+                if key not in seen:
+                    seen.add(key)
+                    rows.append((d["soc"], d["area"], label, q))
     return rows
 
 

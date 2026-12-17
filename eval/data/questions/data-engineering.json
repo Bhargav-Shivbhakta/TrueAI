@@ -48,8 +48,8 @@
     "views": [
       "Why data engineering instead of software engineering or analytics?",
       "What's your view on ELT versus ETL for a cloud warehouse?",
-      "Do you prefer batch or streaming work?",
-      "What's your favorite orchestration tool, and what do you dislike about it?",
+      "Would you rather focus on batch or streaming work in your next role?",
+      "What's your view on Airflow versus newer orchestrators like Dagster or Prefect?",
       "Are you comfortable being paged for pipeline failures outside business hours?",
       "Will you now or in the future require visa sponsorship to work for us?",
       "What does a well-run data platform team look like to you?",

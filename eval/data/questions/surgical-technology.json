@@ -1,0 +1,70 @@
+{
+  "area": "surgical-technology",
+  "title": "Surgical technology and sterile processing",
+  "soc": "29-0000",
+  "sources": [
+    {"title": "Incredible Health: Most Common Surgical Technician Interview Questions", "url": "https://www.incrediblehealth.com/tech/most-common-surgical-technician-interview-questions/"},
+    {"title": "The Interview Guys: Top 10 Surgical Technologist Interview Questions and Answers", "url": "https://blog.theinterviewguys.com/surgical-technologist-interview-questions/"},
+    {"title": "Betterteam: Surgical Technologist Interview Questions", "url": "https://betterteam.com/surgical-technologist-interview-questions"},
+    {"title": "Betterteam: Sterile Processing Technician Interview Questions", "url": "https://betterteam.com/sterile-processing-technician-interview-questions"},
+    {"title": "AORN: Guideline in Focus, Sterile Technique in the OR", "url": "https://www.aorn.org/article/aorn-guideline-in-focus--sterile-technique-in-the-or"},
+    {"title": "CRICO (Harvard Risk Management Foundation): Retained Surgical Items, Issue 33", "url": "https://www.rmf.harvard.edu/-/media/Files/CRICO/PDFs/PSST/Issue-33-Retained-Surgical-Items.pdf"},
+    {"title": "CDC: A Rational Approach to Disinfection and Sterilization (Spaulding classification)", "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/rational-approach.html"},
+    {"title": "HSPA CRCST Self-Study Lesson 207: Performance Requirements for Biological Indicators", "url": "https://www.eventreg.purdue.edu/info/sterile-processing/pdf/crcst/crcst-207.pdf"}
+  ],
+  "topics": [
+    "OR and back-table setup",
+    "maintaining the sterile field and handling breaks in technique",
+    "sponge, sharps and instrument counts and retained surgical items",
+    "instrumentation, laparoscopic and robotic platforms, and the first scrub role",
+    "communication and disagreement with surgeons and the team",
+    "emergencies and complications during surgery",
+    "Spaulding classification, cleaning and sterilization in sterile processing",
+    "sterilizer monitoring, biological indicators and implant release",
+    "patient safety and comfort around the procedure",
+    "CST certification, call and shift availability"
+  ],
+  "notes": "Scrub tech interviews center on sterile technique, counts and speaking up when something is wrong (breaks in sterility, a surgeon pushing past a count), plus which specialties and robotic platforms the candidate has scrubbed; sterile processing interviews test decontamination, Spaulding levels and sterilizer monitoring.",
+  "questions": {
+    "knowledge": [
+      "Walk me through the standard sequence for preparing the OR and setting up the back table and Mayo stand before the patient comes in.",
+      "When are counts done during a case, and what's the sequence of steps if the closing count doesn't reconcile?",
+      "What has to happen as soon as there's a break in sterile technique, and when could a major break change the wound classification?",
+      "How would you decide whether a laryngoscope blade needs sterilization or high-level disinfection?",
+      "What does a biological indicator tell you that a chemical indicator can't, and how often should a steam sterilizer be challenged with one?",
+      "What is the standard for releasing an implant load when the biological indicator result isn't back yet?",
+      "What is the role of the first scrub, and what does staying ahead of the surgeon look like during a laparoscopic cholecystectomy?",
+      "What problems would you expect to develop with long-term use of sterilization equipment, and how are they caught?"
+    ],
+    "hypothetical": [
+      "What would you do if you saw a colleague drop an instrument and put it back on the tray without resterilizing it?",
+      "During closure you think the surgeon's glove touched a nonsterile surface, but nobody else seems to have noticed. What would you do?",
+      "The surgeon tells you to skip the closing count because the patient is unstable. How would you respond?",
+      "If you found that a tray you had opened had a torn wrapper after the patient was already in the room, what would you do?",
+      "A surgeon comes down to sterile processing upset that the trays for the next case aren't ready. How would you handle it?",
+      "How do you handle a disagreement with a surgeon in the middle of a procedure?",
+      "A patient in pre-op is very anxious and asks you whether they'll be awake during surgery. How would you respond?",
+      "Suppose you're the only scrub available and two emergent cases get posted at once. How would you work it out with the charge nurse?"
+    ],
+    "views": [
+      "Why did you choose to become a surgical technologist?",
+      "What qualities do you think make a successful surgical technologist?",
+      "Which surgical specialty would you most like to grow into, and why?",
+      "Are you comfortable taking call with a 30-minute response time?",
+      "What's your view on how robotic surgery is changing the scrub's role?",
+      "Are you willing to cross-train in sterile processing during slower periods?",
+      "What shifts and days are you available to work?",
+      "Where do you see yourself in three years: lead tech, surgical first assistant or something else?"
+    ],
+    "experience": [
+      "Tell me about your surgical experience and any specialties you may have.",
+      "Describe a time you made a mistake in the OR and how you corrected it.",
+      "Are you a CST, and is your certification current?",
+      "Which robotic platforms have you scrubbed on, and have you handled docking and instrument exchange?",
+      "What was the most stressful or challenging surgery you participated in, and how did you cope?",
+      "How many cases a day were you typically scrubbing in your last role?",
+      "Tell me about an emergency or complication during surgery and how you handled it.",
+      "How would the surgeons you've worked with describe you?"
+    ]
+  }
+}

@@ -32,11 +32,11 @@
     "hypothetical": [
       "A query that ran in two seconds yesterday now takes two minutes. How would you figure out why?",
       "What would you do if the transaction log drive filled up in the middle of the business day?",
-      "If a developer had accidentally run a DELETE without a WHERE clause on production, how would you get the data back?",
+      "If a developer told you they had just run a DELETE without a WHERE clause on production, what would you do first, and who would you tell?",
       "Suppose the primary replica in your Availability Group fails during month-end close. Walk me through your response.",
-      "How do you decide whether to add an index a developer is asking for?",
+      "How would you handle a developer who insists on an index you think will slow down writes on a busy table?",
       "Imagine an analyst requests read access to a table that holds Social Security numbers. How would you handle it?",
-      "What would you do if you were asked to move an on-prem SQL Server to the cloud with less than an hour of downtime?",
+      "What would you do if the business asked you to move an on-prem SQL Server to the cloud with less than an hour of downtime and you didn't think that was realistic?",
       "If two application teams both wanted the same maintenance window, how would you resolve it?"
     ],
     "views": [

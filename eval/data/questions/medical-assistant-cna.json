@@ -3,9 +3,22 @@
   "title": "Medical assistants and nursing assistants",
   "soc": "31-0000",
   "sources": [
-    {"title": "Indeed for Employers: Medical Assistant Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/medical-assistant"},
-    {"title": "Monster: Sample CNA Interview Questions and Answers", "url": "https://www.monster.com/career-advice/article/cna-interview-questions"},
-    {"title": "Glassdoor: Certified Nursing Assistant Interview Questions", "url": "https://clear.glassdoor.nl/Interview/certified-nursing-assistant-interview-questions-SRCH_KO0,27_IP2.htm"}
+    {
+      "title": "Indeed for Employers: Medical Assistant Interview Questions",
+      "url": "https://www.indeed.com/hire/interview-questions/medical-assistant"
+    },
+    {
+      "title": "Monster: Sample CNA Interview Questions and Answers",
+      "url": "https://www.monster.com/career-advice/article/cna-interview-questions"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Nursing Assistants and Orderlies",
+      "url": "https://www.bls.gov/ooh/healthcare/nursing-assistants.htm"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Medical Assistants",
+      "url": "https://www.bls.gov/ooh/healthcare/medical-assistants.htm"
+    }
   ],
   "topics": [
     "taking accurate vital signs",

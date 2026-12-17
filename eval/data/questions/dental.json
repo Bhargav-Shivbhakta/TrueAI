@@ -3,14 +3,35 @@
   "title": "Dentistry and dental hygiene",
   "soc": "29-0000",
   "sources": [
-    {"title": "UCSF Career Center: Dentistry Employment Interview Questions", "url": "https://career.ucsf.edu/document/dentistry-employment-interview-questions"},
-    {"title": "Gusto: Dental Hygienist Interview Questions", "url": "https://gusto.com/resources/hiring/interview-questions/dental-hygienist"},
-    {"title": "American Dental Association: Ace your interview, tips for hiring dentists and candidates", "url": "https://www.ada.org/resources/careers/career-planning/articles/ace-your-interview-tips-for-hiring-dentists-and-candidates"}
+    {
+      "title": "UCSF Career Center: Dentistry Employment Interview Questions",
+      "url": "https://career.ucsf.edu/document/dentistry-employment-interview-questions"
+    },
+    {
+      "title": "Gusto: Dental Hygienist Interview Questions",
+      "url": "https://gusto.com/resources/hiring/interview-questions/dental-hygienist"
+    },
+    {
+      "title": "American Dental Association: Ace your interview, tips for hiring dentists and candidates",
+      "url": "https://www.ada.org/resources/careers/career-planning/articles/ace-your-interview-tips-for-hiring-dentists-and-candidates"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Dental Hygienists",
+      "url": "https://www.bls.gov/ooh/healthcare/dental-hygienists.htm"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Dental Assistants",
+      "url": "https://www.bls.gov/ooh/healthcare/dental-assistants.htm"
+    },
+    {
+      "title": "DANB (Dental Assisting National Board): 5 Common Dental Assistant Interview Questions",
+      "url": "https://danb.org/news-blog/detail/blog/5-common-dental-assistant-interview-questions-and-how-to-answer-them"
+    }
   ],
   "topics": [
-    "clinical procedures and equipment experience",
+    "clinical procedures, chairside assisting and equipment experience",
     "infection control and sterilization",
-    "taking and reading radiographs",
+    "taking and reading radiographs, and state radiography and expanded-duty credentials",
     "periodontal assessment and maintenance",
     "anxious patients and patient education",
     "late, frustrated or disagreeing patients and disruptive parents",
@@ -19,7 +40,7 @@
     "compensation model, production and practice fit",
     "continuing education and clinical growth"
   ],
-  "notes": "Dental interviews are often with the practice owner and are two-way: alongside clinical and patient-management questions, they cover production pace, compensation (salary versus percentage of production or collections) and long-term practice plans.",
+  "notes": "Dental interviews are often with the practice owner and are two-way: alongside clinical and patient-management questions, dentist interviews cover production pace, compensation (salary versus percentage of production or collections) and long-term practice plans, while assistant interviews focus on chairside skills, anxious patients, staying organized and state-allowed duties.",
   "questions": {
     "knowledge": [
       "How do you verify that the autoclave is actually sterilizing, and how often should biological spore testing be done?",
@@ -29,7 +50,7 @@
       "What is the most common medical emergency in the dental chair, and how is it managed?",
       "What's the difference between probing depth and clinical attachment level, and why does attachment level matter more for diagnosis?",
       "How would you sequence a treatment plan for a patient with a symptomatic tooth, multiple active carious lesions and generalized periodontitis?",
-      "Why do you aspirate before injecting local anesthetic, and what does a positive aspiration look like?"
+      "In four-handed dentistry, where do the operator and the assistant sit, and how should instruments be passed in the transfer zone?"
     ],
     "hypothetical": [
       "A patient arrives 20 minutes late for a 60-minute appointment. What would you do?",
@@ -38,7 +59,7 @@
       "If you noticed during a prophy that a lesion charted six months ago had grown, how would you raise it with the dentist and the patient?",
       "Suppose you learned that an assistant had skipped a sterilization cycle to save time. What would you do?",
       "A new patient is visibly anxious and says they haven't been to a dentist in ten years. How would you build trust?",
-      "How do you handle a day when you're running 20 minutes behind and the rest of the schedule is periodontal maintenance?",
+      "If the dentist asked you, as an assistant, to do a coronal polish when you don't hold the expanded-duties permit this state requires, what would you do?",
       "A patient declines radiographs. How would you handle it, and what would you document?"
     ],
     "views": [
@@ -48,16 +69,16 @@
       "Are you open to working Saturdays and one late evening a week?",
       "Which continuing-education courses would you like to take in your first year, and why?",
       "Where do you see yourself in five years: associate, partner or owner?",
-      "What do you think are the keys to a thriving dental practice?",
+      "Would you be interested in earning your DANB CDA certification or an expanded-functions permit?",
       "What questions do you have about our patient population and the procedures you'd be doing?"
     ],
     "experience": [
       "Walk me through your resume.",
       "Which procedures are you comfortable doing independently, and which do you still want more experience with?",
       "Tell me about a time you spotted a possible problem during a cleaning and how you reported it.",
-      "What's your experience taking and reading radiographs, including digital sensors and panoramic units?",
+      "Do you hold a radiography certificate in this state, and which digital sensors and panoramic units have you used?",
       "Are you certified to administer local anesthesia in this state?",
-      "Tell me about a disagreement you had with a staff member and how it was resolved.",
+      "How would the dentists you've assisted describe your chairside manner?",
       "Describe a new procedure or system you introduced in a practice. How did it work out?",
       "How many patients a day were you seeing at your last office?"
     ]

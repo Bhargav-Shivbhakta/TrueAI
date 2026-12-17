@@ -3,9 +3,22 @@
   "title": "Dietetics and nutrition",
   "soc": "29-0000",
   "sources": [
-    {"title": "Indeed for Employers: Dietitian Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/dietitian"},
-    {"title": "The Interview Guys: Top 10 Dietitian Interview Questions and Answers (Clinical, Renal, Oncology, Sports, Private Practice)", "url": "https://blog.theinterviewguys.com/?p=16421"},
-    {"title": "Food & Nutrition Magazine (Academy of Nutrition and Dietetics): Job Interview Tips for the #FutureRDN", "url": "https://foodandnutrition.org/blogs/stone-soup/job-interview-tips-futurerdn/"}
+    {
+      "title": "Indeed for Employers: Dietitian Interview Questions",
+      "url": "https://www.indeed.com/hire/interview-questions/dietitian"
+    },
+    {
+      "title": "The Interview Guys: Top 10 Dietitian Interview Questions and Answers (Clinical, Renal, Oncology, Sports, Private Practice)",
+      "url": "https://blog.theinterviewguys.com/?p=16421"
+    },
+    {
+      "title": "Food & Nutrition Magazine (Academy of Nutrition and Dietetics): Job Interview Tips for the #FutureRDN",
+      "url": "https://foodandnutrition.org/blogs/stone-soup/job-interview-tips-futurerdn/"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Dietitians and Nutritionists",
+      "url": "https://www.bls.gov/ooh/healthcare/dietitians-and-nutritionists.htm"
+    }
   ],
   "topics": [
     "nutrition assessment and the Nutrition Care Process (ADIME, PES statements)",
@@ -44,7 +57,7 @@
     "views": [
       "Why did you choose to become a dietitian?",
       "What area of nutrition are you most passionate about?",
-      "Which patient population would you most like to work with, and why?",
+      "Would you be willing to work toward a specialty credential such as the CDCES or board certification in renal nutrition?",
       "Do you prefer working independently or as part of a team?",
       "Are you comfortable covering weekends on a rotating basis?",
       "What are your salary expectations?",

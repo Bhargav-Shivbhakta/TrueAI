@@ -1,0 +1,93 @@
+{
+  "area": "retail-banking-lending",
+  "title": "Retail banking and lending",
+  "soc": "13-0000",
+  "sources": [
+    {
+      "title": "Loan Officer Interview Questions (Teal)",
+      "url": "https://www.tealhq.com/interview-questions/loan-officer"
+    },
+    {
+      "title": "Bank Teller Interview Questions (Workable)",
+      "url": "https://resources.workable.com/bank-teller-interview-questions"
+    },
+    {
+      "title": "What is a debt-to-income ratio? (CFPB)",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/"
+    },
+    {
+      "title": "Understanding Deposit Insurance (FDIC)",
+      "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"
+    },
+    {
+      "title": "Regulation B, 12 CFR 1002.9: Notifications (CFPB)",
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1002/9/"
+    },
+    {
+      "title": "Regulation E, 12 CFR 1005.11: Procedures for resolving errors (CFPB)",
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/"
+    },
+    {
+      "title": "When can I remove private mortgage insurance (PMI) from my loan? (CFPB)",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/"
+    },
+    {
+      "title": "Mortgagee Letter 2023-05: Annual Mortgage Insurance Premium rates and durations (HUD)",
+      "url": "https://archives.hud.gov/news/2024/2023-05hsgml.pdf"
+    }
+  ],
+  "topics": [
+    "cash handling, balancing the drawer and cash outages",
+    "deposit products and FDIC insurance coverage",
+    "needs-based cross-selling and branch sales goals",
+    "handling upset customers and saying no",
+    "credit evaluation: DTI, LTV, credit history and income documentation",
+    "loan programs (conventional, FHA, VA) and disclosures (Loan Estimate, Closing Disclosure)",
+    "consumer protection rules: adverse action notices (Reg B) and EFT disputes (Reg E)",
+    "fraud and suspicious activity awareness at the window",
+    "pipeline management, rate locks and referral relationships"
+  ],
+  "notes": "Teller and personal banker interviews mix accuracy with cash and calm customer service with a sales goal, so expect product and cross-selling questions next to cash-outage policy. Loan officer interviews add credit math, program knowledge and federal disclosure and fair lending rules.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a checking account, a savings account and a CD, and who would each one suit?",
+      "A customer has a $1,500 mortgage payment, a $100 car payment and $400 in other debt payments, and earns $6,000 a month before taxes. What's their debt-to-income ratio?",
+      "How is loan-to-value calculated on a purchase, and why does crossing 80 percent matter on a conventional loan?",
+      "How much does the FDIC insure, and how could a married couple be covered for more than $250,000 at the same bank?",
+      "Which of these are not covered by FDIC insurance: a CD, a money market deposit account, a mutual fund sold in the branch, or an annuity?",
+      "Under Regulation B, how long does a lender have to notify an applicant after a completed application, and why isn't 'you didn't meet our internal standards' an acceptable denial reason?",
+      "A customer with a long-established checking account reports an unauthorized point-of-sale debit card purchase. Under Regulation E, how many business days does the bank have before it must either finish the investigation or give provisional credit, and how long can the full investigation then take?",
+      "How does mortgage insurance differ between an FHA loan and a conventional loan with less than 10 percent down, and when can each one come off?"
+    ],
+    "hypothetical": [
+      "Your drawer is $100 over at the end of the day and you can't find the error. What do you do?",
+      "An elderly customer who usually withdraws $200 a week comes in with a man you've never seen and asks to withdraw $15,000 in cash. How would you handle it?",
+      "If a customer asked you how much cash he could deposit without the bank filing any paperwork, what would you say and do?",
+      "Suppose a customer is yelling at the window because a hold was placed on a check he deposited yesterday. How do you handle it?",
+      "A customer comes in to deposit a paycheck and mentions she's saving for a house. How would you bring up our mortgage products without being pushy?",
+      "If you realized a loan file you had already sent to underwriting was missing two months of bank statements, what would you do?",
+      "Imagine a borrower's rate lock expires in three days and underwriting is still waiting on documents from them. What would you do?",
+      "How do you handle having to tell a customer their loan application was declined?"
+    ],
+    "views": [
+      "Why do you want to work at a community bank rather than a large national bank?",
+      "What do you think makes someone trustworthy with other people's money?",
+      "This job can be repetitive. What keeps you motivated doing the same tasks every day?",
+      "How do you feel about a role that has weekly sales and referral goals?",
+      "Are you available to work Saturday mornings and to float between our three branches?",
+      "Are you willing to complete NMLS registration and the required pre-licensing education if we hire you?",
+      "Where do you see yourself in three years: personal banker, loan officer or branch manager?",
+      "What would you like to know about how our branches and bankers are measured?"
+    ],
+    "experience": [
+      "Tell me about a time you had to tell a customer no, like refusing to cash a check or waive a fee.",
+      "Walk me through your previous bank's cash outage policy.",
+      "Have you handled a cash drawer or vault before? How much did you typically balance at the end of a shift?",
+      "Are you currently registered with the NMLS?",
+      "Which loan origination systems have you worked in, such as Encompass?",
+      "How many loans did you close last year, and what was your average loan size?",
+      "Tell me about a time you made a mistake on a customer transaction or loan file. What happened next?",
+      "What was your referral or cross-sell number compared with the branch goal?"
+    ]
+  }
+}

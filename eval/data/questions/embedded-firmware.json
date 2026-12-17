@@ -1,0 +1,63 @@
+{
+  "area": "embedded-firmware",
+  "title": "Embedded systems and firmware",
+  "soc": "17-0000",
+  "sources": [
+    {"title": "Wind River: Interview questions for embedded systems developers", "url": "https://www.windriver.com/blog/Internal-Job-Interview-Questions-for-Embedded-Systems-Developers"},
+    {"title": "Toptal: 10 essential embedded software engineering interview questions", "url": "https://www.toptal.com/developers/embedded/interview-questions"}
+  ],
+  "topics": [
+    "C fundamentals for embedded: volatile, static, bitwise operations, endianness",
+    "interrupts and ISR design, polling versus IRQs",
+    "RTOS concepts: tasks, mutexes, semaphores and priority inversion",
+    "memory constraints: static versus dynamic allocation, stack and heap",
+    "watchdog timers, reliability and failure modes",
+    "firmware security and safe updates",
+    "debugging crashes with JTAG, core dumps and stack traces",
+    "device drivers and toolchains (Yocto, cross-compilers)",
+    "optimizing for power, memory and performance"
+  ],
+  "notes": "Embedded interviews mix low-level C questions and live coding (bit manipulation, endianness) with RTOS and interrupt concepts, then dig hard into the candidate's own worst bugs and debugging methods. Constraints like a few kilobytes of RAM or a battery budget come up in almost every design question.",
+  "questions": {
+    "knowledge": [
+      "What does the volatile keyword do in C, and give two cases in firmware where you need it.",
+      "What is priority inversion, and how does priority inheritance fix it?",
+      "Why should an ISR be short, and what's the usual pattern for handing the work off to a task or the main loop?",
+      "When would you use a mutex versus a counting semaphore?",
+      "Write a C function that reverses the byte order of a 32-bit value without calling a library function.",
+      "How would you design a firmware update scheme that can't brick the device if power is lost partway through?",
+      "What does a watchdog timer do, and where in your code should you kick it?",
+      "Why do many embedded coding standards forbid malloc after initialization?"
+    ],
+    "hypothetical": [
+      "If a field device had been resetting about once a week and the customer wanted a fix shipped before you'd found the root cause, what would you do?",
+      "Suppose you're out of flash with two features still to add. What would you do?",
+      "A product manager wants to ship with the JTAG port unlocked to make returns easier. How would you respond?",
+      "Imagine a high-priority task misses its deadline every few minutes, and the hardware lead insists it's a firmware problem while you suspect the board. How would you settle it?",
+      "If a code reviewer pushed back on a global flag you'd shared between an ISR and the main loop, how would you respond?",
+      "What would you do if you were asked to add a feature two days before a production firmware release?",
+      "How do you handle a bug report from the test team that you can't reproduce?",
+      "If a task's stack high-water mark showed it within 32 bytes of overflowing the day before release, with no spare RAM left to give it, what would you do?"
+    ],
+    "views": [
+      "What drew you to embedded work rather than application software?",
+      "What's your view on using C++ instead of C for microcontroller firmware?",
+      "Do you think Rust is ready for production embedded work?",
+      "Would you rather write bare-metal code or work on top of an RTOS or embedded Linux?",
+      "Are you comfortable spending part of your week in the lab with hardware rather than just at a desk?",
+      "How do you think AI coding assistants should and shouldn't be used on safety-critical firmware?",
+      "Are you willing to travel occasionally to the contract manufacturer for production bring-up?",
+      "What base salary range are you looking for in a firmware role?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Tell me about the worst bug you've ever shipped.",
+      "Which RTOSes have you worked with, such as FreeRTOS, Zephyr or VxWorks?",
+      "Have you written a device driver from scratch using only the datasheet?",
+      "How much flash and RAM did the microcontroller on your last product have?",
+      "What tools did you use to debug that crash: a JTAG probe, a logic analyzer, core dumps?",
+      "Have you built an embedded Linux image with the Yocto Project or Buildroot?",
+      "How many units of that product shipped?"
+    ]
+  }
+}

@@ -111,16 +111,16 @@ def summarise(items: list[AnswerDebrief]) -> dict:
     if not answered:
         return {"questions_answered": 0}
     mins = sum(i.metrics["spoken_s"] for i in answered) / 60
-    wpms = [i.metrics["wpm"] for i in answered if i.metrics["wpm"]]
+    paced = [i for i in answered if i.metrics["wpm"]]  # answers long enough to measure a pace
+    paced_mins = sum(i.metrics["spoken_s"] for i in paced) / 60
     return {
         "questions_answered": len(answered),
         "total_words": sum(i.metrics["words"] for i in answered),
         "spoken_minutes": round(mins, 1),
-        "avg_wpm": round(sum(wpms) / len(wpms), 1) if wpms else None,
+        "avg_wpm": round(sum(i.metrics["words"] for i in paced) / paced_mins, 1) if paced_mins else None,
         "fillers_per_min": round(sum(i.metrics["fillers"] for i in answered) / mins, 1) if mins else None,
         "avg_structure": round(sum(i.metrics["structure"] for i in answered) / len(answered), 2),
         "avg_specificity": round(sum(i.metrics["specificity"] for i in answered) / len(answered), 2),
-        "avg_relevance": round(sum(i.metrics["relevance"] for i in answered) / len(answered), 2),
     }
 
 
@@ -201,7 +201,7 @@ def format_debrief(d: Debrief) -> str:
         m = a.metrics
         lines += [f"Q{a.index + 1} [{a.grounding}] {a.question}",
                   f"  words {m['words']} | {m['spoken_s']}s | wpm {m['wpm']} ({m['pace']}) | fillers {m['fillers']} "
-                  f"| structure {m['structure']} | specificity {m['specificity']} | relevance {m['relevance']}",
+                  f"| structure {m['structure']} | specificity {m['specificity']}",
                   *[f"  - {f}" for f in a.feedback]]
         if a.stronger_answer:
             flagged = set(a.unsourced)

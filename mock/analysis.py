@@ -1,11 +1,15 @@
-"""Answer metrics computed in plain code, with no model: fillers, pace, length, STAR, specificity, relevance."""
+"""Answer metrics computed in plain code, with no model: fillers, pace, length, STAR, specificity."""
 
 import re
 from dataclasses import asdict, dataclass
 
+_NOT_FILLER_BEFORE_KIND = "".join(f"(?<!\\b{w} )" for w in ("a", "the", "this", "that", "what", "which", "any",
+                                                              "some", "every", "one", "no", "same", "my", "our"))
 FILLER_PATTERNS = [
-    r"\b(?:um+|uh+|erm?|ah+|hmm+)\b",
-    r"\byou know\b", r"\bi mean\b", r"\bsort of\b", r"\bkind of\b", r"\bbasically\b", r"\bliterally\b",
+    r"(?<![\w-])(?:um+|uh+|erm?|ah+|hmm+)(?![\w-])",   # not the backchannels uh-huh, uh-uh, mhmm
+    r"(?<!\bdo )(?<!\bif )(?<!\bdid )(?<!\bas )\byou know\b",   # not "do you know", "as you know"
+    r"\bi mean\b", r"\bbasically\b", r"\bliterally\b",
+    _NOT_FILLER_BEFORE_KIND + r"\b(?:sort|kind) of\b",      # not "what kind of database"
     r"(?:[,.]\s*)like\b(?=\s*,)|\blike\s*,",   # "like" only when it is clearly a filler: ", like,"
 ]
 _FILLER_RE = re.compile("|".join(f"(?:{p})" for p in FILLER_PATTERNS), re.IGNORECASE)
@@ -14,29 +18,30 @@ PACE_SLOW, PACE_FAST = 110, 170        # words per minute: below is slow, above 
 SHORT_S, LONG_S = 30.0, 120.0           # answer length bounds in spoken seconds
 
 _STAR = {
-    "situation": re.compile(r"\b(when|at|during|last (?:year|quarter|summer|semester)|we were|there was|the team|"
-                            r"our (?:team|app|system|class)|working on|one (?:time|day)|back (?:then|when))\b", re.I),
+    # A time and place: not just any "at" or "when" ("I'm good at Python" is not a situation).
+    "situation": re.compile(r"\b(last (?:year|quarter|summer|semester|month|spring|fall)|(?-i:[Aa]t [A-Z]\w+)|"
+                            r"(?:at|in) my (?:last|previous|first|old|current) (?:job|role|company|internship|team)|"
+                            r"during (?:my|our|the)|when (?:i|we) (?:was|were)|we were|there was|"
+                            r"our (?:team|app|system|class|company|product|service)|i was working|working on|"
+                            r"one (?:time|day)|back (?:then|when))\b", re.I),
     "task": re.compile(r"\b(my (?:job|role|task|goal|responsibility)|i was (?:responsible|asked|supposed|tasked)|"
-                       r"i needed to|i had to|we needed to|the goal|the problem was|had to)\b", re.I),
-    "action": re.compile(r"\bI\s+(?:\w+ed|built|wrote|led|ran|made|chose|decided|set up|took|started|split|"
-                         r"proposed|reached out|talked|met|fixed|found|taught|sat down|brought|created|"
-                         r"designed|set)\b", re.I),
+                       r"i needed to|i had to|we needed to|we had to|the goal|the problem was|the challenge was)\b",
+                       re.I),
+    # Something the candidate did: feelings and wishes ("I liked", "I learned", "I wanted") are not actions.
+    "action": re.compile(r"\bI\s+(?!(?:liked|learned|wanted|needed|enjoyed|loved|hoped|guessed|believed|feared|"
+                         r"seemed|used to)\b)(?:\w+ed|built|wrote|led|ran|made|chose|decided|set up|took|started|"
+                         r"split|proposed|reached out|talked|met|fixed|found|taught|sat down|brought|"
+                         r"set)\b", re.I),
     "result": re.compile(r"\b(result(?:ed|s)?|as a result|in the end|ended up|outcome|reduced|increased|improved|"
-                         r"saved|cut|grew|dropped|went from|so we (?:shipped|launched|hit|met)|shipped|launched|"
-                         r"learned|\d+\s?%)\b", re.I),
+                         r"saved|cut|grew|dropped|went from|so we (?:shipped|launched|hit|met)|shipped|launched)\b"
+                         r"|\d+\s?(?:%|percent\b)", re.I),
 }
 _REASONING = re.compile(r"\b(first|second|then|next|after that|because|so that|trade-?off|on the other hand|"
                         r"finally|if .* then|the reason|that way)\b", re.I)
 _NUMBER = re.compile(r"\d[\d,.]*\s?(?:%|percent|ms|s|k|m|x|users|requests|people|hours|days|weeks|months)?|"
-                     r"\b(?:one|two|three|four|five|six|seven|eight|nine|ten|twenty|thirty|fifty|hundred|"
+                     r"\b(?:two|three|four|five|six|seven|eight|nine|ten|twenty|thirty|fifty|hundred|"
                      r"thousand|million|half|double|triple)\b", re.I)
-_FIRST_PERSON_ACTION = re.compile(r"\bI\s+(?:\w+ed|built|wrote|led|ran|made|chose|decided|set up|took|started)\b")
-_STOP = set("""a an the and or but if of to in on at for with from by is are was were be been being do does did have has
-had i you we they it this that these those what how why when where which who whom would could should can will
-about your my our tell me describe time give example walk through me us them there their its as so than then
-also into out up down over under again more most some any each very just not no yes""".split())
-
-
+_FIRST_PERSON_ACTION = _STAR["action"]
 @dataclass
 class AnswerMetrics:
     words: int
@@ -50,7 +55,6 @@ class AnswerMetrics:
     star: dict | None              # {"situation": bool, ...} for experience questions
     specificity: float             # 0..1
     numbers: int
-    relevance: float               # 0..1 keyword overlap with the question (a coarse proxy)
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -68,19 +72,6 @@ def detect_star(text: str) -> dict:
     flags = {k: bool(p.search(text)) for k, p in _STAR.items()}
     flags["score"] = sum(flags.values()) / 4
     return flags
-
-
-def content_words(text: str) -> set[str]:
-    return {w for w in re.findall(r"[a-z][a-z'-]{2,}", text.lower()) if w not in _STOP}
-
-
-def relevance(question: str, answer: str) -> float:
-    """Share of the question's content words (stemmed crudely) that the answer touches. Coarse on purpose."""
-    def stem(w: str) -> str:
-        return re.sub(r"(ing|ed|es|s)$", "", w) if len(w) > 4 else w
-    q = {stem(w) for w in content_words(question)}
-    a = {stem(w) for w in content_words(answer)}
-    return round(min(1.0, len(q & a) / max(1, min(len(q), 4))), 2) if q else 0.0
 
 
 def specificity(text: str) -> tuple[float, int]:
@@ -103,7 +94,7 @@ def analyse_answer(question: str, grounding: str, text: str, spoken_s: float) ->
     spec, numbers = specificity(text)
     return AnswerMetrics(words, round(spoken_s, 1), wpm, pace, length, fillers,
                          round(fillers / (spoken_s / 60), 1) if spoken_s >= 5 else None,
-                         round(structure, 2), star, spec, numbers, relevance(question, text))
+                         round(structure, 2), star, spec, numbers)
 
 
 def rule_feedback(m: AnswerMetrics, grounding: str) -> list[str]:
@@ -127,8 +118,6 @@ def rule_feedback(m: AnswerMetrics, grounding: str) -> list[str]:
             notes.append("The story was missing its " + ", ".join(missing) + ".")
     if m.specificity < 0.3:
         notes.append("Add something concrete: a number, a tool, or exactly what you did.")
-    if m.relevance < 0.25:
-        notes.append("The answer touched few of the words in the question. Check you answered what was asked.")
     return notes or ["Solid answer on the measurable basics."]
 
 

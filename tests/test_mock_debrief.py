@@ -8,7 +8,6 @@ from mock.analysis import (
     count_fillers,
     count_words,
     detect_star,
-    relevance,
     rule_feedback,
     specificity,
 )
@@ -88,10 +87,37 @@ def test_specificity_rewards_numbers_names_and_actions():
     assert concrete > 0.5 > vague and numbers >= 2 and none == 0
 
 
-def test_relevance_is_keyword_overlap_with_the_question():
-    q = "Tell me about a time you improved database performance."
-    assert relevance(q, "I improved our database performance by adding an index.") >= 0.75
-    assert relevance(q, "I like hiking and cooking on weekends.") == 0.0
+def test_no_relevance_score_is_shown():
+    """Removed: keyword overlap scored a good answer that used synonyms ("disagreed with a coworker" for
+    "conflict with a teammate") as off-topic and told the user to check they had answered the question."""
+    m = analyse_answer("Tell me about a time you handled conflict with a teammate.", "experience",
+                       "Last year I disagreed with a coworker about the design, so I set up a meeting.", 40)
+    assert "relevance" not in m.to_dict()
+    assert not any("answered what was asked" in n for n in rule_feedback(m, "experience"))
+
+
+# Hand-made transcripts: each metric checked against a count done by hand.
+def test_star_ignores_non_answers_that_only_sound_like_stories():
+    s = detect_star("Um I don't know, I guess I'm good at stuff and I learned a lot.")
+    assert s["score"] == 0.0   # "at", "I learned" and "learned" used to score 0.75
+    assert detect_star("At my last job I built a parser. My job was to speed it up.")["situation"]
+    assert detect_star("Errors fell 40% over two weeks.")["result"]   # a % followed by a space now counts
+
+
+def test_fillers_skip_ordinary_phrases_and_backchannels():
+    assert count_fillers("What kind of database would you use? This kind of problem is common.") == 0
+    assert count_fillers("Do you know Redis? As you know, it is fast.") == 0
+    assert count_fillers("Uh-huh. Mhmm. Uh, yes.") == 1           # only the bare "Uh"
+    assert count_fillers("It was kind of slow and, you know, sort of hard.") == 3
+
+
+def test_summary_pace_is_weighted_by_speaking_time():
+    from mock.debrief import summarise
+    r = result([Answer(0, "q", False, " ".join(["w"] * 300), 120.0),   # 150 wpm over 2 minutes
+                Answer(1, "q", False, " ".join(["w"] * 10), 6.0)])     # 100 wpm over 6 seconds
+    s = summarise(compute_metrics(r))
+    assert s["avg_wpm"] == pytest.approx(310 / 2.1, abs=0.1)   # not the plain mean (125)
+    assert s["fillers_per_min"] == 0.0
 
 
 def test_rule_feedback_is_plain_language():

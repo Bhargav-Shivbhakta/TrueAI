@@ -24,13 +24,20 @@ class IpLimiter:
     """In-memory sliding window per client address. One server process only: use a shared store (Redis)
     if the backend ever runs as several instances."""
 
-    def __init__(self):
+    def __init__(self, max_keys: int = 100_000):
         self._hits: dict[str, deque] = defaultdict(deque)
         self._lock = threading.Lock()
+        self._max_keys = max_keys
+
+    def _sweep(self, now: float, window_s: int) -> None:
+        for k in [k for k, q in self._hits.items() if not q or q[-1] < now - window_s]:
+            del self._hits[k]
 
     def allow(self, key: str, limit: int, window_s: int) -> bool:
         now = time.monotonic()
         with self._lock:
+            if len(self._hits) >= self._max_keys:
+                self._sweep(now, window_s)
             q = self._hits[key]
             while q and q[0] < now - window_s:
                 q.popleft()

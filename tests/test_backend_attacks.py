@@ -270,3 +270,16 @@ def test_codes_for_addresses_that_never_sign_in_are_purged(env):
     env.client.post("/v1/auth/request-code", json={"email": "other@example.com"})
     with env.app.state.session_factory() as db:
         assert db.execute(select(m.LoginCode.email)).scalars().all() == ["other@example.com"]
+
+
+def test_ip_limiter_forgets_old_addresses(monkeypatch):
+    """Every address ever seen kept a key for ever: many source addresses (IPv6) grew memory without bound."""
+    from backend import app as app_mod
+    t = [0.0]
+    monkeypatch.setattr(app_mod.time, "monotonic", lambda: t[0])
+    lim = app_mod.IpLimiter(max_keys=100)
+    for i in range(1000):
+        lim.allow(f"ip{i}", 5, 60)
+        t[0] += 1.0
+    assert len(lim._hits) <= 100
+    assert lim.allow("ip999", 1, 60) is False  # recent addresses are still limited

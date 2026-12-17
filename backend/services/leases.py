@@ -11,6 +11,7 @@ from ..config import Settings
 from ..credentials import CredentialMinter, LeaseRequest, ProviderCredentials
 from ..db import Clock
 from ..errors import ApiError
+from ..logging_setup import get_logger
 from ..models import CredentialLease, WorkspaceAssignment
 
 
@@ -32,6 +33,10 @@ class Leases:
         except NotImplementedError as e:
             raise ApiError(503, "keys_unavailable", "Live and mock sessions aren't available yet. "
                            "Try again later.") from e
+        except Exception as e:  # a provider is down or refused: say so plainly, log nothing about the user
+            get_logger().warning("lease_mint_failed", extra={"event": type(e).__name__})
+            raise ApiError(503, "provider_unavailable", "We couldn't reach the speech or AI service. "
+                           "Try again in a minute.") from None
         self.db.add(CredentialLease(account_id=account_id, issued_at=now, pass_id=pass_id, session_id=session_id,
                                     kind=kind, debit_seconds=self.settings.lease_debit_seconds if pass_id else 0))
         self.db.commit()

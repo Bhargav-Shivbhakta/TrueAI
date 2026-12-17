@@ -222,3 +222,39 @@ def test_oversized_streamed_body_never_reaches_the_handler():
     asyncio.run(RequestGuard(app, 64 * 1024)(scope, receive, send))
     assert ran == []
     assert sent[0]["status"] == 413
+
+
+def test_database_errors_never_carry_emails(env):
+    """SQLAlchemy puts bound values (emails) in exception text, which ends up in tracebacks and logs."""
+    import pytest
+    from sqlalchemy.exc import IntegrityError
+
+    from backend import models as m
+    from backend.db import utcnow
+    with env.app.state.session_factory() as db:
+        db.add(m.Account(id="a1", email="private.person@example.com", created_at=utcnow()))
+        db.commit()
+        db.add(m.Account(id="a2", email="private.person@example.com", created_at=utcnow()))
+        with pytest.raises(IntegrityError) as e:
+            db.commit()
+    assert "private.person" not in str(e.value)
+
+
+def test_provider_failure_is_a_plain_503_and_not_a_lease(env):
+    from sqlalchemy import func, select
+
+    from backend import models as m
+
+    class Broken:
+        shards = 1
+
+        def mint(self, req):
+            raise ConnectionError("deepgram unreachable")
+
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    env.app.state.minter = Broken()
+    r = _lease(env, h, "s")
+    assert r.status_code == 503 and "Try again" in r.json()["error"]["message"]
+    with env.app.state.session_factory() as db:
+        assert db.execute(select(func.count()).select_from(m.CredentialLease)).scalar_one() == 0

@@ -38,7 +38,7 @@ class Base(DeclarativeBase):
 
 def make_engine(url: str) -> Engine:
     if url.startswith("sqlite"):
-        kw: dict = {"connect_args": {"check_same_thread": False, "timeout": 30}}
+        kw: dict = {"connect_args": {"check_same_thread": False, "timeout": 30}, "hide_parameters": True}
         if url in ("sqlite://", "sqlite:///:memory:"):
             kw["poolclass"] = StaticPool
         engine = create_engine(url, **kw)
@@ -47,7 +47,8 @@ def make_engine(url: str) -> Engine:
         def _fk_on(conn, _rec):  # SQLite ignores foreign keys unless asked
             conn.execute("PRAGMA foreign_keys=ON")
         return engine
-    return create_engine(url, pool_pre_ping=True)
+    # hide_parameters: bound values (emails) never appear in exception text, tracebacks or logs
+    return create_engine(url, pool_pre_ping=True, hide_parameters=True)
 
 
 def make_session_factory(engine: Engine) -> sessionmaker[Session]:

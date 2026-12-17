@@ -330,3 +330,27 @@ def test_stream_asks_for_filler_words_only_when_built_with_the_flag():
     assert "filler_words" not in urls[0]             # live mode: unchanged
     assert urls[1] == deepgram_url(filler_words=True) and "filler_words=true" in urls[1]
     assert urls[0] == deepgram_url()
+
+
+def test_last_words_before_stream_ends_are_kept(tmp_path):
+    """A stream that delivers its final words and closes at once must not lose them.
+
+    Events are queued for the next loop tick; the runner used to see "all streams done, queue empty"
+    first and stop, dropping the last sentence (seen as a flaky failure on macOS CI).
+    """
+    from live.runner import start_live
+
+    class _SpeaksThenCloses:
+        def __init__(self, delay):
+            self.delay = delay
+
+        async def run(self, audio, on_event):
+            await asyncio.sleep(self.delay)
+            on_event(TranscriptEvent(INTERVIEWER, "Last question.", 0.0, 0.5, is_final=True, speech_final=True))
+
+    lost = 0
+    for i in range(200):  # a tiny tick makes the runner's timeout race the stream closing
+        s = _quiet_session(tmp_path)
+        asyncio.run(start_live(s, {INTERVIEWER: (_SpeaksThenCloses(0.001 * (i % 7)), _no_audio())}, tick_s=0.0005))
+        lost += not s.transcript
+    assert lost == 0

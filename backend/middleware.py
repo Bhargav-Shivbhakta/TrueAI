@@ -17,40 +17,56 @@ class RequestGuard:
     async def __call__(self, scope, receive, send):
         if scope["type"] != "http":
             return await self.app(scope, receive, send)
-        start, status, seen, rejected = time.perf_counter(), 0, 0, False
+        start, status, seen = time.perf_counter(), 0, 0
+        state = {"rejected": False, "answered": False}
         declared = dict(scope["headers"]).get(b"content-length")
         if declared and declared.isdigit() and int(declared) > self.max:
-            rejected = True
+            state["rejected"] = True
 
         async def limited_receive():
-            nonlocal seen, rejected
+            nonlocal seen
+            if state["rejected"]:
+                return {"type": "http.disconnect"}
             msg = await receive()
             if msg["type"] == "http.request":
                 seen += len(msg.get("body", b""))
                 if seen > self.max:
-                    rejected = True
-                    return {"type": "http.request", "body": b"", "more_body": False}
+                    # Never hand the app a truncated body: it could parse a valid prefix and act on it.
+                    # A disconnect makes the framework abandon the request before the handler runs.
+                    state["rejected"] = True
+                    return {"type": "http.disconnect"}
             return msg
+
+        async def answer_413():
+            nonlocal status
+            if state["answered"]:
+                return
+            state["answered"], status = True, 413
+            body = json.dumps(TOO_BIG).encode()
+            await send({"type": "http.response.start", "status": 413, "headers": [
+                (b"content-type", b"application/json"), (b"content-length", str(len(body)).encode())]})
+            await send({"type": "http.response.body", "body": body})
 
         async def wrapped_send(msg):
             nonlocal status
+            if state["rejected"]:
+                if msg["type"] in ("http.response.start", "http.response.body"):
+                    return await answer_413()  # replace whatever the app produced
+                return await send(msg)
             if msg["type"] == "http.response.start":
                 status = msg["status"]
-            if not rejected or msg["type"] not in ("http.response.start", "http.response.body"):
-                return await send(msg)
-            # Replace whatever the app produced with a 413
-            if msg["type"] == "http.response.start":
-                body = json.dumps(TOO_BIG).encode()
-                status = 413
-                await send({"type": "http.response.start", "status": 413, "headers": [
-                    (b"content-type", b"application/json"), (b"content-length", str(len(body)).encode())]})
-                await send({"type": "http.response.body", "body": body})
+            return await send(msg)
 
         try:
-            if rejected:  # declared too big: don't even start the app
-                await wrapped_send({"type": "http.response.start", "status": 413, "headers": []})
-                return
-            await self.app(scope, limited_receive, wrapped_send)
+            if state["rejected"]:  # declared too big: don't even start the app
+                return await answer_413()
+            try:
+                await self.app(scope, limited_receive, wrapped_send)
+            except Exception:
+                if not state["rejected"]:
+                    raise
+            if state["rejected"]:
+                await answer_413()
         finally:
             route = scope.get("route")
             self.log.info("request", extra={

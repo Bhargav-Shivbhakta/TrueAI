@@ -185,3 +185,40 @@ def test_failed_refund_reopens_the_pass(env):
     env.app.state.stripe = FakeStripeGateway(fail_refund=True)
     assert env.client.post("/v1/refunds", headers=h).status_code == 502
     assert _lease(env, h, "s").status_code == 200
+
+
+
+def test_oversized_streamed_body_never_reaches_the_handler():
+    """The guard cut the body at the limit and let the handler run on the prefix, then swapped in a 413."""
+    import asyncio
+
+    from backend.middleware import RequestGuard
+    ran, sent = [], []
+
+    async def app(scope, receive, send):
+        body = b""
+        while True:
+            msg = await receive()
+            if msg["type"] == "http.disconnect":
+                raise OSError("client went away")
+            body += msg.get("body", b"")
+            if not msg.get("more_body"):
+                break
+        ran.append(body)  # a side effect, like sending an email
+        await send({"type": "http.response.start", "status": 202, "headers": []})
+        await send({"type": "http.response.body", "body": b"{}"})
+
+    msgs = [{"type": "http.request", "body": b'{"email": "v@example.com"}', "more_body": True}]
+    msgs += [{"type": "http.request", "body": b" " * 1000, "more_body": True} for _ in range(70)]
+    msgs += [{"type": "http.request", "body": b"", "more_body": False}]
+
+    async def receive():
+        return msgs.pop(0)
+
+    async def send(msg):
+        sent.append(msg)
+
+    scope = {"type": "http", "method": "POST", "path": "/v1/auth/request-code", "headers": []}
+    asyncio.run(RequestGuard(app, 64 * 1024)(scope, receive, send))
+    assert ran == []
+    assert sent[0]["status"] == 413

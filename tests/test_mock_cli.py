@@ -31,3 +31,24 @@ def test_bad_area_and_too_long_free_session_are_plain_errors(capsys):
     assert "Unknown job area" in capsys.readouterr().err
     assert main(["run", "--area", "software", "--minutes", "30", "--fake"]) == 2
     assert "15 minutes" in capsys.readouterr().err
+
+
+def test_a_crashed_session_gives_the_free_session_back(capsys, monkeypatch):
+    import mock.cli as cli
+    import mock.quota as quota
+
+    stores = []
+    real_store = quota.InMemoryQuotaStore
+
+    def spy(**kw):
+        stores.append(real_store(**kw))
+        return stores[-1]
+
+    def boom(self):
+        raise RuntimeError("audio device lost")
+
+    monkeypatch.setattr(cli, "InMemoryQuotaStore", spy)
+    monkeypatch.setattr(cli.Interviewer, "run", boom)
+    assert main(["run", "--area", "software", "--fake"]) == 1
+    assert "free session was not used" in capsys.readouterr().err
+    assert not stores[0].free_session_used("demo-account")

@@ -33,7 +33,14 @@ def run_fake(args) -> int:
             print(f"[{e.t:7.1f}s] {e.kind}: {e.text}")
 
     session = Interviewer(plan, persona, voice, ScriptedListener(clock), fast, meter, clock=clock, on_event=show)
-    result = session.run()
+    try:
+        result = session.run()
+    except Exception:
+        # The session broke before it could finish: give the free session back so the user can try again.
+        store.release_free_session("demo-account", sid)
+        print("The mock interview stopped because of an error. Your free session was not used; try again.",
+              file=sys.stderr)
+        return 1
     debrief = build_debrief(result, SAMPLE_PROFILE, top, meter)
     print(debrief.to_json() if args.json else format_debrief(debrief))
     return 0

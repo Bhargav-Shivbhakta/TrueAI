@@ -1,5 +1,6 @@
 """The $250 three-week pass: terms text, Stripe Checkout, webhook activation, and the active-pass lookup."""
 
+import hashlib
 import math
 from dataclasses import dataclass
 from datetime import timedelta
@@ -54,9 +55,20 @@ def terms_text(grace_days: int = REFUND_GRACE_DAYS, floor_live: float = MIN_AI_C
     )
 
 
+def terms_version(grace_days: int = REFUND_GRACE_DAYS, floor_live: float = MIN_AI_COST_PER_HOUR_USD,
+                  floor_mock: float = MIN_AI_COST_PER_HOUR_MOCK_USD) -> str:
+    """TERMS_VERSION for the default numbers. If a setting changes the text, the version carries a hash of that
+    text, so a person who accepted one text can never pay under another."""
+    text = terms_text(grace_days, floor_live, floor_mock)
+    if text == terms_text():
+        return TERMS_VERSION
+    return f"{TERMS_VERSION}-{hashlib.sha256(text.encode('utf-8')).hexdigest()[:10]}"
+
+
 def terms_payload(grace_days: int = REFUND_GRACE_DAYS, floor_live: float = MIN_AI_COST_PER_HOUR_USD,
                   floor_mock: float = MIN_AI_COST_PER_HOUR_MOCK_USD) -> dict:
-    return {"version": TERMS_VERSION, "text": terms_text(grace_days, floor_live, floor_mock),
+    return {"version": terms_version(grace_days, floor_live, floor_mock),
+            "text": terms_text(grace_days, floor_live, floor_mock),
             "min_ai_cost_per_hour_usd": {"live": floor_live, "mock": floor_mock}, "price_cents": PASS_PRICE_CENTS,
             "hours": PASS_HOURS_CAP, "days": PASS_DAYS, "refund_grace_days": grace_days,
             "refund_formula": "refund = paid - AI cost of hours used (never below 0, never above paid)"}
@@ -70,7 +82,9 @@ class Passes:
     stripe: StripeGateway
 
     def start_checkout(self, account: Account, accepted_terms_version: str) -> Checkout:
-        if accepted_terms_version != TERMS_VERSION:
+        st = self.settings
+        if accepted_terms_version != terms_version(st.refund_grace_days, st.min_ai_cost_per_hour_usd,
+                                                   st.min_ai_cost_per_hour_mock_usd):
             raise ApiError(409, "terms_changed", "The pass terms have changed. Read them again before paying.")
         if self.active_pass(account.id) is not None:
             raise ApiError(409, "already_active", "You already have an active pass.")

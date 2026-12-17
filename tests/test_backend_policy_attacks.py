@@ -138,3 +138,31 @@ def test_a_full_width_address_is_not_a_new_person(env):
     assert env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": "a"}).status_code == 200
     h2, _ = env.sign_in("wide@ｇｍａｉｌ.com")
     assert env.client.post("/v1/free-mock/claim", headers=h2, json={"session_id": "b"}).status_code == 409
+
+
+# ---- the terms version names the text that was shown --------------------------------------------------------
+
+def _env_with(env, **changes):
+    from fastapi.testclient import TestClient
+
+    from backend.app import create_app
+    s = env.settings.__class__(**{**env.settings.__dict__, **changes})
+    app = create_app(s, stripe=env.stripe, email=env.email, minter=env.minter, clock=env.clock)
+    return TestClient(app)
+
+
+def test_changing_the_refund_numbers_changes_the_terms_version(env):
+    default = env.client.get("/v1/passes/terms").json()
+    changed = _env_with(env, refund_grace_days=3, min_ai_cost_per_hour_usd=2.0).get("/v1/passes/terms").json()
+    assert changed["text"] != default["text"]
+    assert changed["version"] != default["version"] and len(changed["version"]) <= 32
+
+
+def test_a_checkout_with_the_version_of_other_terms_is_refused(env):
+    h, _ = env.sign_in()
+    default_version = env.client.get("/v1/passes/terms").json()["version"]
+    other = _env_with(env, refund_grace_days=3)
+    r = other.post("/v1/passes/checkout", headers=h, json={"accepted_terms_version": default_version})
+    assert r.status_code == 409 and r.json()["error"]["code"] == "terms_changed"
+    v = other.get("/v1/passes/terms").json()["version"]
+    assert other.post("/v1/passes/checkout", headers=h, json={"accepted_terms_version": v}).status_code == 200

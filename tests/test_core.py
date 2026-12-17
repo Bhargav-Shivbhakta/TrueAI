@@ -185,7 +185,7 @@ def test_fetch_local(tmp_path):
     for p, t in REPO_FILES.items():
         f = tmp_path / p
         f.parent.mkdir(parents=True, exist_ok=True)
-        f.write_text(t)
+        f.write_text(t, encoding="utf-8")
     bundle = fetch_local(tmp_path, "Proj")
     assert "src/main.py" in bundle.files and "node_modules/junk.js" not in bundle.files
 

@@ -15,6 +15,8 @@ STARTERS = re.compile(
     r"design|implement|write|let's say|say you|what if)\b", re.IGNORECASE)
 IMPERATIVE_INSIDE = re.compile(r"\b(tell me|walk me through|can you|could you|how would you|what would you|"
                                r"explain|describe)\b", re.IGNORECASE)
+LEAD_IN = re.compile(r"^((so|and|okay|ok|alright|now|well|great|cool|right)[,\s]+|to start[,\s]+|"
+                     r"first(ly)?[,\s]+|next[,\s]+)+", re.IGNORECASE)
 FILLER = re.compile(r"^(ok(ay)?|yeah|yes|no|right|sure|great|cool|got it|thanks|thank you|mm+|uh+|um+|"
                     r"alright|perfect|nice)[.!,\s]*$", re.IGNORECASE)
 
@@ -23,9 +25,12 @@ TYPE_HINTS = [
     ("system_design", r"\b(design (a|an|the)|scale|architecture|throughput|load balanc|database schema|"
                       r"distributed)\b"),
     ("behavioral", r"\b(time when|tell me about a time|conflict|challenge you faced|mistake|disagree|"
-                   r"teammate|leadership|proud|failure|weakness|strength)\b"),
-    ("project", r"\b(your project|you built|you worked on|walk me through|on your resume|tell me about your)\b"),
-    ("logistics", r"\b(start date|notice period|salary|relocat|visa|availability|next steps|questions for us)\b"),
+                   r"teammate|leadership|proud|failure|weakness|strength|about yourself)\b"),
+    ("logistics", r"\b(start date|notice period|salary|relocat|visa|availability|next steps|questions for us|"
+                  r"hear me|see my screen|share your screen)\b"),
+    ("project", r"\b(your project|you built|you worked on|walk me through|on your resume|tell me about your|"
+                r"why did you|how did you|did you (pick|choose|decide|use|measure))\b"),
+    ("system_design", r"\b(goes down|fail ?over|replica|node(s)? (go|goes|fail)|single point of failure)\b"),
 ]
 
 SYSTEM = (
@@ -47,13 +52,13 @@ class Detection:
 
 
 def heuristic_score(text: str) -> float:
-    t = text.strip()
+    t = LEAD_IN.sub("", text.strip()) or text.strip()
     if not t or FILLER.match(t):
         return 0.0
     score = 0.0
     if t.endswith("?"):
         score += 0.6
-    if STARTERS.match(t):
+    if STARTERS.match(t) or STARTERS.match(text.strip()):
         score += 0.4
     elif IMPERATIVE_INSIDE.search(t):
         score += 0.3

@@ -10,3 +10,6 @@ venv/
 .env.*
 .interview_copilot/
 *.wav
+
+# Eval output
+eval/reports/

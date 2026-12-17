@@ -71,8 +71,13 @@ SKIP_DIR_NAMES = {"node_modules", "dist", "__pycache__", ".venv"}
 SKIP_DIR_PATHS = (("src-tauri", "target"), ("src-tauri", "gen"))
 
 LIVE_START_RE = re.compile(r"def\s+(start_live_session|start_live|begin_live_session)\s*\(")
+# Extras that ship in the app (desktop build: audio capture, screen capture, backend, on-device voice).
+# `dev` and `voice-torch` (development-only PyTorch path) are not shipped, so they are not checked.
+SHIPPED_EXTRAS = ("backend", "voice", "capture", "windows")
 BLOCKED_LICENSES = re.compile(
-    r"\bA?GPL|\bGNU (?:Affero )?General Public License|\bSSPL\b|Commons Clause", re.IGNORECASE
+    r"\bA?GPL|\bGNU (?:Affero )?General Public License|\bSSPL\b|Commons Clause"
+    r"|Proprietary|NVIDIA|LicenseRef-NVIDIA",  # e.g. the CUDA wheels PyTorch drags in
+    re.IGNORECASE,
 )
 LICENSE_EXCEPTIONS = {"LGPL"}  # LGPL is fine for dynamic linking; reviewed case by case
 
@@ -149,41 +154,63 @@ def _req_name(req: str) -> str:
     return re.split(r"[\s;<>=!~\[(]", req.strip(), maxsplit=1)[0]
 
 
-def _applies(req: str) -> bool:
-    """False for optional extras and for packages only needed on other platforms/Pythons."""
+def _req_extras(req: str) -> set:
+    m = re.match(r"\s*[^\s\[;<>=!~(]+\s*\[([^\]]*)\]", req)
+    return {e.strip().lower() for e in m.group(1).split(",") if e.strip()} if m else set()
+
+
+def _applies(req: str, extras=frozenset()) -> bool:
+    """False for extras nobody asked for and for packages only needed on other platforms/Pythons."""
     if ";" not in req:
         return True
     try:
         from packaging.requirements import Requirement
         marker = Requirement(req).marker
-        return marker is None or marker.evaluate({"extra": ""})
+        return marker is None or any(marker.evaluate({"extra": e}) for e in (sorted(extras) or [""]))
     except Exception:
         return "extra ==" not in req
 
 
-def runtime_dependencies() -> list:
-    """Every package the shipped app pulls in (pyproject dependencies + their dependencies)."""
+def runtime_dependencies(notes=None) -> list:
+    """Every package the shipped app pulls in: pyproject dependencies, the SHIPPED_EXTRAS, and their dependencies.
+
+    Core dependencies that are not installed come back as (name, None) and fail the licence check. Packages that
+    only an optional extra needs are skipped with a line appended to `notes` (when given)."""
     try:
         import tomllib
     except ModuleNotFoundError:  # Python 3.10
         import tomli as tomllib
-    deps = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]["dependencies"]
-    seen, queue = {}, [_req_name(d) for d in deps]
+    project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]
+    extras_table = project.get("optional-dependencies", {})
+    # queue items: (requirement, extra it came from or None)
+    queue = [(d, None) for d in project["dependencies"]]
+    for extra in SHIPPED_EXTRAS:
+        queue += [(d, extra) for d in extras_table.get(extra, []) if _applies(d, _req_extras(d))]
+    queue.reverse()
+    seen = {}
     while queue:
-        name = queue.pop()
+        req, origin = queue.pop()
+        name = _req_name(req)
         key = name.lower().replace("_", "-")
         if key in seen:
             continue
         try:
             dist = metadata.distribution(name)
         except metadata.PackageNotFoundError:
-            seen[key] = None
+            if origin is None:
+                seen[key] = None
+            else:
+                seen[key] = False
+                if notes is not None:
+                    notes.append(f"{name} is not installed (needed by the '{origin}' extra), so its licence "
+                                 f"was not checked: pip install -e \".[{origin}]\"")
             continue
         seen[key] = dist
-        for req in dist.requires or []:
-            if _applies(req):
-                queue.append(_req_name(req))
-    return [(k, d) for k, d in seen.items()]
+        wanted = _req_extras(req)
+        for sub in dist.requires or []:
+            if _applies(sub, wanted):
+                queue.append((sub, origin))
+    return [(k, d) for k, d in seen.items() if d is not False]
 
 
 def license_text(dist) -> str:
@@ -194,9 +221,9 @@ def license_text(dist) -> str:
     return " | ".join(x for x in [expr, *classifiers] if x)
 
 
-def check_licenses(deps=None):
+def check_licenses(deps=None, notes=None):
     errors = []
-    for name, dist in deps if deps is not None else runtime_dependencies():
+    for name, dist in deps if deps is not None else runtime_dependencies(notes):
         if dist is None:
             errors.append(f"dependency {name} is not installed: run pip install -e .")
             continue
@@ -211,12 +238,17 @@ def main():
               "consent gate": check_consent_gate, "licenses": check_licenses,
               "capture flags": check_capture_flags}
     failed = False
+    notes = []
+    checks["licenses"] = lambda: check_licenses(notes=notes)
     for name, fn in checks.items():
         errs = fn()
         status = "PASS" if not errs else "FAIL"
         print(f"[{status}] {name}")
         for e in errs:
             print(f"    {e}")
+        if name == "licenses":
+            for n in notes:
+                print(f"    [NOTE] {n}")
         failed |= bool(errs)
     sys.exit(1 if failed else 0)
 

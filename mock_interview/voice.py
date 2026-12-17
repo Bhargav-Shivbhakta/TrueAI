@@ -1,4 +1,4 @@
-"""Text-to-speech: a small protocol, a Deepgram Aura-2 adapter, an on-device stub and a fake.
+"""Text-to-speech: a small protocol, a Deepgram Aura-2 adapter, the on-device voice (voice_local.py) and a fake.
 
 `synthesize_stream(text, voice)` yields SpeechChunk objects. The first chunk carries word timings estimated
 from the persona's pace so captions and lip sync can start at once. The last chunk carries the measured
@@ -53,9 +53,12 @@ def get_persona(persona_id: str) -> Persona:
 @dataclass(frozen=True)
 class SpeechChunk:
     audio: bytes = b""
-    words: tuple[WordTiming, ...] = ()   # set on the first chunk only (estimated)
+    words: tuple[WordTiming, ...] = ()   # the first chunk carries the whole line's timings (estimated, or exact
+    #                                      for the part already synthesized); LocalVoice repeats exact timings on
+    #                                      the first chunk of each later sentence, with offsets from the line start
     final: bool = False
     duration_s: float | None = None      # set on the final chunk: measured length of the audio
+    ai_generated: bool = True            # machine-readable AI marking (EU AI Act Art. 50(2)); never set to False
 
 
 class Voice(Protocol):
@@ -125,19 +128,13 @@ class DeepgramAuraVoice:
         yield SpeechChunk(final=True, duration_s=duration)
 
 
-class LocalVoice:
-    """On-device voice (planned: Kokoro). Not wired up: the model's licence review is still in progress.
-
-    TODO(after licence review): add the dependency, load the model once in __init__, and yield 24 kHz PCM
-    chunks from synthesize_stream with the same SpeechChunk shape as DeepgramAuraVoice. Map Persona.voice_id
-    to a local voice name. Until then, using this class fails loudly instead of silently falling back.
-    """
-
-    def __init__(self, model_path: str | None = None):
-        self.model_path = model_path
-
-    def synthesize_stream(self, text: str, persona: Persona) -> Iterator[SpeechChunk]:
-        raise NotImplementedError("On-device voice is not available yet; use DeepgramAuraVoice.")
+def __getattr__(name: str):
+    """`from mock_interview.voice import LocalVoice` still works; the class lives in voice_local.py so that
+    importing this module never pulls in numpy-heavy or model code."""
+    if name == "LocalVoice":
+        from .voice_local import LocalVoice
+        return LocalVoice
+    raise AttributeError(name)
 
 
 class FakeVoice:

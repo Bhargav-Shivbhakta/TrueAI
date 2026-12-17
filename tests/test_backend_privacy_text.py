@@ -16,3 +16,14 @@ def test_privacy_endpoint_needs_no_sign_in(env):
 def test_privacy_text_says_what_stays_on_the_device_and_what_payments_keep():
     t = privacy_text()
     assert "audio, transcripts, resumes" in t and "payment records" in t
+
+
+def test_privacy_text_says_exactly_what_the_eligibility_row_holds():
+    """The row holds the code, the day, whether it is in use and how often it was given back: say all of it."""
+    from backend import models as m
+    assert [c.name for c in m.FreeMockEligibility.__table__.columns] == [
+        "email_key", "created_at", "in_use", "give_backs"]
+    t = privacy_text()
+    assert ("The code is made when you start your free mock interview. Next to it we keep only the day it was "
+            "made and whether your free mock was given back.") in t
+    assert "a secret key that is not stored with it" in t

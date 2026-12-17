@@ -4,6 +4,7 @@ prompts or answers; tests/test_backend_privacy.py fails if one is added."""
 from datetime import datetime
 
 from sqlalchemy import BigInteger, ForeignKey, Index, Integer, String, UniqueConstraint
+from sqlalchemy import true as sa_true
 from sqlalchemy.orm import Mapped, mapped_column
 
 from .db import Base, UTCDateTime
@@ -107,7 +108,9 @@ class FreeMockEligibility(Base):
     normalised email under a secret kept outside the database (backend/eligibility.py). No account id, no email."""
     __tablename__ = "free_mock_eligibility"
     email_key: Mapped[str] = mapped_column(String(64), primary_key=True)
-    created_at: Mapped[datetime] = mapped_column(UTCDateTime)
+    created_at: Mapped[datetime] = mapped_column(UTCDateTime)   # the day only (midnight UTC), not the moment
+    in_use: Mapped[bool] = mapped_column(default=True, server_default=sa_true())   # False once given back
+    give_backs: Mapped[int] = mapped_column(Integer, default=0, server_default="0")  # per person, not account
 
 
 class Refund(Base):

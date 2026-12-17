@@ -39,7 +39,7 @@ def test_key_is_hmac_sha256_of_the_normalised_email_under_the_eligibility_key():
 
 def test_table_holds_only_the_code_and_a_date_with_no_link_to_an_account():
     t = m.FreeMockEligibility.__table__
-    assert [c.name for c in t.columns] == ["email_key", "created_at"]
+    assert [c.name for c in t.columns] == ["email_key", "created_at", "in_use", "give_backs"]
     assert [c.name for c in t.primary_key.columns] == ["email_key"]
     assert not t.foreign_keys
 
@@ -78,7 +78,8 @@ def test_a_given_back_free_mock_can_be_claimed_again_after_deletion(env):
     assert env.client.post("/v1/free-mock/finish", headers=h, json={"session_id": "m1", "seconds_used": 30}
                            ).json()["given_back"] is True
     with env.app.state.session_factory() as db:
-        assert db.execute(select(m.FreeMockEligibility)).first() is None
+        row = db.execute(select(m.FreeMockEligibility)).scalar_one()      # kept, marked free, give-back counted
+        assert (row.in_use, row.give_backs) == (False, 1)
     assert _claim(env, h, "m2").status_code == 200
 
 

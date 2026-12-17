@@ -1,5 +1,6 @@
 """Independent attack tests for the refund window, the refund floor, eligibility and one-checkout-at-a-time."""
 
+import threading
 from datetime import timedelta
 
 from sqlalchemy import select
@@ -61,3 +62,53 @@ def test_a_report_for_a_refunded_pass_session_is_refused(env):
     env.buy_pass(h)
     r = env.usage(h, "s", 600, 0.0)
     assert r.status_code == 409 and r.json()["error"]["code"] == "pass_ended"
+
+
+# ---- free mock: the give-back allowance belongs to the person, not the account ----------------------------
+
+def _claim_and_quit_early(env, email, sid):
+    h, _ = env.sign_in(email)
+    claimed = env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": sid}).status_code
+    if claimed == 200:
+        assert _lease(env, h, sid, "free_mock").status_code == 200
+        env.clock.advance(seconds=60)
+    finish = env.client.post("/v1/free-mock/finish", headers=h, json={"session_id": sid, "seconds_used": 60})
+    return h, claimed, finish.json().get("given_back")
+
+
+def test_deleting_the_account_does_not_reset_the_give_back(env):
+    h, claimed, given_back = _claim_and_quit_early(env, "loop@example.com", "f1")
+    assert (claimed, given_back) == (200, True)
+    assert env.client.delete("/v1/account", headers=h).status_code == 204
+    h, claimed, given_back = _claim_and_quit_early(env, "loop@example.com", "f2")
+    assert claimed == 200            # the one give-back brought it back...
+    assert given_back is False       # ...but a second give-back is refused, new account or not
+    assert env.client.delete("/v1/account", headers=h).status_code == 204
+    _, claimed, _ = _claim_and_quit_early(env, "loop+3@example.com", "f3")
+    assert claimed == 409
+
+
+def test_the_eligibility_row_keeps_only_the_day(env):
+    env.clock.now = env.clock.now.replace(hour=15, minute=47, second=13, microsecond=12345)
+    h, _ = env.sign_in("day@example.com")
+    assert env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": "d"}).status_code == 200
+    with env.app.state.session_factory() as db:
+        row = db.execute(select(m.FreeMockEligibility)).scalar_one()
+    assert (row.created_at.hour, row.created_at.minute, row.created_at.second, row.created_at.microsecond) == (
+        0, 0, 0, 0)
+    assert row.created_at.date() == env.clock.now.date()
+
+
+def test_retaking_a_given_back_free_mock_has_one_winner(env):
+    _claim_and_quit_early(env, "back@gmail.com", "m0")
+    ids = [env.sign_in(e)[1] for e in ("ba.ck@gmail.com", "back+2@googlemail.com", "BACK@gmail.com")]
+    store, results, barrier = env.app.state.quota_store, [], threading.Barrier(3)
+
+    def go(acct):
+        barrier.wait()
+        results.append(store.try_claim_free_session(acct, "s-" + acct[:4], 15))
+
+    ts = [threading.Thread(target=go, args=(x,)) for x in ids]
+    [t.start() for t in ts]
+    [t.join() for t in ts]
+    assert sorted(results) == [False, False, True]

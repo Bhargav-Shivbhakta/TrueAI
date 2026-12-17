@@ -101,6 +101,22 @@ def test_free_mock_eligibility_survives_account_deletion_on_postgres(pg_env):  #
     assert pg_env.client.post("/v1/free-mock/claim", headers=h2, json={"session_id": "m2"}).status_code == 409
 
 
+def test_retaking_a_given_back_free_mock_race_on_postgres(pg_env):  # pragma: no cover
+    h0, _ = pg_env.sign_in("back@gmail.com")
+    assert pg_env.client.post("/v1/free-mock/claim", headers=h0, json={"session_id": "m0"}).status_code == 200
+    assert pg_env.client.post("/v1/free-mock/finish", headers=h0, json={"session_id": "m0", "seconds_used": 5}
+                              ).json()["given_back"] is True
+    h1, _ = pg_env.sign_in("ba.ck@gmail.com")
+    h2, _ = pg_env.sign_in("back+2@googlemail.com")
+    heads = [h0, h1, h2] * 3
+    codes = _race(9, lambda i: TestClient(pg_env.app).post(
+        "/v1/free-mock/claim", headers=heads[i], json={"session_id": f"s{i}"}).status_code)
+    assert sorted(codes) == [200] + [409] * 8
+    with pg_env.app.state.session_factory() as db:
+        row = db.execute(select(m.FreeMockEligibility)).scalar_one()
+        assert (row.in_use, row.give_backs) == (True, 1)
+
+
 def test_refund_race_one_stripe_call(pg_env):  # pragma: no cover
     h, _ = pg_env.sign_in()
     pg_env.buy_pass(h)

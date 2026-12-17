@@ -157,3 +157,31 @@ def test_delayed_payment_activates_on_async_success(env):
     ev["type"] = "checkout.session.async_payment_succeeded"
     assert env.webhook(ev).json()["result"] == "activated"
     assert env.client.get("/v1/hours", headers=h).json()["has_pass"] is True
+
+
+def test_no_lease_or_usage_lands_on_a_pass_while_its_refund_is_in_flight(env):
+    """The pass stayed 'active' during the Stripe call, so leases and usage could land after the quote."""
+    from backend.stripe_gateway import FakeStripeGateway
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    seen = {}
+
+    class Racing(FakeStripeGateway):
+        def refund(self, **kw):
+            seen["lease"] = _lease(env, h, "late").status_code
+            seen["usage"] = env.usage(h, "late2", 3600, 20.0).status_code
+            return super().refund(**kw)
+
+    env.app.state.stripe = Racing()
+    r = env.client.post("/v1/refunds", headers=h)
+    assert r.status_code == 200 and r.json()["refund_cents"] == 25000
+    assert seen == {"lease": 402, "usage": 402}
+
+
+def test_failed_refund_reopens_the_pass(env):
+    from backend.stripe_gateway import FakeStripeGateway
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    env.app.state.stripe = FakeStripeGateway(fail_refund=True)
+    assert env.client.post("/v1/refunds", headers=h).status_code == 502
+    assert _lease(env, h, "s").status_code == 200

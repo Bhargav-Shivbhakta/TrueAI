@@ -37,9 +37,11 @@ class Refunds:
         if pay is None:
             raise ApiError(404, "no_payment", "We can't find the payment for this pass.")
         q = self.quote(p)
-        # Claim the one refund first: the unique pass id stops two requests from both going to Stripe.
+        # Claim the one refund first: the unique pass id stops two requests from both going to Stripe. The pass
+        # closes in the same commit, so no lease or usage can land on it after the quote while Stripe is called.
         self.db.add(Refund(pass_id=p.id, account_id=account_id, amount_cents=q["refund_cents"],
                            ai_cost_micro_usd=q["ai_cost_micro_usd"], created_at=self.clock()))
+        p.status = "refunded"
         try:
             self.db.commit()
         except IntegrityError:
@@ -52,12 +54,12 @@ class Refunds:
                                          idempotency_key=f"refund-{p.id}")
         except StripeFailure as e:
             self.db.execute(delete(Refund).where(Refund.pass_id == p.id))  # let them try again
+            p.status = "active"
             self.db.commit()
             raise ApiError(502, "refund_unavailable", "The refund didn't go through. Nothing was changed. "
                            "Try again in a few minutes.") from e
         refund = self.db.get(Refund, p.id)
         refund.stripe_refund_id = rid
-        p.status = "refunded"
         pay.refunded_cents, pay.stripe_refund_id = q["refund_cents"], rid
         self.db.commit()
         return {**q, "pass_ended": True}

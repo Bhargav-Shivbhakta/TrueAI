@@ -10,12 +10,13 @@ import re
 from dataclasses import asdict, dataclass, field
 
 from copilot_core.llm import cached_text
-from live.answerer import STYLE_GUIDE, unsourced_claims
+from live.answerer import STYLE_GUIDE
 
 from .analysis import AnswerMetrics, analyse_answer, rule_feedback
 from .interviewer import SessionResult
 from .models import Answer
 from .pricing import worst_case_llm_usd
+from .sources import flag_unsupported_lines
 
 DEBRIEF_MAX_TOKENS = 4000  # about 7 answers of feedback and 3-6 lines each, with room to spare
 DEBRIEF_MIN_TOKENS = 1200  # below this the reply would be cut off mid-JSON: use the rule feedback instead
@@ -63,7 +64,7 @@ class AnswerDebrief:
     metrics: dict
     feedback: list[str]
     stronger_answer: str | None = None
-    unsourced: list[str] = field(default_factory=list)   # lines of the stronger answer with no profile source
+    unsourced: list[str] = field(default_factory=list)   # lines of the stronger answer the profile does not back
 
 
 @dataclass
@@ -135,7 +136,7 @@ def stronger_answer_prompt(items: list[AnswerDebrief], profile_context: str) -> 
     return DEBRIEF_SYSTEM, content
 
 
-def _apply_model(items: list[AnswerDebrief], out: dict) -> str:
+def _apply_model(items: list[AnswerDebrief], out: dict, profile_context: str) -> str:
     by_index = {a.get("index"): a for a in out.get("answers", []) if isinstance(a, dict)}
     for i in items:
         a = by_index.get(i.index)
@@ -146,7 +147,7 @@ def _apply_model(items: list[AnswerDebrief], out: dict) -> str:
         stronger = a.get("stronger_answer")
         if isinstance(stronger, str) and stronger.strip():
             i.stronger_answer = stronger.strip()
-            i.unsourced = unsourced_claims(i.stronger_answer)
+            i.unsourced = flag_unsupported_lines(i.stronger_answer, profile_context)
     return str(out.get("overall") or "").strip()
 
 
@@ -179,7 +180,8 @@ def build_debrief(result: SessionResult, profile_context: str, top_llm, meter=No
         try:
             if not max_tokens:
                 raise RuntimeError("cost cap: no room left for the model debrief")
-            overall = _apply_model(items, top_llm.complete_json(system, content, max_tokens=max_tokens, retries=0))
+            reply = top_llm.complete_json(system, content, max_tokens=max_tokens, retries=0)
+            overall = _apply_model(items, reply, profile_context)
             source = "model"
         except Exception:
             source = "rules"  # keep the code-computed metrics and rule feedback: the debrief still ships
@@ -202,8 +204,12 @@ def format_debrief(d: Debrief) -> str:
                   f"| structure {m['structure']} | specificity {m['specificity']} | relevance {m['relevance']}",
                   *[f"  - {f}" for f in a.feedback]]
         if a.stronger_answer:
-            lines += ["  Stronger answer:", *[f"    {ln}" for ln in a.stronger_answer.splitlines()]]
+            flagged = set(a.unsourced)
+            lines += ["  Stronger answer:", *[f"    {ln}" + ("   <- not in your profile: check it" if
+                                                         ln.strip(" -*\t") in flagged else "")
+                                          for ln in a.stronger_answer.splitlines()]]
         if a.unsourced:
-            lines.append(f"  WARNING: {len(a.unsourced)} line(s) above name no source. Do not say them as fact.")
+            lines.append(f"  WARNING: {len(a.unsourced)} line(s) above are not backed by your profile. "
+                         "Do not say them as fact.")
         lines.append("")
     return "\n".join(lines).rstrip()

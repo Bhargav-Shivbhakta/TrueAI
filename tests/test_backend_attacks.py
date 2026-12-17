@@ -77,3 +77,17 @@ def test_leases_stop_when_leased_time_reaches_the_cap(env):
     assert _lease(env, h, "s").status_code == 200   # 60 s left
     env.clock.advance(seconds=240)
     assert _lease(env, h, "s").status_code == 402
+
+
+def test_free_mock_leases_end_with_its_minutes(env):
+    """A free-mock claim used to unlock free leases for ever (days later, still 200)."""
+    h, _ = env.sign_in()
+    env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": "f1"})
+    env.clock.advance(minutes=10)
+    r = _lease(env, h, "f1", kind="free_mock")
+    assert r.status_code == 200 and r.json()["max_seconds"] == 300
+    env.clock.advance(minutes=5)
+    r = _lease(env, h, "f1", kind="free_mock")
+    assert r.status_code == 403 and "ended" in r.json()["error"]["message"]
+    env.clock.advance(days=3)
+    assert _lease(env, h, "f1", kind="free_mock").status_code == 403

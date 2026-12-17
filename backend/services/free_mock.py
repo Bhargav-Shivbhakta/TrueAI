@@ -1,6 +1,7 @@
 """The free 15-minute mock, as a database-backed QuotaStore (mock_interview.quota.QuotaStore)."""
 
 from dataclasses import dataclass
+from datetime import timedelta
 
 from sqlalchemy import delete, select
 from sqlalchemy.exc import IntegrityError
@@ -47,6 +48,10 @@ class DbQuotaStore:
                                                    FreeMockClaim.session_id == session_id))
             db.commit()
 
+    def get_claim(self, account_id: str) -> FreeMockClaim | None:
+        with self._factory() as db:
+            return db.get(FreeMockClaim, account_id)
+
     def claim_session_id(self, account_id: str) -> str | None:
         with self._factory() as db:
             return db.execute(select(FreeMockClaim.session_id)
@@ -71,6 +76,18 @@ class FreeMock:
             self.store.release_free_session(account_id, session_id)
             return True
         return False
+
+    def seconds_left(self, account_id: str, session_id: str, now) -> int:
+        """Provider leases for the free mock only while its minutes last, counted from the claim. Without this
+        a claim, once made, unlocked free leases for ever."""
+        c = self.store.get_claim(account_id)
+        if c is None or c.session_id != session_id:
+            raise ApiError(403, "no_free_mock", "Start your free mock interview first, then ask again.")
+        left = int((c.claimed_at + timedelta(minutes=c.minutes) - now).total_seconds())
+        if left <= 0:
+            raise ApiError(403, "free_mock_over", f"Your free {c.minutes}-minute mock interview has ended. "
+                           "Buy a pass to keep practising.")
+        return left
 
     def status(self, account_id: str) -> dict:
         used = self.store.free_session_used(account_id)

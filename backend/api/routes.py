@@ -4,8 +4,6 @@ from datetime import timedelta
 
 from fastapi import APIRouter, Depends, Request
 
-from mock_interview.quota import FREE_MINUTES
-
 from ..config import FREE_GIVE_BACK_UNDER_SECONDS
 from ..emailer import EmailNotConfigured
 from ..errors import ApiError
@@ -179,9 +177,7 @@ def request_refund(ctx: Ctx = Depends(get_ctx), account: Account = Depends(curre
 def session_credentials(body: CredentialsBody, request: Request, ctx: Ctx = Depends(get_ctx),
                         account: Account = Depends(current_account)):
     if body.kind == "free_mock":
-        if ctx.state.quota_store.claim_session_id(account.id) != body.session_id:
-            raise ApiError(403, "no_free_mock", "Start your free mock interview first, then ask again.")
-        max_seconds = FREE_MINUTES * 60
+        max_seconds = ctx.free_mock.seconds_left(account.id, body.session_id, ctx.state.clock())
         pass_id = None
     else:
         p = ctx.passes.active_pass(account.id)

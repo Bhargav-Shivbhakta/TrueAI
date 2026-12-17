@@ -39,7 +39,7 @@ def pg_url():  # pragma: no cover
 
 @pytest.fixture
 def pg_env(pg_url, tmp_path, monkeypatch):  # pragma: no cover
-    from tests.conftest import Env
+    from conftest import Env
     monkeypatch.setenv("TRUEAI_DATABASE_URL", pg_url)
     command.upgrade(Config(str(Path(__file__).resolve().parents[1] / "backend" / "alembic.ini")), "head")
     e = Env(tmp_path)

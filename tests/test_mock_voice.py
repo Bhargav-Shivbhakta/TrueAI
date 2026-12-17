@@ -74,9 +74,18 @@ def test_aura_adapter_errors_are_plain():
         list(voice.synthesize_stream("x", get_persona("maya")))
 
 
-def test_local_voice_is_a_stub_that_fails_loudly():
-    with pytest.raises(NotImplementedError):
-        list(LocalVoice().synthesize_stream("x", get_persona("maya")))
+def test_local_voice_is_the_real_class_from_voice_local_and_needs_a_model():
+    from mock_interview.voice_local import LocalVoice as Real
+    assert LocalVoice is Real
+    with pytest.raises(ValueError, match="folder that holds the voice model"):
+        LocalVoice()
+    with pytest.raises(AttributeError):
+        import mock_interview.voice as v
+        v.NoSuchThing  # noqa: B018
+
+
+def test_every_speech_chunk_is_marked_as_ai_generated():
+    assert all(c.ai_generated for c in FakeVoice().synthesize_stream("one two", get_persona("maya")))
 
 
 def test_fake_voice_records_and_reports_duration():

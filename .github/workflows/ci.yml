@@ -71,6 +71,22 @@ jobs:
       - run: pip install -e ".[dev]"
       - run: python tools/compliance_check.py
 
+  # Gate files may only change on sec/ or chore/ branches (which are merged by hand)
+  gate-guard:
+    name: legal / gate-change guard
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - run: |
+          changed=$(git diff --name-only origin/${{ github.base_ref }}...HEAD)
+          gates=$(echo "$changed" | grep -E '^(\.github/|tools/compliance_check\.py|tools/ai_review\.py|SECURITY\.md|CONTRIBUTING\.md)' || true)
+          case "${{ github.head_ref }}" in sec/*|chore/*) echo "Gate branch: manual merge required"; exit 0;; esac
+          if [ -n "$gates" ]; then echo "Gate files changed on a feature branch:"; echo "$gates"; \
+            echo "Move these changes to a sec/ or chore/ PR."; exit 1; fi
+
   # ---------------- AI reviewers (Claude Opus 5.5) ----------------
   ai-review:
     name: ai / ${{ matrix.role }} review
@@ -100,7 +116,7 @@ jobs:
 
   # One stable check for branch protection to require
   ci-passed:
-    needs: [test, lint, security, compliance, ai-review]
+    needs: [test, lint, security, compliance, gate-guard, ai-review]
     runs-on: ubuntu-latest
     if: always()
     steps:
@@ -109,6 +125,8 @@ jobs:
                    "${{ needs.compliance.result }}"; do
             [ "$r" = "success" ] || { echo "A required gate failed: $r"; exit 1; }
           done
+          r="${{ needs.gate-guard.result }}"
+          [ "$r" = "success" ] || [ "$r" = "skipped" ] || { echo "Gate guard failed: $r"; exit 1; }
           # ai-review is skipped on pushes to main; on PRs it must pass
           r="${{ needs.ai-review.result }}"
           [ "$r" = "success" ] || [ "$r" = "skipped" ] || { echo "AI review failed: $r"; exit 1; }

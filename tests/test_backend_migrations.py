@@ -15,6 +15,10 @@ def test_migration_creates_exactly_the_model_tables(tmp_path, monkeypatch):
     insp = inspect(engine)
     for t in Base.metadata.sorted_tables:
         assert {c["name"] for c in insp.get_columns(t.name)} == {c.name for c in t.columns}, t.name
+    from alembic.autogenerate import compare_metadata
+    from alembic.migration import MigrationContext
+    with engine.connect() as conn:  # types, nullability, indexes and constraints too, not only column names
+        assert compare_metadata(MigrationContext.configure(conn), Base.metadata) == []
     engine.dispose()
     command.downgrade(cfg, "base")
 

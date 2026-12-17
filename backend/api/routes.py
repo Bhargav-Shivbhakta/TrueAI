@@ -94,7 +94,8 @@ def delete_account(ctx: Ctx = Depends(get_ctx), account: Account = Depends(curre
 
 @router.get("/passes/terms")
 def pass_terms(ctx: Ctx = Depends(get_ctx)):
-    return terms_payload(ctx.state.settings.refund_grace_days)
+    s = ctx.state.settings
+    return terms_payload(s.refund_grace_days, s.min_ai_cost_per_hour_usd, s.min_ai_cost_per_hour_mock_usd)
 
 
 @router.post("/passes/checkout")

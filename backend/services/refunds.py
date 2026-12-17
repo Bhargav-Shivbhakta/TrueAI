@@ -12,7 +12,7 @@ from ..db import Clock
 from ..errors import ApiError
 from ..models import Pass, Payment, Refund
 from ..stripe_gateway import StripeFailure, StripeGateway
-from .usage import MICRO, used_cost_micro
+from .usage import MICRO, Floors, pass_usage
 
 
 def refund_cents(paid_cents: int, ai_cost_micro_usd: int) -> int:
@@ -29,9 +29,14 @@ class Refunds:
     settings: Settings
 
     def quote(self, p: Pass) -> dict:
-        cost = used_cost_micro(self.db, p.id)
-        now = self.clock()
-        return {"paid_cents": p.amount_cents, "ai_cost_micro_usd": cost,
+        floors = Floors(self.settings.min_ai_cost_per_hour_usd, self.settings.min_ai_cost_per_hour_mock_usd)
+        usage = pass_usage(self.db, p.id, floors)
+        cost, now = usage.cost_micro, self.clock()
+        per_hour = {"live": floors.live_usd_per_hour, "mock": floors.mock_usd_per_hour}
+        breakdown = {kind: {"seconds": k.seconds, "reported_ai_cost_micro_usd": k.reported_micro,
+                            "counted_ai_cost_micro_usd": k.counted_micro, "floor_usd_per_hour": per_hour[kind]}
+                     for kind, k in usage.by_kind.items()}
+        return {"paid_cents": p.amount_cents, "ai_cost_micro_usd": cost, "breakdown": breakdown,
                 "refund_cents": refund_cents(p.amount_cents, cost),
                 "pass_open": now < p.expires_at,
                 "refund_open_until": (p.expires_at + timedelta(days=self.settings.refund_grace_days)).isoformat(),

@@ -52,35 +52,74 @@ def leased_seconds_by_session(db: Session, pass_id: str) -> dict[str, int]:
     return out
 
 
+@dataclass(frozen=True)
+class Floors:
+    """The least AI cost counted for an hour of paid use, in US dollars (see mock_interview/light_hour.py)."""
+    live_usd_per_hour: float
+    mock_usd_per_hour: float
+
+    def micro(self, kind: str, seconds: int) -> int:
+        rate = self.mock_usd_per_hour if kind == "mock" else self.live_usd_per_hour
+        return round(seconds / 3600 * rate * MICRO)
+
+
+@dataclass
+class KindUsage:
+    seconds: int = 0
+    reported_micro: int = 0      # what the app reported, raised to the speech-to-text floor
+    counted_micro: int = 0       # what the refund counts: never lower than reported, never below the hourly floor
+
+
 @dataclass
 class PassUsage:
     seconds: int
     cost_micro: int
+    by_kind: dict[str, KindUsage]
 
 
-def pass_usage(db: Session, pass_id: str) -> PassUsage:
-    """Per session: the larger of what the app reported and what the server leased, and the cost never below
-    the speech-to-text floor for that time. A modified app that never reports, reports zero, or uses a fresh
-    session id per lease still pays for every lease it took."""
+def _session_kinds(db: Session, pass_id: str) -> dict[str, set[str]]:
+    kinds: dict[str, set[str]] = {}
+    for sid, kind in db.execute(select(UsageRecord.session_id, UsageRecord.kind)
+                                .where(UsageRecord.pass_id == pass_id)).all():
+        kinds.setdefault(sid, set()).add(kind)
+    for sid, kind in db.execute(select(CredentialLease.session_id, CredentialLease.kind).distinct()
+                                .where(CredentialLease.pass_id == pass_id)).all():
+        kinds.setdefault(sid, set()).add(kind)
+    return kinds
+
+
+def pass_usage(db: Session, pass_id: str, floors: Floors | None = None) -> PassUsage:
+    """Per session: the larger of what the app reported and what the server leased. The cost is never below the
+    speech-to-text floor for that time and, when floors are given, never below the light-hour floor for the
+    session's kind. A session counts as mock only if every record of it says mock: a modified app cannot call a
+    live session a mock one to get the lower floor. A modified app that never reports, reports zero, or uses a
+    fresh session id per lease still pays for every lease it took."""
     reported = {sid: (s, c) for sid, s, c in db.execute(
         select(UsageRecord.session_id, UsageRecord.seconds, UsageRecord.ai_cost_micro_usd)
         .where(UsageRecord.pass_id == pass_id)).all()}
     leased = leased_seconds_by_session(db, pass_id)
-    seconds = cost = 0
+    kinds = _session_kinds(db, pass_id)
+    by_kind = {"live": KindUsage(), "mock": KindUsage()}
     for sid in reported.keys() | leased.keys():
         rs, rc = reported.get(sid, (0, 0))
         s = max(rs, leased.get(sid, 0))
-        seconds += s
-        cost += max(rc, min_cost_micro(s))
-    return PassUsage(seconds, cost)
+        kind = "mock" if kinds.get(sid) == {"mock"} else "live"
+        rc = max(rc, min_cost_micro(s))
+        counted = max(rc, floors.micro(kind, s) if floors else 0)
+        k = by_kind[kind]
+        k.seconds += s
+        k.reported_micro += rc
+        k.counted_micro += counted
+    return PassUsage(sum(k.seconds for k in by_kind.values()), sum(k.counted_micro for k in by_kind.values()),
+                     by_kind)
 
 
 def used_seconds(db: Session, pass_id: str) -> int:
     return pass_usage(db, pass_id).seconds
 
 
-def used_cost_micro(db: Session, pass_id: str) -> int:
-    return pass_usage(db, pass_id).cost_micro
+def used_cost_micro(db: Session, pass_id: str, floors: Floors | None = None) -> int:
+    return pass_usage(db, pass_id, floors).cost_micro
 
 
 def hours_left(db: Session, p: Pass) -> HoursLeft:

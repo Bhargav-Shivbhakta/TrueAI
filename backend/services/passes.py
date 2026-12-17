@@ -7,7 +7,16 @@ from sqlalchemy import select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
-from ..config import PASS_DAYS, PASS_HOURS_CAP, PASS_PRICE_CENTS, PASS_SECONDS_CAP, REFUND_GRACE_DAYS, Settings
+from ..config import (
+    MIN_AI_COST_PER_HOUR_MOCK_USD,
+    MIN_AI_COST_PER_HOUR_USD,
+    PASS_DAYS,
+    PASS_HOURS_CAP,
+    PASS_PRICE_CENTS,
+    PASS_SECONDS_CAP,
+    REFUND_GRACE_DAYS,
+    Settings,
+)
 from ..db import Clock
 from ..errors import ApiError
 from ..logging_setup import get_logger
@@ -23,7 +32,8 @@ def _days(n: int) -> str:
     return f"{n} day{'' if n == 1 else 's'}"
 
 
-def terms_text(grace_days: int = REFUND_GRACE_DAYS) -> str:
+def terms_text(grace_days: int = REFUND_GRACE_DAYS, floor_live: float = MIN_AI_COST_PER_HOUR_USD,
+               floor_mock: float = MIN_AI_COST_PER_HOUR_MOCK_USD) -> str:
     price = PASS_PRICE_CENTS / 100
     return (
         f"TrueAI pass: ${price:,.0f}, one time. It gives you up to {PASS_HOURS_CAP} hours of live and mock "
@@ -31,16 +41,21 @@ def terms_text(grace_days: int = REFUND_GRACE_DAYS) -> str:
         "Refunds: you can ask for a refund while your pass is open and for "
         f"{_days(grace_days)} after it ends. You get back what you paid minus the "
         "AI cost of the hours you already used, measured by the usage meter in the app. If you haven't used "
-        "anything, you get everything back. If the AI cost is more than you paid, the refund is $0. You never get "
-        "back more than you paid. One refund per pass, and your pass ends when it's refunded. After your pass "
-        "ends no more use can be added, so the refund amount stops changing.\n\n"
+        "anything, you get everything back. For refunds we count at least "
+        f"${floor_live:.2f} of AI cost for each hour of live sessions and ${floor_mock:.2f} for each hour of mock "
+        "interviews, even if your app reports less. Parts of an hour count in proportion. "
+        "If the AI cost is more than you paid, the refund is $0. You never get back more than you paid. "
+        "One refund per pass, and your pass ends when it's refunded. After your pass ends no more use can be "
+        "added, so the refund amount stops changing.\n\n"
         "Your free 15-minute mock interview doesn't count toward the AI cost. You can see your hours left and "
         "this formula in the app at any time."
     )
 
 
-def terms_payload(grace_days: int = REFUND_GRACE_DAYS) -> dict:
-    return {"version": TERMS_VERSION, "text": terms_text(grace_days), "price_cents": PASS_PRICE_CENTS,
+def terms_payload(grace_days: int = REFUND_GRACE_DAYS, floor_live: float = MIN_AI_COST_PER_HOUR_USD,
+                  floor_mock: float = MIN_AI_COST_PER_HOUR_MOCK_USD) -> dict:
+    return {"version": TERMS_VERSION, "text": terms_text(grace_days, floor_live, floor_mock),
+            "min_ai_cost_per_hour_usd": {"live": floor_live, "mock": floor_mock}, "price_cents": PASS_PRICE_CENTS,
             "hours": PASS_HOURS_CAP, "days": PASS_DAYS, "refund_grace_days": grace_days,
             "refund_formula": "refund = paid - AI cost of hours used (never below 0, never above paid)"}
 

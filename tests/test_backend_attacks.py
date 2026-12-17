@@ -34,7 +34,7 @@ def test_never_reporting_usage_still_uses_up_hours_and_refund(env):
     hours = env.client.get("/v1/hours", headers=h).json()
     assert hours["hours_left_seconds"] == PASS_SECONDS_CAP - 30 * 240
     q = env.client.get("/v1/refunds/quote", headers=h).json()
-    assert q["ai_cost_micro_usd"] == round(30 * 240 / 60 * 0.0077 * 1_000_000)
+    assert q["ai_cost_micro_usd"] == round(30 * 240 / 3600 * 1.26 * 1_000_000)  # two hours at the live floor
     assert q["refund_cents"] < 25000
 
 

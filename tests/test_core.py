@@ -6,9 +6,8 @@ from types import SimpleNamespace
 import pytest
 
 from copilot_core import config
-from copilot_core.cards import generate_card, render_card, match_resume_project, card_id
-from copilot_core.github_ingest import (GitHubClient, fetch_local, parse_repo_url, score_path,
-                                        select_files)
+from copilot_core.cards import card_id, generate_card, match_resume_project, render_card
+from copilot_core.github_ingest import GitHubClient, fetch_local, parse_repo_url, score_path, select_files
 from copilot_core.llm import LLM, LLMError, extract_json
 from copilot_core.resume import parse_resume, resume_content
 from copilot_core.store import ProfileStore

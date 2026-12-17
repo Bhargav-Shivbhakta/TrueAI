@@ -9,7 +9,7 @@ from .cards import render_card
 
 
 class ProfileStore:
-    def __init__(self, root: Path = None):
+    def __init__(self, root: Path | None = None):
         self.root = Path(root or config.DATA_DIR)
         self.cards_dir = self.root / "cards"
         self.cards_dir.mkdir(parents=True, exist_ok=True)
@@ -36,7 +36,7 @@ class ProfileStore:
     def card_path(self, card_id: str) -> Path:
         return self.cards_dir / f"{card_id}.json"
 
-    def confirm(self, card_id: str = None):
+    def confirm(self, card_id: str | None = None):
         """Mark the profile (card_id=None) or one card as reviewed by the user."""
         if card_id is None:
             p = self.load_profile()

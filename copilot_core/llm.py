@@ -17,7 +17,7 @@ def cached_text(text: str) -> dict:
 
 def extract_json(text: str):
     """Pull the first JSON object out of a model reply (tolerates ```json fences)."""
-    fenced = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, re.S)
+    fenced = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, re.DOTALL)
     candidate = fenced.group(1) if fenced else text[text.find("{"): text.rfind("}") + 1]
     try:
         return json.loads(candidate)
@@ -66,6 +66,5 @@ class LLM:
         """Yield text as it arrives (used by live answers)."""
         with self.client.messages.stream(model=self.model, max_tokens=max_tokens, system=system,
                                          messages=[{"role": "user", "content": content}]) as s:
-            for text in s.text_stream:
-                yield text
+            yield from s.text_stream
             self._track(s.get_final_message().usage)

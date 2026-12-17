@@ -1,0 +1,171 @@
+"""Legal & Compliance gate. Runs on every PR; exits 1 on any violation.
+
+Checks:
+  1. Network hosts - code may only call approved hosts. Our own backend may receive
+     account/billing/usage data only, never user content.
+  2. Banned product claims - no "undetectable", "stealth", "cheat" ... in code, UI text or docs.
+  3. Consent gate - any code that starts a live session must call require_consent().
+  4. Dependency licenses - no GPL/AGPL/SSPL dependencies in the shipped app.
+"""
+
+import re
+import sys
+from importlib import metadata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE_DIRS = ["copilot_core", "live", "app", "backend"]
+TEXT_DIRS = SOURCE_DIRS + ["docs"]
+TEXT_FILES = ["README.md"]
+
+ALLOWED_HOSTS = {
+    "api.github.com", "github.com",               # reading the user's repos
+    "api.anthropic.com",                          # Claude
+    "api.deepgram.com",                           # speech-to-text
+    "streaming.assemblyai.com", "api.assemblyai.com",
+    "api.trueai.app",                             # our backend: accounts, billing, usage, keys ONLY
+    "localhost", "127.0.0.1",
+}
+URL_RE = re.compile(r"""(?:https?|wss?)://([a-zA-Z0-9.-]+)""")
+
+BANNED_CLAIMS = re.compile(
+    r"\b(undetectable|stealth(?:y)?|invisible to (?:the )?interviewer|cheat(?:ing)?|bypass (?:proctor|detection)"
+    r"|hide from screen ?shar(?:e|ing))\b",
+    re.IGNORECASE,
+)
+# Lines that discuss the rule itself are allowed
+CLAIM_ALLOW_MARKER = "compliance: allow-claim"
+
+LIVE_START_RE = re.compile(r"def\s+(start_live_session|start_live|begin_live_session)\s*\(")
+BLOCKED_LICENSES = re.compile(
+    r"\bA?GPL|\bGNU (?:Affero )?General Public License|\bSSPL\b|Commons Clause", re.IGNORECASE
+)
+LICENSE_EXCEPTIONS = {"LGPL"}  # LGPL is fine for dynamic linking; reviewed case by case
+
+
+def iter_files(dirs, suffixes):
+    for d in dirs:
+        base = ROOT / d
+        if not base.exists():
+            continue
+        for p in base.rglob("*"):
+            if p.is_file() and p.suffix in suffixes and "__pycache__" not in p.parts:
+                yield p
+
+
+def check_hosts():
+    errors = []
+    for p in iter_files(SOURCE_DIRS, {".py", ".ts", ".tsx", ".js", ".rs", ".json", ".toml"}):
+        for n, line in enumerate(p.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+            for host in URL_RE.findall(line):
+                if host.lower() not in ALLOWED_HOSTS:
+                    errors.append(f"{p.relative_to(ROOT)}:{n}: network host not approved: {host}")
+    return errors
+
+
+def check_claims():
+    errors = []
+    files = list(iter_files(TEXT_DIRS, {".py", ".ts", ".tsx", ".js", ".md", ".json", ".html"}))
+    files += [ROOT / f for f in TEXT_FILES if (ROOT / f).exists()]
+    for p in files:
+        for n, line in enumerate(p.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+            if CLAIM_ALLOW_MARKER in line:
+                continue
+            m = BANNED_CLAIMS.search(line)
+            if m:
+                errors.append(f"{p.relative_to(ROOT)}:{n}: banned product claim: '{m.group(0)}'")
+    return errors
+
+
+def check_consent_gate():
+    errors = []
+    for p in iter_files(SOURCE_DIRS, {".py"}):
+        text = p.read_text(encoding="utf-8", errors="replace")
+        for m in LIVE_START_RE.finditer(text):
+            # the function body = text until the next top-level def/class
+            body = text[m.end():]
+            nxt = re.search(r"\n(?:def|class|async def)\s", body)
+            body = body[: nxt.start()] if nxt else body
+            if "require_consent(" not in body:
+                line = text[: m.start()].count("\n") + 1
+                errors.append(f"{p.relative_to(ROOT)}:{line}: {m.group(1)}() must call require_consent()")
+    return errors
+
+
+def _req_name(req: str) -> str:
+    return re.split(r"[\s;<>=!~\[(]", req.strip(), maxsplit=1)[0]
+
+
+def _applies(req: str) -> bool:
+    """False for optional extras and for packages only needed on other platforms/Pythons."""
+    if ";" not in req:
+        return True
+    try:
+        from packaging.requirements import Requirement
+        marker = Requirement(req).marker
+        return marker is None or marker.evaluate({"extra": ""})
+    except Exception:
+        return "extra ==" not in req
+
+
+def runtime_dependencies() -> list:
+    """Every package the shipped app pulls in (pyproject dependencies + their dependencies)."""
+    try:
+        import tomllib
+    except ModuleNotFoundError:  # Python 3.10
+        import tomli as tomllib
+    deps = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]["dependencies"]
+    seen, queue = {}, [_req_name(d) for d in deps]
+    while queue:
+        name = queue.pop()
+        key = name.lower().replace("_", "-")
+        if key in seen:
+            continue
+        try:
+            dist = metadata.distribution(name)
+        except metadata.PackageNotFoundError:
+            seen[key] = None
+            continue
+        seen[key] = dist
+        for req in dist.requires or []:
+            if _applies(req):
+                queue.append(_req_name(req))
+    return [(k, d) for k, d in seen.items()]
+
+
+def license_text(dist) -> str:
+    md = dist.metadata
+    raw = md.get("License-Expression") or md.get("License") or ""
+    expr = raw.splitlines()[0][:120] if raw.strip() else ""
+    classifiers = [c for c in (md.get_all("Classifier") or []) if c.startswith("License ::")]
+    return " | ".join(x for x in [expr, *classifiers] if x)
+
+
+def check_licenses(deps=None):
+    errors = []
+    for name, dist in deps if deps is not None else runtime_dependencies():
+        if dist is None:
+            errors.append(f"dependency {name} is not installed: run pip install -e .")
+            continue
+        lic = license_text(dist)
+        if BLOCKED_LICENSES.search(lic) and not any(x in lic for x in LICENSE_EXCEPTIONS):
+            errors.append(f"dependency {name} has a blocked license: {lic}")
+    return errors
+
+
+def main():
+    checks = {"network hosts": check_hosts, "product claims": check_claims,
+              "consent gate": check_consent_gate, "licenses": check_licenses}
+    failed = False
+    for name, fn in checks.items():
+        errs = fn()
+        status = "PASS" if not errs else "FAIL"
+        print(f"[{status}] {name}")
+        for e in errs:
+            print(f"    {e}")
+        failed |= bool(errs)
+    sys.exit(1 if failed else 0)
+
+
+if __name__ == "__main__":
+    main()

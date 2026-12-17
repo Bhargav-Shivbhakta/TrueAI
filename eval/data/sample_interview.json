@@ -1,0 +1,31 @@
+{
+  "name": "Starter set: backend engineer screen (24 interviewer lines)",
+  "profile_context": "# Candidate profile\nName: Sample Candidate | Backend engineer\n- Software Engineer Intern at Acme (2023): built a Redis cache for the orders API; p95 latency from 220ms to 40ms\n## Project: Cache Service\nFastAPI + Redis write-through cache. I built the cache layer and its invalidation (TTL + write-through).\n## Project: Course Scheduler\nReact + Postgres app that schedules exam proctors for 30 professors.",
+  "job": "Backend engineer, payments team",
+  "utterances": [
+    {"text": "Hi, thanks for joining today.", "is_question": false, "type": "other"},
+    {"text": "I'm on the payments platform team, I've been here about four years.", "is_question": false, "type": "other"},
+    {"text": "Can you hear me okay?", "is_question": true, "type": "logistics"},
+    {"text": "Great.", "is_question": false, "type": "other"},
+    {"text": "So to start, tell me a little about yourself.", "is_question": true, "type": "behavioral"},
+    {"text": "Okay, nice.", "is_question": false, "type": "other"},
+    {"text": "Walk me through the cache service on your resume.", "is_question": true, "type": "project"},
+    {"text": "Why did you pick write-through instead of write-back?", "is_question": true, "type": "project"},
+    {"text": "Interesting.", "is_question": false, "type": "other"},
+    {"text": "How did you measure the latency improvement?", "is_question": true, "type": "project"},
+    {"text": "Tell me about a time you disagreed with a teammate.", "is_question": true, "type": "behavioral"},
+    {"text": "Mm-hmm, got it.", "is_question": false, "type": "other"},
+    {"text": "What's the difference between a process and a thread?", "is_question": true, "type": "technical"},
+    {"text": "And how does Python's GIL affect that?", "is_question": true, "type": "technical"},
+    {"text": "Let's move to a coding problem now.", "is_question": false, "type": "other"},
+    {"text": "Write a function that returns the first non-repeating character in a string.", "is_question": true, "type": "coding"},
+    {"text": "What's the time complexity of your approach?", "is_question": true, "type": "coding"},
+    {"text": "Okay, that works.", "is_question": false, "type": "other"},
+    {"text": "How would you design a rate limiter for our payments API?", "is_question": true, "type": "system_design"},
+    {"text": "What happens if one of the Redis nodes goes down?", "is_question": true, "type": "system_design"},
+    {"text": "We use Kafka a lot on our team, by the way.", "is_question": false, "type": "other"},
+    {"text": "Have you worked with Kafka before?", "is_question": true, "type": "technical"},
+    {"text": "Do you have any questions for us?", "is_question": true, "type": "logistics"},
+    {"text": "Thanks so much, we'll be in touch.", "is_question": false, "type": "other"}
+  ]
+}

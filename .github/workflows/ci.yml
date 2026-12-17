@@ -8,6 +8,9 @@ on:
 permissions:
   contents: read
 
+env:
+  ORT_DISABLE_TELEMETRY: "1"   # any job that imports onnxruntime must not phone home
+
 jobs:
   # ---------------- Verifier ----------------
   test:
@@ -68,7 +71,8 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - run: pip install -e ".[dev]"
+      # The shipped extras are installed so the licence check sees them (missing ones are only noted)
+      - run: pip install -e ".[dev,backend,voice,capture]"
       - run: python tools/compliance_check.py
 
   # Gate files may only change on sec/ or chore/ branches (which are merged by hand)
@@ -86,6 +90,88 @@ jobs:
           case "${{ github.head_ref }}" in sec/*|chore/*) echo "Gate branch: manual merge required"; exit 0;; esac
           if [ -n "$gates" ]; then echo "Gate files changed on a feature branch:"; echo "$gates"; \
             echo "Move these changes to a sec/ or chore/ PR."; exit 1; fi
+
+  # ---------------- On-device voice (Kokoro via ONNX Runtime) ----------------
+  voice:
+    name: voice / on-device interviewer
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"   # misaki 0.9.4 needs Python < 3.13
+          cache: pip
+      - run: pip install -e ".[dev,voice]"
+      - name: No GPL or NVIDIA proprietary packages in the shipping environment
+        run: python tools/check_no_gpl.py --shipping
+      - name: Every interviewer line has a voice
+        run: python tools/scan_unvoiced.py
+      - run: pytest -q --no-cov tests/test_voice_g2p.py tests/test_voice_local.py tests/test_check_no_gpl.py tests/test_audio_mark.py
+
+  # ---------------- Desktop app (Tauri 2) ----------------
+  # Skipped cleanly while app/ is not in the repo yet; ci-passed accepts "skipped" but not "failure".
+  # (hashFiles() is not allowed in a job-level `if`, so a tiny job looks for app/package.json first.)
+  detect-app:
+    name: app / detect
+    runs-on: ubuntu-latest
+    outputs:
+      present: ${{ steps.look.outputs.present }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: look
+        run: |
+          if [ -f app/package.json ]; then echo "present=true" >> "$GITHUB_OUTPUT"; else echo "present=false" >> "$GITHUB_OUTPUT"; fi
+
+  app:
+    name: app / frontend (node 22)
+    needs: detect-app
+    if: needs.detect-app.outputs.present == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+        working-directory: app
+      - run: npm test
+        working-directory: app
+      - run: npm run build
+        working-directory: app
+
+  app-native:
+    name: app / cargo check + test (${{ matrix.os }})
+    needs: detect-app
+    if: needs.detect-app.outputs.present == 'true'
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - name: Tauri 2 system libraries (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev librsvg2-dev libayatana-appindicator3-dev \
+            libssl-dev libxdo-dev patchelf build-essential curl wget file
+      # tauri.conf.json points at the built frontend (frontendDist), which cargo check needs to exist
+      - run: npm ci
+        working-directory: app
+      - run: npm run build
+        working-directory: app
+      - run: cargo check --locked
+        working-directory: app/src-tauri
+      - run: cargo test --locked
+        working-directory: app/src-tauri
 
   # ---------------- AI reviewers (Claude Opus 5.5) ----------------
   ai-review:
@@ -116,7 +202,7 @@ jobs:
 
   # One stable check for branch protection to require
   ci-passed:
-    needs: [test, lint, security, compliance, gate-guard, ai-review]
+    needs: [test, lint, security, compliance, gate-guard, voice, detect-app, app, app-native, ai-review]
     runs-on: ubuntu-latest
     if: always()
     steps:
@@ -124,6 +210,13 @@ jobs:
           for r in "${{ needs.test.result }}" "${{ needs.lint.result }}" "${{ needs.security.result }}" \
                    "${{ needs.compliance.result }}"; do
             [ "$r" = "success" ] || { echo "A required gate failed: $r"; exit 1; }
+          done
+          r="${{ needs.voice.result }}"
+          [ "$r" = "success" ] || { echo "Voice gate failed: $r"; exit 1; }
+          # app jobs are skipped while app/ is not in the repo; once it is, they must pass
+          [ "${{ needs.detect-app.result }}" = "success" ] || { echo "App detection failed"; exit 1; }
+          for r in "${{ needs.app.result }}" "${{ needs.app-native.result }}"; do
+            [ "$r" = "success" ] || [ "$r" = "skipped" ] || { echo "App gate failed: $r"; exit 1; }
           done
           r="${{ needs.gate-guard.result }}"
           [ "$r" = "success" ] || [ "$r" = "skipped" ] || { echo "Gate guard failed: $r"; exit 1; }

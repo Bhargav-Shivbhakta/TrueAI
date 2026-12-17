@@ -71,6 +71,15 @@ def test_repo_itself_passes_compliance():
     assert cc.check_hosts() == [] and cc.check_claims() == [] and cc.check_consent_gate() == []
 
 
+def test_every_shipped_package_is_scanned():
+    """Every package the wheel ships must be in the gate's SOURCE_DIRS."""
+    import tomllib
+
+    pyproject = tomllib.loads((cc.ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+    include = pyproject["tool"]["setuptools"]["packages"]["find"]["include"]
+    shipped = {pattern.rstrip("*").rstrip(".") for pattern in include}
+    assert shipped <= set(cc.SOURCE_DIRS), shipped - set(cc.SOURCE_DIRS)
+
 class FakeClient:
     def __init__(self, reply):
         self.messages = SimpleNamespace(create=lambda **kw: SimpleNamespace(

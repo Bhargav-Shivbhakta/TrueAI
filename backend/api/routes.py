@@ -18,6 +18,7 @@ from ..schemas import (
     VerifyCodeBody,
 )
 from ..services.passes import terms_payload
+from ..services.privacy import privacy_payload
 from ..services.usage import hours_left, require_hours
 from .deps import Ctx, bearer, current_account, get_ctx
 
@@ -96,6 +97,11 @@ def delete_account(ctx: Ctx = Depends(get_ctx), account: Account = Depends(curre
 def pass_terms(ctx: Ctx = Depends(get_ctx)):
     s = ctx.state.settings
     return terms_payload(s.refund_grace_days, s.min_ai_cost_per_hour_usd, s.min_ai_cost_per_hour_mock_usd)
+
+
+@router.get("/privacy")
+def privacy():
+    return privacy_payload()
 
 
 @router.post("/passes/checkout")

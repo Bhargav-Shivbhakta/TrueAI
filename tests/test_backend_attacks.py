@@ -258,3 +258,15 @@ def test_provider_failure_is_a_plain_503_and_not_a_lease(env):
     assert r.status_code == 503 and "Try again" in r.json()["error"]["message"]
     with env.app.state.session_factory() as db:
         assert db.execute(select(func.count()).select_from(m.CredentialLease)).scalar_one() == 0
+
+
+def test_codes_for_addresses_that_never_sign_in_are_purged(env):
+    """A code request for an address that never signed in kept that address in login_codes for ever."""
+    from sqlalchemy import select
+
+    from backend import models as m
+    env.client.post("/v1/auth/request-code", json={"email": "never@example.com"})
+    env.clock.advance(hours=2)
+    env.client.post("/v1/auth/request-code", json={"email": "other@example.com"})
+    with env.app.state.session_factory() as db:
+        assert db.execute(select(m.LoginCode.email)).scalars().all() == ["other@example.com"]

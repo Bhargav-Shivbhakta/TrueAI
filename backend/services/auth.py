@@ -46,6 +46,10 @@ class Auth:
             raise ApiError(429, "too_many_codes", "Too many codes requested. Wait a few minutes, then try again.")
         code = new_code()
         self.db.execute(delete(LoginCode).where(LoginCode.email == email, LoginCode.expires_at < now))
+        # Any code older than the rate-limit window is expired and no longer counted: drop it, whoever it was for,
+        # so addresses that never finished signing in are not kept.
+        self.db.execute(delete(LoginCode).where(LoginCode.created_at < now - max(
+            timedelta(hours=1), timedelta(seconds=self.settings.code_ttl_seconds))))
         self.db.add(LoginCode(email=email, code_hash=hash_code(self.settings.secret_key, email, code),
                               created_at=now, expires_at=now + timedelta(seconds=self.settings.code_ttl_seconds)))
         self.db.commit()

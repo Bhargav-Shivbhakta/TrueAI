@@ -226,3 +226,87 @@ def test_dead_stream_gives_up_loudly(tmp_path):
     asyncio.run(start_live(s, {INTERVIEWER: (dead, _no_audio())}, max_retries=2, backoff_s=0))
     assert dead.calls == 3
     assert "gave up" in s.stt_errors[-1]
+
+
+# --- ordering, timing after reconnect, keepalive ---------------------------------------
+
+
+def test_back_to_back_questions_answer_one_at_a_time(tmp_path):
+    """Two quick questions must not stream into the same answer card at the same time."""
+    import threading
+    import time as _t
+    from types import SimpleNamespace
+
+    from live.runner import start_live
+    from live.session import LiveSession
+
+    class _Always:
+        def detect(self, text, recent):
+            return SimpleNamespace(is_question=True, question=text, qtype="behavioral")
+
+    active, overlaps, lock = [0], [0], threading.Lock()
+
+    class _SlowAnswerer:
+        def stream(self, question, qtype, recent):
+            with lock:
+                active[0] += 1
+                overlaps[0] = max(overlaps[0], active[0])
+            for word in question.split():
+                _t.sleep(0.02)
+                yield word + " "
+            with lock:
+                active[0] -= 1
+
+    tokens = []
+    log = ConsentLog(tmp_path / "c.jsonl")
+    s = LiveSession(detector=_Always(), answerer=_SlowAnswerer(), consent_log=log, on_token=tokens.append)
+    log.record(s.session_id, True)
+    stt = FakeSTT([TranscriptEvent(INTERVIEWER, "one two three", 0, 1, speech_final=True),
+                   TranscriptEvent(INTERVIEWER, "four five six", 1.1, 2, speech_final=True)])
+    asyncio.run(start_live(s, {INTERVIEWER: (stt, audio_chunks(1))}))
+    assert overlaps[0] == 1
+    assert "".join(tokens).split() == ["one", "two", "three", "four", "five", "six"]
+
+
+def test_reconnected_stream_keeps_session_time(tmp_path):
+    """The provider restarts its clock at 0 after a reconnect; we must shift events onto session time."""
+    from live.runner import start_live
+
+    class _DropsThenSpeaks:
+        calls = 0
+
+        async def run(self, audio, on_event):
+            self.calls += 1
+            if self.calls == 1:
+                await asyncio.sleep(0.3)
+                raise ConnectionError("drop")
+            on_event(TranscriptEvent(INTERVIEWER, "After the drop.", 0.0, 0.5, is_final=True, speech_final=True))
+
+    s = _quiet_session(tmp_path)
+    asyncio.run(start_live(s, {INTERVIEWER: (_DropsThenSpeaks(), _no_audio())}, backoff_s=0))
+    utt = s.transcript[0]
+    assert utt.start >= 0.3 and utt.end >= 0.8
+
+
+def test_deepgram_keepalive_during_silence():
+    """With no audio for a while, send KeepAlive so the provider doesn't hang up."""
+
+    class _SlowWS(FakeWS):
+        def __aiter__(self):
+            async def gen():
+                await asyncio.sleep(0.25)
+                for m in self.messages:
+                    yield json.dumps(m)
+            return gen()
+
+    async def paused_audio():
+        yield b"\x00\x00" * 160
+        await asyncio.sleep(0.2)  # silence: the mic sends nothing
+        yield b"\x00\x00" * 160
+
+    ws = _SlowWS([dg("ok", speech_final=True)])
+    stream = DeepgramStream(INTERVIEWER, api_key="k", connect=lambda url, additional_headers: ws, keepalive_s=0.05)
+    asyncio.run(stream.run(paused_audio(), lambda e: None))
+    texts = [json.loads(x)["type"] for x in ws.sent if isinstance(x, str)]
+    assert "KeepAlive" in texts
+    assert texts[-1] == "CloseStream"

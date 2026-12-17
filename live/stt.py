@@ -44,8 +44,10 @@ def parse_deepgram(message: str | dict, speaker: str, offset: float = 0.0) -> Tr
 class DeepgramStream:
     """One audio stream (interviewer or candidate) to Deepgram."""
 
-    def __init__(self, speaker: str, api_key: str | None = None, connect: Callable | None = None):
+    def __init__(self, speaker: str, api_key: str | None = None, connect: Callable | None = None,
+                 keepalive_s: float = 4.0):
         self.speaker = speaker
+        self.keepalive_s = keepalive_s  # provider hangs up after ~10 s with no data
         self.api_key = api_key or os.getenv("DEEPGRAM_API_KEY")  # short-lived key minted per session
         self._connect = connect  # injectable for tests
 
@@ -58,10 +60,25 @@ class DeepgramStream:
             connect = websockets.connect
         headers = {"Authorization": f"Token {self.api_key}"}
         async with connect(deepgram_url(), additional_headers=headers) as ws:
+            loop = asyncio.get_running_loop()
+            last_sent = [loop.time()]
+            done_sending = asyncio.Event()
+
             async def sender():
                 async for chunk in audio:
                     await ws.send(chunk)
+                    last_sent[0] = loop.time()
+                done_sending.set()
                 await ws.send(json.dumps({"type": "CloseStream"}))
+
+            async def keepalive():
+                while not done_sending.is_set():
+                    try:
+                        await asyncio.wait_for(done_sending.wait(), timeout=self.keepalive_s / 2)
+                    except asyncio.TimeoutError:
+                        if loop.time() - last_sent[0] >= self.keepalive_s and not done_sending.is_set():
+                            await ws.send(json.dumps({"type": "KeepAlive"}))
+                            last_sent[0] = loop.time()
 
             async def receiver():
                 async for message in ws:
@@ -69,4 +86,8 @@ class DeepgramStream:
                     if ev:
                         on_event(ev)
 
-            await asyncio.gather(sender(), receiver())
+            ka = asyncio.create_task(keepalive())
+            try:
+                await asyncio.gather(sender(), receiver())
+            finally:
+                ka.cancel()

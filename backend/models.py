@@ -17,6 +17,7 @@ class Account(Base):
     email: Mapped[str] = mapped_column(String(254), unique=True)
     created_at: Mapped[datetime] = mapped_column(UTCDateTime)
     verified_at: Mapped[datetime | None] = mapped_column(UTCDateTime)
+    free_mock_give_backs: Mapped[int] = mapped_column(Integer, default=0, server_default="0")
 
 
 class LoginCode(Base):

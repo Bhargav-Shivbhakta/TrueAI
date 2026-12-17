@@ -54,7 +54,7 @@ class Ctx:
 
     @property
     def free_mock(self) -> FreeMock:
-        return FreeMock(self.state.quota_store)
+        return FreeMock(self.state.quota_store, self.state.clock)
 
 
 def get_ctx(request: Request, db=Depends(get_db)) -> Ctx:

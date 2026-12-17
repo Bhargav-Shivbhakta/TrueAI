@@ -91,3 +91,27 @@ def test_free_mock_leases_end_with_its_minutes(env):
     assert r.status_code == 403 and "ended" in r.json()["error"]["message"]
     env.clock.advance(days=3)
     assert _lease(env, h, "f1", kind="free_mock").status_code == 403
+
+
+def test_give_back_uses_server_time_not_the_apps_number(env):
+    """finish(seconds_used=0) after 14 minutes of leases gave the free mock back."""
+    h, _ = env.sign_in()
+    env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": "f1"})
+    assert _lease(env, h, "f1", kind="free_mock").status_code == 200
+    env.clock.advance(minutes=14)
+    r = env.client.post("/v1/free-mock/finish", headers=h, json={"session_id": "f1", "seconds_used": 0}).json()
+    assert r["given_back"] is False
+    assert env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": "f2"}).status_code == 409
+
+
+def test_claim_finish_loop_gives_back_only_once(env):
+    """Claim, lease, finish within 2 minutes, repeat: each loop handed out fresh provider keys."""
+    h, _ = env.sign_in()
+    given = []
+    for i in range(5):
+        env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": f"f{i}"})
+        _lease(env, h, f"f{i}", kind="free_mock")
+        env.clock.advance(seconds=30)
+        given.append(env.client.post("/v1/free-mock/finish", headers=h,
+                                     json={"session_id": f"f{i}", "seconds_used": 10}).json().get("given_back"))
+    assert given == [True, False, None, None, None]  # after the second loop there is no claim to finish

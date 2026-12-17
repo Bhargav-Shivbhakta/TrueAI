@@ -3,16 +3,16 @@
 from dataclasses import dataclass
 from datetime import timedelta
 
-from sqlalchemy import delete, select
+from sqlalchemy import delete, func, select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session, sessionmaker
 
 from mock_interview.quota import FREE_MINUTES, QuotaError, claim_free_session
 
-from ..config import FREE_GIVE_BACK_UNDER_SECONDS
+from ..config import FREE_GIVE_BACK_UNDER_SECONDS, MAX_FREE_GIVE_BACKS
 from ..db import Clock
 from ..errors import ApiError
-from ..models import Account, FreeMockClaim
+from ..models import Account, CredentialLease, FreeMockClaim
 
 
 class DbQuotaStore:
@@ -48,6 +48,26 @@ class DbQuotaStore:
                                                    FreeMockClaim.session_id == session_id))
             db.commit()
 
+    def first_lease_at(self, account_id: str, session_id: str):
+        with self._factory() as db:
+            return db.execute(select(func.min(CredentialLease.issued_at)).where(
+                CredentialLease.account_id == account_id, CredentialLease.session_id == session_id,
+                CredentialLease.kind == "free_mock")).scalar_one()
+
+    def try_give_back(self, account_id: str, session_id: str) -> bool:
+        """Release the claim and count the give-back in one transaction; False once the allowance is used."""
+        with self._factory() as db:
+            counted = db.execute(update(Account).where(
+                Account.id == account_id, Account.free_mock_give_backs < MAX_FREE_GIVE_BACKS)
+                .values(free_mock_give_backs=Account.free_mock_give_backs + 1)).rowcount
+            released = counted and db.execute(delete(FreeMockClaim).where(
+                FreeMockClaim.account_id == account_id, FreeMockClaim.session_id == session_id)).rowcount
+            if not released:
+                db.rollback()
+                return False
+            db.commit()
+            return True
+
     def get_claim(self, account_id: str) -> FreeMockClaim | None:
         with self._factory() as db:
             return db.get(FreeMockClaim, account_id)
@@ -61,6 +81,7 @@ class DbQuotaStore:
 @dataclass
 class FreeMock:
     store: DbQuotaStore
+    clock: Clock
 
     def claim(self, account_id: str, session_id: str, minutes: int = FREE_MINUTES) -> None:
         try:
@@ -72,10 +93,14 @@ class FreeMock:
         """Returns True if the free mock was given back (under 2 minutes used)."""
         if self.store.claim_session_id(account_id) != session_id:
             raise ApiError(404, "no_free_mock", "There's no free mock interview in progress to finish.")
-        if seconds_used < FREE_GIVE_BACK_UNDER_SECONDS:
-            self.store.release_free_session(account_id, session_id)
-            return True
-        return False
+        if seconds_used >= FREE_GIVE_BACK_UNDER_SECONDS:
+            return False
+        # The app's number alone is not enough: if the server issued provider keys for this session more than
+        # two minutes ago, it ran at least that long, whatever the app says.
+        first = self.store.first_lease_at(account_id, session_id)
+        if first is not None and (self.clock() - first).total_seconds() >= FREE_GIVE_BACK_UNDER_SECONDS:
+            return False
+        return self.store.try_give_back(account_id, session_id)
 
     def seconds_left(self, account_id: str, session_id: str, now) -> int:
         """Provider leases for the free mock only while its minutes last, counted from the claim. Without this

@@ -13,6 +13,7 @@ PASS_DAYS = 21                            # three weeks from activation
 PASS_HOURS_CAP = 50
 PASS_SECONDS_CAP = PASS_HOURS_CAP * 3600
 FREE_GIVE_BACK_UNDER_SECONDS = 120        # a free mock that ran under 2 minutes is given back
+MAX_FREE_GIVE_BACKS = 1                   # ...once per account: otherwise claim/finish loops are free AI for ever
 
 
 @dataclass(frozen=True)

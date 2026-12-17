@@ -8,6 +8,7 @@ inside the time budget, so a session never runs past its limit.
 """
 
 import re
+import threading
 import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
@@ -16,6 +17,7 @@ from . import events as ev
 from .listener import Listener
 from .models import COMPLETED, COST_CAP, STOPPED, TIME_LIMIT, Answer, Turn
 from .plan import InterviewPlan
+from .pricing import worst_case_llm_usd
 from .quota import CostMeter
 from .voice import Persona, Voice
 
@@ -43,6 +45,9 @@ class InterviewConfig:
     wrapup_reserve_s: float = 20.0  # kept free so the closing line always fits
     min_question_s: float = 60.0    # do not start a new main question with less than this left (after the reserve)
     min_followup_s: float = 45.0
+    min_answer_s: float = 15.0      # never ask anything that leaves less than this to answer it
+    followup_timeout_s: float = 4.0  # a slower follow-up decision falls back to the rules
+    followup_max_tokens: int = 120
 
 
 @dataclass
@@ -120,6 +125,9 @@ class Interviewer:
     def _tick(self) -> None:
         self._emit(ev.TIMER, elapsed_s=round(self.elapsed(), 1), remaining_s=round(max(0.0, self.remaining()), 1))
 
+    def _speech_s(self, text: str) -> float:
+        return len(text.split()) * 60.0 / max(self.persona.pace_wpm, 1)
+
     def stop(self) -> None:
         """The user pressed stop. Takes effect at the next turn boundary."""
         self._stop = True
@@ -138,6 +146,8 @@ class Interviewer:
             self.state = handlers[self.state]()
         r = self.result
         r.ended_reason, r.elapsed_s = self._end_reason or COMPLETED, round(self.elapsed(), 1)
+        if self.fast_llm is not None:
+            self.meter.sync_llm(self.fast_llm)  # a follow-up call that timed out may have finished since
         r.cost = self.meter.to_dict()
         self._emit(ev.ENDED, r.ended_reason)
         return r
@@ -153,19 +163,33 @@ class Interviewer:
         return None
 
     def _speak(self, kind: str, text: str) -> bool:
-        """Say one line. False if the cost cap blocks it (the closing line is exempt: the cap reserves for it)."""
-        if kind != "wrapup" and self.meter.would_exceed(self.meter.tts_cost(text)):
-            self._end(COST_CAP)
-            return False
+        """Say one line. False if the time or cost budget blocks it.
+
+        The closing line is exempt from both: the time reserve and the cost reserve exist for it. Any other
+        line must leave room, after it is spoken, for an answer (STT for the longest listen) and the closing.
+        """
+        if kind != "wrapup":
+            if kind != "intro" and self.remaining() - self._speech_s(text) < (self.cfg.wrapup_reserve_s
+                                                                              + self.cfg.min_answer_s):
+                self._end(TIME_LIMIT)  # e.g. a slow follow-up decision used up the time
+                return False
+            listen_s = min(self.cfg.max_answer_s, max(0.0, self.remaining() - self.cfg.wrapup_reserve_s))
+            if self.meter.would_exceed(self.meter.tts_cost(text) + self.meter.stt_cost(listen_s)):
+                self._end(COST_CAP)
+                return False
         self._emit(ev.CAPTION, text, turn_kind=kind, question_index=self._qi, total_questions=len(self.plan.questions))
         start = self.elapsed()
         started = False
-        for chunk in self.voice.synthesize_stream(text, self.persona):
-            if not started:
-                self._emit(ev.SPEAKING_START, text, chunk.words)
-                started = True
-            if self.sink and chunk.audio:
-                self.sink(chunk)
+        try:
+            for chunk in self.voice.synthesize_stream(text, self.persona):
+                if not started:
+                    self._emit(ev.SPEAKING_START, text, chunk.words)
+                    started = True
+                if self.sink and chunk.audio:
+                    self.sink(chunk)
+        except Exception:  # no voice: the caption is already on screen, so the interview goes on in text
+            self._emit(ev.STATE, "voice_unavailable", message="The interviewer's voice isn't working, so "
+                       "questions are shown as text. Check your connection; the interview continues.")
         if not started:
             self._emit(ev.SPEAKING_START, text)
         self._emit(ev.SPEAKING_STOP)
@@ -176,7 +200,8 @@ class Interviewer:
 
     # ---- states -----------------------------------------------------------
     def _intro(self) -> str:
-        return ASK if self._speak("intro", intro_text(self.plan, self.persona)) else WRAPUP
+        # No intro, no session: every line the user hears must come after the AI disclosure.
+        return ASK if self._speak("intro", intro_text(self.plan, self.persona)) else DONE
 
     def _ask(self) -> str:
         if self._qi < 0:
@@ -225,21 +250,40 @@ class Interviewer:
 
     def _followup_text(self, current: list[Answer]) -> str | None:
         q = self.plan.questions[self._qi]
-        if self.fast_llm is not None and not self.meter.would_exceed(0.01):
+        if self.fast_llm is not None:
             transcript = "\n".join(f"Interviewer: {a.prompt}\nCandidate: {a.text}" for a in current)
             content = [{"type": "text", "text": f"Level: {self.plan.level}. Question type: {q.grounding}.\n"
                                                 f"Follow-ups already asked: {len(self._asked)}\n\n{transcript}\n\n"
                                                 "Your follow-up (or null):"}]
-            try:
-                out = self.fast_llm.complete_json(FOLLOWUP_SYSTEM, content, max_tokens=120, retries=0)
-                text = out.get("followup")
-                text = " ".join(text.split()) if isinstance(text, str) else None
-                return text if text and len(text.split()) <= 40 and text not in self._asked else None
-            except Exception:
-                pass  # fall through to the rules: a model error must never stall the interview
-            finally:
+            worst = worst_case_llm_usd(getattr(self.fast_llm, "model", ""),
+                                       len(FOLLOWUP_SYSTEM) + len(content[0]["text"]), self.cfg.followup_max_tokens)
+            if not self.meter.would_exceed(worst):
+                ok, out = self._call_with_timeout(content)
                 self.meter.sync_llm(self.fast_llm)
+                if ok:
+                    text = out.get("followup") if isinstance(out, dict) else None
+                    text = " ".join(text.split()) if isinstance(text, str) else None
+                    return text if text and len(text.split()) <= 40 and text not in self._asked else None
+                # model error, bad reply or too slow: the rules decide, the interview never stalls
         return rule_followup(q.grounding, " ".join(a.text for a in current), self._asked)
+
+    def _call_with_timeout(self, content: list) -> tuple[bool, object]:
+        """(True, reply) if the follow-up model answered in time with a JSON object, else (False, None)."""
+        box: dict = {}
+
+        def call():
+            try:
+                box["out"] = self.fast_llm.complete_json(FOLLOWUP_SYSTEM, content,
+                                                         max_tokens=self.cfg.followup_max_tokens, retries=0)
+            except Exception as e:  # reported as a fallback, never raised into the turn loop
+                box["error"] = e
+
+        worker = threading.Thread(target=call, daemon=True, name="mock-followup")
+        worker.start()
+        worker.join(self.cfg.followup_timeout_s)
+        if worker.is_alive() or "error" in box or not isinstance(box.get("out"), dict):
+            return False, None
+        return True, box["out"]
 
     def _next(self) -> str:
         if (reason := self._guard()):

@@ -117,13 +117,103 @@ def test_answer_cut_off_at_the_session_limit():
 
 
 def test_cost_cap_stops_the_session_but_still_says_goodbye():
-    meter = CostMeter(cap_usd=0.16)  # 0.15 reserve leaves room for about one short line
+    meter = CostMeter(cap_usd=0.19)  # 0.15 reserve leaves room for the intro and a question or two
     iv, voice, _ = make(meter=meter)
     r = iv.run()
     assert r.ended_reason == COST_CAP
-    assert r.questions_asked < len(iv.plan.questions)
+    assert 1 <= r.questions_asked < len(iv.plan.questions)
+    assert voice.spoken[0] == intro_text(iv.plan, iv.persona)
     assert voice.spoken[-1].startswith("I need to wrap up here")
-    assert r.cost["total_usd"] <= 0.16
+    assert r.cost["total_usd"] <= 0.19
+
+
+def test_a_session_that_cannot_afford_its_intro_says_nothing():
+    """Bug: the closing line used to play even when the intro was blocked, so the user heard an AI that had
+    never said it was one."""
+    meter = CostMeter(cap_usd=0.151)
+    iv, voice, _ = make(meter=meter)
+    r = iv.run()
+    assert r.ended_reason == COST_CAP and voice.spoken == [] and r.questions_asked == 0
+
+
+def test_long_answers_never_eat_into_the_debrief_reserve():
+    """Bug: STT for an answer was only counted after the answer, so a user who kept talking spent the reserve."""
+    meter = CostMeter(cap_usd=0.18)
+    iv, _, _ = make(meter=meter, answers=[("word " * 300, 117.0)], fast=FakeFastLLM(reply={"followup": "More?"}))
+    r = iv.run()
+    assert r.ended_reason == COST_CAP
+    closing = meter.tts_cost(iv.voice.spoken[-1])
+    assert meter.total_usd - closing <= meter.cap_usd - meter.reserve_usd + 1e-9
+
+
+class SlowFast(FakeFastLLM):
+    """A follow-up model that takes `delay` seconds of session time to answer."""
+
+    def __init__(self, clock, delay):
+        super().__init__(reply={"followup": "And what happened next?"})
+        self.clock, self.delay = clock, delay
+
+    def complete_json(self, *a, **k):
+        self.clock.advance(self.delay)
+        return super().complete_json(*a, **k)
+
+
+@pytest.mark.parametrize("delay", [10.0, 25.0, 40.0, 44.0])
+def test_slow_followup_model_never_leaves_a_question_without_time_to_answer(delay):
+    """Bug: time was checked before the follow-up call but not after, so a slow reply could still be asked
+    with a few seconds left. (Delays past followup_timeout_s cannot happen: the call is abandoned then.)"""
+    clock = FakeClock()
+    plan = build_plan("software", minutes=15, seed=1)
+    voice = FakeVoice(on_speak=lambda _t, s: clock.advance(s))
+    cfg = InterviewConfig()
+    iv = Interviewer(plan, get_persona("maya"), voice, ScriptedListener(clock, answers=[VAGUE]),
+                     SlowFast(clock, delay), CostMeter(), clock=clock, config=cfg)
+    r = iv.run()
+    assert r.elapsed_s <= 15 * 60 and r.turns[-1].kind == "wrapup"
+    for t in r.turns:
+        if t.speaker == "interviewer" and t.kind in ("main", "followup"):
+            assert 15 * 60 - t.end >= cfg.wrapup_reserve_s + cfg.min_answer_s - 1e-6
+
+
+def test_followup_model_that_hangs_falls_back_to_rules_in_time():
+    import threading
+    release = threading.Event()
+
+    class Hangs(FakeFastLLM):
+        def complete_json(self, *a, **k):
+            release.wait(5)
+            return {"followup": "late"}
+
+    iv, voice, _ = make(fast=Hangs(), answers=[VAGUE], config=InterviewConfig(followup_timeout_s=0.01))
+    try:
+        r = iv.run()
+    finally:
+        release.set()
+    assert r.ended_reason == COMPLETED and "late" not in voice.spoken
+    assert any("specific example" in t or "result" in t for t in voice.spoken)
+
+
+@pytest.mark.parametrize("reply", [["not", "an", "object"], "text", {"followup": 42}, {}])
+def test_malformed_followup_reply_never_breaks_the_loop(reply):
+    iv, _, _ = make(fast=FakeFastLLM(reply=lambda _s, _c: reply), answers=[VAGUE])
+    assert iv.run().ended_reason == COMPLETED
+
+
+def test_voice_failure_keeps_the_interview_going_in_captions():
+    class Broken(FakeVoice):
+        def synthesize_stream(self, text, persona):
+            raise RuntimeError("Text-to-speech failed (HTTP 503).")
+            yield
+
+    seen = []
+    clock = FakeClock()
+    plan = build_plan("software", minutes=15, seed=1)
+    iv = Interviewer(plan, get_persona("maya"), Broken(), ScriptedListener(clock, answers=[VAGUE]), None,
+                     CostMeter(), clock=clock, on_event=seen.append)
+    r = iv.run()
+    assert r.questions_asked == 5 and r.ended_reason == COMPLETED
+    assert any(e.kind == STATE and e.text == "voice_unavailable" for e in seen)
+    assert any(e.kind == CAPTION and "AI interviewer" in e.text for e in seen)
 
 
 def test_user_stop_ends_quietly_without_closing_line():

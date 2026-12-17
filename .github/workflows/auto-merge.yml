@@ -1,6 +1,7 @@
 name: Auto-merge
 
 # Turns on GitHub auto-merge for every PR opened by the repo owner (or Dependabot).
+# Gate changes (branches sec/... and chore/...) are NEVER auto-merged: the owner merges them by hand.
 # The PR then merges by itself (squash) as soon as the required "ci-passed" check
 # is green. If tests fail, nothing merges.
 
@@ -16,6 +17,7 @@ jobs:
   enable:
     if: >
       github.event.pull_request.draft == false &&
+      !startsWith(github.head_ref, 'sec/') && !startsWith(github.head_ref, 'chore/') &&
       (github.event.pull_request.user.login == github.repository_owner ||
        github.event.pull_request.user.login == 'dependabot[bot]')
     runs-on: ubuntu-latest

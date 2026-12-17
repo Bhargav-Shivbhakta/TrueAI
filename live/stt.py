@@ -16,12 +16,14 @@ DEEPGRAM_URL = "wss://api.deepgram.com/v1/listen"
 SAMPLE_RATE = 16_000
 
 
-def deepgram_url(language: str = "en", endpointing_ms: int = 600) -> str:
+def deepgram_url(language: str = "en", endpointing_ms: int = 600, filler_words: bool = False) -> str:
     params = {
         "model": "nova-3", "language": language, "encoding": "linear16", "sample_rate": SAMPLE_RATE,
         "channels": 1, "interim_results": "true", "punctuate": "true", "smart_format": "true",
         "endpointing": endpointing_ms,  # provider-side end-of-speech, matches our 0.6 s budget
     }
+    if filler_words:  # keep "um" and "uh" in the transcript (mock-interview filler counts need them)
+        params["filler_words"] = "true"
     return f"{DEEPGRAM_URL}?{urlencode(params)}"
 
 
@@ -45,8 +47,9 @@ class DeepgramStream:
     """One audio stream (interviewer or candidate) to Deepgram."""
 
     def __init__(self, speaker: str, api_key: str | None = None, connect: Callable | None = None,
-                 keepalive_s: float = 4.0):
+                 keepalive_s: float = 4.0, filler_words: bool = False):
         self.speaker = speaker
+        self.filler_words = filler_words
         self.keepalive_s = keepalive_s  # provider hangs up after ~10 s with no data
         self.api_key = api_key or os.getenv("DEEPGRAM_API_KEY")  # short-lived key minted per session
         self._connect = connect  # injectable for tests
@@ -59,7 +62,7 @@ class DeepgramStream:
             import websockets
             connect = websockets.connect
         headers = {"Authorization": f"Token {self.api_key}"}
-        async with connect(deepgram_url(), additional_headers=headers) as ws:
+        async with connect(deepgram_url(filler_words=self.filler_words), additional_headers=headers) as ws:
             loop = asyncio.get_running_loop()
             last_sent = [loop.time()]
             done_sending = asyncio.Event()

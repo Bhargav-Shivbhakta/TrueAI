@@ -310,3 +310,23 @@ def test_deepgram_keepalive_during_silence():
     texts = [json.loads(x)["type"] for x in ws.sent if isinstance(x, str)]
     assert "KeepAlive" in texts
     assert texts[-1] == "CloseStream"
+
+
+def test_filler_words_flag_reaches_the_stt_url_only_when_asked():
+    assert "filler_words" not in deepgram_url()
+    assert "filler_words=true" in deepgram_url(filler_words=True)
+
+
+def test_stream_asks_for_filler_words_only_when_built_with_the_flag():
+    urls = []
+
+    def connect(url, additional_headers):
+        urls.append(url)
+        return FakeWS([])
+
+    asyncio.run(DeepgramStream(INTERVIEWER, api_key="k", connect=connect).run(audio_chunks(1), lambda e: None))
+    asyncio.run(DeepgramStream(INTERVIEWER, api_key="k", connect=connect, filler_words=True)
+                .run(audio_chunks(1), lambda e: None))
+    assert "filler_words" not in urls[0]             # live mode: unchanged
+    assert urls[1] == deepgram_url(filler_words=True) and "filler_words=true" in urls[1]
+    assert urls[0] == deepgram_url()

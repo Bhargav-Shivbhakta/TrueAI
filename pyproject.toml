@@ -54,6 +54,7 @@ ignore = ["RUF001", "RUF005", "E741"]
 extend-immutable-calls = ["fastapi.Depends"]
 
 [tool.pytest.ini_options]
+pythonpath = ["."]   # tests import their shared helpers as tests._bridge_helpers, as bare `pytest` (CI) needs
 markers = ["voice_model: real Kokoro synthesis; runs only when TRUEAI_VOICE_MODEL_DIR points at a model folder"]
 
 [tool.coverage.run]

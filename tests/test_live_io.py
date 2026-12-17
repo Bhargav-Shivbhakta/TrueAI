@@ -167,3 +167,62 @@ def test_eval_harness_offline(tmp_path):
     import run_eval
     assert run_eval.main(["--out", str(tmp_path), "--enforce"]) == 0
     assert (tmp_path / "report.md").exists() and json.loads((tmp_path / "report.json").read_text())["failures"] == []
+
+
+class _FlakyStream:
+    """Fails `fail_times` times, then sends one interviewer line."""
+
+    def __init__(self, fail_times):
+        self.fail_times, self.calls = fail_times, 0
+
+    async def run(self, audio, on_event):
+        self.calls += 1
+        if self.calls <= self.fail_times:
+            raise ConnectionError("network dropped")
+        on_event(TranscriptEvent(speaker=INTERVIEWER, text="Tell me about yourself.", start=0.0, end=1.0,
+                                 is_final=True, speech_final=True))
+
+
+async def _no_audio():
+    if False:
+        yield b""
+
+
+def _quiet_session(tmp_path):
+    from types import SimpleNamespace
+
+    from live.consent import ConsentLog
+    from live.session import LiveSession
+
+    class _NoQuestion:
+        def detect(self, text, recent):
+            return SimpleNamespace(is_question=False)
+
+    log = ConsentLog(tmp_path / "consent.jsonl")
+    s = LiveSession(detector=_NoQuestion(), answerer=None, consent_log=log)
+    log.record(s.session_id, True)
+    return s
+
+
+def test_dropped_stream_reconnects_and_reports(tmp_path):
+    import asyncio
+
+    from live.runner import start_live
+
+    s, flaky, seen = _quiet_session(tmp_path), _FlakyStream(fail_times=1), []
+    asyncio.run(start_live(s, {INTERVIEWER: (flaky, _no_audio())}, on_status=seen.append, backoff_s=0))
+    assert flaky.calls == 2
+    assert len(s.stt_errors) == 1 and "reconnecting (1/3)" in s.stt_errors[0]
+    assert seen == s.stt_errors
+    assert [u.text for u in s.transcript] == ["Tell me about yourself."]
+
+
+def test_dead_stream_gives_up_loudly(tmp_path):
+    import asyncio
+
+    from live.runner import start_live
+
+    s, dead = _quiet_session(tmp_path), _FlakyStream(fail_times=99)
+    asyncio.run(start_live(s, {INTERVIEWER: (dead, _no_audio())}, max_retries=2, backoff_s=0))
+    assert dead.calls == 3
+    assert "gave up" in s.stt_errors[-1]

@@ -22,7 +22,7 @@ from ..config import (
 from ..db import Clock
 from ..errors import ApiError
 from ..logging_setup import get_logger
-from ..models import Account, Pass, Payment, StripeEvent
+from ..models import Account, CredentialLease, Pass, Payment, StripeEvent
 from ..security import new_id
 from ..stripe_gateway import Checkout, InvalidSignature, StripeFailure, StripeGateway
 
@@ -114,6 +114,17 @@ class Passes:
         """The newest paid, not-refunded pass, even if it just ended: lets the last session report its time."""
         return self.db.execute(select(Pass).where(Pass.account_id == account_id, Pass.status == "active")
                                .order_by(Pass.activated_at.desc()).limit(1)).scalar_one_or_none()
+
+    def pass_for_report(self, account_id: str, session_id: str) -> Pass | None:
+        """The pass a usage report belongs to: the one its session's leases were issued on, if any (even if it
+        ended or was refunded), else the newest one. A report for an old pass's session must never be booked on
+        a newer pass."""
+        leased_on = self.db.execute(select(CredentialLease.pass_id).where(
+            CredentialLease.account_id == account_id, CredentialLease.session_id == session_id,
+            CredentialLease.pass_id.is_not(None)).order_by(CredentialLease.issued_at.desc()).limit(1)).scalar()
+        if leased_on is not None:
+            return self.db.get(Pass, leased_on)
+        return self.latest_pass(account_id)
 
     def refundable_pass(self, account_id: str) -> Pass:
         """The pass a refund can still be asked for: open, or ended less than refund_grace_days ago."""

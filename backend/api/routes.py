@@ -136,11 +136,12 @@ def report_usage(body: UsageBody, ctx: Ctx = Depends(get_ctx), account: Account 
         # could label paid sessions "free_mock" so they never count against the pass or the refund.
         raise ApiError(409, "not_free_mock", "That session isn't your free mock interview, so it can't be "
                        "recorded as free.")
-    p = ctx.passes.latest_pass(account.id)
-    if (p is not None and body.kind != "free_mock"
-            and ctx.state.clock() >= p.expires_at + timedelta(seconds=ctx.state.settings.lease_seconds)):
+    p = ctx.passes.pass_for_report(account.id, body.session_id)
+    if p is not None and body.kind != "free_mock" and (
+            p.status != "active"
+            or ctx.state.clock() >= p.expires_at + timedelta(seconds=ctx.state.settings.lease_seconds)):
         # No lease can be issued after expiry and the last one lasts lease_seconds: after that no time can be
-        # added, so the refund quote is final.
+        # added, so the refund quote is final. A refunded pass is final at once.
         raise ApiError(409, "pass_ended", "Your pass ended, so no more time can be recorded on it.")
     rec, is_new = ctx.usage.report(account.id, p, body.session_id, body.kind, body.seconds, body.ai_cost_usd)
     return {"recorded": is_new, "session_id": rec.session_id, **_hours_json(ctx, account.id)}

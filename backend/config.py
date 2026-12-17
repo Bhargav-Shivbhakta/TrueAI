@@ -40,6 +40,11 @@ class Settings:
     anthropic_workspaces: str = ""        # TRUEAI_ANTHROPIC_WORKSPACES: "rule_id:workspace_id,rule_id:workspace_id"
     bedrock_role_arn: str = ""            # TRUEAI_BEDROCK_ROLE_ARN
 
+    @property
+    def lease_debit_seconds(self) -> int:
+        """Pass time each lease debits: the interval the app is told to renew at (a minute before it ends)."""
+        return max(1, self.lease_seconds - 60)
+
     @classmethod
     def from_env(cls, env=None) -> "Settings":
         env = os.environ if env is None else env

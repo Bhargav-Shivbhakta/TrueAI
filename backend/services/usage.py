@@ -1,8 +1,9 @@
 """Usage meter: hours used per pass, the 50-hour cap, and idempotent per-session reports."""
 
 from dataclasses import dataclass
+from datetime import timedelta
 
-from sqlalchemy import func, select
+from sqlalchemy import select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
@@ -10,7 +11,7 @@ from mock_interview.pricing import STT_USD_PER_MINUTE
 
 from ..db import Clock
 from ..errors import ApiError
-from ..models import Pass, UsageRecord
+from ..models import CredentialLease, Pass, UsageRecord
 
 MICRO = 1_000_000
 
@@ -35,14 +36,51 @@ class HoursLeft:
         return max(0, self.cap_seconds - self.used_seconds)
 
 
+def leased_seconds_by_session(db: Session, pass_id: str) -> dict[str, int]:
+    """Pass time the server itself handed out, per session: the union of each lease's debit window, so a
+    renewal that overlaps the previous lease is not counted twice."""
+    rows = db.execute(select(CredentialLease.session_id, CredentialLease.issued_at, CredentialLease.debit_seconds)
+                      .where(CredentialLease.pass_id == pass_id)
+                      .order_by(CredentialLease.session_id, CredentialLease.issued_at)).all()
+    out: dict[str, int] = {}
+    ends: dict[str, object] = {}
+    for sid, start, debit in rows:
+        stop, end = start + timedelta(seconds=debit), ends.get(sid)
+        add = debit if end is None or start >= end else max(0, int((stop - end).total_seconds()))
+        out[sid] = out.get(sid, 0) + add
+        ends[sid] = stop if end is None else max(end, stop)
+    return out
+
+
+@dataclass
+class PassUsage:
+    seconds: int
+    cost_micro: int
+
+
+def pass_usage(db: Session, pass_id: str) -> PassUsage:
+    """Per session: the larger of what the app reported and what the server leased, and the cost never below
+    the speech-to-text floor for that time. A modified app that never reports, reports zero, or uses a fresh
+    session id per lease still pays for every lease it took."""
+    reported = {sid: (s, c) for sid, s, c in db.execute(
+        select(UsageRecord.session_id, UsageRecord.seconds, UsageRecord.ai_cost_micro_usd)
+        .where(UsageRecord.pass_id == pass_id)).all()}
+    leased = leased_seconds_by_session(db, pass_id)
+    seconds = cost = 0
+    for sid in reported.keys() | leased.keys():
+        rs, rc = reported.get(sid, (0, 0))
+        s = max(rs, leased.get(sid, 0))
+        seconds += s
+        cost += max(rc, min_cost_micro(s))
+    return PassUsage(seconds, cost)
+
+
 def used_seconds(db: Session, pass_id: str) -> int:
-    return db.execute(select(func.coalesce(func.sum(UsageRecord.seconds), 0))
-                      .where(UsageRecord.pass_id == pass_id)).scalar_one()
+    return pass_usage(db, pass_id).seconds
 
 
 def used_cost_micro(db: Session, pass_id: str) -> int:
-    return db.execute(select(func.coalesce(func.sum(UsageRecord.ai_cost_micro_usd), 0))
-                      .where(UsageRecord.pass_id == pass_id)).scalar_one()
+    return pass_usage(db, pass_id).cost_micro
 
 
 def hours_left(db: Session, p: Pass) -> HoursLeft:

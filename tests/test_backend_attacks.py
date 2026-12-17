@@ -18,3 +18,62 @@ def test_only_the_claimed_free_mock_session_is_free(env):
     env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": "f1"})
     assert env.usage(h, "other", 600, 1.0, kind="free_mock").status_code == 409
     assert env.usage(h, "f1", 600, 0.2, kind="free_mock").status_code == 200
+
+
+def _lease(env, h, sid, kind="live"):
+    return env.client.post("/v1/session/credentials", headers=h, json={"session_id": sid, "kind": kind})
+
+
+def test_never_reporting_usage_still_uses_up_hours_and_refund(env):
+    """A modified app that takes leases and never reports usage got unlimited hours and a full refund."""
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    for _ in range(30):  # two hours of renewals at the 4-minute renew interval, one session
+        assert _lease(env, h, "s").status_code == 200
+        env.clock.advance(seconds=240)
+    hours = env.client.get("/v1/hours", headers=h).json()
+    assert hours["hours_left_seconds"] == PASS_SECONDS_CAP - 30 * 240
+    q = env.client.get("/v1/refunds/quote", headers=h).json()
+    assert q["ai_cost_micro_usd"] == round(30 * 240 / 60 * 0.0077 * 1_000_000)
+    assert q["refund_cents"] < 25000
+
+
+def test_fresh_session_id_per_lease_is_still_metered(env):
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    for i in range(10):
+        assert _lease(env, h, f"s{i}").status_code == 200
+        env.usage(h, f"s{i}", 0, 0.0)  # and reports zero for each
+        env.clock.advance(seconds=300)
+    assert env.client.get("/v1/hours", headers=h).json()["hours_left_seconds"] == PASS_SECONDS_CAP - 10 * 240
+
+
+def test_honest_report_longer_than_leases_wins_and_renewals_are_not_double_counted(env):
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    _lease(env, h, "s")
+    env.clock.advance(seconds=100)
+    _lease(env, h, "s")  # an early renewal overlaps the first lease
+    env.usage(h, "s", 1000, 0.5)
+    assert env.client.get("/v1/hours", headers=h).json()["hours_left_seconds"] == PASS_SECONDS_CAP - 1000
+    h2, _ = env.sign_in("b@example.com")
+    env.buy_pass(h2)
+    _lease(env, h2, "t")
+    env.clock.advance(seconds=100)
+    _lease(env, h2, "t")
+    env.usage(h2, "t", 30, 0.0)
+    # leases at 0 s and 100 s, each debiting 240 s: union is 340 s, not 480 s
+    assert env.client.get("/v1/hours", headers=h2).json()["hours_left_seconds"] == PASS_SECONDS_CAP - 340
+
+
+def test_leases_stop_when_leased_time_reaches_the_cap(env):
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    for i in range(4):
+        env.usage(h, f"big{i}", 12 * 3600, 5.0)
+    assert env.usage(h, "b", 2 * 3600 - 300, 1.0).status_code == 200
+    assert _lease(env, h, "s").status_code == 200   # 300 s left
+    env.clock.advance(seconds=240)
+    assert _lease(env, h, "s").status_code == 200   # 60 s left
+    env.clock.advance(seconds=240)
+    assert _lease(env, h, "s").status_code == 402

@@ -18,13 +18,13 @@ def test_cap_enforced_on_session_start(env):
     env.buy_pass(h)
     body = {"session_id": "s9", "kind": "live"}
     assert env.client.post("/v1/session/credentials", headers=h, json=body).status_code == 200
+    env.usage(h, "s9", 240, 0.1)  # the lease above debited 240 s; the report says the same
     for i in range(4):
         env.usage(h, f"big{i}", 12 * 3600, 5)
-    env.usage(h, "b", 2 * 3600 - 1, 5)
-    ok = env.client.post("/v1/session/credentials", headers=h, json=body)
+    env.usage(h, "b", 2 * 3600 - 241, 5)
+    ok = env.client.post("/v1/session/credentials", headers=h, json={"session_id": "s10", "kind": "live"})
     assert ok.status_code == 200 and ok.json()["max_seconds"] == 1
-    env.usage(h, "c", 1, 0)
-    r = env.client.post("/v1/session/credentials", headers=h, json=body)
+    r = env.client.post("/v1/session/credentials", headers=h, json={"session_id": "s11", "kind": "live"})
     assert r.status_code == 402 and "50 hours" in r.json()["error"]["message"]
     assert env.client.get("/v1/hours", headers=h).json()["hours_left_seconds"] == 0
 

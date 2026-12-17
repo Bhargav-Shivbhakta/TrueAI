@@ -113,11 +113,17 @@ class Refund(Base):
 
 
 class CredentialLease(Base):
-    """Who got a provider-credential lease and when. Nothing else: no session content, no token."""
+    """Who got a provider-credential lease, when, for which session and pass, and how much pass time it debits.
+    Nothing else: no session content, no token. This is the server's own usage meter: the hours cap and the
+    refund never rest on the app's report alone."""
     __tablename__ = "credential_leases"
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     account_id: Mapped[str] = mapped_column(ForeignKey("accounts.id", ondelete="CASCADE"), index=True)
     issued_at: Mapped[datetime] = mapped_column(UTCDateTime, index=True)
+    pass_id: Mapped[str | None] = mapped_column(ID, index=True)  # NULL for the free mock
+    session_id: Mapped[str] = mapped_column(String(64), default="", server_default="")
+    kind: Mapped[str] = mapped_column(String(12), default="", server_default="")
+    debit_seconds: Mapped[int] = mapped_column(Integer, default=0, server_default="0")
 
 
 class WorkspaceAssignment(Base):

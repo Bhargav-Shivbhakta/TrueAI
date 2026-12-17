@@ -21,7 +21,8 @@ class Leases:
     clock: Clock
     minter: CredentialMinter
 
-    def issue(self, account_id: str, session_id: str) -> tuple[list[ProviderCredentials], LeaseRequest]:
+    def issue(self, account_id: str, session_id: str, kind: str = "",
+              pass_id: str | None = None) -> tuple[list[ProviderCredentials], LeaseRequest]:
         now = self.clock()
         self._check_rate(account_id, now)
         req = LeaseRequest(account_id, session_id, self._shard(account_id), now, self.settings.lease_seconds,
@@ -31,7 +32,8 @@ class Leases:
         except NotImplementedError as e:
             raise ApiError(503, "keys_unavailable", "Live and mock sessions aren't available yet. "
                            "Try again later.") from e
-        self.db.add(CredentialLease(account_id=account_id, issued_at=now))
+        self.db.add(CredentialLease(account_id=account_id, issued_at=now, pass_id=pass_id, session_id=session_id,
+                                    kind=kind, debit_seconds=self.settings.lease_debit_seconds if pass_id else 0))
         self.db.commit()
         return creds, req
 

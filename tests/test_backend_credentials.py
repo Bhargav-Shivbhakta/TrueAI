@@ -132,12 +132,12 @@ def test_daily_cap_applies(env):
     assert r.status_code == 429 and "limit" in r.json()["error"]["message"]
 
 
-def test_lease_log_holds_only_user_and_time(env):
+def test_lease_log_holds_only_user_time_session_and_pass(env):
     h, _ = env.sign_in()
     env.buy_pass(h)
     env.client.post("/v1/session/credentials", headers=h, json={"session_id": "s", "kind": "live"})
     cols = {c.name for c in m.CredentialLease.__table__.columns}
-    assert cols == {"id", "account_id", "issued_at"}
+    assert cols == {"id", "account_id", "issued_at", "pass_id", "session_id", "kind", "debit_seconds"}
     with env.app.state.session_factory() as db:
         assert db.execute(select(func.count()).select_from(m.CredentialLease)).scalar_one() == 1
 

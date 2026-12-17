@@ -182,12 +182,14 @@ def session_credentials(body: CredentialsBody, request: Request, ctx: Ctx = Depe
         if ctx.state.quota_store.claim_session_id(account.id) != body.session_id:
             raise ApiError(403, "no_free_mock", "Start your free mock interview first, then ask again.")
         max_seconds = FREE_MINUTES * 60
+        pass_id = None
     else:
-        max_seconds = require_hours(ctx.db, ctx.passes.active_pass(account.id)).left_seconds
-    creds, req = ctx.leases.issue(account.id, body.session_id)
+        p = ctx.passes.active_pass(account.id)
+        max_seconds, pass_id = require_hours(ctx.db, p).left_seconds, p.id
+    creds, req = ctx.leases.issue(account.id, body.session_id, body.kind, pass_id)
     lease_s = ctx.state.settings.lease_seconds
     expires = req.now + timedelta(seconds=lease_s)
     return {"session_id": body.session_id, "max_seconds": max_seconds, "lease_seconds": lease_s,
-            "renew_after_seconds": lease_s - 60, "expires_at": expires.isoformat(),
+            "renew_after_seconds": ctx.state.settings.lease_debit_seconds, "expires_at": expires.isoformat(),
             "credentials": [{"provider": c.provider, "token": c.token, "expires_in_seconds": c.expires_in_seconds,
                              "details": c.details} for c in creds]}

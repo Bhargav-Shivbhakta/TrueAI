@@ -283,3 +283,18 @@ def test_ip_limiter_forgets_old_addresses(monkeypatch):
         t[0] += 1.0
     assert len(lim._hits) <= 100
     assert lim.allow("ip999", 1, 60) is False  # recent addresses are still limited
+
+
+def test_payment_for_a_deleted_account_is_kept_and_flagged(env):
+    """Checkout started, account deleted, then paid: the webhook said 'ignored' and no payment record existed."""
+    from sqlalchemy import select
+
+    from backend import models as m
+    h, _ = env.sign_in()
+    cid = _checkout(env, h)
+    env.client.delete("/v1/account", headers=h)
+    assert env.webhook(_paid(cid, "e1")).json()["result"] == "orphaned"
+    assert env.webhook(_paid(cid, "e2")).json()["result"] == "ignored"
+    with env.app.state.session_factory() as db:
+        pay = db.execute(select(m.Payment)).scalar_one()
+        assert pay.account_id is None and pay.amount_cents == 25000 and pay.checkout_session_id == cid

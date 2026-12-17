@@ -99,7 +99,9 @@ class Passes:
 
     def _activate(self, obj: dict, now) -> str:
         p = self.db.execute(select(Pass).where(Pass.checkout_session_id == obj.get("id"))).scalar_one_or_none()
-        if p is None or p.status != "pending":
+        if p is None:
+            return self._record_orphan(obj, now)
+        if p.status != "pending":
             return "ignored"
         if obj.get("amount_total") != p.amount_cents or str(obj.get("currency", "")).lower() != "usd":
             # Never activate (or later refund against) an amount we did not ask for. Left pending for a human.
@@ -115,3 +117,17 @@ class Passes:
                             payment_intent_id=str(obj.get("payment_intent") or ""),
                             amount_cents=p.amount_cents, currency="usd", paid_at=now))
         return "activated"
+
+    def _record_orphan(self, obj: dict, now) -> str:
+        """Paid, but the pass is gone (the account was deleted mid-checkout). Keep the payment record, with no
+        account link, and flag it so a person refunds it; never drop money silently."""
+        if not obj.get("id") or self.db.execute(select(Payment.id).where(
+                Payment.checkout_session_id == obj["id"])).first():
+            return "ignored"
+        self.db.add(Payment(id=new_id(), account_id=None, pass_id=str(obj.get("client_reference_id") or "")[:32],
+                            checkout_session_id=str(obj["id"])[:100],
+                            payment_intent_id=str(obj.get("payment_intent") or "")[:100],
+                            amount_cents=int(obj.get("amount_total") or 0),
+                            currency=str(obj.get("currency") or "")[:3], paid_at=now))
+        get_logger().warning("stripe_orphan_payment", extra={"event": "orphan_payment"})
+        return "orphaned"

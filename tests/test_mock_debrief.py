@@ -182,7 +182,7 @@ def test_sourced_lines_pass_the_check():
 def test_model_failure_still_returns_code_metrics_and_rule_feedback():
     d = build_debrief(result([Answer(0, "q", False, "It went fine.", 5.0)]), SAMPLE_PROFILE, FakeTopLLM(fail=True))
     assert d.feedback_source == "rules" and d.answers[0].stronger_answer is None
-    assert d.answers[0].feedback and "answered 1 questions" in d.overall
+    assert d.answers[0].feedback and "answered 1 question at" in d.overall
 
 
 def test_no_answers_means_no_model_call():

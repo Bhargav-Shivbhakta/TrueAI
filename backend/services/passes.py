@@ -7,7 +7,7 @@ from sqlalchemy import select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
-from ..config import PASS_DAYS, PASS_HOURS_CAP, PASS_PRICE_CENTS, PASS_SECONDS_CAP, Settings
+from ..config import PASS_DAYS, PASS_HOURS_CAP, PASS_PRICE_CENTS, PASS_SECONDS_CAP, REFUND_GRACE_DAYS, Settings
 from ..db import Clock
 from ..errors import ApiError
 from ..logging_setup import get_logger
@@ -15,27 +15,33 @@ from ..models import Account, Pass, Payment, StripeEvent
 from ..security import new_id
 from ..stripe_gateway import Checkout, InvalidSignature, StripeFailure, StripeGateway
 
-TERMS_VERSION = "2026-12-17"
+TERMS_VERSION = "2026-12-17.2"
 PAID_EVENTS = ("checkout.session.completed", "checkout.session.async_payment_succeeded")
 
 
-def terms_text() -> str:
+def _days(n: int) -> str:
+    return f"{n} day{'' if n == 1 else 's'}"
+
+
+def terms_text(grace_days: int = REFUND_GRACE_DAYS) -> str:
     price = PASS_PRICE_CENTS / 100
     return (
         f"TrueAI pass: ${price:,.0f}, one time. It gives you up to {PASS_HOURS_CAP} hours of live and mock "
         f"interview time for {PASS_DAYS} days (three weeks), counted from the moment your payment goes through.\n\n"
-        "Refunds: you can ask for a refund at any time during your three weeks. You get back what you paid minus the "
+        "Refunds: you can ask for a refund while your pass is open and for "
+        f"{_days(grace_days)} after it ends. You get back what you paid minus the "
         "AI cost of the hours you already used, measured by the usage meter in the app. If you haven't used "
         "anything, you get everything back. If the AI cost is more than you paid, the refund is $0. You never get "
-        "back more than you paid. One refund per pass, and your pass ends when it's refunded.\n\n"
+        "back more than you paid. One refund per pass, and your pass ends when it's refunded. After your pass "
+        "ends no more use can be added, so the refund amount stops changing.\n\n"
         "Your free 15-minute mock interview doesn't count toward the AI cost. You can see your hours left and "
         "this formula in the app at any time."
     )
 
 
-def terms_payload() -> dict:
-    return {"version": TERMS_VERSION, "text": terms_text(), "price_cents": PASS_PRICE_CENTS,
-            "hours": PASS_HOURS_CAP, "days": PASS_DAYS,
+def terms_payload(grace_days: int = REFUND_GRACE_DAYS) -> dict:
+    return {"version": TERMS_VERSION, "text": terms_text(grace_days), "price_cents": PASS_PRICE_CENTS,
+            "hours": PASS_HOURS_CAP, "days": PASS_DAYS, "refund_grace_days": grace_days,
             "refund_formula": "refund = paid - AI cost of hours used (never below 0, never above paid)"}
 
 
@@ -75,6 +81,17 @@ class Passes:
         """The newest paid, not-refunded pass, even if it just ended: lets the last session report its time."""
         return self.db.execute(select(Pass).where(Pass.account_id == account_id, Pass.status == "active")
                                .order_by(Pass.activated_at.desc()).limit(1)).scalar_one_or_none()
+
+    def refundable_pass(self, account_id: str) -> Pass:
+        """The pass a refund can still be asked for: open, or ended less than refund_grace_days ago."""
+        p = self.latest_pass(account_id)
+        if p is None:
+            raise ApiError(404, "no_pass", "You don't have an open pass to refund.")
+        days = self.settings.refund_grace_days
+        if self.clock() >= p.expires_at + timedelta(days=days):
+            raise ApiError(409, "refund_window_over", f"Your pass ended more than {_days(days)} "
+                           "ago, so it can no longer be refunded.")
+        return p
 
     def handle_webhook(self, payload: bytes, signature: str) -> str:
         """Returns "activated", "duplicate", "rejected" (wrong amount) or "ignored". 400 for a bad signature."""

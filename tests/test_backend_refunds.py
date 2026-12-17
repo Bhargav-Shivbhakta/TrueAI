@@ -61,7 +61,7 @@ def test_second_refund_blocked_by_database_even_if_pass_looks_open(env):
         from backend.services.passes import Passes
         passes = Passes(db, env.settings, env.clock, env.stripe)
         p = passes.active_pass(account_id)
-        refunds = Refunds(db, env.clock, env.stripe)
+        refunds = Refunds(db, env.clock, env.stripe, env.settings)
         refunds.request(account_id, p)
         p.status = "active"  # simulate a racing second request that still saw an open pass
         with pytest.raises(ApiError) as e:

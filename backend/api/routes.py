@@ -93,8 +93,8 @@ def delete_account(ctx: Ctx = Depends(get_ctx), account: Account = Depends(curre
 # ---- passes ---------------------------------------------------------------------------------------------
 
 @router.get("/passes/terms")
-def pass_terms():
-    return terms_payload()
+def pass_terms(ctx: Ctx = Depends(get_ctx)):
+    return terms_payload(ctx.state.settings.refund_grace_days)
 
 
 @router.post("/passes/checkout")
@@ -130,6 +130,11 @@ def report_usage(body: UsageBody, ctx: Ctx = Depends(get_ctx), account: Account 
         raise ApiError(409, "not_free_mock", "That session isn't your free mock interview, so it can't be "
                        "recorded as free.")
     p = ctx.passes.latest_pass(account.id)
+    if (p is not None and body.kind != "free_mock"
+            and ctx.state.clock() >= p.expires_at + timedelta(seconds=ctx.state.settings.lease_seconds)):
+        # No lease can be issued after expiry and the last one lasts lease_seconds: after that no time can be
+        # added, so the refund quote is final.
+        raise ApiError(409, "pass_ended", "Your pass ended, so no more time can be recorded on it.")
     rec, is_new = ctx.usage.report(account.id, p, body.session_id, body.kind, body.seconds, body.ai_cost_usd)
     return {"recorded": is_new, "session_id": rec.session_id, **_hours_json(ctx, account.id)}
 
@@ -160,15 +165,12 @@ def free_mock_finish(body: FreeMockFinishBody, ctx: Ctx = Depends(get_ctx),
 
 @router.get("/refunds/quote")
 def refund_quote(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
-    p = ctx.passes.active_pass(account.id)
-    if p is None:
-        raise ApiError(404, "no_pass", "You don't have an open pass to refund.")
-    return ctx.refunds.quote(p)
+    return ctx.refunds.quote(ctx.passes.refundable_pass(account.id))
 
 
 @router.post("/refunds")
 def request_refund(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
-    return ctx.refunds.request(account.id, ctx.passes.active_pass(account.id))
+    return ctx.refunds.request(account.id, ctx.passes.refundable_pass(account.id))
 
 
 # ---- provider credentials -------------------------------------------------------------------------------

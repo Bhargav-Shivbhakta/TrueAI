@@ -1,11 +1,13 @@
 """Refund = paid minus the AI cost of hours used, never below 0 and never above what was paid."""
 
 from dataclasses import dataclass
+from datetime import timedelta
 
 from sqlalchemy import delete, select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
+from ..config import Settings
 from ..db import Clock
 from ..errors import ApiError
 from ..models import Pass, Payment, Refund
@@ -24,11 +26,18 @@ class Refunds:
     db: Session
     clock: Clock
     stripe: StripeGateway
+    settings: Settings
 
     def quote(self, p: Pass) -> dict:
         cost = used_cost_micro(self.db, p.id)
+        now = self.clock()
         return {"paid_cents": p.amount_cents, "ai_cost_micro_usd": cost,
-                "refund_cents": refund_cents(p.amount_cents, cost)}
+                "refund_cents": refund_cents(p.amount_cents, cost),
+                "pass_open": now < p.expires_at,
+                "refund_open_until": (p.expires_at + timedelta(days=self.settings.refund_grace_days)).isoformat(),
+                # Leases stop at expiry; a lease issued just before it lasts at most lease_seconds, and a report
+                # for that last session is accepted for the same time. After that nothing can be added.
+                "final": now >= p.expires_at + timedelta(seconds=self.settings.lease_seconds)}
 
     def request(self, account_id: str, p: Pass | None) -> dict:
         if p is None:

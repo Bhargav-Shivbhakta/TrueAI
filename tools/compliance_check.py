@@ -16,7 +16,7 @@ from importlib import metadata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE_DIRS = ["copilot_core", "live", "app", "backend"]
+SOURCE_DIRS = ["copilot_core", "live", "mock_interview", "app", "backend"]
 TEXT_DIRS = SOURCE_DIRS + ["docs"]
 TEXT_FILES = ["README.md"]
 

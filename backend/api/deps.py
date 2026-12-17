@@ -8,6 +8,7 @@ from fastapi import Depends, Request
 from ..errors import ApiError
 from ..models import Account
 from ..services.auth import Auth
+from ..services.free_mock import FreeMock
 from ..services.passes import Passes
 from ..services.refunds import Refunds
 from ..services.usage import Usage
@@ -46,6 +47,9 @@ class Ctx:
     def refunds(self) -> Refunds:
         return Refunds(self.db, self.state.clock, self.state.stripe)
 
+    @property
+    def free_mock(self) -> FreeMock:
+        return FreeMock(self.state.quota_store)
 
 
 def get_ctx(request: Request, db=Depends(get_db)) -> Ctx:

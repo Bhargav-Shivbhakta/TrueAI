@@ -13,6 +13,20 @@ def test_usage_is_idempotent_per_session(env):
     assert r3["hours_left_seconds"] == 49 * 3600
 
 
+def test_usage_without_pass_rejected_but_free_mock_allowed(env):
+    h, _ = env.sign_in()
+    assert env.usage(h, "s1", 60, 0.1).status_code == 402
+    env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": "f1"})
+    assert env.usage(h, "f1", 600, 0.2, kind="free_mock").status_code == 200
+
+
+def test_free_mock_time_does_not_use_pass_hours(env):
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    env.usage(h, "f1", 900, 0.2, kind="free_mock")
+    assert env.client.get("/v1/hours", headers=h).json()["hours_left_seconds"] == 50 * 3600
+
+
 def test_cost_floor_blocks_under_reporting(env):
     h, _ = env.sign_in()
     env.buy_pass(h)

@@ -99,16 +99,17 @@ def test_delete_account_removes_everything_but_payments(env):
     h, _ = env.sign_in()
     env.buy_pass(h)
     env.usage(h, "s1", 600, 0.5)
+    env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": "m1"})
     assert env.client.delete("/v1/account", headers=h).status_code == 204
     from backend import models as m
     with env.app.state.session_factory() as db:
-        for table in (m.Account, m.AuthSession, m.Pass, m.UsageRecord, m.LoginCode):
+        for table in (m.Account, m.AuthSession, m.Pass, m.UsageRecord, m.FreeMockClaim, m.LoginCode):
             assert db.execute(select(table)).first() is None, table.__tablename__
         pay = db.execute(select(m.Payment)).scalar_one()
         assert pay.account_id is None and pay.amount_cents == 25000
     assert env.client.get("/v1/hours", headers=h).status_code == 401
 
 
-@pytest.mark.parametrize("path", ["/v1/hours", "/v1/refunds/quote", "/v1/passes/current"])
+@pytest.mark.parametrize("path", ["/v1/hours", "/v1/free-mock", "/v1/refunds/quote", "/v1/passes/current"])
 def test_protected_routes_need_sign_in(env, path):
     assert env.client.get(path).status_code == 401

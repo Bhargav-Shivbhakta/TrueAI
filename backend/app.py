@@ -14,6 +14,7 @@ from .db import Base, Clock, make_engine, make_session_factory, utcnow
 from .emailer import EmailSender, UnconfiguredEmailSender
 from .errors import ApiError
 from .middleware import RequestGuard
+from .services.free_mock import DbQuotaStore
 from .stripe_gateway import StripeGateway
 
 
@@ -51,6 +52,7 @@ def create_app(settings: Settings, *, stripe: StripeGateway, email: EmailSender 
     app.state.email = email or UnconfiguredEmailSender()
     app.state.engine = engine
     app.state.session_factory = make_session_factory(engine)
+    app.state.quota_store = DbQuotaStore(app.state.session_factory, clock)
     app.state.ip_limiter = IpLimiter()
     app.include_router(router)
     app.add_middleware(RequestGuard, max_body_bytes=settings.max_body_bytes)  # no CORS middleware: desktop client only

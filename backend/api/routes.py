@@ -2,11 +2,14 @@
 
 from fastapi import APIRouter, Depends, Request
 
+from ..config import FREE_GIVE_BACK_UNDER_SECONDS
 from ..emailer import EmailNotConfigured
 from ..errors import ApiError
 from ..models import Account
 from ..schemas import (
     CheckoutBody,
+    FreeMockClaimBody,
+    FreeMockFinishBody,
     RequestCodeBody,
     UsageBody,
     VerifyCodeBody,
@@ -101,6 +104,28 @@ def report_usage(body: UsageBody, ctx: Ctx = Depends(get_ctx), account: Account 
     p = ctx.passes.latest_pass(account.id)
     rec, is_new = ctx.usage.report(account.id, p, body.session_id, body.kind, body.seconds, body.ai_cost_usd)
     return {"recorded": is_new, "session_id": rec.session_id, **_hours_json(ctx, account.id)}
+
+
+# ---- free mock ------------------------------------------------------------------------------------------
+
+@router.get("/free-mock")
+def free_mock_status(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
+    return ctx.free_mock.status(account.id)
+
+
+@router.post("/free-mock/claim")
+def free_mock_claim(body: FreeMockClaimBody, ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
+    ctx.free_mock.claim(account.id, body.session_id, body.minutes)
+    return {"claimed": True, "minutes": body.minutes}
+
+
+@router.post("/free-mock/finish")
+def free_mock_finish(body: FreeMockFinishBody, ctx: Ctx = Depends(get_ctx),
+                     account: Account = Depends(current_account)):
+    given_back = ctx.free_mock.finish(account.id, body.session_id, body.seconds_used)
+    msg = (f"That was under {FREE_GIVE_BACK_UNDER_SECONDS // 60} minutes, so your free mock interview is back."
+           if given_back else "Your free mock interview is used.")
+    return {"given_back": given_back, "message": msg}
 
 
 # ---- refunds --------------------------------------------------------------------------------------------

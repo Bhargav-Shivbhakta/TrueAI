@@ -26,6 +26,9 @@ ALLOWED_HOSTS = {
     "api.deepgram.com",                           # speech-to-text
     "streaming.assemblyai.com", "api.assemblyai.com",
     "api.trueai.app",                             # our backend: accounts, billing, usage, keys ONLY
+    # Deliberately NOT listed: api.stripe.com and the credential-issuer host. backend/ reaches Stripe through the
+    # `stripe` SDK (no URL literal in our code) and its only literal host is api.deepgram.com (minters.py). Add a
+    # host here only in the PR whose code contains it as a literal; tests/test_compliance_hosts.py enforces that.
     "localhost", "127.0.0.1",
 }
 URL_RE = re.compile(r"""(?:https?|wss?)://([a-zA-Z0-9.-]+)""")

@@ -1,0 +1,21 @@
+{
+  "identifier": "default",
+  "description": "What the TrueAI window may ask the desktop shell to do.",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-set-size",
+    "core:window:allow-set-min-size",
+    "core:window:allow-inner-size",
+    "core:window:allow-scale-factor",
+    "core:window:allow-set-always-on-top",
+    "core:window:allow-set-focus",
+    "global-shortcut:allow-register",
+    "global-shortcut:allow-unregister",
+    "global-shortcut:allow-is-registered",
+    {
+      "identifier": "opener:allow-open-url",
+      "allow": [{ "url": "ms-settings:*" }, { "url": "x-apple.systempreferences:*" }]
+    }
+  ]
+}

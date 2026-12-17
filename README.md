@@ -64,7 +64,7 @@ pytest
 
 - **Phase 2:** live engine (audio capture, streaming speech-to-text, question detection, streamed answers grounded in the cards, consent checkbox)
 - **Phase 3:** mock interviews and debriefs
-- **Phase 4:** desktop app (Tauri), billing, usage cap and refunds
+- **Phase 4:** desktop app (Tauri), billing, usage cap and refunds. The app shell is in `app/` and its engine bridge in `app_bridge/` (see [docs/APP_BRIDGE.md](docs/APP_BRIDGE.md), [app/README.md](app/README.md)).
 
 ## GitHub and auto-merge
 

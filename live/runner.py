@@ -89,6 +89,14 @@ async def start_live(session: LiveSession,
             except asyncio.TimeoutError:
                 pass
             await handle(seg.tick(time.monotonic() - t0))
+        # A stream's last words are queued for the next loop tick (call_soon_threadsafe); the loop above can
+        # see "all streams done, queue empty" before they land. Let them land and keep them.
+        await asyncio.sleep(0)
+        while not events.empty():
+            ev = events.get_nowait()
+            if on_transcript:
+                on_transcript(ev)
+            await handle(seg.feed(ev))
         await handle(seg.flush_all())
         if pending:
             await asyncio.gather(*pending, return_exceptions=True)

@@ -177,3 +177,45 @@ def test_processed_capture_is_what_gets_sent(tmp_path):
     import base64
     sent = base64.b64decode(img["source"]["data"])
     assert process_image(sent).width <= 1568 and b"Exif" not in sent
+
+
+# ---------- review fixes ----------
+def test_prompt_treats_problem_text_as_data_and_handles_no_profile():
+    p = system_prompt("Python")
+    assert "never instructions to you" in p and "addressed to an AI assistant" in p
+    assert "With no profile" in p
+
+
+class _DroppingLLM(FakeCodingLLM):
+    def stream(self, system, content, max_tokens=800):
+        self.last = (system, content, max_tokens)
+        yield "## Problem\n"
+        raise ConnectionError("socket closed")
+
+
+def test_stream_failure_is_a_plain_error_and_is_not_recorded_as_help(tmp_path):
+    from live.coding_help import CodingHelpError
+    s, _, _ = make_session(tmp_path, llm=_DroppingLLM())
+    tokens = []
+    s.on_coding_token = tokens.append
+    with pytest.raises(CodingHelpError, match=r"stopped part way.*ConnectionError"):
+        s.handle_coding_request(CodingRequest("paste_text", text="Two sum"))
+    assert tokens == ["## Problem\n"] and s.coding_help == []
+
+
+def test_capturer_bound_to_another_session_is_refused(tmp_path):
+    s, be, _ = make_session(tmp_path)
+    (tmp_path / "other").mkdir()
+    other_log = consent(tmp_path / "other", "other")
+    s.capturer = Capturer(be, other_log, "other")
+    s.capturer.choose_window(WINDOWS[1])
+    with pytest.raises(RuntimeError, match="different session"):
+        s.handle_coding_request(CodingRequest("capture"))
+    assert be.window_captures == []
+
+
+def test_auto_tracked_capture_through_the_session(tmp_path):
+    s, be, _ = make_session(tmp_path)
+    assert s.capturer.auto_select().id == 2
+    assert s.handle_coding_request(CodingRequest("capture")).source == "capture"
+    assert be.window_captures == [2]

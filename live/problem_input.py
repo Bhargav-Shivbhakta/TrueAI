@@ -14,6 +14,7 @@ from copilot_core import config
 from .imaging import ImageRejected, ProcessedImage, process_image
 
 CAPTURE, UPLOAD, CLIPBOARD, TEXT = "capture", "upload", "clipboard", "text"
+NOTE_MAX_CHARS = 2_000  # the short note typed next to a picture
 
 
 @dataclass(frozen=True)
@@ -52,28 +53,41 @@ class SystemClipboard:
         if got is None:
             return None
         if isinstance(got, list):  # a copied file: use its bytes if it is a picture
-            return Path(got[0]).read_bytes() if got else None
+            return _read_capped(Path(got[0])) if got else None
         buf = io.BytesIO()
         got.save(buf, "PNG")
         return buf.getvalue()
 
 
+def _read_capped(p: Path) -> bytes:
+    """Read a user-chosen file, refusing folders, missing files and anything over the upload limit."""
+    name = p.name or "that file"
+    if not p.is_file():
+        raise ImageRejected(f"We could not find {name}. Pick the file again.")
+    if p.stat().st_size > config.UPLOAD_MAX_BYTES:
+        raise ImageRejected(f"{name} is over {config.UPLOAD_MAX_BYTES // 1_000_000} MB. Use a screenshot instead.")
+    return p.read_bytes()
+
+
+def _note(note: str) -> str:
+    note = (note or "").strip()
+    if len(note) > NOTE_MAX_CHARS:
+        raise ValueError(f"The note is over {NOTE_MAX_CHARS:,} characters. Keep it to a line or two.")
+    return note
+
+
 def from_capture(image: ProcessedImage, note: str = "") -> ProblemInput:
-    return ProblemInput(CAPTURE, image=image, text=note.strip())
+    return ProblemInput(CAPTURE, image=image, text=_note(note))
 
 
 def from_bytes(data: bytes, source: str = UPLOAD, note: str = "") -> ProblemInput:
-    return ProblemInput(source, image=process_image(data), text=note.strip())
+    note = _note(note)  # checked before the picture is decoded
+    return ProblemInput(source, image=process_image(data), text=note)
 
 
 def from_file(path: str | Path, note: str = "") -> ProblemInput:
     """Photo or screenshot from disk. The type comes from the bytes, so a wrong extension is harmless."""
-    p = Path(path)
-    if not p.is_file():
-        raise ImageRejected(f"We could not find {p.name}. Pick the file again.")
-    if p.stat().st_size > config.UPLOAD_MAX_BYTES:
-        raise ImageRejected(f"{p.name} is over {config.UPLOAD_MAX_BYTES // 1_000_000} MB. Use a screenshot instead.")
-    return from_bytes(p.read_bytes(), UPLOAD, note)
+    return from_bytes(_read_capped(Path(path)), UPLOAD, note)
 
 
 def from_clipboard(reader: ClipboardReader, note: str = "") -> ProblemInput:

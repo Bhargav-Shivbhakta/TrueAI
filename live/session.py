@@ -12,7 +12,14 @@ from dataclasses import dataclass, field
 from . import problem_input
 from .answerer import Answerer, unsourced_claims
 from .capture import Capturer
-from .coding_help import CodingHelp, CodingHelper, found_sections, prose_unsourced, resolve_language
+from .coding_help import (
+    CodingHelp,
+    CodingHelper,
+    CodingHelpError,
+    found_sections,
+    prose_unsourced,
+    resolve_language,
+)
 from .consent import ConsentLog, require_consent
 from .detector import QuestionDetector
 from .events import (
@@ -117,6 +124,8 @@ class LiveSession:
         if req.kind == CAPTURE_REQUEST:
             if self.capturer is None:
                 raise RuntimeError("Capture is not set up for this session.")
+            if self.capturer.session_id != self.session_id or self.capturer.consent_log is not self.consent_log:
+                raise RuntimeError("Capture is set up for a different session. Restart live mode and try again.")
             problem = problem_input.from_capture(self.capturer.trigger(), req.text)
         elif req.kind == UPLOAD_REQUEST:
             problem = problem_input.from_file(req.path or "", req.text)
@@ -129,10 +138,14 @@ class LiveSession:
         else:
             raise ValueError(f"Unknown coding request: {req.kind}")
         parts = []
-        for token in self.coding_helper.stream(problem, language):
-            parts.append(token)
-            if self.on_coding_token:
-                self.on_coding_token(token)
+        try:
+            for token in self.coding_helper.stream(problem, language):
+                parts.append(token)
+                if self.on_coding_token:
+                    self.on_coding_token(token)
+        except Exception as e:  # network drop, rate limit, API outage: say so, never fail silently
+            raise CodingHelpError(f"Coding help stopped part way ({type(e).__name__}). Check your connection "
+                                  "and press capture (or send) again.") from e
         text = "".join(parts).strip()
         help_ = CodingHelp(text, language, problem.source, unsourced=prose_unsourced(text),
                            sections=found_sections(text))

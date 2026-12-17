@@ -9,6 +9,12 @@ from dataclasses import dataclass
 
 from copilot_core import config
 
+# Decoded size limit. A 25 MB file can still decode to gigabytes (a 15000x10000 blank PNG is ~0.4 MB on disk
+# and ~1 GB in memory), so pixels are checked from the header before anything is decoded. 64 MP covers
+# 48 MP phone photos and a 3x4K-monitor screenshot.
+MAX_PIXELS = 64_000_000
+_PIL_FORMATS = {"png": "PNG", "jpeg": "JPEG", "gif": "GIF", "webp": "WEBP", "heic": "HEIF", "bmp": "BMP"}
+
 
 class ImageRejected(ValueError):
     """The image cannot be used; the message says what to do next."""
@@ -54,9 +60,14 @@ def _load(data: bytes):
     if kind == "heic":
         _open_heic()
     try:
-        img = Image.open(io.BytesIO(data))
+        img = Image.open(io.BytesIO(data), formats=[_PIL_FORMATS[kind]])  # only the decoder the bytes call for
+    except Exception as e:  # corrupt or truncated header
+        raise ImageRejected(f"We could not open that picture ({type(e).__name__}). Try a fresh screenshot.") from e
+    if img.width * img.height > MAX_PIXELS:
+        raise ImageRejected("That picture is too large to open. Crop it or take a screenshot of just the problem.")
+    try:
         img.load()
-    except Exception as e:  # corrupt file, decompression bomb, truncated download
+    except Exception as e:  # corrupt pixel data, truncated download
         raise ImageRejected(f"We could not open that picture ({type(e).__name__}). Try a fresh screenshot.") from e
     return ImageOps.exif_transpose(img)  # phone photos: rotate upright before the orientation tag is dropped
 

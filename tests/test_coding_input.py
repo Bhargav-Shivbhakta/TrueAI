@@ -165,3 +165,101 @@ def test_problem_input_needs_something():
 def test_capture_input_keeps_note():
     out = process_image(make_image())
     assert problem_input.from_capture(out, " note ").text == "note"
+
+
+# ---------- review fixes: metadata, decoded-size cap, clipboard files, notes ----------
+GPS = {1: "N", 2: (32.0, 46.0, 30.5), 3: "W", 4: (117.0, 4.0, 12.0)}  # a real-looking home location
+XMP = b'<x:xmpmeta xmlns:x="adobe:ns:meta/">SecretXMP</x:xmpmeta>'
+LEAKS = (b"Secret", b"Exif", b"GPS", b"iCCP", b"eXIf", b"tEXt", b"iTXt", b"zTXt", b"xmpmeta")
+
+
+def _photo_with_everything(fmt: str, size=(300, 200), noisy=False) -> bytes:
+    import os
+
+    from PIL import ImageCms
+    from PIL.PngImagePlugin import PngInfo
+    img = (Image.frombytes("RGB", size, os.urandom(size[0] * size[1] * 3)) if noisy
+           else Image.new("RGB", size, (10, 20, 30)))
+    ex = Image.Exif()
+    ex[0x010F] = "SecretPhoneMaker"
+    ex[0x8825] = GPS
+    icc = ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes()
+    kw = {"exif": ex.tobytes(), "icc_profile": icc}
+    if fmt == "PNG":
+        meta = PngInfo()
+        meta.add_text("Author", "SecretAuthor")
+        meta.add_itxt("Description", "SecretItxt", zip=True)
+        kw["pnginfo"] = meta
+    else:
+        kw["xmp"] = XMP
+    buf = io.BytesIO()
+    img.save(buf, fmt, **kw)
+    raw = buf.getvalue()
+    src = Image.open(io.BytesIO(raw))
+    assert src.getexif().get_ifd(0x8825) == GPS and src.info.get("icc_profile")  # the input really has them
+    return raw
+
+
+@pytest.mark.parametrize("fmt", ["JPEG", "PNG", "WEBP"])
+def test_gps_exif_icc_xmp_and_text_chunks_never_leave(fmt):
+    out = process_image(_photo_with_everything(fmt)).data
+    back = Image.open(io.BytesIO(out))
+    assert not dict(back.getexif()) and not back.info.get("icc_profile") and not back.info.get("exif")
+    assert [s for s in LEAKS if s in out] == []
+
+
+def test_metadata_is_stripped_on_the_jpeg_fallback_path_too():
+    out = process_image(_photo_with_everything("JPEG", (800, 600), noisy=True), max_bytes=100_000)
+    assert out.media_type == "image/jpeg" and [s for s in LEAKS if s in out.data] == []
+
+
+def test_decoded_pixel_cap_is_checked_before_decoding(monkeypatch):
+    from PIL import ImageFile
+    raw = make_image((200, 200))
+    monkeypatch.setattr(imaging, "MAX_PIXELS", 100 * 100)
+    loads = []
+    monkeypatch.setattr(ImageFile.ImageFile, "load", lambda self: loads.append(1))
+    with pytest.raises(ImageRejected, match="too large to open"):
+        process_image(raw)
+    assert loads == []          # rejected from the header alone
+
+
+def test_header_type_mismatch_is_refused():
+    png_header_jpeg_body = b"\x89PNG\r\n\x1a\n" + make_image(fmt="JPEG")
+    with pytest.raises(ImageRejected, match="could not open"):
+        process_image(png_header_jpeg_body)
+
+
+def test_copied_file_on_clipboard_is_size_capped(tmp_path, monkeypatch):
+    from PIL import ImageGrab
+    big = tmp_path / "movie.mov"
+    big.write_bytes(b"\x00" * 100)
+    monkeypatch.setattr(problem_input.config, "UPLOAD_MAX_BYTES", 10)
+    monkeypatch.setattr(ImageGrab, "grabclipboard", lambda: [str(big)])
+    with pytest.raises(ImageRejected, match="MB"):
+        problem_input.SystemClipboard().read_image()
+    monkeypatch.setattr(ImageGrab, "grabclipboard", lambda: [str(tmp_path)])   # a copied folder
+    with pytest.raises(ImageRejected, match="could not find"):
+        problem_input.SystemClipboard().read_image()
+
+
+def test_system_clipboard_image_and_empty(monkeypatch):
+    from PIL import ImageGrab
+    monkeypatch.setattr(ImageGrab, "grabclipboard", lambda: Image.new("RGB", (30, 30)))
+    assert problem_input.SystemClipboard().read_image().startswith(b"\x89PNG")
+    monkeypatch.setattr(ImageGrab, "grabclipboard", lambda: None)
+    assert problem_input.SystemClipboard().read_image() is None
+    monkeypatch.setattr(ImageGrab, "grabclipboard", lambda: [])
+    assert problem_input.SystemClipboard().read_image() is None
+
+
+def test_note_next_to_a_picture_is_capped():
+    with pytest.raises(ValueError, match="note is over"):
+        problem_input.from_bytes(make_image(), note="x" * (problem_input.NOTE_MAX_CHARS + 1))
+    with pytest.raises(ValueError, match="note is over"):
+        problem_input.from_capture(process_image(make_image()), "x" * (problem_input.NOTE_MAX_CHARS + 1))
+
+
+def test_empty_upload_path_message_is_readable():
+    with pytest.raises(ImageRejected, match="could not find that file"):
+        problem_input.from_file("")

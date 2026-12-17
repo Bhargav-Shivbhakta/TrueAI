@@ -3,16 +3,38 @@
   "title": "Construction management, estimating and inspection",
   "soc": "47-0000",
   "sources": [
-    {"title": "CMAA: CM core competencies (Standards of Practice subject areas)", "url": "https://cmaanet.org/cm-core-competencies"},
-    {"title": "Workable: Construction manager interview questions", "url": "https://resources.workable.com/construction-manager-interview-questions"},
-    {"title": "Workable: Construction estimator interview questions", "url": "https://resources.workable.com/construction-estimator-interview-questions"},
-    {"title": "ICC: B1 Residential Building Inspector exam content outline", "url": "https://www.iccsafe.org/wp-content/uploads/b1_content.pdf"},
-    {"title": "ICC Building Safety Journal: Ask me anything, your questions about inspections answered", "url": "https://www.iccsafe.org/building-safety-journal/bsj-dives/ask-me-anything-your-questions-about-inspections-and-more-answered-06-24-2026/"},
-    {"title": "MockQuestions: Building inspector interview questions", "url": "https://www.mockquestions.com/position/Building+Inspector/interview/"}
+    {
+      "title": "CMAA: CM core competencies (Standards of Practice subject areas)",
+      "url": "https://cmaanet.org/cm-core-competencies"
+    },
+    {
+      "title": "Workable: Construction manager interview questions",
+      "url": "https://resources.workable.com/construction-manager-interview-questions"
+    },
+    {
+      "title": "Workable: Construction estimator interview questions",
+      "url": "https://resources.workable.com/construction-estimator-interview-questions"
+    },
+    {
+      "title": "ICC: B1 Residential Building Inspector exam content outline",
+      "url": "https://www.iccsafe.org/wp-content/uploads/b1_content.pdf"
+    },
+    {
+      "title": "ICC Building Safety Journal: Ask me anything, your questions about inspections answered",
+      "url": "https://www.iccsafe.org/building-safety-journal/bsj-dives/ask-me-anything-your-questions-about-inspections-and-more-answered-06-24-2026/"
+    },
+    {
+      "title": "MockQuestions: Building inspector interview questions",
+      "url": "https://www.mockquestions.com/position/Building+Inspector/interview/"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Construction managers",
+      "url": "https://www.bls.gov/ooh/management/construction-managers.htm"
+    }
   ],
   "topics": [
     "planning and scheduling (CPM, critical path, recovering a late schedule)",
-    "cost management, budgets and earned value",
+    "cost management: budgets, pay applications and retainage",
     "contract administration: delivery methods, contract types, change orders, RFIs and submittals",
     "quantity takeoff, bid preparation and estimating software",
     "quality control and closeout",
@@ -24,19 +46,19 @@
   "notes": "Interviews here are less about swinging a hammer and more about running the paper and the people: schedules, budgets, contracts and change, plus estimating math for estimators and code-book knowledge and public-facing judgment for inspectors. Inspector panels also probe integrity, since they enforce code against contractors who want to pass.",
   "questions": {
     "knowledge": [
-      "On a CPM schedule, what is total float, and what does it mean when an activity has zero float?",
+      "On a CPM schedule, what's the difference between a finish-to-start and a start-to-start relationship, and what does adding a lag to one do?",
       "What's the difference between a lump-sum contract, cost-plus with a guaranteed maximum price, and a unit-price contract, and who carries the cost risk in each?",
       "Explain the difference between an RFI, a submittal and a change order.",
       "How many cubic yards of concrete does a 100-by-50-foot slab at 6 inches thick need, before waste?",
       "How would you build a bid on a commercial job from the drawings, from quantity takeoff through overhead, profit and contingency?",
-      "If earned value is below planned value at the monthly review, what does that tell you, and how is the schedule performance index calculated?",
+      "A sub on a $400,000 subcontract bills 60 percent complete, the contract holds 10 percent retainage, and they've already been paid $180,000. How much is due on this pay application?",
       "Under the IRC, what does an emergency escape and rescue opening in a sleeping room have to provide?",
       "What's the difference between fireblocking and draftstopping, and where would you expect to see each on a framing inspection?"
     ],
     "hypothetical": [
       "If a sub told you they had already installed ductwork that doesn't match the approved submittal, what would you do?",
       "The owner asks your superintendent for a change on site and wants it done by Friday, with nothing in writing. How would you handle it?",
-      "Suppose the steel package is three weeks late and it's on the critical path. What would you do to protect the completion date?",
+      "If the city inspector red-tagged the framing the day before drywall was scheduled to start, what would you do to keep the job moving?",
       "If a contractor insisted the engineer had approved a framing change that isn't on the stamped plans, how would you handle the inspection?",
       "What would you do if a contractor offered you tickets to a game the week before their final inspection?",
       "How do you handle a superintendent and a subcontractor's foreman who are arguing in front of the crew?",

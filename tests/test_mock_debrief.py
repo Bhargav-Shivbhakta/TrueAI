@@ -163,3 +163,45 @@ def test_no_answers_means_no_model_call():
     top = FakeTopLLM()
     d = build_debrief(result([]), SAMPLE_PROFILE, top)
     assert top.calls == [] and d.summary == {"questions_answered": 0} and "No answers" in d.overall
+
+
+class RecordingTop(FakeTopLLM):
+    def complete_json(self, system, content, max_tokens=6000, retries=1):
+        self.max_tokens, self.retries = max_tokens, retries
+        return super().complete_json(system, content, max_tokens, retries)
+
+
+def _answered():
+    return result([Answer(0, "Tell me about a time you improved performance.", False, STAR_ANSWER, 30.0)])
+
+
+def test_debrief_worst_case_bill_fits_under_the_cap():
+    """Bug: the debrief asked for 6,000 output tokens (about $0.12 alone) whatever was left under the cap,
+    and allowed a full-price JSON retry, so a long profile could push the session over its cap."""
+    from mock.debrief import DEBRIEF_SYSTEM as system
+    from mock.pricing import worst_case_llm_usd
+    meter = CostMeter(cap_usd=1.0)
+    meter.add_tts("x" * 28_500)  # $0.855 spent: $0.145 left
+    top = RecordingTop()
+    profile = SAMPLE_PROFILE * 20
+    build_debrief(_answered(), profile, top, meter)
+    _, content = stronger_answer_prompt(compute_metrics(_answered()), profile)
+    chars = len(system) + sum(len(b["text"]) for b in content)
+    assert top.retries == 0
+    assert worst_case_llm_usd("claude-opus-5-5", chars, top.max_tokens) <= 0.145 + 1e-9
+
+
+def test_no_room_under_the_cap_means_rule_feedback_and_no_model_call():
+    meter = CostMeter(cap_usd=1.0)
+    meter.add_tts("x" * 33_000)  # $0.99 spent
+    top = RecordingTop()
+    d = build_debrief(_answered(), SAMPLE_PROFILE, top, meter)
+    assert d.feedback_source == "rules" and top.calls == []
+    assert d.answers[0].metrics["words"] > 0
+
+
+def test_debrief_without_a_meter_uses_the_full_budget():
+    top = RecordingTop()
+    build_debrief(_answered(), SAMPLE_PROFILE, top)
+    from mock.debrief import DEBRIEF_MAX_TOKENS
+    assert top.max_tokens == DEBRIEF_MAX_TOKENS

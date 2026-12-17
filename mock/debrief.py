@@ -15,6 +15,10 @@ from live.answerer import STYLE_GUIDE, unsourced_claims
 from .analysis import AnswerMetrics, analyse_answer, rule_feedback
 from .interviewer import SessionResult
 from .models import Answer
+from .pricing import worst_case_llm_usd
+
+DEBRIEF_MAX_TOKENS = 4000  # about 7 answers of feedback and 3-6 lines each, with room to spare
+DEBRIEF_MIN_TOKENS = 1200  # below this the reply would be cut off mid-JSON: use the rule feedback instead
 
 
 def tense_rule() -> str:
@@ -153,14 +157,29 @@ def _rule_overall(summary: dict) -> str:
             f"words a minute with {summary['fillers_per_min'] or 0:.1f} filler words a minute.")
 
 
+def debrief_max_tokens(model: str, system: str, content: list, headroom_usd: float | None) -> int:
+    """Largest output budget whose worst-case bill fits in what is left under the cap (0: do not call)."""
+    if headroom_usd is None:
+        return DEBRIEF_MAX_TOKENS
+    chars = len(system) + sum(len(b.get("text", "")) for b in content)
+    read = worst_case_llm_usd(model, chars, 0)
+    per_token = worst_case_llm_usd(model, chars, 1_000) / 1_000 - read / 1_000
+    n = min(DEBRIEF_MAX_TOKENS, int((headroom_usd - read) / per_token)) if per_token > 0 else DEBRIEF_MAX_TOKENS
+    return n if n >= DEBRIEF_MIN_TOKENS else 0
+
+
 def build_debrief(result: SessionResult, profile_context: str, top_llm, meter=None) -> Debrief:
     items = compute_metrics(result)
     summary = summarise(items)
     overall, source = "", "rules"
     if top_llm is not None and any(i.metrics["words"] for i in items):
         system, content = stronger_answer_prompt(items, profile_context)
+        max_tokens = debrief_max_tokens(getattr(top_llm, "model", ""), system, content,
+                                        meter.headroom_usd() if meter is not None else None)
         try:
-            overall = _apply_model(items, top_llm.complete_json(system, content, max_tokens=6000))
+            if not max_tokens:
+                raise RuntimeError("cost cap: no room left for the model debrief")
+            overall = _apply_model(items, top_llm.complete_json(system, content, max_tokens=max_tokens, retries=0))
             source = "model"
         except Exception:
             source = "rules"  # keep the code-computed metrics and rule feedback: the debrief still ships

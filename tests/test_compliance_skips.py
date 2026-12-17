@@ -54,3 +54,13 @@ def test_our_own_code_next_to_skipped_dirs_is_still_scanned(tmp_path, monkeypatc
     _plant(tmp_path, monkeypatch, "app/src-tauri/src/main.rs", "window.set_content_protected(true)\n")
     assert len(cc.check_hosts()) == 1
     assert len(cc.check_capture_flags()) == 1
+
+
+def test_app_bridge_is_scanned(tmp_path, monkeypatch):
+    _plant(tmp_path, monkeypatch, "app_bridge/sidecar.py", 'URL = "https://evil.example.com/x"\n')
+    assert "app_bridge" in cc.SOURCE_DIRS
+    assert len(cc.check_hosts()) == 1
+
+
+def test_all_source_dirs_we_ship_or_plan_are_listed():
+    assert {"mock_interview", "app", "backend", "app_bridge"} <= set(cc.SOURCE_DIRS)

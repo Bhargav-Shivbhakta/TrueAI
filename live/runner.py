@@ -6,6 +6,7 @@ transcript.
 """
 
 import asyncio
+import dataclasses
 import time
 from collections.abc import AsyncIterator, Callable
 
@@ -38,8 +39,16 @@ async def start_live(session: LiveSession,
     async def run_stt(speaker: str, stt, audio):
         """Reconnect a dropped stream a few times; if it stays down, tell the user instead of going quiet."""
         for attempt in range(max_retries + 1):
+            # The provider's clock restarts at 0 on every new connection: shift onto session time.
+            offset = 0.0 if attempt == 0 else time.monotonic() - t0
+
+            def push_shifted(ev: TranscriptEvent, offset=offset):
+                if offset:
+                    ev = dataclasses.replace(ev, start=ev.start + offset, end=ev.end + offset)
+                push(ev)
+
             try:
-                await stt.run(audio, push)
+                await stt.run(audio, push_shifted)
                 return
             except asyncio.CancelledError:
                 raise
@@ -58,10 +67,15 @@ async def start_live(session: LiveSession,
 
     stt_tasks = [asyncio.create_task(run_stt(spk, stt, audio)) for spk, (stt, audio) in streams.items()]
     pending: set[asyncio.Task] = set()
+    one_at_a_time = asyncio.Lock()  # answers never interleave; transcript keeps spoken order
+
+    async def handle_in_order(utt):
+        async with one_at_a_time:
+            await asyncio.to_thread(session.handle_utterance, utt)
 
     async def handle(utts):
         for utt in utts:
-            task = asyncio.create_task(asyncio.to_thread(session.handle_utterance, utt))
+            task = asyncio.create_task(handle_in_order(utt))
             pending.add(task)
             task.add_done_callback(pending.discard)
 

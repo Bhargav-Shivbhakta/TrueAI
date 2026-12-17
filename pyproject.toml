@@ -25,13 +25,14 @@ dev = ["fastapi>=0.115", "sqlalchemy>=2.0", "alembic>=1.13", "httpx2>=2.0", "PyJ
 
 [project.scripts]
 copilot = "copilot_core.cli:main"
+trueai-engine = "app_bridge.__main__:main"
 
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
-include = ["copilot_core*", "live*", "mock_interview*", "backend*"]
+include = ["copilot_core*", "live*", "mock_interview*", "backend*", "app_bridge*"]
 
 [tool.setuptools.package-data]
 live = ["grounding_model.json"]
@@ -53,11 +54,12 @@ ignore = ["RUF001", "RUF005", "E741"]
 extend-immutable-calls = ["fastapi.Depends"]
 
 [tool.pytest.ini_options]
+pythonpath = ["."]   # tests import their shared helpers as tests._bridge_helpers, as bare `pytest` (CI) needs
 markers = ["voice_model: real Kokoro synthesis; runs only when TRUEAI_VOICE_MODEL_DIR points at a model folder"]
 
 [tool.coverage.run]
-source = ["copilot_core", "live", "mock_interview", "backend"]
-omit = ["tools/*", "live/audio_windows.py", "live/capture_os.py", "mock_interview/_kokoro/*"]  # OS capture: tested by hand on Windows and macOS
+source = ["copilot_core", "live", "mock_interview", "backend", "app_bridge"]
+omit = ["tools/*", "live/audio_windows.py", "live/capture_os.py", "mock_interview/_kokoro/*", "app_bridge/engine_os.py"]  # OS capture: tested by hand on Windows and macOS; vendored Kokoro
 
 [tool.coverage.report]
 fail_under = 80

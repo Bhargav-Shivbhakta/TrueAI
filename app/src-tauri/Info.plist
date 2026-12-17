@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>TrueAI listens to you during a mock interview so the interviewer can hear your answers. Nothing is recorded or kept.</string>
+  <key>NSCameraUsageDescription</key>
+  <string>TrueAI shows your camera back to you during a mock interview if you turn it on. It is never recorded or sent anywhere.</string>
+</dict>
+</plist>

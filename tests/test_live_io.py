@@ -285,7 +285,7 @@ def test_reconnected_stream_keeps_session_time(tmp_path):
     s = _quiet_session(tmp_path)
     asyncio.run(start_live(s, {INTERVIEWER: (_DropsThenSpeaks(), _no_audio())}, backoff_s=0))
     utt = s.transcript[0]
-    assert utt.start >= 0.3 and utt.end >= 0.8
+    assert utt.start >= 0.25 and utt.end >= 0.75  # unshifted would be 0.0; Windows timers are ~15 ms coarse
 
 
 def test_deepgram_keepalive_during_silence():

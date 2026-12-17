@@ -2,13 +2,13 @@
 
 import pytest
 
-from mock.debrief import build_debrief, format_debrief
-from mock.fakes import SAMPLE_PROFILE, FakeTopLLM
-from mock.interviewer import SessionResult
-from mock.models import Answer
-from mock.plan import InterviewPlan, PlannedQuestion
-from mock.sources import flag_unsupported_lines
-from mock.voice import get_persona
+from mock_interview.debrief import build_debrief, format_debrief
+from mock_interview.fakes import SAMPLE_PROFILE, FakeTopLLM
+from mock_interview.interviewer import SessionResult
+from mock_interview.models import Answer
+from mock_interview.plan import InterviewPlan, PlannedQuestion
+from mock_interview.sources import flag_unsupported_lines
+from mock_interview.voice import get_persona
 
 GOOD = ["I added a Redis cache. [Project: Cache Service]",
         "p95 latency fell from 800 ms to 300 ms. [Experience: Acme]",

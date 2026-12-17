@@ -3,8 +3,8 @@ from itertools import pairwise
 import pytest
 
 from live.events import TranscriptEvent
-from mock.listener import TranscriptListener
-from mock.voice import (
+from mock_interview.listener import TranscriptListener
+from mock_interview.voice import (
     AURA_MAX_CHARS,
     PERSONAS,
     DeepgramAuraVoice,

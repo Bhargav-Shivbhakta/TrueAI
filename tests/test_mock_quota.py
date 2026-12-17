@@ -2,8 +2,8 @@ import threading
 
 import pytest
 
-from mock.fakes import FakeFastLLM, FakeTopLLM
-from mock.pricing import (
+from mock_interview.fakes import FakeFastLLM, FakeTopLLM
+from mock_interview.pricing import (
     FLUX_TTS_USD_PER_1K_CHARS,
     HAIKU_5_5,
     OPUS_5_5,
@@ -12,7 +12,7 @@ from mock.pricing import (
     llm_cost_usd,
     worst_case_llm_usd,
 )
-from mock.quota import (
+from mock_interview.quota import (
     FREE_MINUTES,
     CostMeter,
     FreeSessionTooLong,

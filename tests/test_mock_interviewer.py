@@ -1,13 +1,13 @@
 import pytest
 
-from mock.events import CAPTION, ENDED, LISTENING, SPEAKING_START, SPEAKING_STOP, STATE, TIMER
-from mock.fakes import FakeClock, FakeFastLLM, ScriptedListener
-from mock.interviewer import InterviewConfig, Interviewer, intro_text, rule_followup
-from mock.listener import ListenResult
-from mock.models import COMPLETED, COST_CAP, STOPPED, TIME_LIMIT
-from mock.plan import build_plan
-from mock.quota import CostMeter
-from mock.voice import FakeVoice, get_persona
+from mock_interview.events import CAPTION, ENDED, LISTENING, SPEAKING_START, SPEAKING_STOP, STATE, TIMER
+from mock_interview.fakes import FakeClock, FakeFastLLM, ScriptedListener
+from mock_interview.interviewer import InterviewConfig, Interviewer, intro_text, rule_followup
+from mock_interview.listener import ListenResult
+from mock_interview.models import COMPLETED, COST_CAP, STOPPED, TIME_LIMIT
+from mock_interview.plan import build_plan
+from mock_interview.quota import CostMeter
+from mock_interview.voice import FakeVoice, get_persona
 
 VAGUE = ("It went fine.", 4.0)
 LONG = ("I did many things over a long time and kept going with the details of the work. " * 3, 100.0)

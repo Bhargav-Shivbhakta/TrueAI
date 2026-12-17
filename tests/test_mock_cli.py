@@ -1,6 +1,6 @@
 import json
 
-from mock.cli import main
+from mock_interview.cli import main
 
 
 def test_fake_run_prints_a_debrief(capsys):
@@ -34,8 +34,8 @@ def test_bad_area_and_too_long_free_session_are_plain_errors(capsys):
 
 
 def test_a_crashed_session_gives_the_free_session_back(capsys, monkeypatch):
-    import mock.cli as cli
-    import mock.quota as quota
+    import mock_interview.cli as cli
+    import mock_interview.quota as quota
 
     stores = []
     real_store = quota.InMemoryQuotaStore

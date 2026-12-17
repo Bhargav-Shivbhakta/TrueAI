@@ -1,6 +1,6 @@
 # Mock interviews (Phase 3)
 
-`python -m mock run --area software --minutes 15 --fake` runs a scripted session with fakes and prints the debrief
+`python -m mock_interview run --area software --minutes 15 --fake` runs a scripted session with fakes and prints the debrief
 (`--json` for the full record, `--verbose` to watch captions). Live audio needs the desktop app (Phase 4).
 
 | Module | Job |

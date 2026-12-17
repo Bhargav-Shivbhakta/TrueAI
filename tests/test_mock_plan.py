@@ -1,7 +1,7 @@
 import pytest
 
-from mock.fakes import SAMPLE_PROFILE, FakeFastLLM
-from mock.plan import MAX_GENERATED, PlanError, allocate, area_slugs, build_plan, main_question_count
+from mock_interview.fakes import SAMPLE_PROFILE, FakeFastLLM
+from mock_interview.plan import MAX_GENERATED, PlanError, allocate, area_slugs, build_plan, main_question_count
 
 
 def texts(plan):

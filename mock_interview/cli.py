@@ -1,4 +1,4 @@
-"""Command line: `python -m mock run --area software --minutes 15 --fake`."""
+"""Command line: `python -m mock_interview run --area software --minutes 15 --fake`."""
 
 import argparse
 import sys
@@ -47,7 +47,7 @@ def run_fake(args) -> int:
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(prog="python -m mock", description="TrueAI mock interviews")
+    ap = argparse.ArgumentParser(prog="python -m mock_interview", description="TrueAI mock interviews")
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run", help="run one mock interview")
     r.add_argument("--area", required=True, help="job area slug from eval/data/job_areas.json")

@@ -3,7 +3,7 @@ import json
 import pytest
 
 from live.answerer import STYLE_GUIDE, unsourced_claims
-from mock.analysis import (
+from mock_interview.analysis import (
     analyse_answer,
     count_fillers,
     count_words,
@@ -11,7 +11,7 @@ from mock.analysis import (
     rule_feedback,
     specificity,
 )
-from mock.debrief import (
+from mock_interview.debrief import (
     DEBRIEF_SYSTEM,
     build_debrief,
     compute_metrics,
@@ -19,12 +19,12 @@ from mock.debrief import (
     stronger_answer_prompt,
     tense_rule,
 )
-from mock.fakes import SAMPLE_PROFILE, FakeTopLLM
-from mock.interviewer import SessionResult
-from mock.models import Answer, Turn
-from mock.plan import InterviewPlan, PlannedQuestion
-from mock.quota import CostMeter
-from mock.voice import get_persona
+from mock_interview.fakes import SAMPLE_PROFILE, FakeTopLLM
+from mock_interview.interviewer import SessionResult
+from mock_interview.models import Answer, Turn
+from mock_interview.plan import InterviewPlan, PlannedQuestion
+from mock_interview.quota import CostMeter
+from mock_interview.voice import get_persona
 
 STAR_ANSWER = ("Last year our billing API was slow. My job was to cut latency. I added a Redis cache and wrote "
                "the tests. As a result p95 dropped from 800 ms to 300 ms.")
@@ -112,7 +112,7 @@ def test_fillers_skip_ordinary_phrases_and_backchannels():
 
 
 def test_summary_pace_is_weighted_by_speaking_time():
-    from mock.debrief import summarise
+    from mock_interview.debrief import summarise
     r = result([Answer(0, "q", False, " ".join(["w"] * 300), 120.0),   # 150 wpm over 2 minutes
                 Answer(1, "q", False, " ".join(["w"] * 10), 6.0)])     # 100 wpm over 6 seconds
     s = summarise(compute_metrics(r))
@@ -204,8 +204,8 @@ def _answered():
 def test_debrief_worst_case_bill_fits_under_the_cap():
     """Bug: the debrief asked for 6,000 output tokens (about $0.12 alone) whatever was left under the cap,
     and allowed a full-price JSON retry, so a long profile could push the session over its cap."""
-    from mock.debrief import DEBRIEF_SYSTEM as system
-    from mock.pricing import worst_case_llm_usd
+    from mock_interview.debrief import DEBRIEF_SYSTEM as system
+    from mock_interview.pricing import worst_case_llm_usd
     meter = CostMeter(cap_usd=1.0)
     meter.add_tts("x" * 28_500)  # $0.855 spent: $0.145 left
     top = RecordingTop()
@@ -229,5 +229,5 @@ def test_no_room_under_the_cap_means_rule_feedback_and_no_model_call():
 def test_debrief_without_a_meter_uses_the_full_budget():
     top = RecordingTop()
     build_debrief(_answered(), SAMPLE_PROFILE, top)
-    from mock.debrief import DEBRIEF_MAX_TOKENS
+    from mock_interview.debrief import DEBRIEF_MAX_TOKENS
     assert top.max_tokens == DEBRIEF_MAX_TOKENS

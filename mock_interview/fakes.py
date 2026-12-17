@@ -1,4 +1,4 @@
-"""Fakes for tests and `python -m mock run --fake`: no network, no audio, no real time."""
+"""Fakes for tests and `python -m mock_interview run --fake`: no network, no audio, no real time."""
 
 import json
 import re

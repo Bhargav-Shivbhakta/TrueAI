@@ -154,7 +154,8 @@ def _apply_model(items: list[AnswerDebrief], out: dict, profile_context: str) ->
 def _rule_overall(summary: dict) -> str:
     if not summary.get("questions_answered"):
         return "No answers were captured, so there is nothing to review yet."
-    return (f"You answered {summary['questions_answered']} questions at about {summary['avg_wpm'] or 0:.0f} "
+    n = summary["questions_answered"]
+    return (f"You answered {n} {'question' if n == 1 else 'questions'} at about {summary['avg_wpm'] or 0:.0f} "
             f"words a minute with {summary['fillers_per_min'] or 0:.1f} filler words a minute.")
 
 

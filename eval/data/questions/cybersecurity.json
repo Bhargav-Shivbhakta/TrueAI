@@ -1,0 +1,65 @@
+{
+  "area": "cybersecurity",
+  "title": "Cybersecurity",
+  "soc": "15-0000",
+  "sources": [
+    {"title": "Fortra (Digital Guardian): 26 SOC Analysts & Hiring Managers Share Their Favorite SOC Analyst Interview Questions", "url": "https://www.fortra.com/blog/favorite-soc-analyst-interview-questions"},
+    {"title": "Hack The Box: 15 penetration testing interview questions", "url": "https://www.hackthebox.com/blog/15-penetration-testing-interview-questions"},
+    {"title": "Infosec Institute: Cybersecurity analyst (SOC analyst) interview questions and answers", "url": "https://infosecinstitute.com/resources/soc-analyst/cybersecurity-analyst-interview-questions-and-answers/"}
+  ],
+  "topics": [
+    "alert triage and false positives",
+    "incident response process and forensic evidence preservation",
+    "SIEM platforms and log analysis",
+    "network security: IDS/IPS, firewalls and protocols",
+    "cryptography: encryption vs hashing, symmetric vs asymmetric",
+    "web application vulnerabilities (SQL injection, XSS, XXE)",
+    "penetration testing phases, scope and ethics",
+    "Active Directory attacks and privilege escalation",
+    "patch and vulnerability management",
+    "compliance (PCI DSS, HIPAA) and communicating risk to management"
+  ],
+  "notes": "Security interviews split by side: SOC roles test triage, incident response steps and SIEM work under alert volume, while penetration testing roles test attack techniques, methodology and the ethics of scope and sensitive data; both probe how candidates explain risk to non-technical leaders.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between encryption and hashing?",
+      "Explain the difference between an IDS and an IPS.",
+      "How does a union-based SQL injection pull data out of a database, and how do parameterized queries stop it?",
+      "What's the difference between stored and reflected cross-site scripting?",
+      "How would you design logging so the SOC can detect lateral movement in a Windows domain?",
+      "Why is shutting down a compromised server often the wrong first move?",
+      "What is Kerberoasting, and why are service accounts with weak passwords the target?",
+      "Walk me through the phases of a penetration testing engagement."
+    ],
+    "hypothetical": [
+      "You see one user's account sign in from two different countries ten minutes apart. How would you investigate?",
+      "If you found that a phishing email had already been opened by 40 employees, what would you do next?",
+      "During a pentest, suppose you came across what looks like customer card data on an open file share. How would you handle it?",
+      "How do you handle a queue of 500 alerts at the start of your shift?",
+      "What would you do if a critical patch came out but the application owner refused any downtime this week?",
+      "Imagine the CFO asks whether we've been breached and you're only halfway through the investigation. What would you tell them?",
+      "If EDR flagged Mimikatz running on a developer's laptop, what would your first three steps be?",
+      "How would you respond if a client asked you to start testing a system that isn't in the signed scope?"
+    ],
+    "views": [
+      "Why did you choose cybersecurity as a career?",
+      "Would you rather be on a red team or a blue team, and why?",
+      "What level of risk do you think an organization should be willing to accept?",
+      "What's your take on requiring MFA for every internal application?",
+      "Are you willing to work overnight shifts in our 24/7 SOC?",
+      "This role requires a government security clearance. Are you willing to go through the clearance process?",
+      "Which security certification are you working toward next?",
+      "What salary range are you targeting for this position?"
+    ],
+    "experience": [
+      "Tell me about an incident you investigated from the first alert through to closure.",
+      "Which SIEM platforms have you written detection rules in?",
+      "Have you ever had a false positive get escalated further than it should have?",
+      "Walk me through the most interesting finding from a pentest you ran.",
+      "How many endpoints was your SOC monitoring?",
+      "What did the root cause analysis show for that ransomware case?",
+      "Do you hold the OSCP, Security+ or any other security certifications?",
+      "Describe a time you explained a security risk to managers without a technical background."
+    ]
+  }
+}

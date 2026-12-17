@@ -1,0 +1,85 @@
+{
+  "area": "heavy-equipment-operation",
+  "title": "Heavy equipment and crane operation",
+  "soc": "47-0000",
+  "sources": [
+    {
+      "title": "NCCCO: Mobile Crane Operator written exam (core exam domains)",
+      "url": "https://nccco.org/nccco/certifications/mobile-crane-operator/written-exam"
+    },
+    {
+      "title": "29 CFR 1926 Subpart CC, Appendix C: Operator certification written examination technical knowledge criteria",
+      "url": "https://www.law.cornell.edu/cfr/text/29/appendix-C_to_subpart_CC_of_part_1926"
+    },
+    {
+      "title": "OSHA: Trenching and excavation safety fact sheet",
+      "url": "https://www.osha.gov/sites/default/files/publications/trench_excavation_fs.pdf"
+    },
+    {"title": "Heavy Equipment Colleges of America: Interview Tips for Heavy Equipment Operators", "url": "https://heavyequipmentcollege.edu/interview-tips-heavy-equipment-operators/"},
+    {
+      "title": "eCFR: 29 CFR 1926.651, Specific excavation requirements",
+      "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-P/section-1926.651"
+    },
+    {
+      "title": "American Public Works Association: Uniform color code for utility marking",
+      "url": "https://www.apwa.org/wp-content/uploads/Uniform-Color-Code-1.pdf"
+    },
+    {
+      "title": "OSHA: 29 CFR 1926.1408, Power line safety (up to 350 kV), equipment operations",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1408"
+    }
+  ],
+  "topics": [
+    "reading load charts: net capacity, radius, structural versus stability-limited capacity",
+    "site assessment: ground conditions, outriggers, mats and cribbing",
+    "power line clearance and electrical hazards",
+    "rigging, wire rope and load weight and center of gravity",
+    "signals and communication with the signal person and ground crew",
+    "safety devices and emergency procedures (two-blocking, overload, loss of stability)",
+    "trenching and excavation protection, spoils and utility locates",
+    "pre-shift inspection and equipment familiarity"
+  ],
+  "notes": "Operator interviews are often paired with a seat test, so the talk focuses on what goes wrong around the machine: load charts, ground, power lines, trench walls and people in the swing radius. Crane interviews lean on NCCCO knowledge and the operator's willingness to stop a lift.",
+  "questions": {
+    "knowledge": [
+      "On a mobile crane load chart, what's the difference between structural capacity and stability-limited capacity?",
+      "The chart says 18,000 pounds at your radius. What do you have to subtract to get your net capacity?",
+      "What is two-blocking, and what device is supposed to prevent it?",
+      "At what depth does OSHA require a protective system in a trench, and what are the options?",
+      "How far back from the edge do spoils have to be kept, and in a trench 4 feet or deeper, what's the farthest a worker should have to travel to reach a ladder or other way out?",
+      "Under OSHA's crane standard, what clearance do you keep from a power line up to 350 kV if you don't use the Table A procedure, and what does Table A allow for a line up to 50 kV?",
+      "Before you dig, what do the red, yellow, orange and blue utility locate marks stand for?",
+      "How would you check whether the ground can hold your outrigger loads before setting up a crane?"
+    ],
+    "hypothetical": [
+      "If the signal person gave you a signal you weren't sure about, what would you do?",
+      "Suppose the load moment indicator starts warning halfway through a lift the plan said was at 70 percent of capacity. What would you do?",
+      "If you noticed a laborer had walked into your swing radius while you were loading trucks, what would you do?",
+      "What would you do if your bucket snagged a line that wasn't marked?",
+      "The foreman wants you to swing a load over the crew to save time. How would you respond?",
+      "Imagine the wind picks up past the manufacturer's limit with a load in the air. What do you do?",
+      "How do you handle a truck driver who keeps pulling into the wrong spot under your bucket?",
+      "If the trench you dug yesterday showed cracks along the edge after an overnight rain, what would you do before anyone went back in?"
+    ],
+    "views": [
+      "What drew you to running heavy equipment?",
+      "Which kind of work would you rather be assigned to here: finish grading or utility trenching?",
+      "Are you willing to earn an NCCCO certification for another crane type?",
+      "Are you okay with long days in the seat during the busy season and fewer hours in winter?",
+      "Are you willing to travel and stay out of town for pipeline or wind-farm jobs?",
+      "What do you think is the biggest hazard on a site with a lot of equipment moving at once?",
+      "What hourly rate are you looking for as an operator, and does per diem on travel jobs matter to you?",
+      "What's your long-term goal: lead operator, crane operator or running your own crew?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Which machines have you run, and about how many hours on each?",
+      "Do you hold an NCCCO certification, and for which crane types?",
+      "Tell me about the heaviest or most complicated lift you've made.",
+      "Have you ever refused to make a lift, and what happened?",
+      "Do you have a Class A CDL to haul your machine on a lowboy?",
+      "How big was the equipment fleet on your last job?",
+      "What grade tolerance were you holding on the last site you finished, and was it with GPS machine control?"
+    ]
+  }
+}

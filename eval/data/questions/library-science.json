@@ -1,0 +1,65 @@
+{
+  "area": "library-science",
+  "title": "Libraries and archives",
+  "soc": "25-0000",
+  "sources": [
+    {"title": "Indiana Library Federation: Sample Interview Questions", "url": "https://www.ilfonline.org/assets/docs/sample-interview-questions.pdf"},
+    {"title": "UW-Madison iSchool Career Toolkit: Interview", "url": "https://ischool.wisc.edu/student-experience/career-services/career-toolkit/interview/"},
+    {"title": "Chicago Area Archivists Career Services: Sample Interview Questions", "url": "https://chicagoareaarchivists.wildapricot.org/resources/Documents/CAA%20Career%20Services%20-%20Sample%20Interview%20Questions%20-%20Google%20Docs.pdf"},
+    {"title": "Society of American Archivists: Core Values Statement and Code of Ethics", "url": "https://www2.archivists.org/statements/saa-core-values-statement-and-code-of-ethics"}
+  ],
+  "topics": [
+    "reference interviews and patron services",
+    "collection development and intellectual freedom (book challenges)",
+    "cataloging and metadata (MARC, RDA, LCSH, Dewey and LC classification)",
+    "information literacy instruction",
+    "programming, outreach and youth services",
+    "archival appraisal, arrangement and description (finding aids, DACS)",
+    "donor relations and digital records",
+    "privacy, ethics and copyright",
+    "library technology and integrated library systems"
+  ],
+  "notes": "Library interviews often include scenario questions on book challenges, patron privacy and difficult patrons plus a presentation or story-time demo; archives interviews focus on processing projects, appraisal, donor work and archival ethics, and both value professional involvement.",
+  "questions": {
+    "knowledge": [
+      "Walk me through the steps of a good reference interview.",
+      "What's the difference between Library of Congress Classification and Dewey Decimal, and why do most academic libraries use LC?",
+      "What is a MARC record, and how does RDA relate to it?",
+      "What does respect des fonds mean, and how is it different from original order?",
+      "What is More Product, Less Process, and what are its trade-offs for a processing archivist?",
+      "How would you design an information literacy session for first-year students using the ACRL Framework?",
+      "What does Section 108 of U.S. copyright law allow libraries and archives to do?",
+      "What is a finding aid, and what roles do DACS and EAD play in creating one?"
+    ],
+    "hypothetical": [
+      "How would you handle a patron who demands that a book be removed from the children's section?",
+      "If a homeschooling parent asked you to label books that contained 'inappropriate' content, how would you respond?",
+      "Suppose a teacher wants to photocopy an entire out-of-print book for their class. What would you advise?",
+      "A donor offers a collection that includes records with Social Security numbers and medical information. What would you do?",
+      "How do you handle an upset patron at the reference desk?",
+      "If a police officer came to the desk asking which books a patron had checked out, what would you do?",
+      "Imagine the library aide position is cut from next year's budget. How would you keep services running?",
+      "What would you do if a story time book fell flat halfway through?"
+    ],
+    "views": [
+      "Why are you interested in this position at our library?",
+      "What do you think the role of a public library is in a community today?",
+      "What's your philosophy on collection development, ownership versus access?",
+      "What do you see as the biggest challenge facing libraries over the next five years?",
+      "How do you feel about a schedule that includes evenings and weekends?",
+      "Which area would you most like to focus on: reference, cataloging, youth services or archives?",
+      "What draws you to library and archives work as a career?",
+      "Do you have any questions for the committee?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "What's your experience with OCLC, WebDewey and LCSH?",
+      "Describe a program you ran that reached an underserved community.",
+      "Tell me about a significant processing project. Did it finish on schedule?",
+      "Which integrated library systems have you worked in?",
+      "Describe a time you worked with a donor on transferring a collection.",
+      "Have you taught a library instruction session, and how did you assess what students learned?",
+      "How large was the collection you were responsible for in your last role?"
+    ]
+  }
+}

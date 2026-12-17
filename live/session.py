@@ -9,7 +9,7 @@ import uuid
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass, field
 
-from .answerer import Answerer
+from .answerer import Answerer, unsourced_claims
 from .consent import ConsentLog, require_consent
 from .detector import QuestionDetector
 from .events import CANDIDATE, INTERVIEWER, TranscriptEvent, Utterance
@@ -25,6 +25,8 @@ class AnswerRecord:
     t_detected: float
     t_first_token: float | None
     t_done: float
+    grounding: str = "experience"
+    unsourced: list[str] = field(default_factory=list)  # "I did..." lines with no profile source: shown as warnings
 
     @property
     def detect_latency(self) -> float:
@@ -69,14 +71,16 @@ class LiveSession:
         if not det.is_question:
             return None
         parts, t_first = [], None
-        for token in self.answerer.stream(det.question, det.qtype, self.recent_lines()):
+        grounding = getattr(det, "grounding", "experience")
+        for token in self.answerer.stream(det.question, det.qtype, self.recent_lines(), grounding=grounding):
             if t_first is None:
                 t_first = self.clock()
             parts.append(token)
             if self.on_token:
                 self.on_token(token)
-        rec = AnswerRecord(det.question, det.qtype, "".join(parts).strip(), t_end, t_detected, t_first,
-                           self.clock())
+        text = "".join(parts).strip()
+        rec = AnswerRecord(det.question, det.qtype, text, t_end, t_detected, t_first, self.clock(),
+                           grounding=grounding, unsourced=unsourced_claims(text))
         self.answers.append(rec)
         if self.on_answer:
             self.on_answer(rec)

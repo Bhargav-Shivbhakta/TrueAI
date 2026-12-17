@@ -1,0 +1,66 @@
+{
+  "area": "general-operations-management",
+  "title": "General and operations management",
+  "soc": "11-0000",
+  "sources": [
+    {"title": "Indeed for Employers: Operations Manager interview questions", "url": "https://www.indeed.com/hire/interview-questions/operations-manager"},
+    {"title": "Teal: Operations Manager interview questions", "url": "https://www.tealhq.com/interview-questions/operations-manager"},
+    {"title": "Teal: General Manager interview questions", "url": "https://www.tealhq.com/interview-questions/general-manager"},
+    {"title": "Theory of Constraints Institute: The five focusing steps", "url": "https://www.tocinstitute.org/five-focusing-steps.html"}
+  ],
+  "topics": [
+    "process improvement with Lean, Six Sigma and the theory of constraints (5S, waste reduction, bottlenecks)",
+    "KPIs, P&L metrics and variance analysis (gross margin, operating expense ratio, EBITDA)",
+    "budget management and cost control",
+    "inventory and capacity planning (safety stock, ABC analysis, demand forecasting)",
+    "quality management and statistical process control",
+    "supplier and vendor management (total cost of ownership, negotiation)",
+    "change management and technology rollouts (ERP/MRP)",
+    "team leadership, coaching and performance management",
+    "crisis response, contingency planning and decisions under uncertainty",
+    "strategy alignment and stakeholder management"
+  ],
+  "notes": "Operations and general-manager interviews mix numbers (P&L, KPIs, inventory and capacity math) with people leadership; interviewers expect quantified before-and-after results and a clear method for finding bottlenecks and leading change.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a leading and a lagging KPI in operations? Give me one example of each.",
+      "Explain the five steps of 5S.",
+      "How do you calculate inventory turnover, and what does a falling turn rate usually signal?",
+      "How would you design a safety stock policy for a SKU with variable demand and an unreliable supplier lead time?",
+      "What is a control chart, and how do you tell common-cause variation from special-cause variation?",
+      "Gross margin held flat this year but the operating expense ratio climbed three points. What does that tell you about the business, and which line items usually drive it?",
+      "In the theory of constraints, what are the five focusing steps for dealing with a bottleneck?",
+      "Beyond unit price, what goes into a total cost of ownership comparison between two suppliers?"
+    ],
+    "hypothetical": [
+      "Your largest supplier just announced a 15% price increase effective next month, and you're mid-contract with your biggest customer. What would you do?",
+      "If you found out a shift lead had been skipping quality checks to hit throughput targets, how would you handle it?",
+      "How do you handle a department head who keeps missing their numbers but is well respected by their team?",
+      "Suppose the board asks you to cut operating costs 10% this year without layoffs. Where would you start, and how would you bring the leadership team along?",
+      "Imagine you're rolling out a new ERP system and the warehouse team is openly pushing back. How would you get them on board?",
+      "If you were out for two weeks with no notice, how would you want operations set up so things kept running?",
+      "Another department asks to borrow two of your people right in the middle of your own peak season. How would you decide?",
+      "Demand jumps 50% overnight and looks like it will stay there, but your team is already at capacity and morale is low. How would you approach the first two weeks?"
+    ],
+    "views": [
+      "Why do you want to run operations here rather than at a larger company?",
+      "How would you describe your management philosophy?",
+      "What drew you to general management instead of staying a functional specialist?",
+      "Are you open to relocating to our regional distribution hub?",
+      "How much decision-making authority do you need to be effective in a role like this?",
+      "What are your salary expectations for this position?",
+      "Would a schedule with weekend on-call coverage during peak season work for you?",
+      "What questions do you have for me about the business or the leadership team?"
+    ],
+    "experience": [
+      "Tell me about yourself and your operations background.",
+      "Tell me about a time you improved an underperforming process. What were the numbers before and after?",
+      "How large was the P&L you were accountable for in your last role?",
+      "What was the result of that cost-reduction initiative?",
+      "Which ERP or MRP systems have you worked in day to day?",
+      "Describe a decision you made with incomplete information and how it turned out.",
+      "How many direct and indirect reports did you have at your last company?",
+      "Walk me through the biggest operational crisis you've had to manage."
+    ]
+  }
+}

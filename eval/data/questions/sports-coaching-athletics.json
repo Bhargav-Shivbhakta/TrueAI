@@ -1,0 +1,105 @@
+{
+  "area": "sports-coaching-athletics",
+  "title": "Sports coaching and athletics operations",
+  "soc": "27-0000",
+  "sources": [
+    {
+      "title": "NFHS: Interview Questions for Coaches in Education-Based Athletics",
+      "url": "https://nfhs.org/stories/interview-questions-for-coaches-in-education-based-athletics"
+    },
+    {
+      "title": "Digital Record Board: Coaching Interview Questions - What Athletic Directors Need to Know",
+      "url": "https://digitalrecordboard.com/blog/coaching-interview-questions-what-athletic-directors-need-to-know/"
+    },
+    {
+      "title": "University of Kansas Online Sport Management: How to Nail Your Sports Interview",
+      "url": "https://onlinesportmanagement.ku.edu/community/job-interview-tips"
+    },
+    {
+      "title": "O*NET OnLine: Coaches and Scouts (27-2022.00)",
+      "url": "https://www.onetonline.org/link/summary/27-2022.00"
+    },
+    {
+      "title": "MegaInterview: Coach and Scout interview questions",
+      "url": "https://megainterview.com/careers/entertainment-and-sports/coach-scout/"
+    },
+    {
+      "title": "American Baseball Coaches Association (ABCA): Quick Pitch - MLB Talent Evaluators",
+      "url": "https://www.abca.org/magazine/magazine/2013-1-Winter/Quick_Pitch_MLB_Talent_Evaluators.aspx"
+    },
+    {
+      "title": "FanGraphs: Scouting Explained - The 20-80 Scouting Scale",
+      "url": "https://blogs.fangraphs.com/scouting-explained-the-20-80-scouting-scale"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Coaches and Scouts",
+      "url": "https://www.bls.gov/ooh/entertainment-and-sports/coaches-and-scouts.htm"
+    },
+    {
+      "title": "Korey Stringer Institute (UConn): Emergency Action Plans",
+      "url": "https://koreystringer.institute.uconn.edu/eap/"
+    },
+    {
+      "title": "CDC HEADS UP: Concussion fact sheet for high school coaches (hosted by IHSAA)",
+      "url": "https://www.iahsaa.org/wp-content/uploads/2025/09/Coach_concussion_modified.pdf"
+    },
+    {
+      "title": "NFHS: Supporting High Schools, State Associations to Determine Eligibility, Transfer Rules",
+      "url": "https://nfhs.org/stories/supporting-high-schools-state-associations-to-determine-eligibility-transfer-rules"
+    }
+  ],
+  "topics": [
+    "coaching philosophy and the place of winning in education-based athletics",
+    "practice planning, periodization and player development",
+    "athlete safety on the coach's side: emergency action plans, removing a possibly concussed athlete, heat and hazing",
+    "sportsmanship, team culture and teachable moments",
+    "communication with parents, teachers and the athletic director",
+    "academic eligibility and compliance with state association, conference or league rules",
+    "scouting: evaluating prospects and opponents and writing scouting reports",
+    "sports operations: schedules, facilities, travel, equipment and budget",
+    "recruiting and rebuilding a roster"
+  ],
+  "notes": "School and club coaching interviews are run by athletic directors and panels who weigh character development, safety and parent relations as heavily as X's and O's; scouting and operations roles are asked to show how they evaluate talent and opponents and how they keep schedules, travel and budgets running.",
+  "questions": {
+    "knowledge": [
+      "What should a venue-specific emergency action plan include?",
+      "What are the common signs of a concussion, and what does a coach have to do when an athlete shows them during a game?",
+      "How would you structure a 90-minute practice for a high school team two days before a game?",
+      "What's the difference between a macrocycle, a mesocycle and a microcycle in periodization?",
+      "What goes into an advance scouting report on an upcoming opponent?",
+      "On the 20-80 scouting scale, what does a 50 mean, and why do scouts grade present and future tools separately?",
+      "Walk me through what has to be booked and confirmed for a team's overnight road trip to an away tournament.",
+      "Who sets academic eligibility rules for high school athletes, and what is the coach's part in checking them?"
+    ],
+    "hypothetical": [
+      "If you found out a starter had broken a team rule the night before the championship, what would you do?",
+      "A parent confronts you in the parking lot about their kid's playing time right after a loss. How do you handle it?",
+      "What would you do if a teacher told you a player was failing a class and had missed several days?",
+      "Suppose an athlete says they're fine to go back in, but you saw them stumble after a hit. What would you do?",
+      "How do you handle a player who's very talented but undermines the team culture?",
+      "Imagine you inherit a program with only 14 kids on the roster. How would you rebuild the numbers?",
+      "If the bus company canceled on the morning of a playoff game three hours away, what would you do?",
+      "Say you learned that upperclassmen had hazed freshmen at a team sleepover. What would you do?"
+    ],
+    "views": [
+      "How would you describe your coaching philosophy?",
+      "On a scale of one to ten, how important is winning to you?",
+      "Why do you want to coach at this school?",
+      "Are you able to run early-morning weight room sessions and travel to weekend tournaments?",
+      "What's your view on early sport specialization for young athletes?",
+      "How do you see the relationship between academics and athletics?",
+      "What would you want this program to look like three years from now?",
+      "What questions do you have about our program or the athletic department?"
+    ],
+    "experience": [
+      "Give me an example of a teachable moment you used with your team.",
+      "What steps did you take the last time a player showed poor sportsmanship?",
+      "What was your team's record in your last season as head coach?",
+      "Which certifications do you currently hold, such as CPR, first aid or concussion training?",
+      "Tell me about a difficult conversation you had with a parent.",
+      "How many teams' schedules and travel were you coordinating in your last operations role?",
+      "What has been your best find as a scout, and what did you see in that player that others missed?",
+      "Tell us a little about yourself and your coaching background."
+    ]
+  }
+}

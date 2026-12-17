@@ -1,0 +1,64 @@
+{
+  "area": "early-childhood-education",
+  "title": "Early childhood education",
+  "soc": "25-0000",
+  "sources": [
+    {"title": "NAEYC: Five Questions Asked at Every Teaching Interview", "url": "https://www.naeyc.org/node/1222"},
+    {"title": "NAEYC: Principles of Child Development and Learning and Implications That Inform Practice (DAP)", "url": "https://naeyc.org/resources/position-statements/dap/principles"},
+    {"title": "Teal: Preschool Teacher Interview Questions", "url": "https://www.tealhq.com/interview-questions/preschool-teacher"}
+  ],
+  "topics": [
+    "developmentally appropriate practice",
+    "play-based learning and curriculum planning",
+    "positive guidance and challenging behavior",
+    "observation, documentation and assessment",
+    "family communication and partnership",
+    "early literacy and early math",
+    "inclusion of children with special needs and dual language learners",
+    "health, safety, supervision and mandated reporting",
+    "separation and transitions"
+  ],
+  "notes": "Interviewers want concrete pictures of the classroom ('what would I see during a literacy activity?') and developmentally appropriate guidance strategies, and they test safety judgment such as ratios, supervision and mandated reporting more directly than in K-12 interviews.",
+  "questions": {
+    "knowledge": [
+      "What does developmentally appropriate practice mean?",
+      "Why is play considered essential to learning in early childhood?",
+      "If you were documenting a four-year-old's development for their portfolio, which developmental domains would you make sure to observe?",
+      "What's the difference between an anecdotal record and a running record?",
+      "What is phonological awareness, and what activities build it in four-year-olds?",
+      "How would you design a block center so that it supports early math learning?",
+      "What's the difference between a logical consequence and a punishment in positive guidance?",
+      "What does the zone of proximal development mean, and what does scaffolding look like with a three-year-old?"
+    ],
+    "hypothetical": [
+      "What would you do if a child kept disrupting circle time?",
+      "How do you handle a child with strong separation anxiety at drop-off?",
+      "If you noticed a bruise on a child and the parent's explanation didn't add up, what would you do?",
+      "Suppose two children are fighting over a toy and one bites the other. What steps would you take?",
+      "If a parent told you their child said a classmate hit them yesterday, how would you respond?",
+      "Imagine a family disagrees with you about whether their child should be evaluated for a speech delay. How would you approach it?",
+      "What would you do if your co-teacher stepped out and you were suddenly over ratio?",
+      "If a child in your room is just learning English and seems withdrawn, how would you support them?"
+    ],
+    "views": [
+      "Why do you want to be a preschool teacher?",
+      "How would you describe your teaching philosophy for young children?",
+      "Which age group would you most like to teach, toddlers or pre-K, and why?",
+      "What drew you to our program's play-based curriculum?",
+      "Are you available for the early shift that opens at 6:30 a.m.?",
+      "Are you willing to complete the state's required annual training hours?",
+      "What do you think is most important for families to know about their child's day?",
+      "What would you like to ask us about the classroom or the team?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Describe a positive guidance strategy you've used successfully.",
+      "Tell me about a time you worked with a family to address a child's challenging behavior.",
+      "Do you have current pediatric CPR and first aid certification?",
+      "How many children were in your last classroom, and what was the staff-to-child ratio?",
+      "Which assessment tools have you used, such as Teaching Strategies GOLD or the DRDP?",
+      "Tell me about an activity that didn't go as planned and how you adapted.",
+      "What was your role during your last program's licensing or accreditation visit?"
+    ]
+  }
+}

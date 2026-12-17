@@ -1,0 +1,93 @@
+{
+  "area": "aviation-pilot",
+  "title": "Pilots",
+  "soc": "53-0000",
+  "sources": [
+    {
+      "title": "Embry-Riddle Career Services: Pilot interview questions",
+      "url": "https://careerservices.erau.edu/pilot-interview-questions"
+    },
+    {
+      "title": "California Aeronautical University: How to prepare for airline interviews",
+      "url": "https://calaero.edu/become-a-pilot/airline-pilots/prepare-airline-interviews/"
+    },
+    {
+      "title": "eCFR: 14 CFR 91.17, Alcohol or drugs",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-B/subject-group-ECFR4b5b2bbb8d68a87/section-91.17"
+    },
+    {
+      "title": "eCFR: 14 CFR 91.167, Fuel requirements for flight in IFR conditions",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-B/subject-group-ECFR48b2e4ac2d5d1a4/section-91.167"
+    },
+    {
+      "title": "eCFR: 14 CFR 91.185, IFR operations: two-way radio communications failure",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-B/subject-group-ECFR48b2e4ac2d5d1a4/section-91.185"
+    },
+    {
+      "title": "Cornell LII: 14 CFR Appendix G to Part 91, Operations in RVSM airspace",
+      "url": "https://www.law.cornell.edu/cfr/text/14/appendix-G_to_part_91"
+    },
+    {
+      "title": "FAA Aeronautical Information Manual, Chapter 5 Section 5 (5-5-15 Minimum fuel advisory)",
+      "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_5.html"
+    },
+    {
+      "title": "eCFR: 14 CFR Part 111, Pilot Records Database",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-111"
+    }
+  ],
+  "topics": [
+    "aircraft systems and limitations (weights, fuel, pressurization, gear)",
+    "takeoff performance (V1, V2, blue line, balanced field length)",
+    "regulations (alcohol rules, IFR fuel, RVSM, lost communications)",
+    "Jeppesen charts, approach plates and SIDs/STARs",
+    "fuel emergencies (minimum fuel vs. declaring an emergency)",
+    "weather and diversion decisions",
+    "CRM and speaking up to the captain (the impaired-captain and slow-approach scenarios)",
+    "professionalism, leadership and checkride history",
+    "knowledge of the airline"
+  ],
+  "notes": "Airline interviews pair a technical panel (charts, systems, regs, performance) with a long behavioral and CRM panel built around TMAAT questions, and candidates are expected to give a straight account of any failed checkride or incident.",
+  "questions": {
+    "knowledge": [
+      "What is V1, and how is it different from Vr and V2?",
+      "What's the difference between declaring minimum fuel and declaring an emergency?",
+      "Under Part 91, what are the IFR fuel requirements for a flight that needs an alternate?",
+      "What does balanced field length mean?",
+      "Where does RVSM airspace begin and end, and what equipment does an aircraft need to operate in it?",
+      "Walk me through what the plan view and profile view of an ILS approach plate show.",
+      "Under 91.185, if you lose two-way radio communications in IMC, what route and altitude are you required to fly?",
+      "How would you calculate the top-of-descent point to go from FL350 to cross a fix at 11,000 feet?"
+    ],
+    "hypothetical": [
+      "You smell alcohol on the captain's breath during the preflight briefing. What do you do?",
+      "The captain is flying the approach and is 5 knots slow and a dot low on the glideslope at 800 feet. What would you say?",
+      "If you realized after landing that you had busted an assigned altitude by 300 feet and ATC never said anything, what would you do?",
+      "Suppose dispatch released you with fuel you think is too thin for the forecast weather at the destination. How would you handle it?",
+      "Imagine you get an engine fire warning just after V1, and the captain, who is flying, starts to reject the takeoff. What would you say or do in that moment?",
+      "How do you handle a captain who doesn't want input from the first officer?",
+      "What would you do if a flight attendant calls up to say a passenger is refusing crew instructions during taxi?",
+      "If thunderstorms are building over the destination and you're 30 minutes out, how would you work the decision to hold or divert?"
+    ],
+    "views": [
+      "Why do you want to fly for this airline?",
+      "In your view, what makes someone a professional pilot?",
+      "Where do you want to be in ten years: captain here, check airman, instructor, or something else?",
+      "Are you willing to commute or relocate to whichever base we assign?",
+      "Are you comfortable sitting reserve for your first year or longer?",
+      "What do you think about the trend toward more automation on the flight deck?",
+      "Would you rather fly short, multi-leg days or fewer, longer legs, and why?",
+      "Do you have any questions for the panel?"
+    ],
+    "experience": [
+      "Tell me about yourself and how you got started in aviation.",
+      "What's your total time, and how much of it is turbine PIC?",
+      "Have you ever failed a checkride? What happened and what did you change?",
+      "Tell me about a time you had to speak up to a captain or an instructor about safety.",
+      "What's the most serious emergency or abnormal you've dealt with in the air?",
+      "What type ratings do you hold, and when was your last proficiency check?",
+      "Tell me about a time you had a conflict with another crewmember and how it was resolved.",
+      "Is there any incident, accident, or FAA violation on your record? Walk us through it."
+    ]
+  }
+}

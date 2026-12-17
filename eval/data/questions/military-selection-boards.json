@@ -1,0 +1,69 @@
+{
+  "area": "military-selection-boards",
+  "title": "Military selection and promotion boards",
+  "soc": "55-0000",
+  "sources": [
+    {"title": "U.S. Army (army.mil): Leaders' tips for passing boards", "url": "https://www.army.mil/article/193785/leaders_tips_for_passing_boards"},
+    {"title": "U.S. Army (army.mil): Do you want to become an officer? This is one of the ways to do it (Army Reserve OCS board)", "url": "https://www.army.mil/article/241077/do_you_want_to_become_an_officer_this_is_one_of_the_ways_to_do_it"},
+    {"title": "U.S. Army Board Study Guide: Board Preparation", "url": "https://armystudyguide.com/content/portable_study_guide/Current_Portable_Study_Guide/us-army-board-preparation.shtml"},
+    {"title": "Army Publishing Directorate: ADP 6-22, Army Leadership and the Profession (31 July 2019, published with Change 1 and Change 2, 6 February 2025), official record and PDF", "url": "https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1007609"},
+    {"title": "Louisiana National Guard: Counseling Subordinates (ATP 6-22.1 summary)", "url": "https://geauxguard.la.gov/wp-content/uploads/2023/10/COUNSELING-SUBORDINATES.pdf"},
+    {"title": "U.S. Army (army.mil, April 21, 2025): Army establishes new fitness test of record (Army Fitness Test replaces the ACFT)", "url": "https://www.army.mil/article/284799/army_establishes_new_fitness_test_of_record_to_strengthen_readiness_and_lethality"},
+    {"title": "Marine Corps Air Station Miramar (marines.mil): Marines give tips, tricks, advice to compete on boards", "url": "https://www.miramar-ems.marines.mil/News/News-Article-Display/Article/557413/marines-give-tips-tricks-advice-to-compete-on-boards/"},
+    {"title": "Air Education and Training Command (af.mil): Air Force announces OTS non-rated selection board 17OT02 results", "url": "https://www.aetc.af.mil/News/Article-Display/Article/1138501/air-force-announces-ots-non-rated-selection-board-17ot02-results/"}
+  ],
+  "topics": [
+    "Army Leadership Requirements Model and the Army Values",
+    "counseling subordinates: categories and stages",
+    "board procedures, military bearing and uniform standards (AR 670-1)",
+    "general military subjects drawn from doctrine and regulations",
+    "leadership and discipline scenarios",
+    "physical fitness (the Army Fitness Test), marksmanship and swim qualifications",
+    "education, professional military education and test scores for officer programs",
+    "motivation and potential for officer or warrant officer service",
+    "personal opinion questions and why the candidate should be selected"
+  ],
+  "notes": "Boards are formal: the candidate reports to the board president, is judged on bearing and uniform as much as answers, and faces rapid knowledge questions from doctrine and regulations alongside leadership scenarios; officer and warrant boards weigh the whole record, including degree, test scores and recommendations.",
+  "questions": {
+    "knowledge": [
+      "What are the three attributes and the three competencies in the Army Leadership Requirements Model?",
+      "Name the seven Army Values.",
+      "What are the three categories of developmental counseling, and when would each one be used?",
+      "What are the four stages of the counseling process?",
+      "What are the five events of the Army Fitness Test, and how does the combat standard differ from the general standard?",
+      "Which regulation governs the wear and appearance of Army uniforms and insignia?",
+      "Under the Leads competency, what does 'extends influence beyond the chain of command' mean in practice?",
+      "How would you report to the board president when you enter the board room?"
+    ],
+    "hypothetical": [
+      "Two of your Soldiers got into a fistfight in the barracks on Saturday night. Walk the board through what you do Monday morning.",
+      "If you discovered a peer had falsified his squad's training records, what would you do?",
+      "As a new second lieutenant, your platoon sergeant, who has fifteen years in, disagrees with your plan in front of the platoon. How would you handle it?",
+      "How do you handle a subordinate who is continually late to formation?",
+      "Suppose a Soldier told you they had been sexually harassed by a senior NCO in another unit. What are your next steps?",
+      "Imagine you're a warrant officer and a commander wants to push equipment past a maintenance limit to make a mission. What do you do?",
+      "What would you focus on in your first 30 days as a new squad leader?",
+      "One of your Soldiers fails a record fitness test the week before their promotion board. How would you counsel them?"
+    ],
+    "views": [
+      "Why do you want to become an officer?",
+      "Why do you want to be a warrant officer rather than a commissioned officer?",
+      "Why should you be selected over the other candidates on this board?",
+      "In your opinion, what is the most important trait of a noncommissioned officer?",
+      "If selected, would you accept any branch the Army assigns you?",
+      "What do you think is the biggest challenge facing junior leaders today?",
+      "Where do you see yourself in the Army ten years from now?",
+      "If you're selected, are you prepared to report for the next available OCS class date?"
+    ],
+    "experience": [
+      "Tell the board about yourself and your career so far.",
+      "What were your last fitness test and rifle qualification scores?",
+      "Which professional military education courses have you completed?",
+      "Tell us about a time you led your Soldiers through a difficult mission or training event.",
+      "Do you have a four-year degree, and what was your GPA?",
+      "How many Soldiers are you responsible for in your current position?",
+      "What would your first sergeant say is your biggest area for improvement?",
+      "Describe a time you counseled a subordinate on substandard performance."
+    ]
+  }
+}

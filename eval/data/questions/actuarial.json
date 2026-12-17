@@ -1,0 +1,66 @@
+{
+  "area": "actuarial",
+  "title": "Actuarial science",
+  "soc": "15-0000",
+  "sources": [
+    {"title": "Forage: Actuarial Interview Questions and Answers", "url": "https://www.theforage.com/blog/interview-questions/actuarial-interview-questions"},
+    {"title": "UCLA Bruin Actuarial Society: Interview Workshop 2025", "url": "https://www.math.ucla.edu/~actuary/meetingsAndWorkshops/2025/BAS_Interview_Workshop_2025.pdf"},
+    {"title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Actuaries", "url": "https://www.bls.gov/ooh/math/actuaries.htm"},
+    {"title": "Teal: Actuarial Analyst Interview Questions", "url": "https://tealhq.com/career-paths/actuarial-analyst-interview-questions"}
+  ],
+  "topics": [
+    "probability and statistics fundamentals",
+    "frequency, severity and pricing (ratemaking) case studies",
+    "reserving and loss development (IBNR, chain ladder)",
+    "life contingencies, annuities and policy reserves",
+    "actuarial exam progress and study plans (SOA and CAS)",
+    "estimation brain teasers and logical reasoning",
+    "Excel, SQL and modeling tools such as R or Python",
+    "explaining technical results to non-technical audiences",
+    "practice-area tracks and industry or regulatory trends",
+    "accountability for errors and professional judgment"
+  ],
+  "notes": "Actuarial interviews are unusual in that exam progress is a standard screening question, and technical rounds often use open pricing case studies (for example insuring phones or restaurants) and estimation brain teasers rather than formula recall alone.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between claim frequency and claim severity, and how do they combine into a pure premium?",
+      "Explain what IBNR reserves are and why an insurer needs to hold them.",
+      "Walk me through how the chain-ladder method projects ultimate losses from a loss development triangle.",
+      "What factors would you consider when pricing a new insurance product for smartphones?",
+      "What is the angle between the hour and minute hands of a clock at 3:15?",
+      "If you roll two fair dice, what's the probability the sum is 7, and what's the expected value of the sum?",
+      "Why does the reserve on a level-premium whole life policy generally grow over time?",
+      "What does a credibility factor do in ratemaking?"
+    ],
+    "hypothetical": [
+      "What would you do if you found a calculation error in a report that had already gone to a client?",
+      "Suppose the loss ratio in one state jumped 15 points last quarter. How would you go about explaining it?",
+      "If your manager wanted to use a pricing assumption you believed was too optimistic, how would you raise it?",
+      "How do you handle it when the data you need for a model has large gaps?",
+      "Imagine an underwriter asks why their indicated rate increase came out lower than expected. How would you explain it to them?",
+      "How would you balance studying for an exam with a heavy quarter-end reporting workload?",
+      "What would you do if two senior actuaries gave you conflicting instructions on the same reserve review?",
+      "If a deadline was close and your model still didn't reconcile to the general ledger, what would you do?"
+    ],
+    "views": [
+      "Why do you want to become an actuary rather than go into data science?",
+      "Which practice area interests you most: property and casualty, life, health or retirement?",
+      "Why would you rather work at a consulting firm than at an insurance carrier?",
+      "What do you think is the biggest challenge facing the insurance industry right now?",
+      "Are you willing to keep sitting for exams while working full time?",
+      "Would you be open to a rotational program that moves you across three departments in two years?",
+      "What does success look like to you in your first year here?",
+      "Do you have any questions for us about our exam support program?"
+    ],
+    "experience": [
+      "Which actuarial exams have you passed so far?",
+      "Tell me about your actuarial internship and what you were responsible for.",
+      "Have you built a model in R or Python, or mainly in Excel?",
+      "What was the outcome of that reserving project?",
+      "How many policies were in the data set for that analysis?",
+      "Tell me about a time you explained a technical result to a non-technical audience.",
+      "Walk me through the pricing model on your resume.",
+      "What did you find hardest when preparing for Exam P?"
+    ]
+  }
+}

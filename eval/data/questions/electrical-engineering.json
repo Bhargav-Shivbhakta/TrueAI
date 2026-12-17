@@ -1,0 +1,86 @@
+{
+  "area": "electrical-engineering",
+  "title": "Electrical power and electronics engineering",
+  "soc": "17-0000",
+  "sources": [
+    {
+      "title": "NCEES FE Electrical and Computer exam specifications",
+      "url": "https://ncees.org/wp-content/uploads/2022/09/FE-Electrical-and-Computer-CBT-specs.pdf"
+    },
+    {
+      "title": "NCEES PE Electrical and Computer: Power exam specifications (October 2025)",
+      "url": "https://ncees.org/wp-content/uploads/2025/04/PE-Electrical_Power_Oct_2025.pdf"
+    },
+    {
+      "title": "LinkedIn Talent Solutions: Electrical engineer interview question guide",
+      "url": "https://business.linkedin.com/hire/resources/how-to-hire-guides/electrical-engineer-interview-questions"
+    },
+    {
+      "title": "Teal: Electrical engineer interview questions",
+      "url": "https://www.tealhq.com/interview-questions/electrical-engineer"
+    },
+    {
+      "title": "Indeed Career Guide: Controls engineer interview questions",
+      "url": "https://ca.indeed.com/career-advice/interviewing/controls-engineer-interview-questions"
+    },
+    {
+      "title": "Teal: Hardware engineer interview questions (board-level electronics)",
+      "url": "https://www.tealhq.com/interview-questions/hardware-engineer"
+    }
+  ],
+  "topics": [
+    "circuit analysis (Ohm's and Kirchhoff's laws, Thevenin equivalents, three-phase circuits)",
+    "analog electronics, op-amps and filters",
+    "power electronics: regulators, converters and variable frequency drives",
+    "power distribution: transformers, voltage drop, power factor and motors",
+    "protection: fault current, overcurrent coordination and grounding",
+    "electrical safety and codes (NEC, NFPA 70E, arc flash)",
+    "control systems: PID control, stability and PLCs",
+    "PCB layout, signal integrity and EMC compliance",
+    "troubleshooting and validation with test equipment",
+    "design and power-system analysis software"
+  ],
+  "notes": "Electrical power, controls and electronics interviews mix whiteboard fundamentals (Thevenin, three-phase power, voltage drop, PID) with code and safety questions (NEC, arc flash, protection) and troubleshooting stories, and interviewers push on trade-offs such as cost, efficiency and compliance rather than textbook answers alone.",
+  "questions": {
+    "knowledge": [
+      "State Thevenin's theorem and explain how you'd find the Thevenin equivalent of a circuit that contains a dependent source.",
+      "Suppose you're feeding a 480 V three-phase motor 300 feet from the panel. How do you calculate the voltage drop on the feeder, and when would you upsize the conductors?",
+      "How would you design an anti-aliasing filter for a signal going into an ADC sampled at 1 kHz?",
+      "How would you coordinate a main breaker with the downstream feeder breakers so that a fault on one feeder doesn't trip the whole switchboard?",
+      "What does each term of a PID controller do, and what is integral windup?",
+      "Walk me through the trade-offs between a linear regulator and a buck converter for stepping 12 V down to 3.3 V at 500 mA.",
+      "In a balanced wye-connected three-phase system, how are line and phase voltage related, and how do you calculate real power?",
+      "What does phase margin tell you about a feedback loop, and how do you read it off a Bode plot?"
+    ],
+    "hypothetical": [
+      "Suppose a conveyor motor trips its overload every afternoon, and the shift supervisor asks you to just raise the overload setting so production can keep running. What would you do?",
+      "If you discovered after release that a component you had selected was going end-of-life, how would you handle it?",
+      "Suppose your design fails radiated emissions testing at 150 MHz a week before certification. How would you approach it?",
+      "How do you decide when a schematic is ready to go to layout?",
+      "The process team blames your new PID tuning for an oscillating tank level, but you suspect a sticking control valve. How would you settle it?",
+      "Imagine you're asked to cut the BOM cost by 15 percent without losing any features. Where would you start?",
+      "If a technician told you that a control panel you had designed was intermittently tripping its breaker, what steps would you take?",
+      "What would you do if a customer pressed you to sign off on a panel that didn't meet the NEC working-clearance requirements?"
+    ],
+    "views": [
+      "Are you more interested in power systems, power electronics or controls work, and why?",
+      "Would you prefer to stay hands-on in the lab or move toward systems architecture over time?",
+      "Are you comfortable being on call occasionally to support plant outages and commissioning?",
+      "Do you plan to pursue a PE license, or is that not important for the path you want?",
+      "What draws you to power and controls work at a manufacturer rather than at a utility or a consulting firm?",
+      "Are you open to relocating to our manufacturing site?",
+      "Are you authorized to work in the US, and will you now or in the future require visa sponsorship?",
+      "What do you most want to learn in your first year here?"
+    ],
+    "experience": [
+      "Tell me about a board you designed from schematic through bring-up.",
+      "Which design and analysis tools have you used, such as Altium, OrCAD, ETAP or SKM PowerTools?",
+      "Which PLC platforms have you programmed, such as Allen-Bradley ControlLogix or Siemens S7?",
+      "Have you done a short-circuit or arc-flash study for a facility?",
+      "How many layers was the most complex PCB on your resume?",
+      "What turned out to be the root cause of that nuisance tripping you mentioned?",
+      "Describe a time you disagreed with a design decision and how you made your case.",
+      "Walk me through a test plan you wrote for validating a power supply design."
+    ]
+  }
+}

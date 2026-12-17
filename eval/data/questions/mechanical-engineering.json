@@ -1,0 +1,64 @@
+{
+  "area": "mechanical-engineering",
+  "title": "Mechanical engineering",
+  "soc": "17-0000",
+  "sources": [
+    {"title": "ASME: Five Job Interview Questions Young Engineers Can Expect", "url": "https://www.asme.org/topics-resources/content/five-job-interview-questions-young-engineers-can"},
+    {"title": "NCEES PE Mechanical: Machine Design and Materials exam specifications (October 2025)", "url": "https://ncees.org/wp-content/uploads/2025/04/MDM_Oct-2025_CBT.pdf"},
+    {"title": "LinkedIn Talent Solutions: Mechanical engineer interview questions", "url": "https://business.linkedin.com/talent-solutions/resources/how-to-hire-guides/mechanical-engineer/interview-questions"}
+  ],
+  "topics": [
+    "thermodynamics and heat transfer fundamentals",
+    "mechanics of materials: stress, buckling, torsion and combined loading",
+    "static and fatigue failure",
+    "fits, tolerances and GD&T",
+    "power transmission: shafts, gears, bearings and fasteners",
+    "manufacturing methods and design for manufacturability",
+    "testing, validation and fixing design flaws",
+    "CAD and computational tools such as FEA",
+    "explaining designs to non-engineers and working in teams"
+  ],
+  "notes": "Mechanical interviews often walk through a past design in detail and then probe fundamentals behind it (thermodynamics, stress, fatigue, tolerances), so candidates are judged on whether their project stories hold up to first-principles questions.",
+  "questions": {
+    "knowledge": [
+      "What does the first law of thermodynamics say, and how would you apply it to a steady-flow device like a compressor?",
+      "What's the difference between yield strength and ultimate tensile strength, and which one do you normally design a static part to?",
+      "Explain what a fatigue endurance limit is. Do aluminum alloys have one?",
+      "In GD&T, what does maximum material condition mean, and where does bonus tolerance come from?",
+      "How would you design a shaft that carries a gear and a pulley? What loads and failure modes do you size it for?",
+      "Walk me through when you'd pick a deep-groove ball bearing versus a tapered roller bearing.",
+      "Suppose a bolted joint keeps loosening under vibration. What's physically happening, and which design changes address it?",
+      "What's the Biot number, and how does it tell you whether a lumped-capacitance model is valid for a transient heat transfer problem?"
+    ],
+    "hypothetical": [
+      "What would you do if a prototype part failed early in fatigue testing two weeks before design freeze?",
+      "If you learned that a supplier had substituted a different material grade without telling anyone, how would you handle it?",
+      "Imagine manufacturing tells you the tolerance you specified can't be held on their equipment. How would you respond?",
+      "How do you handle a request to cut 20 percent of the weight from an assembly with no increase in budget?",
+      "Suppose your FEA results and your hand calculations disagree by 40 percent, and the program manager wants a single stress number for tomorrow's design review. What would you tell them?",
+      "A customer reports a noisy gearbox in the field and you have one returned unit on your bench. What's your plan?",
+      "How would you explain a design trade-off to a program manager with no engineering background?",
+      "If a senior engineer approved a design you believed was unsafe, what would you do?"
+    ],
+    "views": [
+      "Why are you interested in designing consumer products rather than heavy equipment?",
+      "Do you prefer working mostly in CAD, or splitting your time between the desk and the lab or shop floor?",
+      "Would you be willing to travel to supplier and customer sites up to 25 percent of the time?",
+      "What kinds of engineering problems do you find most satisfying to work on?",
+      "When would you be able to start if we made you an offer?",
+      "How do you work best: independently, with frequent in-person check-ins, or with a remote team?",
+      "What are your compensation expectations?",
+      "Is there anything about the role or our design process you'd like to ask me?"
+    ],
+    "experience": [
+      "Talk about what you accomplished on a past engineering project and what your specific role was.",
+      "Tell me about a design flaw that showed up in testing and how it got fixed.",
+      "Which CAD packages have you used, such as SolidWorks, Creo or NX, and for how long?",
+      "What new engineering skill have you developed or sharpened over the past year?",
+      "How many parts have you taken from concept through production release?",
+      "What was the final cost reduction on that bracket redesign?",
+      "Tell me about a time a peer criticized your work in a design review.",
+      "Walk me through a tolerance stack-up you did on a recent project."
+    ]
+  }
+}

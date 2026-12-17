@@ -1,0 +1,86 @@
+{
+  "area": "real-estate",
+  "title": "Real estate",
+  "soc": "41-0000",
+  "sources": [
+    {
+      "title": "Teal: Real Estate Agent Interview Questions",
+      "url": "https://www.tealhq.com/interview-questions/real-estate-agent"
+    },
+    {
+      "title": "The CE Shop: Real Estate Interview Questions",
+      "url": "https://www.theceshop.com/agent-essentials/real-estate-agent-encyclopedia/real-estate-interview-questions"
+    },
+    {
+      "title": "National Association of REALTORS: 2025 Code of Ethics and Standards of Practice",
+      "url": "https://www.nar.realtor/about-nar/governing-documents/code-of-ethics/2025-code-of-ethics-standards-of-practice"
+    },
+    {
+      "title": "HUD: Housing Discrimination Under the Fair Housing Act",
+      "url": "https://www.hud.gov/helping-americans/fair-housing-act-overview"
+    },
+    {
+      "title": "U.S. Department of Justice Civil Rights Division: The Fair Housing Act",
+      "url": "https://www.justice.gov/crt/fair-housing-act-1"
+    },
+    {
+      "title": "J.P. Morgan: Cash-on-cash return in real estate",
+      "url": "https://www.jpmorgan.com/insights/real-estate/commercial-term-lending/cash-on-cash-return-cocr-in-real-estate"
+    }
+  ],
+  "topics": [
+    "lead generation and sphere of influence",
+    "comparative market analysis and pricing",
+    "marketing listings",
+    "negotiation between buyers and sellers",
+    "contracts, contingencies and appraisals",
+    "disclosure, agency relationships and dual agency",
+    "fair housing compliance",
+    "investment property metrics (cap rate, cash-on-cash return)",
+    "client communication and difficult clients",
+    "brokerage fit: commission splits, mentorship and production"
+  ],
+  "notes": "Brokerage interviews run both ways (the agent is also judging splits, training and lead support), and much of the role is commission-based, so production numbers, licensing status and fair housing and disclosure judgment come up alongside sales skill.",
+  "questions": {
+    "knowledge": [
+      "What goes into a comparative market analysis, and how is it different from an appraisal?",
+      "How do you calculate a property's cap rate?",
+      "What's the difference between an inspection contingency and an appraisal contingency?",
+      "Which classes does the federal Fair Housing Act protect, and what is steering?",
+      "What's the difference between a gross lease and a triple-net lease?",
+      "What is dual agency, and what has to happen before an agent can act as a dual agent?",
+      "How would you build a pricing recommendation for a three-bedroom in a neighborhood with only two sales in the last six months?",
+      "Walk me through the cash-on-cash return on a rental bought with $100,000 of total cash invested that clears $8,000 a year after the mortgage and all expenses."
+    ],
+    "hypothetical": [
+      "If a seller told you about a foundation crack but asked you not to mention it to buyers, what would you do?",
+      "A buyer asks you which neighborhoods have 'the right kind of people.' How do you respond?",
+      "What would you do if your buyer and the seller were $25,000 apart and both said it was their final number?",
+      "Suppose a client wants to list at a price your CMA says is 15 percent too high. How would you handle it?",
+      "How do you handle a client who texts at 11 p.m. and expects an immediate answer?",
+      "Imagine the appraisal comes in $20,000 below the contract price three weeks before closing. What do you do?",
+      "If a prospective tenant asked you whether a building was a good fit for their family, how would you answer without steering them?",
+      "Say you realized you'd sent a buyer the wrong disclosure form and they had already signed it. What would you do?"
+    ],
+    "views": [
+      "Why real estate, and why our brokerage?",
+      "What are you looking for in a brokerage: a higher split, more support or mentorship?",
+      "Are you comfortable working most evenings and weekends for showings?",
+      "Are you OK with a commission-only model for your first year?",
+      "Would you rather work with buyers, sellers or investors?",
+      "Where do you think our local market is heading over the next year?",
+      "Where do you see your career in five years?",
+      "What questions do you have about our commission splits or training?"
+    ],
+    "experience": [
+      "Do you hold an active real estate license in this state?",
+      "How many transactions did you close last year?",
+      "Tell me about your most challenging transaction.",
+      "What was your average days on market compared with the area average?",
+      "Tell me about a time you lost a deal.",
+      "Which CRM and MLS tools are you working in right now?",
+      "Tell me about a time you negotiated with a difficult agent on the other side.",
+      "Tell me about your experience in real estate so far."
+    ]
+  }
+}

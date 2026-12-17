@@ -1,0 +1,66 @@
+{
+  "area": "engineering-management",
+  "title": "Engineering management",
+  "soc": "11-0000",
+  "sources": [
+    {"title": "Aced (formerly Exponent): Complete guide to engineering manager interviews", "url": "https://www.aced.io/blog/how-to-prepare-for-an-engineering-manager-interview"},
+    {"title": "Teal: Engineering Manager interview questions", "url": "https://www.tealhq.com/interview-questions/engineering-manager"},
+    {"title": "Workable: 6 real-life engineering manager interview questions", "url": "https://resources.workable.com/engineering-manager-interview-questions"},
+    {"title": "DORA (dora.dev): DORA's software delivery performance metrics", "url": "https://dora.dev/guides/dora-metrics-four-keys/"}
+  ],
+  "topics": [
+    "people management (1:1s, feedback, career development)",
+    "performance management and underperformers",
+    "hiring and scaling a team",
+    "system design and architecture trade-offs",
+    "technical debt vs feature work",
+    "engineering delivery metrics (DORA) and team health",
+    "build vs buy decisions",
+    "quality and production defect reduction",
+    "cross-functional communication with non-technical stakeholders",
+    "delivery under deadlines and scope control"
+  ],
+  "notes": "EM loops combine a system-design or coding round that checks technical credibility with people-management and behavioral rounds that demand specific stories about hiring, feedback, underperformers and pushing back on leadership.",
+  "questions": {
+    "knowledge": [
+      "What makes a one-on-one valuable, and how should it differ from a status meeting?",
+      "How would you design a notification service that sends 50 million push and email notifications a day?",
+      "What are DORA's software delivery metrics, such as deployment frequency, change lead time and change fail rate, and how can a team end up gaming them?",
+      "How would you approach breaking a monolith into microservices, and how does Conway's law factor into the service boundaries?",
+      "What factors go into a build-versus-buy decision for an internal platform?",
+      "Design a typeahead search box for a search engine.",
+      "Production defects doubled over two quarters. What are the usual root causes, and which process changes tend to address them?",
+      "What are practical ways to quantify technical debt so it can be weighed against roadmap features?"
+    ],
+    "hypothetical": [
+      "One of your strongest engineers tells you they're thinking about leaving. What do you do?",
+      "If you discovered a senior engineer had been merging their own pull requests to get around code review, how would you handle it?",
+      "How do you handle an underperformer who is well liked by the rest of the team?",
+      "Imagine you inherit a team that has missed its last three release dates and morale is low. What would you focus on in your first 30 days?",
+      "Product wants a feature in two weeks and your team estimates six. What would you do?",
+      "Suppose you had to grow the team from 5 to 15 engineers in a year. How would you change the team structure and your own role?",
+      "If two engineers were in open conflict over a design decision and it was stalling the sprint, how would you resolve it?",
+      "Leadership asks you to cut 20% of your team's committed scope next quarter. How would you decide what goes and tell the team?"
+    ],
+    "views": [
+      "What's your management philosophy?",
+      "Why do you want the engineering management track rather than a staff or principal engineer path?",
+      "How hands-on in the code do you want to be in this role?",
+      "Are you willing to be part of the escalation on-call rotation?",
+      "What team size would you most want to lead here, and why?",
+      "What are you looking for in your next engineering organization?",
+      "What total compensation are you expecting, including equity?",
+      "What would you like to know about how our engineering org is structured?"
+    ],
+    "experience": [
+      "Tell me about the most technically complex project you've worked on and why it was complex.",
+      "What project that you led are you most proud of, and why?",
+      "Tell me about a time you gave critical feedback to a senior engineer.",
+      "How many engineers reported to you in your last role?",
+      "Tell me about a mistake you made as a manager.",
+      "What happened to the team's attrition after you made those changes?",
+      "Describe a time you pushed back on leadership on behalf of your team.",
+      "Have you ever had to manage someone out? Walk me through it."
+    ]
+  }
+}

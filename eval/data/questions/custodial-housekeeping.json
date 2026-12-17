@@ -1,0 +1,70 @@
+{
+  "area": "custodial-housekeeping",
+  "title": "Custodial and housekeeping",
+  "soc": "37-0000",
+  "sources": [
+    {"title": "Workable: Real-life custodian interview questions and answers", "url": "https://resources.workable.com/custodian-interview-questions"},
+    {"title": "Hireology: Top 9 interview questions to ask housekeepers", "url": "https://hireology.com/blog/top-9-interview-questions-to-ask-housekeepers"},
+    {"title": "Custodial Interview Questions: school district custodian interview sheet (publisher not named; PDF hosted in the IASPA interview-question library)", "url": "https://assets.noviams.com/novi-file-uploads/iaspa/pdfs-and-documents/Interview_Questions/104_0_Custodian-4660fc88.pdf"},
+    {"title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Janitors and Building Cleaners", "url": "https://www.bls.gov/ooh/building-and-grounds-cleaning/janitors-and-building-cleaners.htm"},
+    {"title": "CDC: When and how to clean and disinfect a facility", "url": "https://cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-a-facility.html"},
+    {"title": "OSHA Hazard Communication QuickCard: Safety Data Sheets", "url": "https://osha.gov/Publications/HazComm_QuickCard_SafetyData.html"},
+    {"title": "Washington State Department of Health: Dangers of mixing bleach with cleaners", "url": "https://doh.wa.gov/community-and-environment/contaminants/bleach-mixing-dangers"},
+    {"title": "Public Health Seattle & King County: How to handle used or found sharps", "url": "https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/healthy-water-air-soil/sharps-disposal/sharps-disposal-safety"}
+  ],
+  "topics": [
+    "step-by-step cleaning procedures for restrooms, classrooms and guest rooms",
+    "cleaning versus disinfecting and choosing products",
+    "chemical safety: labels, SDS, PPE and storage",
+    "prioritizing tasks and managing time across a shift",
+    "floor care and equipment such as buffers and scrubbers",
+    "attention to detail and checking your own work",
+    "honesty around supplies and guest property",
+    "teamwork and helping co-workers",
+    "availability for all shifts, including overnights",
+    "taking criticism and learning new products or procedures"
+  ],
+  "notes": "Custodial and housekeeping interviews are practical: candidates are often asked to talk through how they clean a specific space step by step, and panels probe chemical safety, reliability across shifts and honesty around supplies and guest belongings.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between cleaning, sanitizing and disinfecting?",
+      "What is dwell time on a disinfectant label, and why does it matter?",
+      "Walk me through the steps to clean a typical school restroom.",
+      "What is a Safety Data Sheet, and what information can you find on it?",
+      "Why should you never mix bleach with an ammonia-based cleaner?",
+      "How would you strip and refinish a vinyl composition tile floor?",
+      "In what order should you clean a hotel guest room so you don't recontaminate surfaces you've already done?",
+      "What's the safe way to deal with a used syringe you find while emptying trash?"
+    ],
+    "hypothetical": [
+      "A co-worker you get along with has been taking cleaning supplies home. What would you do?",
+      "What would you do if you found cash and jewelry left out on a guest's nightstand while you were servicing the room?",
+      "Suppose a teacher complained that their classroom wasn't cleaned last night, but you'd cleaned it. How would you handle it?",
+      "A guest comes back to the room while you're halfway through servicing it. What do you do?",
+      "How do you handle a shift where you've been assigned more rooms than you can realistically finish?",
+      "If a toilet overflowed in the main hallway restroom right before a school assembly, what would you do first?",
+      "Imagine you see a spill in a busy lobby and you don't have a wet-floor sign with you. What would you do?",
+      "Your supervisor hands you a new chemical you've never used before. How would you make sure you use it safely?"
+    ],
+    "views": [
+      "Why do you want to work as a custodian for a school district?",
+      "Are you available for all three shifts, including overnights and weekends?",
+      "Which parts of this job do you think you'd enjoy most, and which least?",
+      "Do you prefer working on your own or as part of a team?",
+      "This position involves lifting up to 50 pounds and being on your feet for the whole shift. Can you perform those duties, with or without reasonable accommodation?",
+      "If you could choose between day porter duties and night cleaning, which would you prefer?",
+      "What does a room need to look like before you'd consider it truly clean?",
+      "Do you have any questions about the building or the schedule?"
+    ],
+    "experience": [
+      "Would you like to tell us a little about yourself?",
+      "How many years of custodial or cleaning experience do you have?",
+      "Which floor machines have you operated, such as auto scrubbers, burnishers or carpet extractors?",
+      "Tell me about a challenging cleaning situation in a past job and how you handled it.",
+      "Describe a recent day when you had difficulties doing your job. How did you deal with them?",
+      "How many rooms were you assigned per shift at your last hotel?",
+      "Tell me about a time someone criticized your cleaning. What did you do?",
+      "Have you had to learn a new cleaning product or procedure quickly? How did that go?"
+    ]
+  }
+}

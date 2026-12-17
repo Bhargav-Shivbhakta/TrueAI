@@ -1,0 +1,70 @@
+{
+  "area": "law-enforcement",
+  "title": "Law enforcement",
+  "soc": "33-0000",
+  "sources": [
+    {"title": "GoLawEnforcement: Police Oral Board Interview Scenario Questions", "url": "https://golawenforcement.com/articles/police-oral-board-interview-scenario-questions/"},
+    {"title": "GoLawEnforcement: Police Oral Board Interview Questions and Answers", "url": "https://golawenforcement.com/articles/police-oral-board-interview-questions/"},
+    {"title": "Glendale (AZ) Police Department Recruitment: 2025 Oral Board Tip Guide", "url": "https://www.glendaleaz.gov/files/assets/city/v/2/police/documents/2025-gpd-oral-board-tip-guide.pdf"},
+    {"title": "Illinois State Universities Civil Service System: Interview tips (incl. Police Officer Series oral boards)", "url": "https://sucss.illinois.gov/pages/testprep/interview.aspx"},
+    {"title": "Cornell LII: Graham v. Connor, 490 U.S. 386 (1989)", "url": "https://www.law.cornell.edu/supremecourt/text/490/386"},
+    {"title": "Cornell LII Wex: Miranda warning", "url": "https://www.law.cornell.edu/wex/miranda_warning"},
+    {"title": "Stanford Center for Racial Justice: Use of force policy module, duty to intervene", "url": "https://use-of-force.law.stanford.edu/modules/duty-to-intervene"},
+    {"title": "Police Magazine: Should your agency resurrect the use-of-force continuum?", "url": "https://www.policemag.com/570608/should-your-agency-resurrect-the-use-of-force-continuum"}
+  ],
+  "topics": [
+    "judgment and decision-making in scenario questions",
+    "use of force and its legal limits",
+    "integrity and refusing gratuities or improper influence",
+    "working with supervisors and the chain of command",
+    "resolving conflict with co-workers",
+    "scene safety, first aid, backup and supervisor notification",
+    "cultural sensitivity and dealing with the public",
+    "clear oral communication and articulating reasons",
+    "knowledge of the agency, its mission and correct rank terminology",
+    "preparation for the job (ride-alongs, volunteer and auxiliary programs)"
+  ],
+  "notes": "Entry-level hiring usually runs through a structured oral board: a panel of officers asks the same questions of every candidate, scores answers against fixed dimensions (judgment, integrity, communication), and leans heavily on scenario questions that do not require prior police experience.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between reasonable suspicion and probable cause?",
+      "What did the Supreme Court establish in Graham v. Connor about how an officer's use of force is judged?",
+      "When is an officer required to give a Miranda warning?",
+      "Walk me through the basic steps of securing a crime scene until investigators arrive.",
+      "What is community-oriented policing, and how is it different from purely reactive patrol?",
+      "Explain an officer's duty to intervene when another officer is using excessive force.",
+      "If a citizen asked you what 'exigent circumstances' means for entering a home without a warrant, how would you explain it?",
+      "Why have many agencies moved away from a strict step-by-step use-of-force continuum, and what do they emphasize instead?"
+    ],
+    "hypothetical": [
+      "You're transporting a combative prisoner and you pass a serious crash with people injured. What do you do?",
+      "What would you do if a store owner you'd just investigated for selling counterfeit goods offered you a discount card as thanks?",
+      "Suppose you saw your field training officer use more force than necessary on a suspect who was already handcuffed. How would you handle it?",
+      "Your sergeant keeps handing out special assignments to everyone on the squad except you. How would you approach that?",
+      "One officer on your shift refuses to cover late calls and the rest of the squad is picking up the slack. What would you do?",
+      "How do you handle a driver who is yelling at you and filming you during a traffic stop?",
+      "If you pulled over a car and found the driver was a city council member who asked you to let it slide, what would you do?",
+      "Imagine you're the first unit on scene at a domestic disturbance and one party has a bleeding head wound. What are your priorities?"
+    ],
+    "views": [
+      "Why do you want to be a police officer?",
+      "Why this department rather than the other agencies in the region?",
+      "What do you think is the biggest challenge facing law enforcement today?",
+      "Are you comfortable working rotating shifts, nights, weekends and holidays?",
+      "Should officers be disciplined for what they do off duty? Why or why not?",
+      "If you could pick any assignment five years from now, whether patrol, K-9 or investigations, which would it be and why?",
+      "Would you be able to report to the academy on its scheduled start date if we extended an offer?",
+      "What questions do you have for the board?"
+    ],
+    "experience": [
+      "Tell us about yourself and what you've done to prepare for a career in law enforcement.",
+      "Tell me about a time you had to make a quick decision under pressure.",
+      "Have you done a ride-along or volunteered with an explorer, auxiliary or citizen academy program?",
+      "Describe a situation where you had to confront a co-worker about something they were doing wrong.",
+      "In your current job, how many people do you supervise, if any?",
+      "What would your current supervisor say is your biggest weakness?",
+      "Give me an example of a time you worked closely with people from a background very different from your own.",
+      "Which certifications do you currently hold, such as first aid, CPR or EMT?"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "area": "mobile-development",
+  "title": "Mobile development",
+  "soc": "15-0000",
+  "sources": [
+    {
+      "title": "Kodeco: Android Interview Questions and Answers",
+      "url": "https://www.kodeco.com/11107559-android-interview-questions-and-answers"
+    },
+    {
+      "title": "Toptal: 10 Essential React Native Interview Questions",
+      "url": "https://www.toptal.com/developers/react-native/interview-questions"
+    },
+    {
+      "title": "Hacking with Swift+: iOS Interview Questions (Paul Hudson)",
+      "url": "https://hackingwithswift.com/plus/interview-questions"
+    },
+    {
+      "title": "CoderPad: Swift Interview Questions",
+      "url": "https://coderpad.io/interview-questions/swift-interview-questions/"
+    }
+  ],
+  "topics": [
+    "app and Activity/Fragment lifecycle, configuration changes",
+    "memory management (ARC, retain cycles, leaks)",
+    "value vs reference types, optionals and protocols in Swift",
+    "concurrency and threading (Kotlin coroutines, background work off the main thread)",
+    "declarative UI state (SwiftUI vs UIKit, SwiftUI property wrappers)",
+    "app architecture (MVVM, Jetpack Architecture Components)",
+    "list and rendering performance (RecyclerView, FlatList, image memory)",
+    "React Native vs native trade-offs and the JS-native boundary"
+  ],
+  "notes": "Mobile interviews mix general coding with platform depth: lifecycle, memory and threading on a constrained device, plus release realities like store review, old OS versions and users who never update.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a struct and a class in Swift, and where does copy-on-write come in?",
+      "What happens to an Activity when the user rotates the screen, and how does a ViewModel survive it?",
+      "How does ARC work, and how does capturing [weak self] in a closure break a retain cycle?",
+      "How would you design an offline-first notes app that syncs changes when connectivity comes back?",
+      "When would you use launch versus async in Kotlin coroutines, and what does withContext do?",
+      "In SwiftUI, what's the difference between @State, @Binding and @StateObject?",
+      "Why does a long FlatList in React Native start dropping frames, and which props help?",
+      "How would you load and cache thumbnails in a fast-scrolling list without running out of memory?"
+    ],
+    "hypothetical": [
+      "If crash reports spiked right after a release that had already rolled out to 20% of users, what would you do?",
+      "Suppose App Store review rejected your build the day before a marketing launch. How would you handle it?",
+      "Imagine users on older Android phones report that the app takes eight seconds to start. How would you investigate?",
+      "How do you handle a designer's mockup that ignores platform conventions like the iOS swipe-back gesture?",
+      "What would you do if the backend team wanted to change an API that older app versions still call?",
+      "Say product wants a feature on iOS and Android at the same time but you only know one platform well. How would you approach it?",
+      "If you had to choose between React Native and fully native for a new banking app, how would you make the call?",
+      "Your PM wants the app to ask for location permission on first launch. How would you respond?"
+    ],
+    "views": [
+      "Why mobile rather than web or backend work?",
+      "What's your view on building new screens in SwiftUI versus UIKit?",
+      "What's your opinion of cross-platform frameworks like Flutter and React Native?",
+      "In your view, what makes a mobile app feel good to use?",
+      "Are you open to joining the on-call rotation during app launches?",
+      "This role is hybrid, three days a week in our office. Does that work for you?",
+      "What are you hoping to learn in your next role?",
+      "How much notice do you need to give your current employer?"
+    ],
+    "experience": [
+      "Walk me through an app you've shipped to the App Store or Google Play.",
+      "What was the crash-free session rate before and after your fix?",
+      "Have you been the main owner of an iOS and an Android codebase at the same time?",
+      "Tell me about the hardest memory leak you've tracked down.",
+      "How many monthly active users did the app have?",
+      "Which crash reporting and analytics tools did your team use?",
+      "Describe a time you had to keep supporting an old OS version longer than you wanted.",
+      "What part did you own in the React Native upgrade listed on your resume?"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "area": "healthcare-administration",
+  "title": "Healthcare administration",
+  "soc": "11-0000",
+  "sources": [
+    {"title": "University of Minnesota CCAPS: 15 interview questions to prepare you for a healthcare administration role", "url": "https://ccaps.umn.edu/story/15-interview-questions-prepare-you-healthcare-administration-role"},
+    {"title": "Teal: Healthcare Administrator interview questions", "url": "https://www.tealhq.com/interview-questions/healthcare-administrator"},
+    {"title": "CMS: Hospital Readmissions Reduction Program (HRRP)", "url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/hospital-readmissions-reduction-program-hrrp"}
+  ],
+  "topics": [
+    "regulatory compliance (HIPAA privacy, CMS quality reporting, OSHA bloodborne pathogens)",
+    "revenue cycle management (charge capture, denials, days in A/R, payer relations)",
+    "budgeting and cost control without hurting care quality",
+    "quality improvement (PDSA cycles, readmissions, infection rates)",
+    "patient experience and satisfaction",
+    "staffing, retention and conflict resolution",
+    "EHR implementation and health IT",
+    "crisis and emergency management",
+    "working with physicians and department heads"
+  ],
+  "notes": "Healthcare administration interviews weigh regulatory and financial fluency (HIPAA, CMS, revenue cycle) against patient safety and staff wellbeing; interviewers want to hear that cost and efficiency decisions are checked against quality metrics and patient outcomes.",
+  "questions": {
+    "knowledge": [
+      "What does HIPAA's minimum necessary standard mean for front-desk and billing staff?",
+      "Walk me through the revenue cycle from scheduling and insurance verification to final payment.",
+      "How do you calculate days in A/R, and what range would worry you for a physician practice?",
+      "What are the four steps of a PDSA cycle?",
+      "What's the difference between a claim rejection and a claim denial, and how is each worked?",
+      "How would you structure a phased EHR rollout across a multi-site clinic group?",
+      "What does OSHA's bloodborne pathogens standard require of an outpatient clinic?",
+      "Our 30-day readmissions for heart failure and pneumonia are well above expected. What's the most that can cost us under CMS's Hospital Readmissions Reduction Program, and what usually drives readmissions like these?"
+    ],
+    "hypothetical": [
+      "If you learned that a staff member had opened a well-known local patient's chart out of curiosity, what would you do?",
+      "Patient satisfaction scores dropped 15 points this quarter and the board wants answers next month. How would you respond?",
+      "How do you handle a physician who refuses to follow a new scheduling protocol that the rest of the practice has adopted?",
+      "Imagine the power goes out during peak flu season and the backup generator is struggling. Who do you call first, and what decisions would you make in the first hour?",
+      "Suppose you have to take 5% out of the operating budget without affecting patient care. Where would you look, and how would you tell the staff?",
+      "Nursing and the lab keep blaming each other for slow turnaround times. How would you resolve it?",
+      "One payer's denials doubled in a month and the billing team says it's the payer's fault. What would you do?",
+      "If a nurse came to you after a medication error that reached the patient but caused no harm, how would you handle it with the nurse and the family?"
+    ],
+    "views": [
+      "Why do you want to work in healthcare administration?",
+      "What drew you to a community hospital rather than a large health system?",
+      "What's your view on the shift toward value-based care?",
+      "Are you available to take part in the administrator-on-call rotation?",
+      "What salary range are you targeting?",
+      "Where do you see yourself in five years: practice manager, director or beyond?",
+      "Would you be open to splitting your time between our two clinic locations?",
+      "What would you like to ask us about our strategic priorities?"
+    ],
+    "experience": [
+      "Can you describe your experience in healthcare administration?",
+      "Tell me about a time you managed a conflict within your team.",
+      "Describe your experience with budget management in a healthcare setting.",
+      "Tell me about a successful project you led in healthcare.",
+      "Which EHR systems have you worked with?",
+      "How many FTEs reported to you at your last clinic?",
+      "What was the outcome of that denial-reduction project?",
+      "Tell me about a time you had to make a difficult decision quickly."
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "area": "dispatch",
+  "title": "Dispatch and emergency communications",
+  "soc": "43-0000",
+  "sources": [
+    {"title": "California POST: Public Safety Dispatcher Candidate Selection Standards", "url": "https://post.ca.gov/public-safety-dispatcher-candidate-selection-standards"},
+    {"title": "Orange County Sheriff's Department: Radio Dispatcher Trainee recruitment process", "url": "https://ocsheriff.gov/join-ocsd/recruitment-process/radio-dispatcher-trainee"},
+    {"title": "Monster: 911 Dispatcher Interview Questions & Answers: 20 Examples", "url": "https://www.monster.com/career-advice/interviewing/dispatcher-interview-questions"},
+    {"title": "New Jersey Office of Emergency Telecommunications Services: Introduction to the New Jersey 9-1-1 Network (training guide)", "url": "https://nj.gov/911/documents/instructor/Introduction%20to%20the%20New%20Jersey%209-1-1%20Network.pdf"},
+    {"title": "Connecticut DESPP, Division of Statewide Emergency Telecommunications: 9-1-1 Glossary of Terms (ANI, ALI, PSAP, call transfer)", "url": "https://portal.ct.gov/despp/division-of-statewide-emergency-telecommunications/glossary-of-terms"},
+    {"title": "C.H. Robinson: An Inside Look at a Truck Dispatcher's Job", "url": "https://www.chrobinson.com/en/resources/blog/inside-look-truck-dispatchers-job"},
+    {"title": "Monster Hiring: 7 Tips for Hiring Truck Dispatchers", "url": "https://hiring.monster.com/resources/blog/talent-acquisition/dispatcher-job-skills/"},
+    {"title": "FMCSA: Summary of Hours of Service Regulations", "url": "https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations"}
+  ],
+  "topics": [
+    "call-taking with panicked, hostile or silent callers",
+    "multitasking and prioritizing simultaneous calls and radio traffic",
+    "9-1-1 location technology: ANI/ALI, wireless Phase I and Phase II, PSAP routing",
+    "memory, data entry, map reading and reading comprehension",
+    "stress tolerance and composure after traumatic calls",
+    "background, polygraph and suitability for public safety work",
+    "federal hours-of-service compliance for truck drivers",
+    "load planning, backhauls and deadhead miles",
+    "handling breakdowns and disruptions while balancing drivers, customers and management"
+  ],
+  "notes": "Public safety dispatch hiring pairs a computerized skills test with a structured oral board where panelists listen for calm, clear speech and sound priorities on scenario calls; freight and service dispatch interviews focus instead on hours-of-service rules, load and route planning, and handling breakdowns.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between ANI and ALI, and why should you still verify the address with the caller?",
+      "On a wireless 9-1-1 call, what's the difference between a Phase I and a Phase II class of service, and what does each tell you about the location on your screen?",
+      "A cell call came in plotting at the tower instead of at the caller. What is a rebid, and why do you wait between rebids?",
+      "What's the difference between a primary PSAP and a secondary PSAP?",
+      "On an open-line 9-1-1 call where nobody is speaking, why does it matter whether it came from a landline or a cell phone?",
+      "One of your drivers has 66 on-duty hours in the last eight days and runs on the 70-hour/8-day schedule. How does that limit the loads you can give him, and what would reset his clock?",
+      "A long-haul driver has driven 8 hours straight without a break. Can you send him on a 40-minute run to the next customer right now? Why or why not?",
+      "What factors should a dispatcher weigh when choosing between two backhaul loads for a driver who is 300 miles from home?"
+    ],
+    "hypothetical": [
+      "How would you help a caller who is panicking and can't tell you where they are?",
+      "A caller is yelling profanity at you and is hard to understand. What do you do?",
+      "If a caller hung up before you got any information, what would you do next?",
+      "You're working a structure fire on the fire channel when a deputy keys up asking for emergency backup. How do you prioritize?",
+      "A child calls and says their mom won't wake up. Walk me through how you would handle the call.",
+      "A driver calls at 2 a.m. broken down on the interstate with a load due at the customer at 7 a.m. What do you do?",
+      "Suppose a driver told you he planned to keep driving past his hours to make a delivery appointment. How would you handle it?",
+      "How do you keep your composure when a bad call ends and the next line is already ringing?"
+    ],
+    "views": [
+      "Why do you want to work as a 9-1-1 dispatcher?",
+      "How do you imagine a typical shift in a communications center?",
+      "What skills and qualities do you think make a good dispatcher?",
+      "Are you comfortable working 12-hour shifts, nights and holidays, and being held over when the next shift is short?",
+      "This position requires a polygraph, a psychological exam and a full background investigation. Are you willing to go through that process?",
+      "Do you think call-takers should stick strictly to a scripted protocol for medical calls, or use their own judgment? Why?",
+      "Would you rather dispatch for a regional fleet where drivers are home every night, or for an over-the-road fleet?",
+      "What do you think dispatchers need from their supervisors after a traumatic call?"
+    ],
+    "experience": [
+      "Walk us through your background and the accomplishments that prepared you for this job.",
+      "Tell me about a time you had to juggle several urgent problems at once.",
+      "Have you worked with a computer-aided dispatch system? Which one?",
+      "Do you hold any dispatch certifications, such as a public safety telecommunicator or emergency medical dispatch certificate?",
+      "Tell me about a time you calmed down an upset person over the phone.",
+      "How many calls did you typically handle in a shift at your last call-center job?",
+      "How many trucks were on your board at your last carrier?",
+      "How would your former supervisor describe your accuracy under pressure?"
+    ]
+  }
+}

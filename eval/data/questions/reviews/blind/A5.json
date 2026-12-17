@@ -1,0 +1,1762 @@
+[
+ {
+  "id": "52dc72a950",
+  "area": "automotive-repair",
+  "question": "What does DEF do in an SCR system?"
+ },
+ {
+  "id": "7bdba3b326",
+  "area": "hvac",
+  "question": "What are the four types of EPA Section 608 certification, and what equipment does each cover?"
+ },
+ {
+  "id": "a485eb2608",
+  "area": "construction-trades",
+  "question": "When cutting plywood with a circular saw, which face goes up and why?"
+ },
+ {
+  "id": "8f8b6f5b0a",
+  "area": "aircraft-maintenance",
+  "question": "Why do you want to work in aviation maintenance?"
+ },
+ {
+  "id": "9a250259b6",
+  "area": "aircraft-maintenance",
+  "question": "If you found a discrepancy that wasn't on the work card while closing up a panel, what would you do?"
+ },
+ {
+  "id": "6b0c3a9759",
+  "area": "plumbing-pipefitting",
+  "question": "What are the pros and cons of PEX, CPVC and copper for water supply lines?"
+ },
+ {
+  "id": "37fcecc0f8",
+  "area": "electrician",
+  "question": "How would you size the breaker for a branch circuit that carries a continuous load, one running three hours or more, and why does the 125 percent rule matter?"
+ },
+ {
+  "id": "0e201f2cba",
+  "area": "customer-service",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "33c1d78611",
+  "area": "administrative-assistant",
+  "question": "A vendor calls insisting they were promised payment today, and your executive is unreachable on a flight. How would you handle it?"
+ },
+ {
+  "id": "c2342dd2aa",
+  "area": "industrial-maintenance",
+  "question": "Are you able to work rotating shifts and take weekend on-call?"
+ },
+ {
+  "id": "a41b7132e9",
+  "area": "customer-service",
+  "question": "How many contacts a day were you handling in your last role?"
+ },
+ {
+  "id": "47d60b903f",
+  "area": "aircraft-maintenance",
+  "question": "What's the difference between a 100-hour inspection and an annual inspection, and who can perform each?"
+ },
+ {
+  "id": "2997d61d55",
+  "area": "industrial-maintenance",
+  "question": "Why do you want to work in industrial maintenance?"
+ },
+ {
+  "id": "f2628947d6",
+  "area": "hvac",
+  "question": "How do you feel about offering maintenance agreements to customers?"
+ },
+ {
+  "id": "81c903df13",
+  "area": "plumbing-pipefitting",
+  "question": "What does a backflow preventer protect against, and what's the difference between backpressure and back-siphonage?"
+ },
+ {
+  "id": "3a234acbaa",
+  "area": "automotive-repair",
+  "question": "Are you willing to keep investing in your own tools?"
+ },
+ {
+  "id": "9cd340fc74",
+  "area": "aircraft-maintenance",
+  "question": "Are you willing to work nights, weekends and holidays?"
+ },
+ {
+  "id": "6f3d4896ef",
+  "area": "electrician",
+  "question": "How do you handle it when a journeyman tells you to do something differently from how you learned it in class?"
+ },
+ {
+  "id": "9157d206be",
+  "area": "plumbing-pipefitting",
+  "question": "What pay range are you looking for?"
+ },
+ {
+  "id": "33b9476909",
+  "area": "industrial-maintenance",
+  "question": "What was the result of the last root-cause analysis you were part of?"
+ },
+ {
+  "id": "25bc28f4ae",
+  "area": "industrial-maintenance",
+  "question": "Have you gone online with a PLC, such as Allen-Bradley or Siemens, to troubleshoot?"
+ },
+ {
+  "id": "24935aa5ad",
+  "area": "construction-trades",
+  "question": "What does 'NTS' mean on a set of plans, and how do you find a drawing's scale?"
+ },
+ {
+  "id": "23f02da2d1",
+  "area": "administrative-assistant",
+  "question": "In Excel, how would you build a pivot table to summarize quarterly expenses by department?"
+ },
+ {
+  "id": "869a641aa2",
+  "area": "aircraft-maintenance",
+  "question": "What's the difference between a major and a minor repair, and what form is used to document a major repair or alteration?"
+ },
+ {
+  "id": "657ed776ff",
+  "area": "administrative-assistant",
+  "question": "Why do you want to be an executive assistant rather than move into another kind of role?"
+ },
+ {
+  "id": "cfdb8074f6",
+  "area": "hvac",
+  "question": "What would you do if you were sent to a system running an A2L refrigerant you hadn't been trained on yet?"
+ },
+ {
+  "id": "3dfc3ebf2a",
+  "area": "electrician",
+  "question": "Do you have any questions for the committee?"
+ },
+ {
+  "id": "37199659a7",
+  "area": "industrial-maintenance",
+  "question": "How large was the maintenance team, and which shift did you cover?"
+ },
+ {
+  "id": "0b33889817",
+  "area": "plumbing-pipefitting",
+  "question": "What would you do if a customer wanted you to install a fixture they bought online that you knew wasn't code-compliant?"
+ },
+ {
+  "id": "f8cb22b84e",
+  "area": "customer-service",
+  "question": "What's the difference between CSAT and Net Promoter Score?"
+ },
+ {
+  "id": "1a36680faf",
+  "area": "bookkeeping-billing",
+  "question": "Explain the accounting equation, and tell me how buying supplies on credit affects it."
+ },
+ {
+  "id": "83cecb428a",
+  "area": "hvac",
+  "question": "A homeowner asks you to just add refrigerant because it's 100 degrees out and they can't afford a leak search today. What would you do?"
+ },
+ {
+  "id": "57bc3f214b",
+  "area": "bookkeeping-billing",
+  "question": "Are you able to work extra hours during month-end close and W-2 season?"
+ },
+ {
+  "id": "43e841657a",
+  "area": "administrative-assistant",
+  "question": "Are you legally authorized to work in the United States?"
+ },
+ {
+  "id": "fbad6a564f",
+  "area": "customer-service",
+  "question": "Describe a piece of customer feedback you passed along. What happened next?"
+ },
+ {
+  "id": "3ee371a00b",
+  "area": "industrial-maintenance",
+  "question": "Imagine you're alone on third shift and a machine you've never worked on goes down. How would you approach it?"
+ },
+ {
+  "id": "be980b9f88",
+  "area": "electrician",
+  "question": "Using Ohm's law and the power formula, how much current does a 1,500-watt heater draw at 120 volts?"
+ },
+ {
+  "id": "155c1121c3",
+  "area": "administrative-assistant",
+  "question": "If you realized you had already sent the board packet with last quarter's financials attached instead of this quarter's, what would you do?"
+ },
+ {
+  "id": "85b8da93cd",
+  "area": "plumbing-pipefitting",
+  "question": "What was the largest crew you've been part of, and what was your role on it?"
+ },
+ {
+  "id": "6cfed7157b",
+  "area": "administrative-assistant",
+  "question": "Your executive is double-booked at 2 p.m. with the CEO and a key client. What would you do?"
+ },
+ {
+  "id": "4b849898c2",
+  "area": "plumbing-pipefitting",
+  "question": "How would you figure the travel for a 45-degree offset when the offset is 10 inches?"
+ },
+ {
+  "id": "61ef865b14",
+  "area": "bookkeeping-billing",
+  "question": "Suppose your manager asks you to hold some expenses until next month so this quarter looks better. How would you respond?"
+ },
+ {
+  "id": "8e75294ea4",
+  "area": "bookkeeping-billing",
+  "question": "How do you handle month-end close when receipts from the field are still missing?"
+ },
+ {
+  "id": "820213b787",
+  "area": "customer-service",
+  "question": "When would you be available to start the new-hire training class?"
+ },
+ {
+  "id": "814dda574d",
+  "area": "construction-trades",
+  "question": "Are you available for 6 a.m. starts and occasional Saturdays?"
+ },
+ {
+  "id": "2e7c6805a4",
+  "area": "receptionist-front-office",
+  "question": "What does HIPAA's minimum necessary standard mean for someone working a medical front desk?"
+ },
+ {
+  "id": "f148930f96",
+  "area": "bookkeeping-billing",
+  "question": "On a medical claim, what's the difference between a CPT code and an ICD-10-CM code?"
+ },
+ {
+  "id": "0feee3e39d",
+  "area": "receptionist-front-office",
+  "question": "Several lines are ringing and a guest is standing in front of you. Who do you help first?"
+ },
+ {
+  "id": "857fb2788f",
+  "area": "customer-service",
+  "question": "What would you do if a customer demanded a refund that's outside our policy?"
+ },
+ {
+  "id": "2a5667d315",
+  "area": "administrative-assistant",
+  "question": "Which calendar, travel and expense tools have you used day to day, such as Outlook, Google Workspace or Concur?"
+ },
+ {
+  "id": "a62685f469",
+  "area": "aircraft-maintenance",
+  "question": "Would you be willing to travel to outstations for AOG recovery work?"
+ },
+ {
+  "id": "eec97e431d",
+  "area": "hvac",
+  "question": "Tell me about a tough diagnostic call you solved."
+ },
+ {
+  "id": "5f0f9d9554",
+  "area": "administrative-assistant",
+  "question": "Imagine your executive's flight was canceled the night before a keynote in another city. Walk me through what you'd do."
+ },
+ {
+  "id": "7a9d53d332",
+  "area": "plumbing-pipefitting",
+  "question": "What slope is typically required on a 2-inch horizontal drain, and what goes wrong if it's too flat?"
+ },
+ {
+  "id": "d5a17fc62b",
+  "area": "bookkeeping-billing",
+  "question": "Would you be open to working on-site three days a week?"
+ },
+ {
+  "id": "ad541332f1",
+  "area": "customer-service",
+  "question": "What keeps you motivated in a job where many calls are similar?"
+ },
+ {
+  "id": "46848c3f86",
+  "area": "bookkeeping-billing",
+  "question": "Why did you choose bookkeeping or payroll as a career?"
+ },
+ {
+  "id": "51b3405f3b",
+  "area": "administrative-assistant",
+  "question": "What has to be accounted for when scheduling a recurring meeting across New York, London and Singapore, including daylight saving changes, so it doesn't land outside anyone's working hours?"
+ },
+ {
+  "id": "da54c42697",
+  "area": "construction-trades",
+  "question": "What was the biggest project you've worked on, and how big was the crew?"
+ },
+ {
+  "id": "3c27b21f6d",
+  "area": "electrician",
+  "question": "Why are you ready to commit to a five-year apprenticeship with classroom nights on top of full-time work?"
+ },
+ {
+  "id": "a196c227cc",
+  "area": "automotive-repair",
+  "question": "If a vehicle came in with a hybrid system you'd never worked on, how would you get up to speed safely?"
+ },
+ {
+  "id": "77d8e79953",
+  "area": "hvac",
+  "question": "If you found that the last tech had topped off a system without ever fixing the leak, what would you tell the customer?"
+ },
+ {
+  "id": "4a018ea4d4",
+  "area": "construction-trades",
+  "question": "Why do you want to work in construction?"
+ },
+ {
+  "id": "076ab43332",
+  "area": "bookkeeping-billing",
+  "question": "Imagine payroll has to be submitted in two hours and the timeclock export is missing one department's hours. What would you do?"
+ },
+ {
+  "id": "97fedfcd49",
+  "area": "receptionist-front-office",
+  "question": "Would you be willing to cover occasional Saturday clinic hours?"
+ },
+ {
+  "id": "5bd6c06a8a",
+  "area": "electrician",
+  "question": "Which meters and testers have you used, such as a multimeter, clamp meter or insulation tester?"
+ },
+ {
+  "id": "b983c17b54",
+  "area": "customer-service",
+  "question": "Tell me about a time you had to tell a customer no."
+ },
+ {
+  "id": "8b6d3941e1",
+  "area": "construction-trades",
+  "question": "Would you like to work toward a journeyman or lead carpenter role down the road?"
+ },
+ {
+  "id": "933fb6b54f",
+  "area": "automotive-repair",
+  "question": "Imagine you've been chasing an intermittent electrical problem for two hours with no luck. What would you do next?"
+ },
+ {
+  "id": "a36a02905f",
+  "area": "receptionist-front-office",
+  "question": "What would you do if a patient's insurance came back inactive while they were checking in?"
+ },
+ {
+  "id": "546148f885",
+  "area": "receptionist-front-office",
+  "question": "If a delivery driver dropped off a package addressed to someone who left the company months ago, what would you do with it?"
+ },
+ {
+  "id": "9e7df2d706",
+  "area": "automotive-repair",
+  "question": "A customer asks you to clear the check-engine light so they can pass inspection. How would you respond?"
+ },
+ {
+  "id": "dc1bb76280",
+  "area": "plumbing-pipefitting",
+  "question": "Have you worked on commercial jobs, like an office building or a hospital?"
+ },
+ {
+  "id": "6b6969fef6",
+  "area": "bookkeeping-billing",
+  "question": "Describe a process you improved that saved time or money."
+ },
+ {
+  "id": "6799c9448b",
+  "area": "administrative-assistant",
+  "question": "Suppose another executive stops by and asks whether the merger your boss has been meeting about is really happening. How would you respond?"
+ },
+ {
+  "id": "9915554518",
+  "area": "industrial-maintenance",
+  "question": "Why does shaft misalignment matter, and what methods are used to align a motor to a pump?"
+ },
+ {
+  "id": "e10c751248",
+  "area": "hvac",
+  "question": "What questions do you have about our service team?"
+ },
+ {
+  "id": "d229563888",
+  "area": "customer-service",
+  "question": "Tell me about a time you turned an upset customer around."
+ },
+ {
+  "id": "4e8fd56e64",
+  "area": "aircraft-maintenance",
+  "question": "Would you rather work for an airline, a repair station or in general aviation?"
+ },
+ {
+  "id": "6ad72b5d8d",
+  "area": "hvac",
+  "question": "Imagine you're on a rooftop unit and realize you didn't bring a recovery cylinder. How would you handle it?"
+ },
+ {
+  "id": "073978dec2",
+  "area": "electrician",
+  "question": "If you weren't sure which breaker fed the circuit you were assigned to disconnect, what would you do?"
+ },
+ {
+  "id": "8ee4b443dd",
+  "area": "hvac",
+  "question": "Explain the four main components of the refrigeration cycle and what each one does."
+ },
+ {
+  "id": "010dea8b62",
+  "area": "aircraft-maintenance",
+  "question": "Do you hold both airframe and powerplant ratings?"
+ },
+ {
+  "id": "26cc1d69b7",
+  "area": "hvac",
+  "question": "How do you handle it when you're running two hours behind on a July day with five calls left?"
+ },
+ {
+  "id": "04ec909595",
+  "area": "bookkeeping-billing",
+  "question": "What pay range are you looking for?"
+ },
+ {
+  "id": "54cbab4892",
+  "area": "receptionist-front-office",
+  "question": "What do you think makes a great first impression on a visitor?"
+ },
+ {
+  "id": "ad4562c374",
+  "area": "receptionist-front-office",
+  "question": "Walk me through checking in a new patient, from the front door to the exam room."
+ },
+ {
+  "id": "855a3660e7",
+  "area": "automotive-repair",
+  "question": "What do short-term and long-term fuel trims tell you about an engine?"
+ },
+ {
+  "id": "0e31f3c44b",
+  "area": "hvac",
+  "question": "How does a heat pump's reversing valve change the system between heating and cooling?"
+ },
+ {
+  "id": "e0beb432a0",
+  "area": "construction-trades",
+  "question": "How would you size a header over a 6-foot opening in a bearing wall?"
+ },
+ {
+  "id": "f6c4b47b8d",
+  "area": "hvac",
+  "question": "What's the difference between superheat and subcooling, and which do you use to check charge on a TXV system versus a fixed orifice?"
+ },
+ {
+  "id": "2a52acf79f",
+  "area": "customer-service",
+  "question": "Are you able to work rotating shifts, including weekends and some holidays?"
+ },
+ {
+  "id": "619bb59ddb",
+  "area": "aircraft-maintenance",
+  "question": "Why is safety wire used, and how should it be installed relative to the direction the fastener tightens?"
+ },
+ {
+  "id": "c3a68db7bc",
+  "area": "aircraft-maintenance",
+  "question": "Tell me about a mistake you made on the job and how you corrected it."
+ },
+ {
+  "id": "5b3a1ab6fa",
+  "area": "bookkeeping-billing",
+  "question": "A long-time client is 90 days past due and keeps saying the check is in the mail. How would you follow up?"
+ },
+ {
+  "id": "aa3f564cde",
+  "area": "plumbing-pipefitting",
+  "question": "Imagine you have three service calls lined up and an emergency burst-pipe call comes in. How would you prioritize?"
+ },
+ {
+  "id": "888a7b494e",
+  "area": "plumbing-pipefitting",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "fbcedfa7b1",
+  "area": "construction-trades",
+  "question": "Tell me about a time you disagreed with instructions from a foreman."
+ },
+ {
+  "id": "84f5aec606",
+  "area": "hvac",
+  "question": "If a customer called to say the system you installed last month was short-cycling, how would you approach the callback?"
+ },
+ {
+  "id": "a50bc5928e",
+  "area": "plumbing-pipefitting",
+  "question": "When could you start?"
+ },
+ {
+  "id": "3f0f06c8cd",
+  "area": "industrial-maintenance",
+  "question": "Which CMMS have you used to manage work orders?"
+ },
+ {
+  "id": "24558e8925",
+  "area": "electrician",
+  "question": "Do you hold an OSHA 10 or OSHA 30 card?"
+ },
+ {
+  "id": "8c1932da46",
+  "area": "automotive-repair",
+  "question": "Are you able to work Saturdays?"
+ },
+ {
+  "id": "90d33542e1",
+  "area": "aircraft-maintenance",
+  "question": "How much turbine engine experience do you have?"
+ },
+ {
+  "id": "80e817b477",
+  "area": "electrician",
+  "question": "What's the difference between NM-B, UF-B and THHN/THWN, and where is each one used?"
+ },
+ {
+  "id": "dcaddd9b61",
+  "area": "plumbing-pipefitting",
+  "question": "How long have you been fitting pipe, and on which systems: steam, gas or process?"
+ },
+ {
+  "id": "db2f3f3c3c",
+  "area": "electrician",
+  "question": "Walk me through how to verify a circuit is de-energized before you put your hands on it."
+ },
+ {
+  "id": "5efb57a6d6",
+  "area": "automotive-repair",
+  "question": "What causes a pulsating brake pedal, and how would you fix it properly?"
+ },
+ {
+  "id": "217eb23e7a",
+  "area": "bookkeeping-billing",
+  "question": "Which accounting software have you used, such as QuickBooks Online, Xero or Sage?"
+ },
+ {
+  "id": "2cffa7594e",
+  "area": "administrative-assistant",
+  "question": "How do you handle it when two managers you support both hand you urgent work due by end of day?"
+ },
+ {
+  "id": "90784cb4cc",
+  "area": "construction-trades",
+  "question": "What appeals to you about working on a crew rather than on your own?"
+ },
+ {
+  "id": "73f562a944",
+  "area": "bookkeeping-billing",
+  "question": "What draws you to medical billing compared with other accounting work?"
+ },
+ {
+  "id": "52e1358dae",
+  "area": "hvac",
+  "question": "Tell me about a time a customer was unhappy with your recommendation."
+ },
+ {
+  "id": "be81d84174",
+  "area": "receptionist-front-office",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "305ea7aff9",
+  "area": "construction-trades",
+  "question": "If you noticed a laborer about to climb into a deep trench that had no shoring or trench box, what would you do?"
+ },
+ {
+  "id": "0d3be9de94",
+  "area": "construction-trades",
+  "question": "Walk me through how drywall is hung and finished, from the first sheet to ready-for-paint."
+ },
+ {
+  "id": "c366c119b2",
+  "area": "bookkeeping-billing",
+  "question": "Under the FLSA, what's the difference between exempt and non-exempt employees, and how is overtime figured for a non-exempt worker?"
+ },
+ {
+  "id": "b4503a18d2",
+  "area": "receptionist-front-office",
+  "question": "Have you been responsible for opening or closing an office on your own?"
+ },
+ {
+  "id": "74eb47ea05",
+  "area": "automotive-repair",
+  "question": "Which ASE certifications do you hold?"
+ },
+ {
+  "id": "ff46333bbf",
+  "area": "construction-trades",
+  "question": "With a total rise of 108 inches and a 7-3/4-inch maximum riser, how many risers do you need and how tall is each one?"
+ },
+ {
+  "id": "aa03935e0d",
+  "area": "electrician",
+  "question": "What's the difference between a circuit breaker and a fuse?"
+ },
+ {
+  "id": "d52b60ce4c",
+  "area": "electrician",
+  "question": "What's the difference between grounding and bonding?"
+ },
+ {
+  "id": "79107d619f",
+  "area": "administrative-assistant",
+  "question": "What is a records retention schedule, and why can't you just shred old files when a cabinet fills up?"
+ },
+ {
+  "id": "51ee288743",
+  "area": "bookkeeping-billing",
+  "question": "Walk me through a bank reconciliation. What kinds of reconciling items usually show up?"
+ },
+ {
+  "id": "13b41d69b2",
+  "area": "construction-trades",
+  "question": "Have you done concrete formwork, and what kind?"
+ },
+ {
+  "id": "60a3037ed3",
+  "area": "electrician",
+  "question": "A homeowner asks you to add a few receptacles without pulling a permit to save money. How would you respond?"
+ },
+ {
+  "id": "b03dae40c3",
+  "area": "industrial-maintenance",
+  "question": "If a PM checklist had been signed off but you could see the work clearly wasn't done, how would you handle it?"
+ },
+ {
+  "id": "cb66ec8ed6",
+  "area": "electrician",
+  "question": "Why is the neutral bonded to ground at the service disconnect but kept separate in a subpanel?"
+ },
+ {
+  "id": "f66ff80ade",
+  "area": "construction-trades",
+  "question": "Explain how the 3-4-5 method is used to check that a layout is square."
+ },
+ {
+  "id": "9a36e64759",
+  "area": "automotive-repair",
+  "question": "What pay are you expecting?"
+ },
+ {
+  "id": "1956e80963",
+  "area": "electrician",
+  "question": "Tell me about the hardest troubleshooting problem you've solved."
+ },
+ {
+  "id": "9a062932a6",
+  "area": "customer-service",
+  "question": "In a support SLA, what's the difference between first response time and resolution time?"
+ },
+ {
+  "id": "30b5e24d25",
+  "area": "industrial-maintenance",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "01d1adbbcf",
+  "area": "automotive-repair",
+  "question": "Which makes and models have you worked on the most?"
+ },
+ {
+  "id": "67472b1beb",
+  "area": "construction-trades",
+  "question": "What does a concrete slump test tell you, and why does curing matter?"
+ },
+ {
+  "id": "8321c1924e",
+  "area": "receptionist-front-office",
+  "question": "How many visitors or patients did you check in on a typical day?"
+ },
+ {
+  "id": "586e370701",
+  "area": "receptionist-front-office",
+  "question": "What would make you want to stay in a front office job for the long term?"
+ },
+ {
+  "id": "66796119f9",
+  "area": "automotive-repair",
+  "question": "Why does a diesel particulate filter need to regenerate, and what's the difference between passive and active regeneration?"
+ },
+ {
+  "id": "4305fd7814",
+  "area": "automotive-repair",
+  "question": "How do you handle a flat-rate job that's going to take much longer than book time?"
+ },
+ {
+  "id": "ebc3a56adc",
+  "area": "aircraft-maintenance",
+  "question": "How would you calculate the torque wrench setting when you have to use a crow's-foot extension in line with the wrench?"
+ },
+ {
+  "id": "267dd0d59b",
+  "area": "receptionist-front-office",
+  "question": "Tell me about a time you dealt with an angry caller."
+ },
+ {
+  "id": "c0fbf82ebd",
+  "area": "electrician",
+  "question": "Where do you see yourself once you top out as a journeyman?"
+ },
+ {
+  "id": "f4bfd35d2a",
+  "area": "automotive-repair",
+  "question": "Why do you want to work as an automotive technician?"
+ },
+ {
+  "id": "038126b284",
+  "area": "bookkeeping-billing",
+  "question": "What's the difference between cash basis and accrual basis accounting?"
+ },
+ {
+  "id": "d729bbf93b",
+  "area": "electrician",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "123c3805f8",
+  "area": "industrial-maintenance",
+  "question": "What would you do if a supervisor asked you to bypass a safety interlock to keep a machine running?"
+ },
+ {
+  "id": "b0d3562943",
+  "area": "automotive-repair",
+  "question": "Tell me about the toughest diagnosis you've made."
+ },
+ {
+  "id": "93d835fd13",
+  "area": "administrative-assistant",
+  "question": "Are you comfortable being reachable for occasional evening or weekend requests?"
+ },
+ {
+  "id": "ff5513601c",
+  "area": "administrative-assistant",
+  "question": "What details belong on a complete travel itinerary for an executive's international trip?"
+ },
+ {
+  "id": "aa9f434c3c",
+  "area": "bookkeeping-billing",
+  "question": "Have you handled year-end tasks like W-2s or 1099s?"
+ },
+ {
+  "id": "62f3dbd29d",
+  "area": "industrial-maintenance",
+  "question": "Do you hold any licenses or certifications, such as a state electrical license or CMRT?"
+ },
+ {
+  "id": "e729745875",
+  "area": "electrician",
+  "question": "Suppose the foreman tells you to work a circuit hot so a customer's office doesn't lose power. What would you do?"
+ },
+ {
+  "id": "8216e87fdf",
+  "area": "construction-trades",
+  "question": "If you realized you had cut a whole stack of studs an inch short, what would you do?"
+ },
+ {
+  "id": "2673daf186",
+  "area": "electrician",
+  "question": "Which interests you more: residential, commercial or industrial work?"
+ },
+ {
+  "id": "5de8c2aafb",
+  "area": "administrative-assistant",
+  "question": "What's the difference between CC and BCC, and when is BCC the right choice for an executive's email?"
+ },
+ {
+  "id": "f8455ae900",
+  "area": "plumbing-pipefitting",
+  "question": "Suppose you pull a toilet for a replacement and find the subfloor is rotted. What would you do?"
+ },
+ {
+  "id": "69a2815afc",
+  "area": "plumbing-pipefitting",
+  "question": "Are you more interested in service work or new construction?"
+ },
+ {
+  "id": "9eddedeff5",
+  "area": "hvac",
+  "question": "Which EPA 608 certification do you hold?"
+ },
+ {
+  "id": "690f52b2e2",
+  "area": "bookkeeping-billing",
+  "question": "What questions do you have about our accounting team?"
+ },
+ {
+  "id": "9e3f2b026d",
+  "area": "administrative-assistant",
+  "question": "Describe the most complex event or offsite you've planned. What was the outcome?"
+ },
+ {
+  "id": "e1b65c7aad",
+  "area": "aircraft-maintenance",
+  "question": "If you realized after your shift that you'd forgotten to make a logbook entry for work you completed, how would you handle it?"
+ },
+ {
+  "id": "2de7ff3489",
+  "area": "receptionist-front-office",
+  "question": "Why do you want to work as a receptionist?"
+ },
+ {
+  "id": "7e7ad0e3fb",
+  "area": "customer-service",
+  "question": "How do you feel about being measured on metrics like handle time and CSAT?"
+ },
+ {
+  "id": "1676790045",
+  "area": "administrative-assistant",
+  "question": "What kind of executive do you work best with?"
+ },
+ {
+  "id": "3b6c4f4747",
+  "area": "aircraft-maintenance",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "cebf24fb77",
+  "area": "industrial-maintenance",
+  "question": "Production wants a line restarted, but you're not sure the guard has been fixed. What would you do?"
+ },
+ {
+  "id": "d6c3b47a4d",
+  "area": "automotive-repair",
+  "question": "Which vehicle systems interest you most?"
+ },
+ {
+  "id": "c22de9db7e",
+  "area": "plumbing-pipefitting",
+  "question": "Why shouldn't galvanized steel be connected directly to copper, and what do you use between them?"
+ },
+ {
+  "id": "5395d9ef55",
+  "area": "aircraft-maintenance",
+  "question": "Tell me about a time you ran into a problem the manual didn't cover."
+ },
+ {
+  "id": "cab0aeb5bd",
+  "area": "administrative-assistant",
+  "question": "How many people were you supporting in your last role?"
+ },
+ {
+  "id": "0f4a12fae8",
+  "area": "plumbing-pipefitting",
+  "question": "Are you willing to be in the on-call rotation for nights and weekends?"
+ },
+ {
+  "id": "35f4eea262",
+  "area": "industrial-maintenance",
+  "question": "How would you troubleshoot a three-phase motor that trips its overload shortly after starting?"
+ },
+ {
+  "id": "922b613874",
+  "area": "automotive-repair",
+  "question": "What does a P0300 code mean, and what are some common causes?"
+ },
+ {
+  "id": "6b368db3d2",
+  "area": "automotive-repair",
+  "question": "What does a sound diagnostic process look like for a check-engine light, from verifying the concern to confirming the fix?"
+ },
+ {
+  "id": "c9c89fecd3",
+  "area": "electrician",
+  "question": "What would you do if you were behind on a rough-in and the inspector was due first thing in the morning?"
+ },
+ {
+  "id": "b638c62a7d",
+  "area": "construction-trades",
+  "question": "Suppose you're setting slab forms and see the stakes on one side pulling loose just as the concrete truck arrives. What would you do?"
+ },
+ {
+  "id": "56efd05fa9",
+  "area": "receptionist-front-office",
+  "question": "Our desk is staffed from 7:30 a.m. to 5 p.m. Which shifts are you available for?"
+ },
+ {
+  "id": "4c02c44ff3",
+  "area": "administrative-assistant",
+  "question": "What would you do if your executive asked you to backdate a document you believed should carry today's date?"
+ },
+ {
+  "id": "c11c00d70b",
+  "area": "plumbing-pipefitting",
+  "question": "If your foreman told you to skip the pressure test on a rough-in because the inspector wasn't going to check it, how would you respond?"
+ },
+ {
+  "id": "2cf1a14d6f",
+  "area": "plumbing-pipefitting",
+  "question": "What is a T&P relief valve on a water heater, and how should its discharge line be run?"
+ },
+ {
+  "id": "5ab1d8593a",
+  "area": "electrician",
+  "question": "What was the biggest job you've worked on, and how big was the crew?"
+ },
+ {
+  "id": "244de65f07",
+  "area": "electrician",
+  "question": "Where does the NEC require GFCI protection in a dwelling unit? Name as many locations as you can."
+ },
+ {
+  "id": "b42c01edf2",
+  "area": "plumbing-pipefitting",
+  "question": "What made you want to go into the pipe trades?"
+ },
+ {
+  "id": "68f33f1eee",
+  "area": "industrial-maintenance",
+  "question": "A contractor on site isn't following the plant's hot work permit rules. What would you do?"
+ },
+ {
+  "id": "9e9c8f445c",
+  "area": "bookkeeping-billing",
+  "question": "Would you rather keep one company's books or juggle several clients?"
+ },
+ {
+  "id": "a80b413162",
+  "area": "electrician",
+  "question": "Why do you want to become an electrician?"
+ },
+ {
+  "id": "2f15292c5f",
+  "area": "automotive-repair",
+  "question": "What would you do if the service advisor had promised the customer their car by 3 p.m. and you just hit a seized bolt?"
+ },
+ {
+  "id": "f24cf89678",
+  "area": "bookkeeping-billing",
+  "question": "What was the denial rate on the claims you worked at your last billing job?"
+ },
+ {
+  "id": "e148e7b6a0",
+  "area": "electrician",
+  "question": "If you found that another electrician had left a panel energized with the cover off and walked away, what would you do?"
+ },
+ {
+  "id": "76e43890bc",
+  "area": "receptionist-front-office",
+  "question": "A visitor without an appointment insists on walking straight back to the offices. What would you do?"
+ },
+ {
+  "id": "3817b4361b",
+  "area": "hvac",
+  "question": "Are you comfortable working in hot attics and on rooftops?"
+ },
+ {
+  "id": "735e50d30d",
+  "area": "administrative-assistant",
+  "question": "What should go into formal meeting minutes, and how are minutes different from an agenda?"
+ },
+ {
+  "id": "89ec31b9da",
+  "area": "automotive-repair",
+  "question": "Do you plan to work toward ASE Master Technician status?"
+ },
+ {
+  "id": "f2060bd53e",
+  "area": "bookkeeping-billing",
+  "question": "How do you record a prepaid annual insurance premium under accrual accounting, and what happens each month after that?"
+ },
+ {
+  "id": "d6b0e8d31e",
+  "area": "aircraft-maintenance",
+  "question": "How do you handle shift turnover when a job is only half done?"
+ },
+ {
+  "id": "7b33762e15",
+  "area": "electrician",
+  "question": "What hourly wage are you expecting?"
+ },
+ {
+  "id": "9029032272",
+  "area": "hvac",
+  "question": "Which tools did you use every day at your last job, such as digital manifolds, recovery machines or micron gauges?"
+ },
+ {
+  "id": "4937bcefc8",
+  "area": "administrative-assistant",
+  "question": "How would you set up a shared drive folder structure and file-naming convention so a whole team can find documents quickly?"
+ },
+ {
+  "id": "fa90b70371",
+  "area": "construction-trades",
+  "question": "What would you do if a coworker wasn't tied off while working on a roof?"
+ },
+ {
+  "id": "e16da71730",
+  "area": "plumbing-pipefitting",
+  "question": "If you realized the day after a job that you had forgotten to tighten a compression fitting, what would you do?"
+ },
+ {
+  "id": "d3d350f1d2",
+  "area": "construction-trades",
+  "question": "If your safety harness restricted your movement on a difficult cut, what would you do?"
+ },
+ {
+  "id": "ddab2802c0",
+  "area": "construction-trades",
+  "question": "Imagine the window delivered for a framed opening doesn't match the size on the drawings. What would you do?"
+ },
+ {
+  "id": "45cb008917",
+  "area": "customer-service",
+  "question": "What would you do if you realized you'd given a customer wrong information on a call earlier that day?"
+ },
+ {
+  "id": "b25cf12323",
+  "area": "administrative-assistant",
+  "question": "What are your salary expectations for this role?"
+ },
+ {
+  "id": "dedfa3a7c9",
+  "area": "customer-service",
+  "question": "Walk me through what active listening actually sounds like on a phone call."
+ },
+ {
+  "id": "4ba4185076",
+  "area": "customer-service",
+  "question": "What was your CSAT score at your last job?"
+ },
+ {
+  "id": "e9a4e04d9f",
+  "area": "receptionist-front-office",
+  "question": "What's the right way to transfer a call, and what should you tell the caller before you do?"
+ },
+ {
+  "id": "aede6ad4dc",
+  "area": "automotive-repair",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "92e38275ed",
+  "area": "bookkeeping-billing",
+  "question": "Tell me about a time you found an error in the books. What was the impact?"
+ },
+ {
+  "id": "ab40ec6e6a",
+  "area": "receptionist-front-office",
+  "question": "If a caller said they were a doctor's spouse and asked for the doctor's cell number, how would you handle it?"
+ },
+ {
+  "id": "877f9a3e1f",
+  "area": "plumbing-pipefitting",
+  "question": "What are your long-term goals: journeyman, master, or running your own shop someday?"
+ },
+ {
+  "id": "dc6d447fda",
+  "area": "construction-trades",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "d1df001fa0",
+  "area": "aircraft-maintenance",
+  "question": "What would you do if the maintenance manual procedure didn't match what you were seeing on the aircraft?"
+ },
+ {
+  "id": "ea817a4769",
+  "area": "receptionist-front-office",
+  "question": "Suppose you smell smoke near the lobby while visitors are waiting. What would you do?"
+ },
+ {
+  "id": "f647f66dab",
+  "area": "construction-trades",
+  "question": "Are you more interested in rough framing or finish carpentry?"
+ },
+ {
+  "id": "62fbdf3e97",
+  "area": "aircraft-maintenance",
+  "question": "Do you plan to go for your Inspection Authorization at some point?"
+ },
+ {
+  "id": "d635ebc531",
+  "area": "bookkeeping-billing",
+  "question": "What's the difference between a rejected claim and a denied claim?"
+ },
+ {
+  "id": "981eadbbd7",
+  "area": "electrician",
+  "question": "Imagine you opened a wall on a remodel and found knob-and-tube wiring that wasn't in the scope. How would you handle it with the homeowner?"
+ },
+ {
+  "id": "401ec03d5e",
+  "area": "receptionist-front-office",
+  "question": "How would you set up an appointment schedule to cut down on no-shows and double-booking?"
+ },
+ {
+  "id": "26c8a6235e",
+  "area": "automotive-repair",
+  "question": "How interested are you in EV and hybrid training?"
+ },
+ {
+  "id": "1f3cc4cd7d",
+  "area": "customer-service",
+  "question": "Suppose you don't know the answer to a customer's question and your team lead is unavailable. What would you do?"
+ },
+ {
+  "id": "7266901d36",
+  "area": "hvac",
+  "question": "Suppose your CO detector goes off when you walk into a basement on a no-heat call. What would you do?"
+ },
+ {
+  "id": "998ab49961",
+  "area": "industrial-maintenance",
+  "question": "What kinds of equipment did you maintain at your last plant?"
+ },
+ {
+  "id": "b2f55c768a",
+  "area": "construction-trades",
+  "question": "Which power tools and equipment have you run on a job site, such as a framing nailer, plate compactor or skid steer?"
+ },
+ {
+  "id": "adc69c9f15",
+  "area": "receptionist-front-office",
+  "question": "What does it mean to verify a patient's insurance eligibility, and which details do you check?"
+ },
+ {
+  "id": "204b54030d",
+  "area": "receptionist-front-office",
+  "question": "What's the difference between a copay, coinsurance and a deductible?"
+ },
+ {
+  "id": "42258ce1bb",
+  "area": "aircraft-maintenance",
+  "question": "Under 91.411 and 91.413, how often are the altimeter and static system checks and the transponder check due, and which operations does each one apply to?"
+ },
+ {
+  "id": "e73efd78af",
+  "area": "plumbing-pipefitting",
+  "question": "Which welding processes are you certified in?"
+ },
+ {
+  "id": "49f350978e",
+  "area": "automotive-repair",
+  "question": "Tell me about a time you had to explain a repair to an upset customer."
+ },
+ {
+  "id": "d61436480c",
+  "area": "industrial-maintenance",
+  "question": "What questions do you have for us?"
+ },
+ {
+  "id": "349d208c40",
+  "area": "construction-trades",
+  "question": "At what height does OSHA require fall protection on most construction work?"
+ },
+ {
+  "id": "435ca64d8c",
+  "area": "customer-service",
+  "question": "What would you like to be doing two years from now?"
+ },
+ {
+  "id": "4edf9450e7",
+  "area": "hvac",
+  "question": "Why do you pull a deep vacuum after a system has been opened, and what micron reading are you aiming for?"
+ },
+ {
+  "id": "323a561b8a",
+  "area": "receptionist-front-office",
+  "question": "Did you collect copays or handle cash at your last front desk?"
+ },
+ {
+  "id": "59ea4672f9",
+  "area": "aircraft-maintenance",
+  "question": "What draws you more: structures, powerplant or avionics?"
+ },
+ {
+  "id": "d2e4aba7e7",
+  "area": "electrician",
+  "question": "How many hours have you logged toward your journeyman license?"
+ },
+ {
+  "id": "d5422c0e9d",
+  "area": "customer-service",
+  "question": "How do you handle a customer who starts swearing at you?"
+ },
+ {
+  "id": "afd62c5842",
+  "area": "bookkeeping-billing",
+  "question": "How many employees were on the payroll you processed?"
+ },
+ {
+  "id": "dc3dfc2a72",
+  "area": "receptionist-front-office",
+  "question": "What's the earliest date you could start?"
+ },
+ {
+  "id": "3b680779b5",
+  "area": "administrative-assistant",
+  "question": "Walk me through how an expense report gets reconciled against corporate card statements and receipts."
+ },
+ {
+  "id": "6cdd33a4a4",
+  "area": "bookkeeping-billing",
+  "question": "Tell me about your previous bookkeeping experience."
+ },
+ {
+  "id": "e626221323",
+  "area": "plumbing-pipefitting",
+  "question": "How do you handle a homeowner who hovers and questions every step you take?"
+ },
+ {
+  "id": "1d663ad760",
+  "area": "automotive-repair",
+  "question": "How do you perform a voltage drop test on a starter circuit, and what reading would concern you?"
+ },
+ {
+  "id": "200abe3838",
+  "area": "receptionist-front-office",
+  "question": "What should a good visitor sign-in and badge process capture, and why does it matter?"
+ },
+ {
+  "id": "f2c846d00e",
+  "area": "plumbing-pipefitting",
+  "question": "What would you like to know about how we run our service department?"
+ },
+ {
+  "id": "5ad9785bda",
+  "area": "bookkeeping-billing",
+  "question": "An employee is angry about a deduction error on their paycheck. What would your next steps be?"
+ },
+ {
+  "id": "4bfab6bf74",
+  "area": "aircraft-maintenance",
+  "question": "Walk me through what good FOD control looks like on the flight line and in the hangar."
+ },
+ {
+  "id": "40bc8e3c91",
+  "area": "construction-trades",
+  "question": "Are you okay working outdoors in heat, cold and rain?"
+ },
+ {
+  "id": "c7d4b2e0f8",
+  "area": "hvac",
+  "question": "Walk me through what a Manual J load calculation takes into account."
+ },
+ {
+  "id": "20b75256bc",
+  "area": "industrial-maintenance",
+  "question": "What pay are you looking for?"
+ },
+ {
+  "id": "9a9c678656",
+  "area": "aircraft-maintenance",
+  "question": "Tell me about a time you had to explain a technical issue to someone non-technical."
+ },
+ {
+  "id": "38bb5c980f",
+  "area": "bookkeeping-billing",
+  "question": "What would you do if a patient called upset about a bill they believed insurance should have covered?"
+ },
+ {
+  "id": "39a9e08222",
+  "area": "hvac",
+  "question": "Are you more interested in residential service, commercial service or new installs?"
+ },
+ {
+  "id": "c62cce2106",
+  "area": "aircraft-maintenance",
+  "question": "Are you authorized to work in the United States?"
+ },
+ {
+  "id": "b4ab897ca6",
+  "area": "administrative-assistant",
+  "question": "If you were asked to plan an offsite for 40 people with only three weeks' notice, where would you start?"
+ },
+ {
+  "id": "7e414129c6",
+  "area": "customer-service",
+  "question": "What makes up average handle time, and why can pushing it down too hard hurt customer satisfaction?"
+ },
+ {
+  "id": "3ded9db425",
+  "area": "automotive-repair",
+  "question": "Would you rather be paid flat rate or hourly, and why?"
+ },
+ {
+  "id": "5b83aed426",
+  "area": "electrician",
+  "question": "What would you do if the plans called for a device location you knew would violate code?"
+ },
+ {
+  "id": "431e1a0af4",
+  "area": "customer-service",
+  "question": "If you noticed that a lot of customers were calling about the same bug, what would you do?"
+ },
+ {
+  "id": "3eccf56465",
+  "area": "aircraft-maintenance",
+  "question": "A pilot writes up an intermittent avionics squawk that you can't duplicate on the ground. How would you approach it?"
+ },
+ {
+  "id": "922cfce58f",
+  "area": "automotive-repair",
+  "question": "Suppose a car comes back because a part you installed last week has already failed. How would you handle it?"
+ },
+ {
+  "id": "3d5e3c2a44",
+  "area": "industrial-maintenance",
+  "question": "In a hydraulic system, what does the relief valve do, and what happens if it's set too low?"
+ },
+ {
+  "id": "6f94d78ed6",
+  "area": "plumbing-pipefitting",
+  "question": "Are you comfortable working in tight crawl spaces and wet conditions?"
+ },
+ {
+  "id": "2d0dfa24d1",
+  "area": "plumbing-pipefitting",
+  "question": "What would you do if you smelled gas as you walked in for a water heater service call?"
+ },
+ {
+  "id": "91cb5f027d",
+  "area": "industrial-maintenance",
+  "question": "In ladder logic, what's the difference between an examine-if-closed and an examine-if-open instruction?"
+ },
+ {
+  "id": "28c1a5cdda",
+  "area": "customer-service",
+  "question": "What makes a good knowledge-base article for customers?"
+ },
+ {
+  "id": "5c69435de3",
+  "area": "administrative-assistant",
+  "question": "Where would you like your career to be in five years?"
+ },
+ {
+  "id": "a24a74c615",
+  "area": "construction-trades",
+  "question": "Are you willing to travel to job sites outside the metro area?"
+ },
+ {
+  "id": "9c9ef4014c",
+  "area": "automotive-repair",
+  "question": "What scan tools have you used, such as Snap-on, Autel or factory tools?"
+ },
+ {
+  "id": "1b8a65c63b",
+  "area": "aircraft-maintenance",
+  "question": "Have you worked under a Part 145 repair station or a Part 121 air carrier?"
+ },
+ {
+  "id": "967a38d9ff",
+  "area": "hvac",
+  "question": "What hourly rate are you looking for?"
+ },
+ {
+  "id": "23a1d835d9",
+  "area": "bookkeeping-billing",
+  "question": "Are you interested in earning a credential like the Certified Bookkeeper or Certified Payroll Professional?"
+ },
+ {
+  "id": "8a25273fb1",
+  "area": "industrial-maintenance",
+  "question": "Tell me about a time you diagnosed and fixed an equipment problem."
+ },
+ {
+  "id": "8f28af4916",
+  "area": "hvac",
+  "question": "How would you troubleshoot a thermostat that's calling for cooling when the outdoor unit won't start?"
+ },
+ {
+  "id": "038f53b2b7",
+  "area": "industrial-maintenance",
+  "question": "Are you interested in earning certifications like the CMRT?"
+ },
+ {
+  "id": "b11e682bf0",
+  "area": "aircraft-maintenance",
+  "question": "Which aircraft types have you worked on?"
+ },
+ {
+  "id": "455f4efa2f",
+  "area": "electrician",
+  "question": "Are you comfortable working in attics, crawl spaces and on ladders and lifts?"
+ },
+ {
+  "id": "3ca7734b89",
+  "area": "automotive-repair",
+  "question": "Walk me through how to do a parasitic draw test on a battery that keeps going dead."
+ },
+ {
+  "id": "a2a4284416",
+  "area": "plumbing-pipefitting",
+  "question": "A run of pipe was cut too short and there's no more material on site. How would you handle it?"
+ },
+ {
+  "id": "2eed08a280",
+  "area": "automotive-repair",
+  "question": "How many flat-rate hours were you turning in a typical week?"
+ },
+ {
+  "id": "67e8614017",
+  "area": "hvac",
+  "question": "What would you do if a sales manager pushed you to recommend a full replacement when a repair would do the job?"
+ },
+ {
+  "id": "261dadbc4e",
+  "area": "industrial-maintenance",
+  "question": "What makes you want to leave your current job?"
+ },
+ {
+  "id": "50dbb081f0",
+  "area": "customer-service",
+  "question": "If a caller told you they had already called three times about the same problem and nobody fixed it, how would you handle the call?"
+ },
+ {
+  "id": "0b8fbbfaa3",
+  "area": "receptionist-front-office",
+  "question": "Tell me about a time someone pressed you to share confidential information."
+ },
+ {
+  "id": "232e27ee67",
+  "area": "industrial-maintenance",
+  "question": "Which side of maintenance interests you most: electrical, mechanical or controls?"
+ },
+ {
+  "id": "04bfa3c5b1",
+  "area": "receptionist-front-office",
+  "question": "What was the most hectic day you've had at a front desk, and how did it end?"
+ },
+ {
+  "id": "5d4228a4b4",
+  "area": "electrician",
+  "question": "What electrical work have you done so far, paid or unpaid?"
+ },
+ {
+  "id": "544283d842",
+  "area": "plumbing-pipefitting",
+  "question": "What plumbing license do you currently hold?"
+ },
+ {
+  "id": "3d54cf5246",
+  "area": "automotive-repair",
+  "question": "If you found the customer's brake pads were metal-to-metal but they only came in for an oil change, what would you do?"
+ },
+ {
+  "id": "e49418566d",
+  "area": "automotive-repair",
+  "question": "What would you do if you saw a coworker working under a car held up only by a floor jack?"
+ },
+ {
+  "id": "5370f07e12",
+  "area": "plumbing-pipefitting",
+  "question": "What does a P-trap do, and why does every trap need a vent?"
+ },
+ {
+  "id": "ce0d58b241",
+  "area": "construction-trades",
+  "question": "Do you have your OSHA 10 or OSHA 30 card?"
+ },
+ {
+  "id": "5fb4ee4dda",
+  "area": "hvac",
+  "question": "What got you interested in HVAC?"
+ },
+ {
+  "id": "b0fa50204d",
+  "area": "automotive-repair",
+  "question": "Do you have your own toolbox and hand tools?"
+ },
+ {
+  "id": "55a643cf01",
+  "area": "receptionist-front-office",
+  "question": "An employee is running late for a meeting and their guest has already arrived. What would you do?"
+ },
+ {
+  "id": "ffe66059b4",
+  "area": "aircraft-maintenance",
+  "question": "Suppose a supervisor pressures you to sign off a task you didn't personally inspect so the aircraft can make its departure. What would you do?"
+ },
+ {
+  "id": "e0f8878ed9",
+  "area": "industrial-maintenance",
+  "question": "What's the difference between preventive and predictive maintenance?"
+ },
+ {
+  "id": "353f37586a",
+  "area": "customer-service",
+  "question": "What is first call resolution, and how is it usually calculated?"
+ },
+ {
+  "id": "620efc33fa",
+  "area": "hvac",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "03230f1c90",
+  "area": "customer-service",
+  "question": "What does great customer service mean to you?"
+ },
+ {
+  "id": "c6c3cf9d59",
+  "area": "plumbing-pipefitting",
+  "question": "Tell me about a time you had to work from incomplete drawings or instructions."
+ },
+ {
+  "id": "8e33d9a55b",
+  "area": "receptionist-front-office",
+  "question": "What information should you capture every time you take a phone message?"
+ },
+ {
+  "id": "6db6489ed5",
+  "area": "industrial-maintenance",
+  "question": "Are you comfortable working in a hot, loud plant environment?"
+ },
+ {
+  "id": "00437967dc",
+  "area": "industrial-maintenance",
+  "question": "If you found a lock on a disconnect and the person who put it there had already gone home, what would you do?"
+ },
+ {
+  "id": "0ef9f91d7f",
+  "area": "customer-service",
+  "question": "Which channel appeals to you most: phone, chat or email, and why?"
+ },
+ {
+  "id": "4a3457e72b",
+  "area": "bookkeeping-billing",
+  "question": "What financial reports did you prepare each month in your last role?"
+ },
+ {
+  "id": "9df30a6d7f",
+  "area": "hvac",
+  "question": "Have you done installs that involved brazing with a nitrogen purge?"
+ },
+ {
+  "id": "6a04a08549",
+  "area": "electrician",
+  "question": "Have you bent EMT or run conduit on a commercial job?"
+ },
+ {
+  "id": "f4419234a4",
+  "area": "industrial-maintenance",
+  "question": "What causes cavitation in a centrifugal pump, and how do you recognize it?"
+ },
+ {
+  "id": "17aab10de4",
+  "area": "customer-service",
+  "question": "Which ticketing or CRM systems have you used, like Zendesk, Salesforce Service Cloud or Freshdesk?"
+ },
+ {
+  "id": "4fd07e4033",
+  "area": "hvac",
+  "question": "Where do you want to take your HVAC career over the next five years?"
+ },
+ {
+  "id": "3112571433",
+  "area": "bookkeeping-billing",
+  "question": "If you found that a coworker had entered a vendor invoice twice and both had already been paid, what would you do?"
+ },
+ {
+  "id": "b2913d4467",
+  "area": "aircraft-maintenance",
+  "question": "What would you do if an experienced mechanic told you to slow down because you were making them look bad?"
+ },
+ {
+  "id": "aae1958998",
+  "area": "electrician",
+  "question": "Are you willing to travel to job sites an hour or more away?"
+ },
+ {
+  "id": "0b9771418b",
+  "area": "bookkeeping-billing",
+  "question": "How would you track down why a trial balance doesn't balance?"
+ },
+ {
+  "id": "7aaa3b8aa2",
+  "area": "hvac",
+  "question": "How many service calls a day were you running in the summer?"
+ },
+ {
+  "id": "169b9fcf6a",
+  "area": "administrative-assistant",
+  "question": "What questions do you have about the executives you'd be supporting?"
+ },
+ {
+  "id": "fe8aee277f",
+  "area": "receptionist-front-office",
+  "question": "Front desk work can be repetitive. What keeps you motivated?"
+ },
+ {
+  "id": "358697564a",
+  "area": "administrative-assistant",
+  "question": "Tell me about a time you handled a confidential matter for an executive."
+ },
+ {
+  "id": "31f34fd1ac",
+  "area": "construction-trades",
+  "question": "How do you handle it when you're asked to run a tool you haven't been trained on?"
+ },
+ {
+  "id": "dd922c6ae9",
+  "area": "industrial-maintenance",
+  "question": "Suppose a gearbox repair you made on a conveyor fails again two days later. What would you do?"
+ },
+ {
+  "id": "80ff698b37",
+  "area": "industrial-maintenance",
+  "question": "Walk me through how a VFD controls the speed of an AC motor."
+ },
+ {
+  "id": "a832ff0903",
+  "area": "administrative-assistant",
+  "question": "Do you hold any certifications, like the IAAP CAP or Microsoft Office Specialist?"
+ },
+ {
+  "id": "0c662685be",
+  "area": "aircraft-maintenance",
+  "question": "What pay range are you targeting?"
+ },
+ {
+  "id": "1079eb16ca",
+  "area": "aircraft-maintenance",
+  "question": "What has to be included in a maintenance record entry under 14 CFR 43.9?"
+ },
+ {
+  "id": "f305d94eec",
+  "area": "aircraft-maintenance",
+  "question": "What is an airworthiness directive, and how is it different from a service bulletin?"
+ },
+ {
+  "id": "b280cd263e",
+  "area": "receptionist-front-office",
+  "question": "Do you prefer a busy front desk or a quieter office?"
+ },
+ {
+  "id": "5e8465313f",
+  "area": "customer-service",
+  "question": "Tell me about your biggest mistake with a customer and what you learned from it."
+ },
+ {
+  "id": "f9087174ba",
+  "area": "industrial-maintenance",
+  "question": "What are the basic steps of a lockout/tagout under OSHA's control of hazardous energy standard?"
+ },
+ {
+  "id": "4a83e57be1",
+  "area": "administrative-assistant",
+  "question": "What was the biggest process improvement you made in your last admin role, and what difference did it make?"
+ },
+ {
+  "id": "83148426fe",
+  "area": "construction-trades",
+  "question": "How long have you been doing carpentry, and has it been residential, commercial or both?"
+ },
+ {
+  "id": "2ef4cd9472",
+  "area": "hvac",
+  "question": "Have you worked on rooftop units, VAV systems or building automation?"
+ },
+ {
+  "id": "42b7b04caf",
+  "area": "customer-service",
+  "question": "A customer asks to speak to your supervisor before you've even had a chance to help. How would you respond?"
+ },
+ {
+  "id": "862c3be37d",
+  "area": "receptionist-front-office",
+  "question": "Which scheduling or practice-management software have you used, such as Epic, eClinicalWorks or Dentrix?"
+ },
+ {
+  "id": "ff3371e6e6",
+  "area": "customer-service",
+  "question": "What's the difference between tier 1 and tier 2 support, and what typically triggers an escalation?"
+ },
+ {
+  "id": "ed0142737d",
+  "area": "construction-trades",
+  "question": "What hourly rate are you looking for?"
+ },
+ {
+  "id": "16ba32fe59",
+  "area": "construction-trades",
+  "question": "Tell me about a time you coached an apprentice or new laborer."
+ },
+ {
+  "id": "2f578abc4f",
+  "area": "customer-service",
+  "question": "Imagine you have 15 chats in the queue and a caller on hold. How would you prioritize?"
+ },
+ {
+  "id": "c4f97f11f2",
+  "area": "administrative-assistant",
+  "question": "What appeals to you most about administrative work, and what appeals to you least?"
+ },
+ {
+  "id": "86de97c40e",
+  "area": "receptionist-front-office",
+  "question": "How do you handle a full waiting room when the provider is running 45 minutes behind?"
+ },
+ {
+  "id": "b853cd27a7",
+  "area": "hvac",
+  "question": "Why is it illegal to vent refrigerant, and what counts as a de minimis release?"
+ },
+ {
+  "id": "89cea4fb34",
+  "area": "administrative-assistant",
+  "question": "Walk me through a typical day in your current job."
+ },
+ {
+  "id": "9c1718f20b",
+  "area": "industrial-maintenance",
+  "question": "How do you prioritize when three work orders land at once and one of them is a line-down call?"
+ },
+ {
+  "id": "eb5120d49f",
+  "area": "plumbing-pipefitting",
+  "question": "Tell me about the toughest leak you've ever chased down."
+ },
+ {
+  "id": "e2277272c0",
+  "area": "customer-service",
+  "question": "Why do you want to work in customer service?"
+ },
+ {
+  "id": "6fb811244f",
+  "area": "hvac",
+  "question": "Are you willing to be on call during heat waves and cold snaps?"
+ },
+ {
+  "id": "aea8cc41d5",
+  "area": "customer-service",
+  "question": "How would you structure a support call from greeting to close so the customer leaves with a clear next step?"
+ },
+ {
+  "id": "a6f6aed1dc",
+  "area": "administrative-assistant",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "9813b62242",
+  "area": "aircraft-maintenance",
+  "question": "Imagine you drop a tool near an engine intake and can't find it. What do you do?"
+ },
+ {
+  "id": "449b91907c",
+  "area": "construction-trades",
+  "question": "Suppose your lead tells the crew to start framing on a foundation you know hasn't passed inspection. How would you handle it?"
+ },
+ {
+  "id": "ad470fc59b",
+  "area": "bookkeeping-billing",
+  "question": "If you found that a provider had been billing a code the documentation didn't support, what would you do?"
+ },
+ {
+  "id": "0e6228f48d",
+  "area": "plumbing-pipefitting",
+  "question": "How would you diagnose low water pressure throughout a whole house?"
+ }
+]

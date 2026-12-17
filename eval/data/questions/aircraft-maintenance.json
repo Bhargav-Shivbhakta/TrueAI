@@ -1,0 +1,97 @@
+{
+  "area": "aircraft-maintenance",
+  "title": "Aircraft maintenance",
+  "soc": "49-0000",
+  "sources": [
+    {
+      "title": "LinkedIn Talent Solutions: Aircraft mechanic interview questions",
+      "url": "https://business.linkedin.com/talent-solutions/resources/how-to-hire-guides/aircraft-mechanic/interview-questions"
+    },
+    {
+      "title": "FAA: Become an aviation mechanic",
+      "url": "https://www.faa.gov/mechanics/become"
+    },
+    {
+      "title": "FAA: Aircraft mechanic oral, practical and written tests",
+      "url": "https://www.faa.gov/mechanics/become/test_requirements"
+    },
+    {
+      "title": "eCFR: 14 CFR 43.9, content of maintenance records",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-43/section-43.9"
+    },
+    {
+      "title": "eCFR: 14 CFR Part 43 Appendix B, recording of major repairs and alterations (Form 337)",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-43/appendix-Appendix%20B%20to%20Part%2043"
+    },
+    {
+      "title": "eCFR: 14 CFR 91.411, altimeter system tests",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-E/section-91.411"
+    },
+    {
+      "title": "eCFR: 14 CFR 91.413, ATC transponder tests",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-E/section-91.413"
+    },
+    {
+      "title": "eCFR: 14 CFR Part 65 Subpart D, mechanics (65.85, 65.87, 65.95)",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-65/subpart-D"
+    },
+    {
+      "title": "KITPLANES: Torque wrench basics (extension formula)",
+      "url": "https://www.kitplanes.com/torque-wrench-basics/"
+    }
+  ],
+  "topics": [
+    "inspection process and use of maintenance manuals",
+    "FAA regulatory compliance and return to service",
+    "maintenance records and documentation",
+    "airworthiness directives and service bulletins",
+    "airframe and powerplant ratings and their limits",
+    "hardware practices: torque, safety wire, FOD control",
+    "avionics and pitot-static checks",
+    "handling problems not covered in the manual and correcting mistakes",
+    "communication with supervisors, crews and non-technical people"
+  ],
+  "notes": "Aviation maintenance interviews put regulatory discipline first: following the manual, documenting every task, and never signing for work you didn't do or verify. Candidates are asked about their A&P ratings, aircraft types and operating environment (Part 121, 135, 145), along with accountability for mistakes.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a major and a minor repair, and what form is used to document a major repair or alteration?",
+      "What has to be included in a maintenance record entry under 14 CFR 43.9?",
+      "What is an airworthiness directive, and how is it different from a service bulletin?",
+      "What's the difference between a 100-hour inspection and an annual inspection, and who can perform each?",
+      "Why is safety wire used, and how should it be installed relative to the direction the fastener tightens?",
+      "How would you calculate the torque wrench setting when you have to use a crow's-foot extension in line with the wrench?",
+      "Walk me through what good FOD control looks like on the flight line and in the hangar.",
+      "Under 91.411 and 91.413, how often are the altimeter and static system checks and the transponder check due, and which operations does each one apply to?"
+    ],
+    "hypothetical": [
+      "If you found a discrepancy that wasn't on the work card while closing up a panel, what would you do?",
+      "Suppose a supervisor pressures you to sign off a task you didn't personally inspect so the aircraft can make its departure. What would you do?",
+      "What would you do if the maintenance manual procedure didn't match what you were seeing on the aircraft?",
+      "If you realized after your shift that you'd forgotten to make a logbook entry for work you completed, how would you handle it?",
+      "Suppose your shift is ending with a job only half done, and the incoming mechanic is in a hurry to get started. How would you handle the handoff?",
+      "Imagine you drop a tool near an engine intake and can't find it. What do you do?",
+      "A pilot writes up an intermittent avionics squawk that you can't duplicate on the ground, and the aircraft is due out in an hour. What would you do?",
+      "What would you do if an experienced mechanic told you to slow down because you were making them look bad?"
+    ],
+    "views": [
+      "Why do you want to work in aviation maintenance?",
+      "Would you rather work for an airline, a repair station or in general aviation?",
+      "Are you willing to work nights, weekends and holidays?",
+      "Would you be willing to travel to outstations for AOG recovery work?",
+      "Do you plan to go for your Inspection Authorization at some point?",
+      "What draws you more: structures, powerplant or avionics?",
+      "What pay range are you targeting?",
+      "Are you authorized to work in the United States?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Do you hold both airframe and powerplant ratings?",
+      "Which aircraft types have you worked on?",
+      "Tell me about a mistake you made on the job and how you corrected it.",
+      "Tell me about a time you ran into a problem the manual didn't cover.",
+      "How much turbine engine experience do you have?",
+      "Have you worked under a Part 145 repair station or a Part 121 air carrier?",
+      "Tell me about a time you had to explain a technical issue to someone non-technical."
+    ]
+  }
+}

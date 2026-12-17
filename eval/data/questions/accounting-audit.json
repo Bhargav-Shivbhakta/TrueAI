@@ -1,0 +1,68 @@
+{
+  "area": "accounting-audit",
+  "title": "Accounting and audit",
+  "soc": "13-0000",
+  "sources": [
+    {"title": "20 Accounting Interview Questions & How to Prepare (Intuit)", "url": "https://www.intuit.com/blog/life-at-intuit/intuit-experts/accounting-job-interview-questions/"},
+    {"title": "10 Common Interview Questions for Auditors (Forage)", "url": "https://www.theforage.com/blog/interview-questions/interview-questions-for-auditors"},
+    {"title": "9 Accounting Interview Questions + How to Prepare Answers (Coursera)", "url": "https://www.coursera.org/articles/accounting-interview-questions"},
+    {"title": "AS 2105: Consideration of Materiality in Planning and Performing an Audit (PCAOB)", "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2105"},
+    {"title": "Tracing definition (AccountingTools)", "url": "https://www.accountingtools.com/articles/tracing"},
+    {"title": "Deferred Tax Liability (or Asset): How It's Created in Accounting (Corporate Finance Institute)", "url": "https://corporatefinanceinstitute.com/resources/accounting/deferred-tax-liability-asset/"}
+  ],
+  "topics": [
+    "accrual vs. cash accounting and GAAP",
+    "adjusting journal entries, debits and credits",
+    "account reconciliations and error detection",
+    "month-end close and cut-off",
+    "how the three financial statements connect",
+    "internal controls and segregation of duties",
+    "audit process and procedures: planning, materiality, vouching and tracing, reporting and follow-up",
+    "tax accounting: deferred tax assets and liabilities, temporary differences",
+    "ERP systems, Excel and automation",
+    "ethical judgment and communicating findings to clients"
+  ],
+  "notes": "Interviews mix quick technical checks (journal entries, statement linkages, audit procedures) with behavioral probing on accuracy, close and busy-season deadlines, and ethics; firms routinely ask about CPA exam progress and willingness to work busy-season hours.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between accrual and cash basis accounting, and why does GAAP require the accrual method?",
+      "Walk me through the journal entry to record $12,000 of annual insurance paid upfront on January 1, and the adjusting entry at the end of January.",
+      "If depreciation expense goes up by $10 and the tax rate is 25%, how does that flow through the income statement, cash flow statement and balance sheet?",
+      "What's the difference between deferred revenue and an accrued expense? Give an example of each.",
+      "In an audit, what's the difference between vouching and tracing, and which assertion does each one test?",
+      "How would you design the controls over vendor payments so that one employee can't set up a fake vendor and pay it?",
+      "What causes a deferred tax liability? Give me an example of a temporary difference between book and tax.",
+      "How is overall materiality typically set for a financial statement audit, and why is performance materiality (tolerable misstatement under PCAOB standards) set lower?"
+    ],
+    "hypothetical": [
+      "If your bank reconciliation showed the general ledger cash balance $3,200 higher than the bank statement and you couldn't find the reason, what would you do?",
+      "Suppose the controller asked you to record revenue in December for a shipment that left the dock on January 2. How would you respond?",
+      "Imagine it's day three of close and the AP subledger doesn't tie to the general ledger. How would you work through it?",
+      "If a client's CFO wouldn't give you the support for a large manual journal entry posted on the last day of the year, what would you do?",
+      "What would you do if you realized a reconciliation you had already signed off on last month contained an error?",
+      "How do you handle it when a senior sends your workpapers back with a long list of review notes?",
+      "If the client told you the inventory count sheets had been lost after the year-end observation, how would you proceed?",
+      "Say it's busy season and two of your engagements have deliverables due the same Friday. How would you prioritize?"
+    ],
+    "views": [
+      "Why did you choose accounting, and are you more drawn to audit or to tax?",
+      "Do you plan to become a licensed CPA, and on what timeline?",
+      "Are you comfortable working 55 to 60 hours a week during busy season?",
+      "What interests you more about public accounting than working in industry?",
+      "What are your salary expectations for this staff accountant role?",
+      "Are you open to traveling to client sites up to about 30 percent of the time?",
+      "What do you think is the biggest change automation and AI will bring to the accounting profession?",
+      "Are you authorized to work in the United States, and will you now or in the future need visa sponsorship?"
+    ],
+    "experience": [
+      "Walk me through your month-end close process at your current job.",
+      "Tell me about a time you found an error in financial data. What happened next?",
+      "Which ERP systems have you posted journal entries in?",
+      "How many balance sheet accounts were you responsible for reconciling each month?",
+      "What was the most complex audit area on your last engagement?",
+      "Have you passed any sections of the CPA exam yet?",
+      "Describe a time you had to explain an audit finding to a client who disagreed with it.",
+      "What internal controls have you tested or worked with?"
+    ]
+  }
+}

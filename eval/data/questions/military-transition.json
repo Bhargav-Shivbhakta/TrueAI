@@ -1,0 +1,76 @@
+{
+  "area": "military-transition",
+  "title": "Military and veterans moving to civilian jobs",
+  "soc": "55-0000",
+  "sources": [
+    {"title": "7 Sample Interview Questions for Military Veterans (Military.com)", "url": "https://www.military.com/veteran-jobs/career-advice/sample-interview-questions-for-military-veterans.html"},
+    {"title": "Interview Tips for Hiring Military Veterans (Monster for Employers)", "url": "https://hiring.monster.com/employer-resources/recruiting-strategies/interviewing-candidates/interview-tips-hire-a-vet"},
+    {"title": "Interviewing a Veteran Reference Guide (Ohio Department of Veterans Services)", "url": "https://dam.assets.ohio.gov/image/upload/dvs.ohio.gov/workforce/interviewing-a-veteran-handout.pdf"},
+    {"title": "Military to Civilian Interview Questions: How to Translate Your Experience and Get Hired (Big Interview)", "url": "https://www.biginterview.com/resources/military-to-civilian-interview-questions-how-to-translate-your-experience-and-get-hired"},
+    {"title": "20 Interview Questions to Ask a Veteran (Indeed for Employers)", "url": "https://www.indeed.com/hire/c/info/interview-questions-to-ask-a-veteran"},
+    {"title": "99 Ultimate Interview Questions for Veterans and Spouses (Military.com)", "url": "https://www.military.com/veteran-jobs/99-ultimate-interview-questions-veterans-and-spouses.html"},
+    {"title": "After-action Reviews: A Simple Yet Powerful Tool (Knowledge at Wharton)", "url": "https://knowledge.wharton.upenn.edu/article/action-reviews-simple-yet-powerful-tool/"},
+    {"title": "ATP 5-19, Risk Management (Headquarters, Department of the Army, November 2021)", "url": "https://irp.fas.org/doddir/army/atp5-19.pdf"},
+    {"title": "Risk-Decision Methodology (U.S. Army, army.mil)", "url": "https://www.army.mil/article/286860/"},
+    {"title": "How to know if your security clearance is active, current or expired (ClearanceJobs)", "url": "https://support.clearancejobs.com/security-clearance-faqs/how-to-know-if-your-security-clearance-is-active-current-or-expired"},
+    {"title": "Ready for a New Mission (PMI)", "url": "https://www.pmi.org/learning/library/translating-military-veterans-pm-skills-civilian-job-market-10543"},
+    {"title": "From Service to Strategy: Starting a Career in Project Management (PMI)", "url": "https://www.pmi.org/military/veterans"},
+    {"title": "Project Management Professional (PMP) Certification (PMI)", "url": "https://www.pmi.org/certifications/project-management-pmp"},
+    {"title": "Certified Associate in Project Management (CAPM) Certification (PMI)", "url": "https://www.pmi.org/certifications/certified-associate-capm"}
+  ],
+  "topics": [
+    "translating military roles and jargon into civilian terms",
+    "leading teams under pressure and leading without rank",
+    "teamwork and how the candidate credits others",
+    "adaptability to change and less structured environments",
+    "high-stakes decision-making and problem solving",
+    "managing people, equipment and supplies",
+    "after-action reviews and risk management applied to civilian work",
+    "security clearance status for cleared roles",
+    "civilian project management vocabulary and certifications (CAPM, PMP)",
+    "motivation for leaving the military, long-term goals and work environment fit"
+  ],
+  "notes": "Civilian interviews with veterans are mostly behavioral and ask for military experience translated into business terms without jargon; technical questions come from the job posting, and the knowledge checks that do come up are about translating military concepts (missions, debriefs, AARs, risk management, NCOIC-type roles) into civilian practice, clearance status for cleared roles, and project management basics. Lawful interviews avoid discharge type, upcoming deployments or Guard/Reserve call-ups, combat history and disabilities such as PTSD.",
+  "questions": {
+    "knowledge": [
+      "How is an after-action review different from a postmortem, and what questions does it take the team through?",
+      "How would the five-step risk management process, from identifying hazards through supervising and evaluating, apply to a warehouse safety program?",
+      "On a probability-and-severity risk matrix, why can a hazard that's unlikely but catastrophic still come out as moderate risk instead of low?",
+      "What's the difference between an active security clearance and a current one, and when does a clearance expire?",
+      "In civilian project management terms, what's the equivalent of a mission, and what's the equivalent of a debrief?",
+      "What's the difference between the CAPM and the PMP certifications, and who is each one meant for?",
+      "A resume says 'NCOIC of a 12-person maintenance section.' How would you translate that line for a civilian hiring manager?",
+      "On a civilian project, what does change control mean, and why does it matter once the plan has been approved?"
+    ],
+    "hypothetical": [
+      "In a civilian job you won't have rank behind your decisions. How would you get a team of peers to follow your plan?",
+      "If a manager gave you vague direction with no clear standard, what would you do?",
+      "Suppose a coworker is regularly late and your supervisor doesn't seem to care. How would you handle it?",
+      "If you realized a decision you had made as a team lead was causing problems for another department, what would you do?",
+      "How do you handle feedback from a supervisor who has less leadership experience than you do?",
+      "Imagine your team is behind on a deadline and morale is low. What would you do?",
+      "What would you do if a client asked for something that went against company policy?",
+      "If priorities changed three times in one week, how would you keep your team focused?"
+    ],
+    "views": [
+      "Why are you leaving the military, and why this role?",
+      "What are your long-term career goals?",
+      "Describe your ideal work environment.",
+      "How do you feel about working somewhere less structured than the military?",
+      "Which parts of the job description interest you most?",
+      "When would you be available to start?",
+      "Are you open to relocating for this position?",
+      "What salary range are you targeting?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "What is your most significant career accomplishment so far?",
+      "Tell me about a time you led a team under pressure.",
+      "What training and education did you receive in the military?",
+      "Did you manage people or supplies day to day? How many people, and how much equipment?",
+      "Tell me about an accomplishment you weren't sure you could achieve, but did.",
+      "How would your former teammates describe your work style?",
+      "Do you currently hold a security clearance, and at what level?"
+    ]
+  }
+}

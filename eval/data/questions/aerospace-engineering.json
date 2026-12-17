@@ -1,0 +1,81 @@
+{
+  "area": "aerospace-engineering",
+  "title": "Aerospace engineering",
+  "soc": "17-0000",
+  "sources": [
+    {
+      "title": "Insight Global: Aerospace engineer interview questions",
+      "url": "https://insightglobal.com/blog/aerospace-engineer-interview-questions/"
+    },
+    {
+      "title": "Randstad: Aerospace engineering job interview questions",
+      "url": "https://www.randstad.co.uk/career-advice/interview-tips/aerospace-engineering-job-interview-questions"
+    },
+    {
+      "title": "AIAA: Careers in Aerospace (2025)",
+      "url": "https://aiaa.org/wp-content/uploads/2025/07/aiaa-careers-in-aerospace-2025.pdf"
+    },
+    {
+      "title": "Glassdoor: Belcan interview question on failure modes of composite honeycomb structure (candidate report, June 2024)",
+      "url": "https://www.glassdoor.com/Interview/Example-technical-question-What-are-some-common-failure-methods-for-composite-honeycomb-structure-QTN_7278422.htm"
+    },
+    {
+      "title": "Skill-Lync: Spacecraft design interview questions",
+      "url": "https://resources.skill-lync.com/branches/aerospace-engineering/questions/spacecraft-design"
+    }
+  ],
+  "topics": [
+    "fluid dynamics and aerodynamics, including compressible flow",
+    "propulsion: jet versus rocket engines and performance",
+    "structural analysis, composites and margins of safety",
+    "flight dynamics, stability and control systems",
+    "orbital mechanics basics",
+    "material selection for high-stress and thermal environments",
+    "CAD, simulation and modeling tools",
+    "safety and regulatory standards (AS9100, DO-178C, test standards)",
+    "systems engineering and subsystem integration"
+  ],
+  "notes": "Aerospace interviews pair fundamentals (compressible flow, propulsion, structures) with a strong safety and compliance lens, and many US roles add logistics specific to the field, such as security clearance eligibility and time at remote test sites.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between subsonic and supersonic flow, and why does the diverging section of a converging-diverging nozzle accelerate supersonic flow?",
+      "In aerospace stress analysis, what is a margin of safety and how is it calculated?",
+      "What are the main differences between a jet engine and a rocket engine in where the oxidizer comes from and how thrust is produced?",
+      "Write out the Tsiolkovsky rocket equation and explain what specific impulse means.",
+      "How would you design a composite skin panel to resist buckling under compressive load?",
+      "What are some common failure modes of composite honeycomb sandwich structures?",
+      "Walk me through the difference between static and dynamic stability for an aircraft in pitch.",
+      "Suppose a satellite in a circular low Earth orbit needs to raise its altitude. What's the most fuel-efficient maneuver, and how many burns does it take?"
+    ],
+    "hypothetical": [
+      "What would you do if a test article cracked at 80 percent of limit load during a static test?",
+      "If you discovered that a part you had released had been analyzed with the wrong material allowables, how would you handle it?",
+      "How would you handle a disagreement with a customer over a safety issue on a project?",
+      "Imagine a hot-fire test shows combustion instability at one throttle setting. How would you approach the investigation?",
+      "Suppose the program is behind schedule and your manager asks you to skip a design review. What would you do?",
+      "How do you handle a requirement that conflicts with another subsystem's requirement?",
+      "A supplier says they can't hold the drawing tolerance on a turbine blade root. What's your next move?",
+      "If a mechanic on the flight line asked you to approve a repair that isn't covered by the structural repair manual, what would you do?"
+    ],
+    "views": [
+      "Do you want to specialize in R&D, testing, or production and sustainment?",
+      "What draws you to aerospace rather than another branch of engineering?",
+      "This position requires a security clearance. Are you willing to go through the clearance process?",
+      "Would you be open to spending several weeks at a remote test site during test campaigns?",
+      "Are you more excited by aircraft or spacecraft work, and why?",
+      "What do you think is the most important trend in aerospace right now: sustainable aviation, advanced air mobility, or something else?",
+      "What qualifications do you hope to have earned five years from now?",
+      "What are your salary expectations for this position?"
+    ],
+    "experience": [
+      "Tell me about your experience designing and testing an aerospace system or component.",
+      "Which simulation and modeling tools have you used, such as ANSYS, NASTRAN, Fluent or MATLAB/Simulink?",
+      "Were you on a Design/Build/Fly, rocketry or CubeSat team in school?",
+      "Tell me about your least successful project, what went wrong, and what you learned.",
+      "Have you worked to standards like AS9100, DO-178C or MIL-STD-810?",
+      "What thrust level did that engine reach in the hot-fire tests?",
+      "Tell me about a time you had to think on your feet to solve an immediate problem.",
+      "Walk me through how you integrated two subsystems on a past project and the main challenges you hit."
+    ]
+  }
+}

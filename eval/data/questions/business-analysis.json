@@ -1,0 +1,64 @@
+{
+  "area": "business-analysis",
+  "title": "Business analysis",
+  "soc": "13-0000",
+  "sources": [
+    {"title": "Business Analyst Interview Questions and Answers (Simplilearn)", "url": "https://www.simplilearn.com/business-analyst-interview-questions-article"},
+    {"title": "Describe the Elicitation knowledge area of the BABOK and its key tasks (BABOK v2.0)? (Modern Analyst)", "url": "https://modernanalyst.com/Careers/InterviewQuestions/tabid/128/ID/1256/Describe-the-Elicitation-knowledge-area-of-the-BABOK-and-its-key-tasks-BABOK-v20.aspx"}
+  ],
+  "topics": [
+    "requirements elicitation techniques (interviews, workshops, observation, prototyping)",
+    "functional vs. non-functional requirements",
+    "BRD, FRD and SRS documentation and traceability",
+    "use cases vs. user stories, INVEST and acceptance criteria",
+    "Agile and Scrum, backlog refinement",
+    "requirements prioritization (MoSCoW)",
+    "process modeling: AS-IS / TO-BE, BPMN, data flow diagrams",
+    "gap analysis and scope change control",
+    "stakeholder management (RACI, power-interest grid)",
+    "SQL and data analysis"
+  ],
+  "notes": "BA interviews combine vocabulary checks on requirements artifacts and methods with scenario questions about conflicting stakeholders and scope creep, and increasingly include a SQL or data exercise.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a functional and a non-functional requirement? Give an example of each.",
+      "What's the difference between a use case and a user story?",
+      "What does INVEST stand for when you're writing user stories?",
+      "Write acceptance criteria in Given/When/Then format for a password reset feature.",
+      "What is a requirements traceability matrix, and why does it matter?",
+      "How would you model the AS-IS and TO-BE process for a loan approval workflow?",
+      "Write a SQL query that returns the top three customers by total order value in each region.",
+      "How do you prioritize a backlog using MoSCoW?"
+    ],
+    "hypothetical": [
+      "What would you do if two stakeholders gave you conflicting requirements for the same feature?",
+      "Suppose the sponsor asks for a new reporting feature two weeks before go-live. How would you handle the scope change?",
+      "If you found out after sign-off that a key user group had never been consulted, what would you do?",
+      "Imagine an executive comes to you saying 'we need a new CRM' before anyone has defined the problem. How would you respond?",
+      "How do you handle a subject matter expert who never has time to meet with you?",
+      "If the developers told you a requirement you had written was technically infeasible, how would you proceed?",
+      "If user acceptance testing failed the day before release, what would you recommend?",
+      "What would you do if the product owner kept changing priorities in the middle of a sprint?"
+    ],
+    "views": [
+      "What drew you to business analysis rather than project management or software development?",
+      "What's your view on when waterfall still makes more sense than Agile?",
+      "What do you think is the most important skill for a business analyst?",
+      "Are you comfortable working directly with both executives and front-line users?",
+      "Are you interested in earning the CBAP or another IIBA certification?",
+      "How do you think AI will change the business analyst role over the next few years?",
+      "Would you be open to a contract-to-hire arrangement?",
+      "What kinds of projects would you most like to work on here?"
+    ],
+    "experience": [
+      "Tell me about yourself and how you got into business analysis.",
+      "Walk me through a requirements document you wrote. Who used it?",
+      "Which elicitation techniques have you used most, and on what projects?",
+      "Tell me about a time you had to manage a difficult stakeholder.",
+      "How many stakeholders were involved in your largest project?",
+      "What was the measurable outcome of the last process improvement you recommended?",
+      "Have you used Jira or Azure DevOps to manage a backlog?",
+      "Describe a time a project's scope crept. What did you do about it?"
+    ]
+  }
+}

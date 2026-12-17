@@ -1,0 +1,68 @@
+{
+  "area": "compliance-risk",
+  "title": "Compliance and risk",
+  "soc": "13-0000",
+  "sources": [
+    {"title": "30 BSA Analyst Interview Questions and Answers (InterviewPrep)", "url": "https://interviewprep.org/bsa-analyst-interview-questions/"},
+    {"title": "FFIEC BSA/AML Assessing Compliance with BSA Regulatory Requirements - Suspicious Activity Reporting", "url": "https://bsaaml.ffiec.gov/manual/AssessingComplianceWithBSARegulatoryRequirements/04"},
+    {"title": "FFIEC BSA/AML Assessing the BSA/AML Compliance Program", "url": "https://bsaaml.ffiec.gov/manual/AssessingTheBSAAMLComplianceProgram/01"},
+    {"title": "11+ Proven Risk Analyst Interview Questions [+Answers] (Workable)", "url": "https://resources.workable.com/risk-analyst-interview-questions"},
+    {"title": "FFIEC BSA/AML Assessing Compliance with BSA Regulatory Requirements - Currency Transaction Reporting", "url": "https://bsaaml.ffiec.gov/manual/AssessingComplianceWithBSARegulatoryRequirements/05"},
+    {"title": "Definition of capital in Basel III - Executive Summary (Bank for International Settlements)", "url": "https://www.bis.org/fsi/fsisummaries/defcap_b3.htm"}
+  ],
+  "topics": [
+    "BSA/AML compliance program components (internal controls, independent testing, BSA officer, training)",
+    "CIP, KYC and customer due diligence, including beneficial ownership",
+    "enhanced due diligence for high-risk customers",
+    "money laundering red flags and typologies, such as structuring",
+    "SAR thresholds, deadlines and confidentiality",
+    "currency transaction reports",
+    "OFAC sanctions screening",
+    "transaction monitoring and false positives",
+    "risk assessment and escalation",
+    "credit and market risk concepts such as Basel III and credit default swaps"
+  ],
+  "notes": "Interviewers check precise regulatory knowledge (thresholds, deadlines, no tipping off) and then test integrity under pressure, such as when the business pushes to clear an alert on an important client.",
+  "questions": {
+    "knowledge": [
+      "What are the required components of a BSA/AML compliance program?",
+      "What's the difference between customer due diligence and enhanced due diligence, and what triggers EDD?",
+      "If a customer deposits $9,500 in cash on three days in a row, what is that pattern called, and why is it a problem even if the money is legitimate?",
+      "When does a bank have to file a SAR, and what's the filing deadline?",
+      "What's the threshold for a currency transaction report, and how long does a bank have to file one?",
+      "Why can't a bank employee tell a customer that a SAR has been filed on them?",
+      "How would you design a monitoring rule to catch rapid movement of funds through newly opened accounts without flooding the team with false positives?",
+      "What is Basel III trying to achieve, and what's the difference between Tier 1 and Tier 2 capital?"
+    ],
+    "hypothetical": [
+      "What would you do if a long-standing, high-revenue client's transactions started to match a known laundering typology?",
+      "If a relationship manager pressured you to close an alert quickly because the client is important, how would you respond?",
+      "Suppose a customer asks you directly whether their account is under investigation. What would you say?",
+      "If you realized an alert you had closed last month as a false positive was actually suspicious, what would you do?",
+      "How do you handle a backlog of 300 alerts when the team is short-staffed?",
+      "Imagine a new customer's name partially matches an OFAC SDN entry, and the branch manager insists it's obviously someone else and wants the account opened today. How would you respond?",
+      "If you noticed during a risk assessment that a control your team had relied on for years wasn't actually operating, what would you do?",
+      "Suppose a business unit wants to launch a product in a high-risk jurisdiction next month. How would you advise them?"
+    ],
+    "views": [
+      "What drew you to financial crimes compliance?",
+      "Do you plan to pursue the CAMS certification or another credential?",
+      "What do you think is the biggest emerging money laundering risk right now?",
+      "Are you more interested in investigations work or in policy and program work?",
+      "Are you comfortable in a role where you'll spend most of the day reviewing alerts?",
+      "Are you open to working an early shift to cover the morning wire queue?",
+      "How do you see the balance between compliance and supporting business growth?",
+      "When would you be available to start?"
+    ],
+    "experience": [
+      "Tell me about a SAR narrative you wrote. What made it strong?",
+      "Which transaction monitoring systems have you used, such as Actimize or SAS AML?",
+      "How many alerts were you clearing per day in your last role?",
+      "Describe a time you escalated something to management that others thought was fine.",
+      "Have you been through a regulatory exam or an independent audit of your BSA program?",
+      "What was the finding, and how did the team remediate it?",
+      "Walk me through an EDD review you completed on a high-risk customer.",
+      "Tell me about a time you found a control gap during a risk assessment."
+    ]
+  }
+}

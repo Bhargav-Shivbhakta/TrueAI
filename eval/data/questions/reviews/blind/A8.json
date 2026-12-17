@@ -1,0 +1,2562 @@
+[
+ {
+  "id": "446955f47c",
+  "area": "respiratory-therapy",
+  "question": "A patient on BiPAP is anxious and keeps pulling the mask off. What would you do?"
+ },
+ {
+  "id": "0b81f87a75",
+  "area": "surgical-technology",
+  "question": "Where do you see yourself in three years: lead tech, surgical first assistant or something else?"
+ },
+ {
+  "id": "89d5a0088d",
+  "area": "athletic-training",
+  "question": "Please give an example of a time you implemented an injury prevention program."
+ },
+ {
+  "id": "3617e27a2f",
+  "area": "athletic-training",
+  "question": "What drew you to athletic training?"
+ },
+ {
+  "id": "007e1da810",
+  "area": "property-management",
+  "question": "If you found out a leasing agent had been telling families with kids that the upstairs units were unavailable, what would you do?"
+ },
+ {
+  "id": "92dc60d7b9",
+  "area": "restaurant-management",
+  "question": "Your labor is running 4 points over budget halfway through the month. What would you change?"
+ },
+ {
+  "id": "c79e3bce2c",
+  "area": "wholesale-manufacturing-sales",
+  "question": "Are you comfortable driving several hundred miles a week to cover the territory?"
+ },
+ {
+  "id": "3db2752754",
+  "area": "corporate-finance-fpa",
+  "question": "What would you want to know about our finance team before accepting an offer?"
+ },
+ {
+  "id": "69fbf326cd",
+  "area": "environmental-health-safety",
+  "question": "Are you available for after-hours call-outs when there's a spill or a serious incident?"
+ },
+ {
+  "id": "ddccc137d6",
+  "area": "retail-banking-lending",
+  "question": "How do you handle having to tell a customer their loan application was declined?"
+ },
+ {
+  "id": "af9a5da4b2",
+  "area": "animal-care-veterinary",
+  "question": "What establishes a valid veterinarian-client-patient relationship, and when does federal law require it before prescribing?"
+ },
+ {
+  "id": "01665b0cb3",
+  "area": "animal-care-veterinary",
+  "question": "What would you like to know about how our practice supports continuing education?"
+ },
+ {
+  "id": "562cea1528",
+  "area": "environmental-health-safety",
+  "question": "What is the OSHA General Duty Clause, and when does it come into play?"
+ },
+ {
+  "id": "b3f0bd1605",
+  "area": "environmental-health-safety",
+  "question": "Do you agree that more or better training is usually the best fix for a safety problem?"
+ },
+ {
+  "id": "ef5215bd09",
+  "area": "athletic-training",
+  "question": "How would your preceptors describe you?"
+ },
+ {
+  "id": "0366a94a09",
+  "area": "event-planning",
+  "question": "What do you think is the biggest change in how people want to attend events now?"
+ },
+ {
+  "id": "4d2257e657",
+  "area": "event-planning",
+  "question": "If the bride's mother and the bride wanted completely different things for the reception, how would you handle it?"
+ },
+ {
+  "id": "b96946e166",
+  "area": "insurance-claims-underwriting",
+  "question": "Are you comfortable driving to inspections every day in your own vehicle with mileage reimbursement?"
+ },
+ {
+  "id": "1237320eb4",
+  "area": "animal-care-veterinary",
+  "question": "Could you explain the diagnostic process and treatment options for retinal detachment in a cat as you would to a client?"
+ },
+ {
+  "id": "e488c0f1a5",
+  "area": "respiratory-therapy",
+  "question": "Are you an RRT or a CRT, and is your state license current?"
+ },
+ {
+  "id": "719b21869f",
+  "area": "surgical-technology",
+  "question": "How many cases a day were you typically scrubbing in your last role?"
+ },
+ {
+  "id": "95d553e81d",
+  "area": "speech-language-pathology",
+  "question": "What are your thoughts on inclusion, and on districts using speech-language pathology assistants?"
+ },
+ {
+  "id": "e214a083a5",
+  "area": "restaurant-management",
+  "question": "A guest says she has a sesame allergy and asks whether the house dressing is safe. Walk me through what happens next."
+ },
+ {
+  "id": "87f6c130a6",
+  "area": "retail-store-management",
+  "question": "Are you open to relocating to another store in the district if a manager role opens there?"
+ },
+ {
+  "id": "51885faabc",
+  "area": "medical-billing-coding",
+  "question": "What EHR software and claims clearinghouse have you used?"
+ },
+ {
+  "id": "0780d3cc9c",
+  "area": "property-management",
+  "question": "Why do you want to work in property management?"
+ },
+ {
+  "id": "74585d923a",
+  "area": "insurance-claims-underwriting",
+  "question": "Are you willing to deploy to catastrophe sites for two to three weeks at a time?"
+ },
+ {
+  "id": "03eea2fdc6",
+  "area": "restaurant-management",
+  "question": "Tell me about a time you mentored a team member. How did they progress?"
+ },
+ {
+  "id": "d9284240c8",
+  "area": "insurance-claims-underwriting",
+  "question": "What does COPE stand for in commercial property underwriting, and how does each factor affect how you'd rate a risk?"
+ },
+ {
+  "id": "9bdae7176a",
+  "area": "respiratory-therapy",
+  "question": "A daughter disagrees with your assessment that her mother needs BiPAP tonight. How would you handle it?"
+ },
+ {
+  "id": "704cc98b3f",
+  "area": "sales-management",
+  "question": "Why do you want to move from carrying a bag to managing people?"
+ },
+ {
+  "id": "468529afe0",
+  "area": "surgical-technology",
+  "question": "Describe a time you made a mistake in the OR and how you corrected it."
+ },
+ {
+  "id": "f956a965ad",
+  "area": "retail-banking-lending",
+  "question": "Under Regulation B, how long does a lender have to notify an applicant after a completed application, and why isn't 'you didn't meet our internal standards' an acceptable denial reason?"
+ },
+ {
+  "id": "969f244eb8",
+  "area": "property-management",
+  "question": "What's the difference between physical occupancy and economic occupancy, and why can a community be 96 percent occupied and still be underperforming?"
+ },
+ {
+  "id": "6f01e080d3",
+  "area": "property-management",
+  "question": "A resident with no visible disability asks to keep an emotional support animal in a no-pets building. How would you handle the request, given that HUD has withdrawn its 2020 assistance-animal guidance?"
+ },
+ {
+  "id": "f6f4b926e6",
+  "area": "sales-management",
+  "question": "How accurate was your quarterly forecast compared with what actually closed?"
+ },
+ {
+  "id": "f8b54ef1d1",
+  "area": "restaurant-management",
+  "question": "Have you been the manager on duty during a health inspection? What did the inspector find?"
+ },
+ {
+  "id": "baef6cbf8e",
+  "area": "medical-billing-coding",
+  "question": "A caller says they're the patient's spouse and asks for a copy of the patient's records. What would you do?"
+ },
+ {
+  "id": "6b0ce59538",
+  "area": "wholesale-manufacturing-sales",
+  "question": "What information would you need before you start promoting a newly launched product to your accounts?"
+ },
+ {
+  "id": "a42af86e05",
+  "area": "event-planning",
+  "question": "How do you keep three events in the same month on track when they all need decisions this week?"
+ },
+ {
+  "id": "11abac3ea9",
+  "area": "animal-care-veterinary",
+  "question": "What types of animals have you worked with previously?"
+ },
+ {
+  "id": "edf3937aed",
+  "area": "environmental-health-safety",
+  "question": "What drew you to environmental health and safety?"
+ },
+ {
+  "id": "3f92ca369a",
+  "area": "wholesale-manufacturing-sales",
+  "question": "What CRM and ERP systems have you entered orders or tracked accounts in?"
+ },
+ {
+  "id": "c60ae26ea3",
+  "area": "property-management",
+  "question": "Do you hold a real estate or community manager license in this state?"
+ },
+ {
+  "id": "183320097f",
+  "area": "surgical-technology",
+  "question": "Which robotic platforms have you scrubbed on, and have you handled docking and instrument exchange?"
+ },
+ {
+  "id": "0474539628",
+  "area": "retail-store-management",
+  "question": "Are you available to open and close, including weekends and holidays?"
+ },
+ {
+  "id": "9e0a9c50ef",
+  "area": "speech-language-pathology",
+  "question": "How big was the caseload at your last placement, and what was the mix of disorders?"
+ },
+ {
+  "id": "57ae1f7b64",
+  "area": "retail-banking-lending",
+  "question": "What do you think makes someone trustworthy with other people's money?"
+ },
+ {
+  "id": "983899c64b",
+  "area": "wholesale-manufacturing-sales",
+  "question": "What do you think is the most common reason a buyer says no?"
+ },
+ {
+  "id": "1aa6a29b05",
+  "area": "respiratory-therapy",
+  "question": "How many ventilated patients were typically on your assignment in your last job?"
+ },
+ {
+  "id": "801ccaf85d",
+  "area": "wholesale-manufacturing-sales",
+  "question": "What questions would you ask the first time you meet a maintenance manager at a manufacturing plant?"
+ },
+ {
+  "id": "1982c89d53",
+  "area": "retail-banking-lending",
+  "question": "Your drawer is $100 over at the end of the day and you can't find the error. What do you do?"
+ },
+ {
+  "id": "94c35a49f1",
+  "area": "athletic-training",
+  "question": "Which sports did you cover during your clinical rotations, and how many athletes were on your caseload?"
+ },
+ {
+  "id": "90d2210403",
+  "area": "athletic-training",
+  "question": "What steps would you take to evaluate and treat an inversion ankle sprain on the sideline?"
+ },
+ {
+  "id": "32d4fdef4f",
+  "area": "sales-management",
+  "question": "Imagine you're promoted to manage the team you've been selling on for three years, including your closest friend. How would you handle the first month?"
+ },
+ {
+  "id": "5b64f2596f",
+  "area": "athletic-training",
+  "question": "What would you like to know about who handles physicals and consent forms here?"
+ },
+ {
+  "id": "2bbd2919e9",
+  "area": "respiratory-therapy",
+  "question": "Room air ABG: pH 7.28, PaCO2 58, HCO3 26. Interpret it for me."
+ },
+ {
+  "id": "2d22621bdc",
+  "area": "restaurant-management",
+  "question": "How do you handle it when the kitchen runs out of a key ingredient in the middle of a Saturday rush?"
+ },
+ {
+  "id": "c279850270",
+  "area": "respiratory-therapy",
+  "question": "Why did you become a respiratory therapist?"
+ },
+ {
+  "id": "c3d8c9e4d4",
+  "area": "athletic-training",
+  "question": "Do you prefer clear job tasks, or the freedom to direct your own work?"
+ },
+ {
+  "id": "9c4a3cd04f",
+  "area": "sales-management",
+  "question": "If marketing insisted its leads were good and your reps insisted they were junk, how would you get to the truth?"
+ },
+ {
+  "id": "4b37929ce4",
+  "area": "environmental-health-safety",
+  "question": "What's your view on leading versus lagging indicators for measuring safety performance?"
+ },
+ {
+  "id": "ebb754f13d",
+  "area": "environmental-health-safety",
+  "question": "A supervisor wants to close an incident investigation as soon as the worker admits they skipped a step. How would you respond?"
+ },
+ {
+  "id": "2839165af1",
+  "area": "retail-banking-lending",
+  "question": "Why do you want to work at a community bank rather than a large national bank?"
+ },
+ {
+  "id": "5e90e28728",
+  "area": "wholesale-manufacturing-sales",
+  "question": "How would you build a case for a $40,000 equipment upgrade to a plant manager who only thinks about the purchase price?"
+ },
+ {
+  "id": "1a335b025f",
+  "area": "sales-management",
+  "question": "What makes a coaching session with a rep actually useful, in your view?"
+ },
+ {
+  "id": "842bc43f81",
+  "area": "athletic-training",
+  "question": "Tell me about a time you set a goal for a patient and they did not meet it."
+ },
+ {
+  "id": "966922a912",
+  "area": "environmental-health-safety",
+  "question": "Suppose senior management keeps putting off a low-probability, high-impact risk until later. How would you overcome that?"
+ },
+ {
+  "id": "9754d6402a",
+  "area": "insurance-claims-underwriting",
+  "question": "If you found out after paying a claim that the insured had misstated how the damage happened, how would you proceed?"
+ },
+ {
+  "id": "182b16f0b5",
+  "area": "event-planning",
+  "question": "How does a food and beverage guarantee work, and what happens if fewer people show up than you guaranteed?"
+ },
+ {
+  "id": "e9cd4877ed",
+  "area": "speech-language-pathology",
+  "question": "Describe your best therapy session."
+ },
+ {
+  "id": "29c0558c92",
+  "area": "event-planning",
+  "question": "Tell me about a time you went over budget on an event and how you corrected it."
+ },
+ {
+  "id": "748254ce94",
+  "area": "athletic-training",
+  "question": "If an emergency occurred at an away venue and you were the first person on scene, what would you do?"
+ },
+ {
+  "id": "f5946ae25f",
+  "area": "medical-billing-coding",
+  "question": "What motivated you to pursue a career in health care?"
+ },
+ {
+  "id": "fc13b71395",
+  "area": "sales-management",
+  "question": "If a rep had been sandbagging deals into next quarter to protect his accelerator, how would you handle it once you found out?"
+ },
+ {
+  "id": "88eb64f166",
+  "area": "animal-care-veterinary",
+  "question": "How would you perform a yearly physical exam on a dog or cat?"
+ },
+ {
+  "id": "0d4530bf13",
+  "area": "property-management",
+  "question": "What was your delinquency rate at the end of last year?"
+ },
+ {
+  "id": "57bd540d9a",
+  "area": "wholesale-manufacturing-sales",
+  "question": "Tell me about a time you took business away from a competitor."
+ },
+ {
+  "id": "ee4ab6123a",
+  "area": "event-planning",
+  "question": "Are you prepared to work evenings, weekends and long days on site during events?"
+ },
+ {
+  "id": "4d32e144dd",
+  "area": "respiratory-therapy",
+  "question": "What can happen to a ventilated patient if humidification is inadequate?"
+ },
+ {
+  "id": "71169eec82",
+  "area": "sales-management",
+  "question": "What do you think motivates salespeople beyond the commission check?"
+ },
+ {
+  "id": "ae10128fa6",
+  "area": "animal-care-veterinary",
+  "question": "If you noticed that the controlled-substance log didn't match the count in the safe, what would you do?"
+ },
+ {
+  "id": "e3351aa4c0",
+  "area": "retail-banking-lending",
+  "question": "Tell me about a time you made a mistake on a customer transaction or loan file. What happened next?"
+ },
+ {
+  "id": "1612693341",
+  "area": "insurance-claims-underwriting",
+  "question": "Two drivers give completely different accounts of who ran the red light, and there's no police report. How would you investigate?"
+ },
+ {
+  "id": "d57757258a",
+  "area": "property-management",
+  "question": "The owner wants a 12 percent renewal increase, but your market survey supports about 5 percent. How would you handle it?"
+ },
+ {
+  "id": "678399fadf",
+  "area": "wholesale-manufacturing-sales",
+  "question": "Under the AdvaMed Code, can a device rep take a surgeon to a ballgame or give branded promotional items, and what kinds of meals are allowed?"
+ },
+ {
+  "id": "ac5d86364d",
+  "area": "event-planning",
+  "question": "If invitations had already gone out with the wrong date on them, how would you fix it?"
+ },
+ {
+  "id": "f3bff49681",
+  "area": "retail-store-management",
+  "question": "A product sells well at the competitor down the street but not in your store. How would you figure out why?"
+ },
+ {
+  "id": "8c51b6e0c4",
+  "area": "property-management",
+  "question": "Would you rather manage a single large conventional community or a portfolio of smaller properties?"
+ },
+ {
+  "id": "f1c8e3eda9",
+  "area": "animal-care-veterinary",
+  "question": "Are you able to work holidays and weekend boarding shifts?"
+ },
+ {
+  "id": "546f60b119",
+  "area": "retail-banking-lending",
+  "question": "What was your referral or cross-sell number compared with the branch goal?"
+ },
+ {
+  "id": "adf1590e09",
+  "area": "environmental-health-safety",
+  "question": "What was the recordable rate at your last site when you started, and where was it when you left?"
+ },
+ {
+  "id": "6ac4e19cb5",
+  "area": "insurance-claims-underwriting",
+  "question": "You can't decide whether a risk is worth writing, and the agent is pushing for an answer today. What do you do?"
+ },
+ {
+  "id": "3a393a79fd",
+  "area": "medical-billing-coding",
+  "question": "Under the office visit rules in effect since 2021, what determines the level of an established-patient E/M visit, and what role do the history and exam still play?"
+ },
+ {
+  "id": "ca13ecba1a",
+  "area": "animal-care-veterinary",
+  "question": "Tell me what tasks you have performed previously in a veterinary setting."
+ },
+ {
+  "id": "d64e168bbf",
+  "area": "retail-banking-lending",
+  "question": "A customer has a $1,500 mortgage payment, a $100 car payment and $400 in other debt payments, and earns $6,000 a month before taxes. What's their debt-to-income ratio?"
+ },
+ {
+  "id": "4eb8742b41",
+  "area": "animal-care-veterinary",
+  "question": "You're alone on the overnight shift, a frightened dog is growling at the back of its kennel, and its medication is due. What would you do?"
+ },
+ {
+  "id": "17a68125ce",
+  "area": "speech-language-pathology",
+  "question": "What components need to be in an evaluation report for it to support eligibility and treatment planning?"
+ },
+ {
+  "id": "6fe9964327",
+  "area": "retail-banking-lending",
+  "question": "Imagine a borrower's rate lock expires in three days and underwriting is still waiting on documents from them. What would you do?"
+ },
+ {
+  "id": "0846e054d6",
+  "area": "medical-billing-coding",
+  "question": "Suppose the op note is so unclear that you can't tell which procedure was actually performed. What would you do?"
+ },
+ {
+  "id": "9a6c90846d",
+  "area": "respiratory-therapy",
+  "question": "What was the most stressful situation at work in the past year, and how did you cope?"
+ },
+ {
+  "id": "a1657bd686",
+  "area": "sales-management",
+  "question": "Your top performer has started missing team meetings and is rude to newer reps, but she's at 140 percent of quota. What do you do?"
+ },
+ {
+  "id": "9f1d3ef5e4",
+  "area": "speech-language-pathology",
+  "question": "Which setting do you want to work in after your clinical fellowship: schools, a hospital or private practice?"
+ },
+ {
+  "id": "88a73e02d5",
+  "area": "property-management",
+  "question": "What should consistent, fair-housing-compliant resident screening criteria include?"
+ },
+ {
+  "id": "54b22488b4",
+  "area": "retail-store-management",
+  "question": "What's the difference between a cycle count and a full physical inventory, and why do stores do both?"
+ },
+ {
+  "id": "0d8f949b8d",
+  "area": "corporate-finance-fpa",
+  "question": "Walk me through how you prepared materials for a board meeting."
+ },
+ {
+  "id": "c057168d27",
+  "area": "animal-care-veterinary",
+  "question": "Suppose a coworker had already walked a coughing dog through the main ward before anyone flagged it as a possible infectious case. What would you do next?"
+ },
+ {
+  "id": "44fef0f783",
+  "area": "sales-management",
+  "question": "Suppose two reps both claim the same account and each says they sourced it. How do you resolve it?"
+ },
+ {
+  "id": "1dcfc6e058",
+  "area": "insurance-claims-underwriting",
+  "question": "What's the difference between a loss ratio and a combined ratio, and what does a combined ratio of 104 percent tell you?"
+ },
+ {
+  "id": "a1ca7ef97e",
+  "area": "property-management",
+  "question": "In a homeowners association, what's the difference between the board's role and the community manager's role?"
+ },
+ {
+  "id": "f5d204b353",
+  "area": "wholesale-manufacturing-sales",
+  "question": "What's the difference between FOB shipping point and FOB destination, and why does it matter to a customer whose order arrives damaged?"
+ },
+ {
+  "id": "c9f40df1bb",
+  "area": "environmental-health-safety",
+  "question": "How did you use the information collected during your safety audits?"
+ },
+ {
+  "id": "05c31fceac",
+  "area": "speech-language-pathology",
+  "question": "Are you comfortable traveling between three campuses during the week?"
+ },
+ {
+  "id": "503226ef38",
+  "area": "insurance-claims-underwriting",
+  "question": "Tell me about a time you had to deny a claim and the policyholder pushed back."
+ },
+ {
+  "id": "8d309a3714",
+  "area": "environmental-health-safety",
+  "question": "How would you design a safety training program so you can verify it was actually effective?"
+ },
+ {
+  "id": "b851fa4356",
+  "area": "animal-care-veterinary",
+  "question": "Are you a credentialed veterinary technician in this state?"
+ },
+ {
+  "id": "9b8bc31c82",
+  "area": "restaurant-management",
+  "question": "If a line cook told you at the start of the shift that he'd been vomiting the night before, what would you do?"
+ },
+ {
+  "id": "de7017adcb",
+  "area": "surgical-technology",
+  "question": "Tell me about your surgical experience and any specialties you may have."
+ },
+ {
+  "id": "eee8120d11",
+  "area": "insurance-claims-underwriting",
+  "question": "Name four practices the NAIC's Unfair Claims Settlement Practices model act treats as unfair."
+ },
+ {
+  "id": "b06cee90e1",
+  "area": "medical-billing-coding",
+  "question": "If you discovered that a coworker had been copying last month's codes onto new charts to keep up with productivity, what would you do?"
+ },
+ {
+  "id": "375c518e68",
+  "area": "retail-store-management",
+  "question": "How do you build next week's schedule when two associates have requested the same Saturday off?"
+ },
+ {
+  "id": "31f9cf1802",
+  "area": "retail-banking-lending",
+  "question": "How much does the FDIC insure, and how could a married couple be covered for more than $250,000 at the same bank?"
+ },
+ {
+  "id": "98455130ca",
+  "area": "speech-language-pathology",
+  "question": "How do you handle a group session when the students in it have very different goals?"
+ },
+ {
+  "id": "e2bbe4c345",
+  "area": "retail-banking-lending",
+  "question": "What would you like to know about how our branches and bankers are measured?"
+ },
+ {
+  "id": "140e418c7c",
+  "area": "medical-billing-coding",
+  "question": "A physician keeps ignoring your queries and the charts are aging. How would you handle it?"
+ },
+ {
+  "id": "171f01750b",
+  "area": "surgical-technology",
+  "question": "Tell me about an emergency or complication during surgery and how you handled it."
+ },
+ {
+  "id": "573f6d6613",
+  "area": "speech-language-pathology",
+  "question": "How would your clinical supervisors describe your report writing?"
+ },
+ {
+  "id": "453f7128d9",
+  "area": "retail-store-management",
+  "question": "Two of your department leads won't speak to each other and it's affecting the floor. What do you do?"
+ },
+ {
+  "id": "877bf39dde",
+  "area": "property-management",
+  "question": "Suppose the HVAC vendor you'd used for years turned in an invoice for work your maintenance tech says never happened. How would you respond?"
+ },
+ {
+  "id": "9177d8eb52",
+  "area": "animal-care-veterinary",
+  "question": "Why can't a permethrin spot-on made for dogs be used on a cat, and what else goes into choosing flea and tick protection for a pet?"
+ },
+ {
+  "id": "59721fe0cf",
+  "area": "environmental-health-safety",
+  "question": "How do you keep employees involved in the safety program across three shifts?"
+ },
+ {
+  "id": "fcee6705c5",
+  "area": "athletic-training",
+  "question": "How would you design a heat acclimatization schedule for the first five days of preseason football?"
+ },
+ {
+  "id": "93b1f357ff",
+  "area": "sales-management",
+  "question": "What's the difference between a leading and a lagging sales metric? Give me two examples of each that you'd put on a team dashboard."
+ },
+ {
+  "id": "9ec6dd580d",
+  "area": "environmental-health-safety",
+  "question": "How do you calculate a total recordable incident rate from the OSHA 300 Log, and where does the 200,000 in the formula come from?"
+ },
+ {
+  "id": "c59e56191c",
+  "area": "insurance-claims-underwriting",
+  "question": "What drew you to claims adjusting?"
+ },
+ {
+  "id": "e07530531e",
+  "area": "sales-management",
+  "question": "How would you design territories for a team of eight field reps covering three states with very uneven account density?"
+ },
+ {
+  "id": "4aec127d4a",
+  "area": "event-planning",
+  "question": "What is a banquet event order, and what should you check on one before signing it?"
+ },
+ {
+  "id": "e8da86f38b",
+  "area": "respiratory-therapy",
+  "question": "How do you decide a patient is ready for a spontaneous breathing trial, and how do you calculate the rapid shallow breathing index?"
+ },
+ {
+  "id": "f37c1478ac",
+  "area": "property-management",
+  "question": "Are you willing to work Saturdays during peak leasing season?"
+ },
+ {
+  "id": "9b7092cfec",
+  "area": "event-planning",
+  "question": "A client doubles the expected attendance for a banquet one week out. How would you respond?"
+ },
+ {
+  "id": "9fc3c828f1",
+  "area": "surgical-technology",
+  "question": "If you found that a tray you had opened had a torn wrapper after the patient was already in the room, what would you do?"
+ },
+ {
+  "id": "73c25d5040",
+  "area": "surgical-technology",
+  "question": "Are you a CST, and is your certification current?"
+ },
+ {
+  "id": "0620a52995",
+  "area": "animal-care-veterinary",
+  "question": "Are you comfortable assisting with euthanasia appointments?"
+ },
+ {
+  "id": "7cc51bab13",
+  "area": "retail-store-management",
+  "question": "What's your opinion on being friends with the people you supervise?"
+ },
+ {
+  "id": "922da0b12d",
+  "area": "insurance-claims-underwriting",
+  "question": "Are you willing to get your adjuster license in our state within 90 days of starting?"
+ },
+ {
+  "id": "5a1ecb8e28",
+  "area": "respiratory-therapy",
+  "question": "Do you prefer working on your own or alongside other providers?"
+ },
+ {
+  "id": "51e252a55f",
+  "area": "sales-management",
+  "question": "What would you focus on in your first 90 days as regional sales director for us?"
+ },
+ {
+  "id": "e18ef7ffed",
+  "area": "athletic-training",
+  "question": "The performing arts department asks you to start seeing dancers and flute players. Would you approach them any differently from athletes?"
+ },
+ {
+  "id": "614313ca2b",
+  "area": "insurance-claims-underwriting",
+  "question": "Suppose a claimant rejects your settlement offer and says they'll get a lawyer. What would you do next?"
+ },
+ {
+  "id": "13ede3173c",
+  "area": "event-planning",
+  "question": "Suppose a client complains that the caterer was rude to guests. How would you handle the client and the vendor?"
+ },
+ {
+  "id": "90453c8e8f",
+  "area": "retail-store-management",
+  "question": "How would you teach a new key holder to close out a register and drop the deposit?"
+ },
+ {
+  "id": "c03945cdfe",
+  "area": "athletic-training",
+  "question": "Suppose a starter tells you after the game that they'd had a headache since a hit in the first quarter but didn't report it. What would you do?"
+ },
+ {
+  "id": "20e1dfc2cb",
+  "area": "event-planning",
+  "question": "Which event design trends do you think are overused right now?"
+ },
+ {
+  "id": "f2cecec75f",
+  "area": "restaurant-management",
+  "question": "What questions do you have for me about the team or the concept?"
+ },
+ {
+  "id": "7c94ad13a9",
+  "area": "event-planning",
+  "question": "What's the difference between an attrition clause and a cancellation clause in a hotel contract?"
+ },
+ {
+  "id": "b073d46106",
+  "area": "respiratory-therapy",
+  "question": "If you noticed that another RT had skipped a ventilator check but charted it anyway, what would you do?"
+ },
+ {
+  "id": "0b1ee4717d",
+  "area": "respiratory-therapy",
+  "question": "Which ventilators are you most familiar with?"
+ },
+ {
+  "id": "c3a54d202b",
+  "area": "environmental-health-safety",
+  "question": "Which work-related injuries must be recorded on the OSHA 300 Log, and is a cut treated with a bandage and ice recordable?"
+ },
+ {
+  "id": "de6c3c323d",
+  "area": "surgical-technology",
+  "question": "Which surgical specialty would you most like to grow into, and why?"
+ },
+ {
+  "id": "06bdce26f3",
+  "area": "corporate-finance-fpa",
+  "question": "Is this role's hybrid schedule, with three days in the office, workable for you?"
+ },
+ {
+  "id": "9d2bd290c4",
+  "area": "retail-store-management",
+  "question": "How would you plan an overnight store reset from a new planogram?"
+ },
+ {
+  "id": "31745c3904",
+  "area": "retail-store-management",
+  "question": "How many people have you had to let go, and why?"
+ },
+ {
+  "id": "f707d18e53",
+  "area": "athletic-training",
+  "question": "A soccer player goes down after a kick, and the coach is shouting at you to get them back up. What do you do?"
+ },
+ {
+  "id": "4daf7003bc",
+  "area": "respiratory-therapy",
+  "question": "Suppose you get two STAT ABG requests and an ED intubation page at the same time. How would you prioritize?"
+ },
+ {
+  "id": "1a015ad49f",
+  "area": "wholesale-manufacturing-sales",
+  "question": "Give me an example of a time your personal opinion conflicted with a company sales goal."
+ },
+ {
+  "id": "c5a838d7e7",
+  "area": "sales-management",
+  "question": "What's the difference between a commit, a best case and a pipeline category in a forecast call?"
+ },
+ {
+  "id": "9e1b41095d",
+  "area": "sales-management",
+  "question": "What should a structured 30-60-90 day onboarding plan for a new rep include?"
+ },
+ {
+  "id": "08467c76af",
+  "area": "athletic-training",
+  "question": "What are the two main criteria for diagnosing exertional heat stroke, and what does \"cool first, transport second\" mean in practice?"
+ },
+ {
+  "id": "bc9d3a526f",
+  "area": "speech-language-pathology",
+  "question": "Which service delivery models have you used in schools: pull-out, push-in, classroom-based or consultation?"
+ },
+ {
+  "id": "93813121a5",
+  "area": "event-planning",
+  "question": "A hurricane is forecast to hit the host city three days before your conference. How would you work with the hotel on options?"
+ },
+ {
+  "id": "65f32b9abd",
+  "area": "athletic-training",
+  "question": "Are you comfortable covering evening and weekend games and traveling with teams?"
+ },
+ {
+  "id": "c7c2cc3f70",
+  "area": "wholesale-manufacturing-sales",
+  "question": "What was your largest single order, and how long did it take to close?"
+ },
+ {
+  "id": "61f61dfa08",
+  "area": "restaurant-management",
+  "question": "Beginning inventory was $8,000, purchases were $12,000, ending inventory was $7,400 and food sales were $42,000. What's the food cost percentage?"
+ },
+ {
+  "id": "0c49c0ec95",
+  "area": "insurance-claims-underwriting",
+  "question": "Do you hold an adjuster license in this state or a designated home state license?"
+ },
+ {
+  "id": "663755dbc8",
+  "area": "restaurant-management",
+  "question": "A guest is clearly wrong about being overcharged but is getting loud in the dining room. How do you handle it?"
+ },
+ {
+  "id": "ebff50017a",
+  "area": "wholesale-manufacturing-sales",
+  "question": "Are you comfortable being on call for weekend and early-morning surgical cases?"
+ },
+ {
+  "id": "4b33f92348",
+  "area": "medical-billing-coding",
+  "question": "Where do HCPCS Level II codes fit alongside CPT and ICD-10-CM, and when would you report a J-code?"
+ },
+ {
+  "id": "6ea993d59a",
+  "area": "wholesale-manufacturing-sales",
+  "question": "Why do you want to sell industrial products rather than consumer goods or software?"
+ },
+ {
+  "id": "c8309a5fb9",
+  "area": "respiratory-therapy",
+  "question": "Are you comfortable working nights, weekends, holidays and on-call shifts?"
+ },
+ {
+  "id": "6fead21ca2",
+  "area": "event-planning",
+  "question": "What salary range are you looking for in this coordinator role?"
+ },
+ {
+  "id": "a9bee199c0",
+  "area": "corporate-finance-fpa",
+  "question": "What's the difference between a sensitivity analysis and a scenario analysis?"
+ },
+ {
+  "id": "f013871894",
+  "area": "retail-store-management",
+  "question": "Suppose the POS system goes down at noon on a Saturday. Walk me through the next hour."
+ },
+ {
+  "id": "bac8456f90",
+  "area": "animal-care-veterinary",
+  "question": "In a parvo isolation ward, what's the right cleaning and disinfection sequence, and why shouldn't you rely on a quaternary ammonium product?"
+ },
+ {
+  "id": "4d88a3be9c",
+  "area": "restaurant-management",
+  "question": "What's your view on restaurant automation tools like kitchen display systems and handheld POS?"
+ },
+ {
+  "id": "38c5384aa2",
+  "area": "corporate-finance-fpa",
+  "question": "The CEO needs a revised full-year forecast in 24 hours because a major customer just cancelled. Walk me through what you'd do."
+ },
+ {
+  "id": "062fa9abc9",
+  "area": "retail-store-management",
+  "question": "The store did $85,000 in sales this week and payroll was $10,200. What's labor as a percent of sales, and what would you do if the target is 11 percent?"
+ },
+ {
+  "id": "b3b2fecb3d",
+  "area": "speech-language-pathology",
+  "question": "Which areas of speech-language pathology interest you most, and why?"
+ },
+ {
+  "id": "3164cc0f00",
+  "area": "medical-billing-coding",
+  "question": "What medical specialties have you coded for in the past?"
+ },
+ {
+  "id": "b459c5c14a",
+  "area": "respiratory-therapy",
+  "question": "What are you looking for in your next role?"
+ },
+ {
+  "id": "7d3025bb9f",
+  "area": "insurance-claims-underwriting",
+  "question": "What are some common red flags of a fraudulent auto or property claim?"
+ },
+ {
+  "id": "d0b5ad1461",
+  "area": "property-management",
+  "question": "How many units or doors have you managed, and what was the occupancy when you left?"
+ },
+ {
+  "id": "d60579ef79",
+  "area": "sales-management",
+  "question": "What are your expectations for base salary and on-target earnings in this role?"
+ },
+ {
+  "id": "c5d0cc4386",
+  "area": "restaurant-management",
+  "question": "What are the nine major food allergens under US law?"
+ },
+ {
+  "id": "56342d2b39",
+  "area": "property-management",
+  "question": "All 200 units at a community are leased at an average of $1,740 a month, but market rent is $1,800. What's the monthly loss to lease, and what does a growing loss to lease tell you?"
+ },
+ {
+  "id": "19ea8289cc",
+  "area": "animal-care-veterinary",
+  "question": "What should a boarding kennel's emergency evacuation plan cover so that every animal gets out safely in a fire or flood?"
+ },
+ {
+  "id": "c8c1ad84f5",
+  "area": "corporate-finance-fpa",
+  "question": "Suppose you inherited a forecast model with hard-coded numbers, no documentation and broken links. Where would you start?"
+ },
+ {
+  "id": "e974ac3eba",
+  "area": "animal-care-veterinary",
+  "question": "A pet owner disagrees with the veterinarian's treatment plan and asks you for a cheaper option. How would you handle it?"
+ },
+ {
+  "id": "853c3acaa6",
+  "area": "retail-store-management",
+  "question": "What do you think is the most important decision a store manager makes each day?"
+ },
+ {
+  "id": "b3d6dce59c",
+  "area": "animal-care-veterinary",
+  "question": "Have you placed IV catheters and run in-house bloodwork such as CBCs and chemistry panels?"
+ },
+ {
+  "id": "cbe4c50a76",
+  "area": "environmental-health-safety",
+  "question": "What role do you think safety professionals should play in corporate sustainability?"
+ },
+ {
+  "id": "835965649c",
+  "area": "respiratory-therapy",
+  "question": "Explain the difference between HFA, DPI and SMI inhalers, and which patients have trouble using a DPI."
+ },
+ {
+  "id": "8eb20fe186",
+  "area": "insurance-claims-underwriting",
+  "question": "What is subrogation, and when would an auto claims adjuster pursue it?"
+ },
+ {
+  "id": "45adbef1c5",
+  "area": "surgical-technology",
+  "question": "How do you handle a disagreement with a surgeon in the middle of a procedure?"
+ },
+ {
+  "id": "e4de66c182",
+  "area": "property-management",
+  "question": "It's 2 a.m. and a pipe has burst in a third-floor unit, with water coming through the ceiling below. Walk me through your next hour."
+ },
+ {
+  "id": "46a6cfd18c",
+  "area": "sales-management",
+  "question": "Are you comfortable with a role where 30 percent of the time is travel across the region?"
+ },
+ {
+  "id": "1c49dfe61e",
+  "area": "property-management",
+  "question": "Walk me through what a good unit turn, from move-out inspection to make-ready, should look like."
+ },
+ {
+  "id": "e474d711b5",
+  "area": "speech-language-pathology",
+  "question": "Tell me about a difficult clinical situation and what you learned from it."
+ },
+ {
+  "id": "36375f11be",
+  "area": "retail-store-management",
+  "question": "An hourly associate works 46 hours one week and 34 the next. Under federal law, do you owe overtime, and why can't you just average the two weeks?"
+ },
+ {
+  "id": "99c82908ac",
+  "area": "property-management",
+  "question": "What is a reserve study, and why does it matter when you draft an association's annual budget?"
+ },
+ {
+  "id": "12e22e2754",
+  "area": "insurance-claims-underwriting",
+  "question": "Tell me about a time you uncovered a fraudulent claim."
+ },
+ {
+  "id": "be482dd1a2",
+  "area": "medical-billing-coding",
+  "question": "Are you open to a fully remote role with occasional on-site audits?"
+ },
+ {
+  "id": "081b19bc17",
+  "area": "surgical-technology",
+  "question": "What is the role of the first scrub, and what does staying ahead of the surgeon look like during a laparoscopic cholecystectomy?"
+ },
+ {
+  "id": "036b414f16",
+  "area": "restaurant-management",
+  "question": "What salary and bonus structure are you expecting for a kitchen manager role?"
+ },
+ {
+  "id": "29c6552f2e",
+  "area": "environmental-health-safety",
+  "question": "How would you make the case to leadership to invest in new machine guarding?"
+ },
+ {
+  "id": "3be210454e",
+  "area": "restaurant-management",
+  "question": "How do you see our main competitors and customers in this neighborhood?"
+ },
+ {
+  "id": "ca0b8ce6c2",
+  "area": "surgical-technology",
+  "question": "What qualities do you think make a successful surgical technologist?"
+ },
+ {
+  "id": "2d5db912b2",
+  "area": "corporate-finance-fpa",
+  "question": "What's your view on annual budgets versus moving entirely to rolling forecasts?"
+ },
+ {
+  "id": "603c2a0bf7",
+  "area": "medical-billing-coding",
+  "question": "Are you comfortable working to a productivity standard measured in charts per hour?"
+ },
+ {
+  "id": "0f41ffdf97",
+  "area": "athletic-training",
+  "question": "How would you define a successful patient interaction?"
+ },
+ {
+  "id": "c3446b9d6e",
+  "area": "respiratory-therapy",
+  "question": "How might you talk with a family after their father fails his breathing trial again?"
+ },
+ {
+  "id": "119c192465",
+  "area": "speech-language-pathology",
+  "question": "What would you focus on in your first 30 days as the only SLP in a building?"
+ },
+ {
+  "id": "bc659f3a8d",
+  "area": "medical-billing-coding",
+  "question": "What would you focus on in your first 30 days on our denials team?"
+ },
+ {
+  "id": "19753ed6f4",
+  "area": "environmental-health-safety",
+  "question": "What approaches have you used to get senior management involved in supporting safety?"
+ },
+ {
+  "id": "d7467c6334",
+  "area": "retail-banking-lending",
+  "question": "Walk me through your previous bank's cash outage policy."
+ },
+ {
+  "id": "5f3ba4c9cb",
+  "area": "restaurant-management",
+  "question": "Two of your servers are fighting over section assignments in front of guests. How do you handle it?"
+ },
+ {
+  "id": "82e0d4ee66",
+  "area": "respiratory-therapy",
+  "question": "A physician orders a nebulizer treatment you don't think is indicated. How would you approach it?"
+ },
+ {
+  "id": "40571049fe",
+  "area": "retail-store-management",
+  "question": "Tell me about a change, like a new POS system, that you rolled out to a team."
+ },
+ {
+  "id": "c02788329f",
+  "area": "retail-banking-lending",
+  "question": "Tell me about a time you had to tell a customer no, like refusing to cash a check or waive a fee."
+ },
+ {
+  "id": "611b825675",
+  "area": "event-planning",
+  "question": "What event planning and registration tools have you used, such as Cvent?"
+ },
+ {
+  "id": "856e05149d",
+  "area": "restaurant-management",
+  "question": "Tell me about your experience recruiting staff during a busy season."
+ },
+ {
+  "id": "d9ecd75b0f",
+  "area": "environmental-health-safety",
+  "question": "How would you respond to an employee who reports that a coworker only wears head protection when you're in the area?"
+ },
+ {
+  "id": "bb4435311e",
+  "area": "surgical-technology",
+  "question": "The surgeon tells you to skip the closing count because the patient is unstable. How would you respond?"
+ },
+ {
+  "id": "a29e3c8704",
+  "area": "insurance-claims-underwriting",
+  "question": "What types of claims have you handled: auto, property, liability or workers' comp?"
+ },
+ {
+  "id": "9d2add5da4",
+  "area": "retail-banking-lending",
+  "question": "How does mortgage insurance differ between an FHA loan and a conventional loan with less than 10 percent down, and when can each one come off?"
+ },
+ {
+  "id": "fd87ba3678",
+  "area": "environmental-health-safety",
+  "question": "Could you give an example from a past role where you managed an exposure or biological monitoring program?"
+ },
+ {
+  "id": "cd26aabd24",
+  "area": "surgical-technology",
+  "question": "Are you comfortable taking call with a 30-minute response time?"
+ },
+ {
+  "id": "a99daaad89",
+  "area": "sales-management",
+  "question": "How would you set individual quotas when the company hands you a team number that's 20 percent above last year?"
+ },
+ {
+  "id": "8f9f199439",
+  "area": "restaurant-management",
+  "question": "Under California's retail food code, which illnesses and symptoms must a cook report to the person in charge, and when does the manager have to notify the health department?"
+ },
+ {
+  "id": "e0c73d23ba",
+  "area": "retail-banking-lending",
+  "question": "Are you currently registered with the NMLS?"
+ },
+ {
+  "id": "ba71a04f0b",
+  "area": "surgical-technology",
+  "question": "During closure you think the surgeon's glove touched a nonsterile surface, but nobody else seems to have noticed. What would you do?"
+ },
+ {
+  "id": "f492cc0253",
+  "area": "event-planning",
+  "question": "What factors matter most when choosing a venue for a 300-person, two-day association conference?"
+ },
+ {
+  "id": "ea0a6e7e9f",
+  "area": "surgical-technology",
+  "question": "What was the most stressful or challenging surgery you participated in, and how did you cope?"
+ },
+ {
+  "id": "d4110169e4",
+  "area": "corporate-finance-fpa",
+  "question": "How many days did it take your team to close the books, and did you shorten it?"
+ },
+ {
+  "id": "2cab44ff9b",
+  "area": "speech-language-pathology",
+  "question": "Are you willing to obtain the state's school services credential within your first year?"
+ },
+ {
+  "id": "81571c0ab9",
+  "area": "respiratory-therapy",
+  "question": "In a spirometry session, what makes a maneuver acceptable and what makes the session repeatable under the ATS/ERS standards?"
+ },
+ {
+  "id": "f58915e431",
+  "area": "insurance-claims-underwriting",
+  "question": "How would you determine whether a water damage loss is covered under a standard homeowners policy?"
+ },
+ {
+  "id": "9cbee7d9a6",
+  "area": "wholesale-manufacturing-sales",
+  "question": "How do you feel about a role that's about 70 percent on the road?"
+ },
+ {
+  "id": "9a4726d650",
+  "area": "corporate-finance-fpa",
+  "question": "Have you led an ERP implementation or a chart of accounts cleanup? What was your role?"
+ },
+ {
+  "id": "d895e7257a",
+  "area": "wholesale-manufacturing-sales",
+  "question": "If a surgeon asked you mid-case which setting to use for a patient, how would you respond?"
+ },
+ {
+  "id": "d6cf0ce855",
+  "area": "animal-care-veterinary",
+  "question": "When are anesthetic-related deaths in dogs and cats most likely to happen, and what does that mean for how recovery is monitored?"
+ },
+ {
+  "id": "b2d98f33c0",
+  "area": "medical-billing-coding",
+  "question": "What coding certifications do you have?"
+ },
+ {
+  "id": "3d17fe4573",
+  "area": "respiratory-therapy",
+  "question": "Have you ever changed a process or procedure to improve patient outcomes?"
+ },
+ {
+  "id": "2e6532760d",
+  "area": "speech-language-pathology",
+  "question": "Which formal assessment tools have you administered, and with which populations?"
+ },
+ {
+  "id": "4cd42aa869",
+  "area": "wholesale-manufacturing-sales",
+  "question": "You've been handed a territory where the last rep left and sales dropped 20 percent. What would you focus on in the first 60 days?"
+ },
+ {
+  "id": "d3d1234424",
+  "area": "event-planning",
+  "question": "How many events did you plan last year, and what was the largest attendance?"
+ },
+ {
+  "id": "5ee43a1e3d",
+  "area": "restaurant-management",
+  "question": "Under federal law, what's the minimum cash wage for a tipped server, and what does the restaurant have to tell servers before it takes a tip credit?"
+ },
+ {
+  "id": "c0c4825005",
+  "area": "property-management",
+  "question": "A resident who's always paid on time is now two months behind and says she lost her job. What would you do?"
+ },
+ {
+  "id": "2b32914c2b",
+  "area": "restaurant-management",
+  "question": "Your actual food cost is running three points above your ideal food cost. What are the usual causes of that gap?"
+ },
+ {
+  "id": "29c517dd00",
+  "area": "environmental-health-safety",
+  "question": "When does the 300A summary have to be posted, and what must be reported to OSHA within 8 hours versus 24 hours?"
+ },
+ {
+  "id": "84ea0be5b8",
+  "area": "property-management",
+  "question": "What do you think makes residents decide to renew?"
+ },
+ {
+  "id": "1b2b35561e",
+  "area": "athletic-training",
+  "question": "Walk me through the graduated return-to-sport progression after a concussion, including what happens if symptoms return partway through."
+ },
+ {
+  "id": "f5f345b59d",
+  "area": "environmental-health-safety",
+  "question": "Are you comfortable splitting your week between three facilities, with some overnight travel?"
+ },
+ {
+  "id": "67b5350f12",
+  "area": "event-planning",
+  "question": "Besides the menu price, what costs do you need to build into a catering budget at a hotel?"
+ },
+ {
+  "id": "86296ea892",
+  "area": "environmental-health-safety",
+  "question": "If several employees told you that safety had become an afterthought under the last plant manager, what steps would you take?"
+ },
+ {
+  "id": "373da0f90a",
+  "area": "event-planning",
+  "question": "Tell me about a time you had to deal with a last-minute change on the day of an event."
+ },
+ {
+  "id": "b537f556e7",
+  "area": "athletic-training",
+  "question": "What do you think is the biggest challenge you'll face entering this field?"
+ },
+ {
+  "id": "1b7cd0fff2",
+  "area": "retail-banking-lending",
+  "question": "Suppose a customer is yelling at the window because a hold was placed on a check he deposited yesterday. How do you handle it?"
+ },
+ {
+  "id": "3575260721",
+  "area": "medical-billing-coding",
+  "question": "Which certification are you planning to earn next: CPC, CCS or RHIT?"
+ },
+ {
+  "id": "80ef0c0e8e",
+  "area": "medical-billing-coding",
+  "question": "Provide an example of a challenging coding scenario you encountered and how you resolved it."
+ },
+ {
+  "id": "84228f3449",
+  "area": "surgical-technology",
+  "question": "What's your view on how robotic surgery is changing the scrub's role?"
+ },
+ {
+  "id": "ddfbcaf9db",
+  "area": "restaurant-management",
+  "question": "A menu item that the chef loves isn't selling. How would you bring it up with the chef?"
+ },
+ {
+  "id": "74b18c529c",
+  "area": "retail-banking-lending",
+  "question": "This job can be repetitive. What keeps you motivated doing the same tasks every day?"
+ },
+ {
+  "id": "f37e68dcbd",
+  "area": "animal-care-veterinary",
+  "question": "Which parameters should be monitored on an anesthetized dog, and what blood pressure readings indicate hypotension?"
+ },
+ {
+  "id": "449af673fb",
+  "area": "event-planning",
+  "question": "What metrics would you use to measure whether a corporate user conference was a success?"
+ },
+ {
+  "id": "c0edc5f89f",
+  "area": "athletic-training",
+  "question": "Tell me about a time you had a difficult interaction with a patient or a coach. How did you work through it?"
+ },
+ {
+  "id": "4594cb7810",
+  "area": "speech-language-pathology",
+  "question": "If you learned that an SLPA you supervise had told a parent their child no longer qualified for services, what would you do?"
+ },
+ {
+  "id": "7957e945d7",
+  "area": "animal-care-veterinary",
+  "question": "Is there another position in the practice you hope to train for in the future?"
+ },
+ {
+  "id": "01b168e0ae",
+  "area": "corporate-finance-fpa",
+  "question": "Imagine you discover a compliance problem in the revenue process three days before the external auditors arrive. What do you do?"
+ },
+ {
+  "id": "cc06aaf2b7",
+  "area": "event-planning",
+  "question": "Tell me about an event that fell short of its goals. What did you learn?"
+ },
+ {
+  "id": "5f30169b77",
+  "area": "retail-store-management",
+  "question": "What salary range are you expecting for this assistant store manager role?"
+ },
+ {
+  "id": "08324a8445",
+  "area": "retail-store-management",
+  "question": "Why do you want to move from the sales floor into store management?"
+ },
+ {
+  "id": "04cb305b2a",
+  "area": "medical-billing-coding",
+  "question": "What three work qualities do you think matter most for a medical coder?"
+ },
+ {
+  "id": "7cbdb7aef2",
+  "area": "retail-store-management",
+  "question": "Describe the inventory process at your previous store."
+ },
+ {
+  "id": "bcaaf3013f",
+  "area": "surgical-technology",
+  "question": "Suppose you're the only scrub available and two emergent cases get posted at once. How would you work it out with the charge nurse?"
+ },
+ {
+  "id": "479d02c6e2",
+  "area": "corporate-finance-fpa",
+  "question": "What was the outcome of that analysis? Did leadership change the decision?"
+ },
+ {
+  "id": "6fdb52124d",
+  "area": "athletic-training",
+  "question": "What role does baseline neurocognitive testing play in concussion management, and is it required?"
+ },
+ {
+  "id": "393659b27d",
+  "area": "medical-billing-coding",
+  "question": "A physician asks you to add a diagnosis that isn't documented so the claim will pay. How would you respond?"
+ },
+ {
+  "id": "a2e92cc88c",
+  "area": "environmental-health-safety",
+  "question": "Do you hold an OSHA 30 card or any BCSP certifications?"
+ },
+ {
+  "id": "24dbb7276a",
+  "area": "event-planning",
+  "question": "Your hotel contract blocks 50 rooms a night for two nights and requires you to pick up at least 90 percent of the block or pay the shortfall at the group rate. Only 35 rooms a night picked up. At a $289 group rate, what's the attrition charge?"
+ },
+ {
+  "id": "c93512762d",
+  "area": "retail-banking-lending",
+  "question": "A customer comes in to deposit a paycheck and mentions she's saving for a house. How would you bring up our mortgage products without being pushy?"
+ },
+ {
+  "id": "31a7831311",
+  "area": "wholesale-manufacturing-sales",
+  "question": "A part costs us $5.00 and you price it with a 30 percent markup. What's the selling price, and what's the gross margin?"
+ },
+ {
+  "id": "90c05d2653",
+  "area": "speech-language-pathology",
+  "question": "What do you think is the biggest issue facing the field of speech pathology today?"
+ },
+ {
+  "id": "6d94d46ca1",
+  "area": "corporate-finance-fpa",
+  "question": "What's the difference between SOX Section 404(a) and 404(b), and which companies are exempt from 404(b)?"
+ },
+ {
+  "id": "3cf599179b",
+  "area": "sales-management",
+  "question": "How do you decide when a rep on a performance plan should be let go rather than given more time?"
+ },
+ {
+  "id": "61ba6ebc14",
+  "area": "property-management",
+  "question": "Tell me about a time you had to enforce a policy a resident disagreed with."
+ },
+ {
+  "id": "c34252460e",
+  "area": "corporate-finance-fpa",
+  "question": "Do you plan to pursue a CMA, CPA or the AFP's FP&A certification?"
+ },
+ {
+  "id": "484421bf1c",
+  "area": "environmental-health-safety",
+  "question": "What would you like to know about how our safety committee works?"
+ },
+ {
+  "id": "8cdc00afc6",
+  "area": "athletic-training",
+  "question": "Are you BOC certified, and are you licensed in this state yet?"
+ },
+ {
+  "id": "d498d66114",
+  "area": "speech-language-pathology",
+  "question": "How would you expect formal and informal test results to differ after a left hemisphere CVA compared with a right hemisphere CVA?"
+ },
+ {
+  "id": "f8dd387de9",
+  "area": "sales-management",
+  "question": "Your team's win rate is 25 percent and the sales cycle is about a quarter long. How much pipeline coverage do you need against the quarterly number, and why is a flat 3x rule misleading?"
+ },
+ {
+  "id": "1ae2c28f5d",
+  "area": "animal-care-veterinary",
+  "question": "How would you console an owner who is very worried about leaving their pet with us for boarding?"
+ },
+ {
+  "id": "b69fe6f088",
+  "area": "sales-management",
+  "question": "How many people reported to you, and what was the team's quota attainment last year?"
+ },
+ {
+  "id": "eace5e9fc9",
+  "area": "medical-billing-coding",
+  "question": "How do you prioritize when you have a backlog of charts and a claim submission deadline today?"
+ },
+ {
+  "id": "3b93452127",
+  "area": "corporate-finance-fpa",
+  "question": "Tell me about a forecast model you built and how accurate it turned out to be."
+ },
+ {
+  "id": "3957487dda",
+  "area": "retail-banking-lending",
+  "question": "How do you feel about a role that has weekly sales and referral goals?"
+ },
+ {
+  "id": "589ca6469b",
+  "area": "retail-store-management",
+  "question": "How is inventory turnover calculated, and what does a low turnover number tell you about a department?"
+ },
+ {
+  "id": "fa3c7b6f8c",
+  "area": "insurance-claims-underwriting",
+  "question": "A policyholder whose kitchen burned down is crying on the phone and asking when they'll get a check. How would you handle the call?"
+ },
+ {
+  "id": "696b036cb7",
+  "area": "corporate-finance-fpa",
+  "question": "How do you calculate the cash conversion cycle, and what three levers can a company pull to shorten it?"
+ },
+ {
+  "id": "750e1f2fce",
+  "area": "insurance-claims-underwriting",
+  "question": "A roof costs $10,000 to replace and has $5,000 of depreciation, and the deductible is $1,000. On a replacement cost policy that pays actual cash value first and holds back depreciation until the roof is replaced, what's the first payment, and how much more is paid once the work is done?"
+ },
+ {
+  "id": "703d4580ab",
+  "area": "athletic-training",
+  "question": "How does an injury evaluation on the sideline differ from one done in the athletic training clinic?"
+ },
+ {
+  "id": "be33927c90",
+  "area": "surgical-technology",
+  "question": "What has to happen as soon as there's a break in sterile technique, and when could a major break change the wound classification?"
+ },
+ {
+  "id": "031f2661f3",
+  "area": "retail-store-management",
+  "question": "Who do you see as our main competitors in this area, and what do they do better?"
+ },
+ {
+  "id": "7ce8b5a33c",
+  "area": "corporate-finance-fpa",
+  "question": "Are you comfortable with long hours during the first week of each month's close?"
+ },
+ {
+  "id": "dce2ceb773",
+  "area": "wholesale-manufacturing-sales",
+  "question": "A surgeon has used a competitor's knee system for 15 years. How would you get a trial case?"
+ },
+ {
+  "id": "c0e3628430",
+  "area": "wholesale-manufacturing-sales",
+  "question": "Suppose a buyer asks for a discount below the floor you're authorized to give. What would you do?"
+ },
+ {
+  "id": "d33e54fa02",
+  "area": "surgical-technology",
+  "question": "What would you do if you saw a colleague drop an instrument and put it back on the tray without resterilizing it?"
+ },
+ {
+  "id": "d757002437",
+  "area": "surgical-technology",
+  "question": "How would the surgeons you've worked with describe you?"
+ },
+ {
+  "id": "d39837c7a8",
+  "area": "animal-care-veterinary",
+  "question": "The owner of a terminally ill cat has decided against euthanasia for now, and during the comfort-care discussion keeps tearfully asking whether they're making the wrong choice. How would you handle that conversation?"
+ },
+ {
+  "id": "2240781c4f",
+  "area": "athletic-training",
+  "question": "How would you handle a coach who disagrees with your decision to hold an athlete out of a game?"
+ },
+ {
+  "id": "7481d13ec4",
+  "area": "sales-management",
+  "question": "How would your top performer describe you as a manager?"
+ },
+ {
+  "id": "fbf892dbdf",
+  "area": "medical-billing-coding",
+  "question": "What was your accuracy rate on your most recent coding audit?"
+ },
+ {
+  "id": "1c225a7f1e",
+  "area": "restaurant-management",
+  "question": "Which reports would you check daily and weekly to keep revenue, inventory and payroll accurate?"
+ },
+ {
+  "id": "31c5a029cb",
+  "area": "retail-banking-lending",
+  "question": "What's the difference between a checking account, a savings account and a CD, and who would each one suit?"
+ },
+ {
+  "id": "cc58b2fac2",
+  "area": "property-management",
+  "question": "How do you calculate a community's renewal percentage, and what's a reasonable way to raise it?"
+ },
+ {
+  "id": "9e4cfaa8fa",
+  "area": "environmental-health-safety",
+  "question": "Walk me through the hierarchy of controls using a solvent degreasing operation as the example."
+ },
+ {
+  "id": "5e75a731c0",
+  "area": "surgical-technology",
+  "question": "Why did you choose to become a surgical technologist?"
+ },
+ {
+  "id": "1da4efcc8d",
+  "area": "property-management",
+  "question": "Have you worked directly with an HOA or condo board? Tell me about a difficult board meeting."
+ },
+ {
+  "id": "b322d8fd91",
+  "area": "restaurant-management",
+  "question": "Looking at our menu and dining room, what would you change, and what do you think we do well?"
+ },
+ {
+  "id": "fb34cf8add",
+  "area": "athletic-training",
+  "question": "Briefly describe the most significant responsibility you've had in this field so far, and what it taught you."
+ },
+ {
+  "id": "7fefa4cb4f",
+  "area": "retail-banking-lending",
+  "question": "If a customer asked you how much cash he could deposit without the bank filing any paperwork, what would you say and do?"
+ },
+ {
+  "id": "f8bf6fd68d",
+  "area": "sales-management",
+  "question": "When you inspect a rep's pipeline, what tells you it's healthy rather than just big?"
+ },
+ {
+  "id": "01b3943451",
+  "area": "event-planning",
+  "question": "What types of events do you most enjoy planning, and which do you not?"
+ },
+ {
+  "id": "ad507630fa",
+  "area": "event-planning",
+  "question": "How would you build a run of show for a wedding reception that starts at 6 p.m.?"
+ },
+ {
+  "id": "1eb7508df3",
+  "area": "retail-banking-lending",
+  "question": "How many loans did you close last year, and what was your average loan size?"
+ },
+ {
+  "id": "ade4258d5e",
+  "area": "speech-language-pathology",
+  "question": "A patient on a mildly thick liquid diet keeps asking the nurses for thin water. What would you do?"
+ },
+ {
+  "id": "6949e6b5ef",
+  "area": "retail-store-management",
+  "question": "How would your associates describe you as a manager?"
+ },
+ {
+  "id": "c8d60e9464",
+  "area": "sales-management",
+  "question": "What are accelerators and decelerators in a sales compensation plan, and what behavior is each meant to drive?"
+ },
+ {
+  "id": "1b61ac58e4",
+  "area": "insurance-claims-underwriting",
+  "question": "Where do you want your career to be in five years: senior adjuster, underwriting or claims management?"
+ },
+ {
+  "id": "552832174a",
+  "area": "respiratory-therapy",
+  "question": "What do you consider the most important part of a respiratory therapist's job?"
+ },
+ {
+  "id": "3a8f524c52",
+  "area": "respiratory-therapy",
+  "question": "What is the most challenging respiratory condition you have treated, and what treatment approach did you use?"
+ },
+ {
+  "id": "b3c1a42449",
+  "area": "respiratory-therapy",
+  "question": "Are you open to floating between the adult ICU and the step-down units?"
+ },
+ {
+  "id": "2ff813d34f",
+  "area": "retail-banking-lending",
+  "question": "Have you handled a cash drawer or vault before? How much did you typically balance at the end of a shift?"
+ },
+ {
+  "id": "7ce844234d",
+  "area": "corporate-finance-fpa",
+  "question": "If a department head had overspent their budget for three straight quarters, how would you raise it without damaging the relationship?"
+ },
+ {
+  "id": "5d7116cee9",
+  "area": "athletic-training",
+  "question": "What was the outcome of that program?"
+ },
+ {
+  "id": "70367c5853",
+  "area": "insurance-claims-underwriting",
+  "question": "Underwriting can be repetitive. What keeps you engaged doing file reviews all day?"
+ },
+ {
+  "id": "d125be4c20",
+  "area": "wholesale-manufacturing-sales",
+  "question": "How would you plan a weekly call schedule for a territory with 120 accounts spread across four counties?"
+ },
+ {
+  "id": "a004a55571",
+  "area": "property-management",
+  "question": "What questions do you have about the portfolio or our ownership group?"
+ },
+ {
+  "id": "efe09095ba",
+  "area": "wholesale-manufacturing-sales",
+  "question": "Would you rather spend your time growing existing accounts or hunting new ones?"
+ },
+ {
+  "id": "8232eb95cc",
+  "area": "surgical-technology",
+  "question": "Walk me through the standard sequence for preparing the OR and setting up the back table and Mayo stand before the patient comes in."
+ },
+ {
+  "id": "21608bf4c9",
+  "area": "surgical-technology",
+  "question": "When are counts done during a case, and what's the sequence of steps if the closing count doesn't reconcile?"
+ },
+ {
+  "id": "6575f9e305",
+  "area": "wholesale-manufacturing-sales",
+  "question": "Tell me about a time you missed quota and what you learned."
+ },
+ {
+  "id": "1a1f98bf12",
+  "area": "retail-banking-lending",
+  "question": "A customer with a long-established checking account reports an unauthorized point-of-sale debit card purchase. Under Regulation E, how many business days does the bank have before it must either finish the investigation or give provisional credit, and how long can the full investigation then take?"
+ },
+ {
+  "id": "947f8be935",
+  "area": "event-planning",
+  "question": "Imagine registration is tracking 30 percent below your room block six weeks out. What would you do?"
+ },
+ {
+  "id": "e4f62a8b0e",
+  "area": "restaurant-management",
+  "question": "When did you last fire someone, and why?"
+ },
+ {
+  "id": "d5e43ebef7",
+  "area": "wholesale-manufacturing-sales",
+  "question": "A client cancels your 9 a.m. meeting with no notice and you're two hours from the office. How do you use the day?"
+ },
+ {
+  "id": "1c76c44dfd",
+  "area": "medical-billing-coding",
+  "question": "What do NCCI procedure-to-procedure edits and medically unlikely edits each catch?"
+ },
+ {
+  "id": "bf350b46ce",
+  "area": "retail-banking-lending",
+  "question": "Are you willing to complete NMLS registration and the required pre-licensing education if we hire you?"
+ },
+ {
+  "id": "c91d8ecf19",
+  "area": "medical-billing-coding",
+  "question": "A patient calls, upset about a bill from an out-of-network anesthesiologist for surgery they had at an in-network hospital. How would you handle the call?"
+ },
+ {
+  "id": "613ab9a3a3",
+  "area": "athletic-training",
+  "question": "How would you deal with an athlete who isn't motivated to do their rehab?"
+ },
+ {
+  "id": "a7a2de75cd",
+  "area": "wholesale-manufacturing-sales",
+  "question": "Your largest distributor account tells you a competitor just offered them 8 percent lower pricing. What do you do?"
+ },
+ {
+  "id": "f9b8251532",
+  "area": "animal-care-veterinary",
+  "question": "Tell me about a time you dealt with a difficult client and how you responded."
+ },
+ {
+  "id": "300bf644d9",
+  "area": "insurance-claims-underwriting",
+  "question": "Describe a time you disagreed with your manager about an underwriting decision."
+ },
+ {
+  "id": "a773901292",
+  "area": "retail-banking-lending",
+  "question": "How is loan-to-value calculated on a purchase, and why does crossing 80 percent matter on a conventional loan?"
+ },
+ {
+  "id": "c82b57891b",
+  "area": "medical-billing-coding",
+  "question": "When is modifier 25 appropriate, and does the E/M service need a different diagnosis from the procedure?"
+ },
+ {
+  "id": "01ace113cc",
+  "area": "insurance-claims-underwriting",
+  "question": "If an applicant had gone through a bankruptcy ten years ago but has been financially healthy since, would you recommend coverage?"
+ },
+ {
+  "id": "8bbef8ab74",
+  "area": "medical-billing-coding",
+  "question": "How long did it take to process one day's worth of patient visits at your last job?"
+ },
+ {
+  "id": "6764abf2d2",
+  "area": "retail-store-management",
+  "question": "What was your store's shrink rate last year, and what did you do about it?"
+ },
+ {
+  "id": "af9bca68fa",
+  "area": "corporate-finance-fpa",
+  "question": "Tell me about a time you had to deliver bad financial news to leadership."
+ },
+ {
+  "id": "599ae0fd70",
+  "area": "speech-language-pathology",
+  "question": "Do you have your ASHA CCCs?"
+ },
+ {
+  "id": "806583e712",
+  "area": "retail-banking-lending",
+  "question": "Where do you see yourself in three years: personal banker, loan officer or branch manager?"
+ },
+ {
+  "id": "34f63e9426",
+  "area": "property-management",
+  "question": "Do you plan to pursue a credential such as the CAM, CPM or CMCA?"
+ },
+ {
+  "id": "9d95e701ef",
+  "area": "retail-store-management",
+  "question": "If you found out an assistant manager had been giving friends employee discounts, what would you do?"
+ },
+ {
+  "id": "375bacff8a",
+  "area": "sales-management",
+  "question": "Two weeks before quarter end, your team is forecasting 78 percent of the number. What would you do?"
+ },
+ {
+  "id": "831d67e34f",
+  "area": "property-management",
+  "question": "How do you think a manager should balance resident satisfaction with the owner's return?"
+ },
+ {
+  "id": "696e15939b",
+  "area": "athletic-training",
+  "question": "Are you willing to teach a sports medicine class as part of this position?"
+ },
+ {
+  "id": "b3281ba363",
+  "area": "wholesale-manufacturing-sales",
+  "question": "What is a device rep allowed to do in the operating room, and what must they never do?"
+ },
+ {
+  "id": "2416ce15bf",
+  "area": "surgical-technology",
+  "question": "A patient in pre-op is very anxious and asks you whether they'll be awake during surgery. How would you respond?"
+ },
+ {
+  "id": "85bf18dfdc",
+  "area": "event-planning",
+  "question": "Would you rather work with an overbearing client or a hands-off client?"
+ },
+ {
+  "id": "7535e2e7d4",
+  "area": "retail-store-management",
+  "question": "What controls would you put in place at the registers and the receiving door to reduce internal shrink?"
+ },
+ {
+  "id": "8d24f1e9fe",
+  "area": "medical-billing-coding",
+  "question": "Tell me about the last denied claim you worked. What happened, and how did you resolve it?"
+ },
+ {
+  "id": "248687f92e",
+  "area": "animal-care-veterinary",
+  "question": "What did a typical shift look like at the last boarding facility you worked at?"
+ },
+ {
+  "id": "4072f6f8a6",
+  "area": "environmental-health-safety",
+  "question": "How many employees were covered by the safety program you ran?"
+ },
+ {
+  "id": "fdc3f3660b",
+  "area": "event-planning",
+  "question": "What was the attendee satisfaction score at your most recent conference?"
+ },
+ {
+  "id": "57362d5369",
+  "area": "surgical-technology",
+  "question": "What problems would you expect to develop with long-term use of sterilization equipment, and how are they caught?"
+ },
+ {
+  "id": "a022a3547c",
+  "area": "surgical-technology",
+  "question": "What shifts and days are you available to work?"
+ },
+ {
+  "id": "6272438f72",
+  "area": "animal-care-veterinary",
+  "question": "How would your previous supervisor describe your animal handling?"
+ },
+ {
+  "id": "41523eb08e",
+  "area": "corporate-finance-fpa",
+  "question": "Revenue came in above budget but gross margin fell. How would you break the revenue variance into price, volume and mix?"
+ },
+ {
+  "id": "c0a1bcefdf",
+  "area": "respiratory-therapy",
+  "question": "What does patient-centered care mean to you?"
+ },
+ {
+  "id": "1c6fe18932",
+  "area": "surgical-technology",
+  "question": "What does a biological indicator tell you that a chemical indicator can't, and how often should a steam sterilizer be challenged with one?"
+ },
+ {
+  "id": "4121d95a2b",
+  "area": "retail-store-management",
+  "question": "What's your view on using sales leaderboards to motivate associates?"
+ },
+ {
+  "id": "6324ae2b7b",
+  "area": "event-planning",
+  "question": "The keynote speaker's laptop won't connect to the projector five minutes before the session. What do you do?"
+ },
+ {
+  "id": "d77d26c90f",
+  "area": "corporate-finance-fpa",
+  "question": "Your company just acquired a competitor that runs on a different ERP and chart of accounts. How would you approach the first consolidated close?"
+ },
+ {
+  "id": "b25e5cbdaa",
+  "area": "environmental-health-safety",
+  "question": "In which situations would you consider it necessary to order a suspension of operations?"
+ },
+ {
+  "id": "7ae93113f4",
+  "area": "retail-store-management",
+  "question": "If an employee refused to follow a new returns policy from corporate, how would you handle it?"
+ },
+ {
+  "id": "c968df562a",
+  "area": "speech-language-pathology",
+  "question": "A parent tells you speech therapy isn't helping their child at all. How would you respond?"
+ },
+ {
+  "id": "b98009ad6f",
+  "area": "medical-billing-coding",
+  "question": "Which insurance programs have you billed: Medicare and our state Medicaid program, or only commercial PPOs?"
+ },
+ {
+  "id": "91502a1cb8",
+  "area": "speech-language-pathology",
+  "question": "What drew you to speech-language pathology?"
+ },
+ {
+  "id": "2ac122522e",
+  "area": "property-management",
+  "question": "Are you comfortable being on the after-hours emergency rotation one week a month?"
+ },
+ {
+  "id": "38a8d3e058",
+  "area": "surgical-technology",
+  "question": "How would you decide whether a laryngoscope blade needs sterilization or high-level disinfection?"
+ },
+ {
+  "id": "7648555c85",
+  "area": "property-management",
+  "question": "At an HOA annual meeting, a homeowner starts shouting at the board about a special assessment. What do you do?"
+ },
+ {
+  "id": "59887cd81b",
+  "area": "medical-billing-coding",
+  "question": "What's your view on computer-assisted coding and AI coding tools?"
+ },
+ {
+  "id": "81354a6a90",
+  "area": "speech-language-pathology",
+  "question": "When assessing a student who is learning English, how do you separate a language difference from a language disorder?"
+ },
+ {
+  "id": "dae2d28c89",
+  "area": "animal-care-veterinary",
+  "question": "Are you willing to complete NAVTA's Approved Veterinary Assistant designation within your first year?"
+ },
+ {
+  "id": "8931264864",
+  "area": "athletic-training",
+  "question": "What should a venue-specific emergency action plan include for an off-campus game site?"
+ },
+ {
+  "id": "4581d5900d",
+  "area": "corporate-finance-fpa",
+  "question": "If you were designing a one-page monthly KPI pack for the CEO of a mid-size manufacturer, what would you put on it?"
+ },
+ {
+  "id": "ba280985e4",
+  "area": "respiratory-therapy",
+  "question": "If we hire you as a CRT, are you willing to earn your RRT within the first year?"
+ },
+ {
+  "id": "32cd03d050",
+  "area": "sales-management",
+  "question": "What's your view on stack-ranking reps publicly on a leaderboard?"
+ },
+ {
+  "id": "c3240df96a",
+  "area": "wholesale-manufacturing-sales",
+  "question": "What questions do you have about the territory and the product line?"
+ },
+ {
+  "id": "9b283ac698",
+  "area": "retail-store-management",
+  "question": "Tell me about a time you resolved a conflict between two colleagues."
+ },
+ {
+  "id": "4a3842ec3f",
+  "area": "environmental-health-safety",
+  "question": "How have you provided technical expertise on safety data sheets in previous positions?"
+ },
+ {
+  "id": "f1f9db615c",
+  "area": "medical-billing-coding",
+  "question": "How would you write a compliant query when the record shows a heart rate of 120, a fever and IV antibiotics but the physician hasn't documented a diagnosis?"
+ },
+ {
+  "id": "75b6a8e41d",
+  "area": "athletic-training",
+  "question": "Why is rectal temperature the standard for a collapsed athlete in the heat rather than an oral or tympanic reading?"
+ },
+ {
+  "id": "22fe5f3c02",
+  "area": "retail-banking-lending",
+  "question": "Are you available to work Saturday mornings and to float between our three branches?"
+ },
+ {
+  "id": "a15ed062c5",
+  "area": "animal-care-veterinary",
+  "question": "Where do you see yourself in one year, five years and ten years?"
+ },
+ {
+  "id": "c58f4f95e0",
+  "area": "restaurant-management",
+  "question": "How would you build a weekly schedule for a restaurant that does 60 percent of its sales Friday through Sunday without blowing the labor budget?"
+ },
+ {
+  "id": "7e7d215d60",
+  "area": "animal-care-veterinary",
+  "question": "Why did you decide to become a veterinary technician?"
+ },
+ {
+  "id": "b196f0b384",
+  "area": "environmental-health-safety",
+  "question": "In performing safety inspections, what did you do when you found an employee violating a safety policy?"
+ },
+ {
+  "id": "8ba2c69217",
+  "area": "speech-language-pathology",
+  "question": "What would you like to know about our typical workload and how we measure performance?"
+ },
+ {
+  "id": "937f5a56cf",
+  "area": "event-planning",
+  "question": "Are you comfortable traveling for site visits and events about one week a month?"
+ },
+ {
+  "id": "1f9a49c108",
+  "area": "retail-store-management",
+  "question": "How is sales per square foot calculated, and why would you compare it across areas of the store instead of only for the whole store?"
+ },
+ {
+  "id": "1982dab709",
+  "area": "surgical-technology",
+  "question": "Are you willing to cross-train in sterile processing during slower periods?"
+ },
+ {
+  "id": "b76e5b53d7",
+  "area": "property-management",
+  "question": "If a resident disputes the deductions from their security deposit, how would you handle it?"
+ },
+ {
+  "id": "108f7a82bc",
+  "area": "retail-store-management",
+  "question": "Tell me about a time you turned around an underperforming department."
+ },
+ {
+  "id": "d35690166f",
+  "area": "restaurant-management",
+  "question": "If the POS report showed a server had been voiding items after cash tables paid, what would you do?"
+ },
+ {
+  "id": "29c2f23f4f",
+  "area": "medical-billing-coding",
+  "question": "What are your short- and long-term goals?"
+ },
+ {
+  "id": "181c9e0221",
+  "area": "speech-language-pathology",
+  "question": "Under ASHA's SLPA scope of practice, which tasks can an assistant take on and which must stay with the supervising SLP?"
+ },
+ {
+  "id": "eef44c6f60",
+  "area": "corporate-finance-fpa",
+  "question": "Suppose the company has a short-term cash crunch and can't pay every vendor this month. How would you decide who gets paid first?"
+ },
+ {
+  "id": "4a8be1f8cc",
+  "area": "insurance-claims-underwriting",
+  "question": "Which estimating or claims systems have you used, such as Xactimate or Guidewire?"
+ },
+ {
+  "id": "4cf0128a4f",
+  "area": "athletic-training",
+  "question": "What would you focus on in your first 30 days as the only athletic trainer at a high school?"
+ },
+ {
+  "id": "de96a176c7",
+  "area": "surgical-technology",
+  "question": "What is the standard for releasing an implant load when the biological indicator result isn't back yet?"
+ },
+ {
+  "id": "16ef5b2e03",
+  "area": "animal-care-veterinary",
+  "question": "A fractious cat needs a blood draw and the owner wants to stay in the room. What would you do?"
+ },
+ {
+  "id": "1fee3759d7",
+  "area": "athletic-training",
+  "question": "What's your view on athletic trainers working as physician extenders in orthopedic clinics?"
+ },
+ {
+  "id": "9248e9642c",
+  "area": "insurance-claims-underwriting",
+  "question": "What was your loss ratio on the book you underwrote last year?"
+ },
+ {
+  "id": "277dbb87b2",
+  "area": "event-planning",
+  "question": "Have you planned multiple events at the same time? How did you prioritize?"
+ },
+ {
+  "id": "5ca11e8536",
+  "area": "property-management",
+  "question": "Which property management systems have you worked in, such as Yardi, RealPage or AppFolio?"
+ },
+ {
+  "id": "f67b087793",
+  "area": "retail-store-management",
+  "question": "What would you do about an associate who's frequently late but is your best salesperson?"
+ },
+ {
+  "id": "9d1090096e",
+  "area": "animal-care-veterinary",
+  "question": "How many anesthetic procedures were you monitoring in a typical week at your last clinic?"
+ },
+ {
+  "id": "e72491bd48",
+  "area": "retail-store-management",
+  "question": "Corporate wants a seasonal display at the entrance, but your store's best sellers are in that spot. How do you handle it?"
+ },
+ {
+  "id": "ca5d43641d",
+  "area": "property-management",
+  "question": "A property has effective gross income of $1.2 million and operating expenses of $540,000. What's the NOI and the operating expense ratio?"
+ },
+ {
+  "id": "9cb94e70aa",
+  "area": "athletic-training",
+  "question": "How do you handle a parent who wants their child cleared before the return-to-play progression is finished?"
+ },
+ {
+  "id": "cda91b9777",
+  "area": "wholesale-manufacturing-sales",
+  "question": "How many accounts were in your territory, and what was your growth over plan last year?"
+ },
+ {
+  "id": "f35557fad1",
+  "area": "restaurant-management",
+  "question": "Why do you want to manage this restaurant in particular?"
+ },
+ {
+  "id": "bdc23c5b23",
+  "area": "respiratory-therapy",
+  "question": "Do you have experience with high-flow nasal cannula, inhaled nitric oxide or heliox?"
+ },
+ {
+  "id": "3340c15e14",
+  "area": "retail-store-management",
+  "question": "How many associates did you supervise, and what was the store's annual volume?"
+ },
+ {
+  "id": "9b0c0fc26f",
+  "area": "insurance-claims-underwriting",
+  "question": "If you suspected a contractor was inflating the repair estimate on a claim, what would you do?"
+ },
+ {
+  "id": "c20db55d76",
+  "area": "speech-language-pathology",
+  "question": "What continuing education have you completed in the last year or so?"
+ },
+ {
+  "id": "03ffca6dce",
+  "area": "environmental-health-safety",
+  "question": "A worker's dosimetry in a general industry plant comes back at 87 dBA as an 8-hour TWA. What does OSHA require, and how does the NIOSH recommendation differ?"
+ },
+ {
+  "id": "3269630598",
+  "area": "speech-language-pathology",
+  "question": "How do you tell dysarthria from apraxia of speech during a motor speech evaluation?"
+ },
+ {
+  "id": "f6daaf18af",
+  "area": "corporate-finance-fpa",
+  "question": "What's the difference between a driver-based forecast and a line-item forecast, and when would you use each?"
+ },
+ {
+  "id": "59f8cf72e3",
+  "area": "surgical-technology",
+  "question": "A surgeon comes down to sterile processing upset that the trays for the next case aren't ready. How would you handle it?"
+ },
+ {
+  "id": "a8bc2518f2",
+  "area": "restaurant-management",
+  "question": "How many employees were on the schedule at your last restaurant, and how many managers ran it with you?"
+ },
+ {
+  "id": "0ca406f8e6",
+  "area": "corporate-finance-fpa",
+  "question": "What do you think is the hardest part of being a finance business partner to operations leaders?"
+ },
+ {
+  "id": "4bec1f8cb5",
+  "area": "property-management",
+  "question": "Tell me about a time you coordinated vendors on a large repair or capital project."
+ },
+ {
+  "id": "9e1c5332e2",
+  "area": "insurance-claims-underwriting",
+  "question": "What's the difference between actual cash value and replacement cost coverage on a homeowners policy?"
+ },
+ {
+  "id": "8d0b6fe2e7",
+  "area": "respiratory-therapy",
+  "question": "How would you set up the ventilator for a newly intubated adult, step by step?"
+ },
+ {
+  "id": "6513ccd00a",
+  "area": "animal-care-veterinary",
+  "question": "If several long-term patients you had cared for died in the same month, how would you look after yourself and still be fully present for the next client?"
+ },
+ {
+  "id": "438a8eceaf",
+  "area": "speech-language-pathology",
+  "question": "Suppose your clinical supervisor made a decision about a patient that you believed was unethical. What would you do?"
+ },
+ {
+  "id": "14a3e7926d",
+  "area": "corporate-finance-fpa",
+  "question": "What do you think finance teams should automate first, and what should stay manual?"
+ },
+ {
+  "id": "4a9d3825e4",
+  "area": "retail-banking-lending",
+  "question": "Which loan origination systems have you worked in, such as Encompass?"
+ },
+ {
+  "id": "6b99a29106",
+  "area": "respiratory-therapy",
+  "question": "Tell me about a time your department worked closely with another department on a project, and what your role was."
+ },
+ {
+  "id": "de60519b3b",
+  "area": "medical-billing-coding",
+  "question": "In an outpatient visit the physician documents \"rule out pneumonia.\" How do you code that, and how would it differ on an inpatient discharge?"
+ },
+ {
+  "id": "127b0e593b",
+  "area": "restaurant-management",
+  "question": "What was the food cost percentage when you took over the kitchen, and where was it when you left?"
+ },
+ {
+  "id": "2f986a4442",
+  "area": "event-planning",
+  "question": "Have you negotiated a hotel contract yourself? What concessions did you get?"
+ },
+ {
+  "id": "0a85ecf04b",
+  "area": "speech-language-pathology",
+  "question": "How would you evaluate a child for whom standardized testing has very limited application?"
+ },
+ {
+  "id": "a158228acc",
+  "area": "corporate-finance-fpa",
+  "question": "Which planning and ERP systems have you used, such as Adaptive, Anaplan, NetSuite or SAP?"
+ },
+ {
+  "id": "b231114bbc",
+  "area": "restaurant-management",
+  "question": "Are you able to work closing shifts that end after midnight, plus weekends and holidays?"
+ },
+ {
+  "id": "f468ebab2a",
+  "area": "retail-banking-lending",
+  "question": "An elderly customer who usually withdraws $200 a week comes in with a man you've never seen and asks to withdraw $15,000 in cash. How would you handle it?"
+ },
+ {
+  "id": "5bd406ef75",
+  "area": "environmental-health-safety",
+  "question": "During a walkthrough you see a maintenance tech reaching into a machine that hasn't been locked out. What would you do?"
+ },
+ {
+  "id": "331a684ebb",
+  "area": "event-planning",
+  "question": "Do you plan to pursue the CMP or another industry certification?"
+ },
+ {
+  "id": "050e8c062a",
+  "area": "retail-banking-lending",
+  "question": "Which of these are not covered by FDIC insurance: a CD, a money market deposit account, a mutual fund sold in the branch, or an annuity?"
+ },
+ {
+  "id": "5b4f799c8c",
+  "area": "medical-billing-coding",
+  "question": "What interests you about coding for an outpatient surgery center rather than a hospital?"
+ },
+ {
+  "id": "a13e5454ba",
+  "area": "restaurant-management",
+  "question": "Tell me about the last team you led. Did you hit your goals?"
+ },
+ {
+  "id": "c6f65f1163",
+  "area": "sales-management",
+  "question": "Six months from now, how would you want us to judge whether hiring you was the right call?"
+ },
+ {
+  "id": "ed582f5d46",
+  "area": "insurance-claims-underwriting",
+  "question": "How do you think an adjuster should balance empathy for the policyholder with protecting the company from overpaying?"
+ },
+ {
+  "id": "b36cbd7dbc",
+  "area": "sales-management",
+  "question": "Walk me through how you turned around an underperforming rep."
+ },
+ {
+  "id": "32188da2b6",
+  "area": "wholesale-manufacturing-sales",
+  "question": "How do you decide when to stop calling on an account that keeps saying no?"
+ },
+ {
+  "id": "a283eaed90",
+  "area": "speech-language-pathology",
+  "question": "A family expects their father to speak normally again within a month of a severe stroke. How would you handle that conversation?"
+ },
+ {
+  "id": "5917689350",
+  "area": "speech-language-pathology",
+  "question": "What does ASHA require for the clinical fellowship in terms of length, hours and mentor supervision?"
+ },
+ {
+  "id": "13fc2a6b6e",
+  "area": "sales-management",
+  "question": "Have you ever created training material or a sales playbook for a team?"
+ },
+ {
+  "id": "13dbbf15e6",
+  "area": "environmental-health-safety",
+  "question": "Which certification are you working toward next: ASP, CSP or CIH?"
+ },
+ {
+  "id": "c2e525cafa",
+  "area": "respiratory-therapy",
+  "question": "What's the difference between pressure-controlled and volume-controlled ventilation, and what happens to each when the patient's compliance drops?"
+ },
+ {
+  "id": "013a757400",
+  "area": "respiratory-therapy",
+  "question": "How does BiPAP work, how is it different from CPAP, and when would you choose one over the other?"
+ },
+ {
+  "id": "48633b2bbb",
+  "area": "insurance-claims-underwriting",
+  "question": "Would you rather work field claims or desk claims, and why?"
+ },
+ {
+  "id": "68a6372ca9",
+  "area": "corporate-finance-fpa",
+  "question": "Tell me about a time you found two teams reporting different numbers for the same metric. How was it resolved?"
+ },
+ {
+  "id": "e34ae0f70f",
+  "area": "speech-language-pathology",
+  "question": "What are the components of a bedside swallow evaluation, and when is a modified barium swallow study warranted instead?"
+ },
+ {
+  "id": "d69773eb31",
+  "area": "medical-billing-coding",
+  "question": "Walk me through how you would resolve a denied claim, from reading the remittance to filing an appeal."
+ },
+ {
+  "id": "209fc5ca04",
+  "area": "sales-management",
+  "question": "Tell me about a rep you hired who didn't work out. What did you learn from it?"
+ },
+ {
+  "id": "78addcc737",
+  "area": "wholesale-manufacturing-sales",
+  "question": "Have you sold medical products before? Do you have OR experience?"
+ },
+ {
+  "id": "149f463d54",
+  "area": "restaurant-management",
+  "question": "Tell me about the best employee you've ever hired."
+ },
+ {
+  "id": "b30e2ace86",
+  "area": "corporate-finance-fpa",
+  "question": "How do you keep a small accounting team motivated through a year-end close and audit at the same time?"
+ },
+ {
+  "id": "9b2d71dbae",
+  "area": "insurance-claims-underwriting",
+  "question": "How many open claims did you typically carry, and what was your average cycle time?"
+ },
+ {
+  "id": "e7b5ca3e6c",
+  "area": "corporate-finance-fpa",
+  "question": "What are the five steps of revenue recognition under ASC 606?"
+ },
+ {
+  "id": "6c3cfe64e6",
+  "area": "wholesale-manufacturing-sales",
+  "question": "What compensation are you looking for, and how do you feel about a 60/40 base-to-commission split?"
+ },
+ {
+  "id": "c5429f8340",
+  "area": "wholesale-manufacturing-sales",
+  "question": "Tell me about your most difficult customer and how the relationship turned out."
+ },
+ {
+  "id": "3102c3e80f",
+  "area": "corporate-finance-fpa",
+  "question": "If the CFO asked you to make next year's plan show 15 percent growth when your model supports 8 percent, how would you respond?"
+ },
+ {
+  "id": "2341cf066b",
+  "area": "sales-management",
+  "question": "What do you think separates a good sales manager from a great one?"
+ },
+ {
+  "id": "8ff71c7a4a",
+  "area": "insurance-claims-underwriting",
+  "question": "A hurricane hits and your caseload goes from 80 open claims to 300 overnight. How do you keep up?"
+ },
+ {
+  "id": "41b7cdb8a6",
+  "area": "restaurant-management",
+  "question": "Under the FLSA, can a manager who directs the servers' work and has a say in hiring and firing share in their tip pool? What's the one kind of tip that manager can keep?"
+ },
+ {
+  "id": "04a97d8e6a",
+  "area": "animal-care-veterinary",
+  "question": "Which types of animals do you most enjoy working with, and why?"
+ },
+ {
+  "id": "00697fb4bd",
+  "area": "sales-management",
+  "question": "Tell me about a sales process change you made and what it did to the numbers."
+ },
+ {
+  "id": "8f7d3cd8ca",
+  "area": "speech-language-pathology",
+  "question": "A classroom teacher doesn't understand your role and is reluctant to have another adult in the room. How would you set up push-in services?"
+ },
+ {
+  "id": "5e9d587479",
+  "area": "property-management",
+  "question": "Tell me about a time you had to deliver bad news to an owner."
+ },
+ {
+  "id": "a363cada0a",
+  "area": "corporate-finance-fpa",
+  "question": "Why do you want to work in FP&A rather than stay on the accounting side?"
+ },
+ {
+  "id": "112ee09de1",
+  "area": "restaurant-management",
+  "question": "What do you think is the hardest part of being a restaurant manager?"
+ },
+ {
+  "id": "1c4bd0e9c3",
+  "area": "medical-billing-coding",
+  "question": "What's the difference between an Excludes1 note and an Excludes2 note in ICD-10-CM?"
+ },
+ {
+  "id": "319751369d",
+  "area": "corporate-finance-fpa",
+  "question": "How would you build a business case for a $2 million equipment purchase, and why would you look at NPV rather than payback alone?"
+ },
+ {
+  "id": "b7192b582b",
+  "area": "sales-management",
+  "question": "Tell me about a time your team missed its number. What did you do afterward?"
+ },
+ {
+  "id": "890ef16c07",
+  "area": "respiratory-therapy",
+  "question": "How do you handle starting at a new facility where you don't know anyone or the ventilator fleet?"
+ },
+ {
+  "id": "c9c379c4bc",
+  "area": "wholesale-manufacturing-sales",
+  "question": "If a key customer's order shipped late because of a plant delay you hadn't told them about, how would you handle the call?"
+ },
+ {
+  "id": "c21ded9f32",
+  "area": "retail-banking-lending",
+  "question": "If you realized a loan file you had already sent to underwriting was missing two months of bank statements, what would you do?"
+ },
+ {
+  "id": "744b2c6376",
+  "area": "environmental-health-safety",
+  "question": "What makes a confined space permit-required, and in what order do you test the atmosphere before entry?"
+ },
+ {
+  "id": "cdd8e9071e",
+  "area": "respiratory-therapy",
+  "question": "You and another RT disagree about whether a patient is ready to extubate. How would you resolve it?"
+ }
+]

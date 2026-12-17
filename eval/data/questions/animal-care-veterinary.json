@@ -1,0 +1,74 @@
+{
+  "area": "animal-care-veterinary",
+  "title": "Animal care and veterinary",
+  "soc": "39-0000",
+  "sources": [
+    {"title": "Veterinary Practice News: Common Vet Assistant Interview Questions (Katherine Dobbs, RVT, CVPM)", "url": "https://www.veterinarypracticenews.com/common-vet-assistant-interview-questions/"},
+    {"title": "AAVSB: Veterinary Technician National Examination (VTNE) Candidate Information Handbook", "url": "https://www.aavsb.org/wp-content/uploads/2026/09/VTNE-Candidate-Info-Handbook-1.pdf"},
+    {"title": "Penn Foster: 10 Vet Assistant Interview Questions (and How to Answer Them)", "url": "https://www.pennfoster.edu/blog/vet-assistant-job-interview-questions"},
+    {"title": "Indeed for Employers: Veterinarian Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/veterinarian"},
+    {"title": "AVMA MyVetLife: Nailing the Interview, Essential Tips for Veterinarians", "url": "https://myvetlife.avma.org/rising-professional/your-career/nailing-the-interview-essential-tips-for-veterinarians"},
+    {"title": "AmeriVet: Veterinary Interview Questions for New Grads", "url": "https://amerivet.com/blog/veterinary-interview-questions"},
+    {"title": "AAHA: 2020 Anesthesia and Monitoring Guidelines for Dogs and Cats", "url": "https://www.aaha.org/wp-content/uploads/globalassets/02-guidelines/2020-anesthesia/anesthesia_and_monitoring_guidelines_final.pdf"},
+    {"title": "Mass.gov: Parvovirus Cleaning and Disinfection", "url": "https://www.mass.gov/doc/parvovirus-cleaning-and-disinfection/download"},
+    {"title": "AVMA: The Veterinarian-Client-Patient Relationship (VCPR)", "url": "https://www.avma.org/resources-tools/pet-owners/petcare/veterinarian-client-patient-relationship-vcpr"},
+    {"title": "Pet Poison Helpline: Pyrethrins and Pyrethroids (dog topical products applied to cats)", "url": "https://www.petpoisonhelpline.com/poison/pyrethrin/"},
+    {"title": "ASPCA Animal Poison Control Center (J. Richardson, J Vet Emerg Crit Care 2000): Permethrin Spot-On Toxicoses in Cats", "url": "https://www.aspcapro.org/sites/default/files/d-veccs_april00_0.pdf"},
+    {"title": "Canadian Veterinary Journal (2014): Intravenous lipid emulsion for treating permethrin toxicosis in a cat", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866860"},
+    {"title": "BLS Occupational Outlook Handbook: Veterinary Technologists and Technicians", "url": "https://www.bls.gov/ooh/healthcare/veterinary-technologists-and-technicians.htm"}
+  ],
+  "topics": [
+    "animal handling, restraint and calming distressed or combative patients",
+    "kennel sanitation and infectious disease control (parvovirus)",
+    "feeding, hydration, moving mobility-impaired animals and emergency evacuation",
+    "anesthesia monitoring and recovery",
+    "physical exams, diagnostics and in-house lab work",
+    "client communication, education and treatment disagreements",
+    "end-of-life care, euthanasia and coping with patient loss",
+    "the veterinarian-client-patient relationship and prescribing",
+    "credentials (NAVTA AVA, state-credentialed technician) and career path"
+  ],
+  "notes": "Animal care interviews run from kennel basics (feeding, sanitation, calming and moving animals, evacuation) to technician skills (restraint, blood draws, anesthesia monitoring) and veterinarian case and client-communication questions; across all levels interviewers probe comfort with pet owners, end-of-life care and the emotional load of the work.",
+  "questions": {
+    "knowledge": [
+      "In a parvo isolation ward, what's the right cleaning and disinfection sequence, and why shouldn't you rely on a quaternary ammonium product?",
+      "What should a boarding kennel's emergency evacuation plan cover so that every animal gets out safely in a fire or flood?",
+      "Which parameters should be monitored on an anesthetized dog, and what blood pressure readings indicate hypotension?",
+      "When are anesthetic-related deaths in dogs and cats most likely to happen, and what does that mean for how recovery is monitored?",
+      "How would you perform a yearly physical exam on a dog or cat?",
+      "What establishes a valid veterinarian-client-patient relationship, and when does federal law require it before prescribing?",
+      "Could you explain the diagnostic process and treatment options for retinal detachment in a cat as you would to a client?",
+      "Why can't a permethrin spot-on made for dogs be used on a cat, and what else goes into choosing flea and tick protection for a pet?"
+    ],
+    "hypothetical": [
+      "You're alone on the overnight shift, a frightened dog is growling at the back of its kennel, and its medication is due. What would you do?",
+      "How would you console an owner who is very worried about leaving their pet with us for boarding?",
+      "A fractious cat needs a blood draw and the owner wants to stay in the room. What would you do?",
+      "If you noticed that the controlled-substance log didn't match the count in the safe, what would you do?",
+      "A pet owner disagrees with the veterinarian's treatment plan and asks you for a cheaper option. How would you handle it?",
+      "The owner of a terminally ill cat has decided against euthanasia for now, and during the comfort-care discussion keeps tearfully asking whether they're making the wrong choice. How would you handle that conversation?",
+      "Suppose a coworker had already walked a coughing dog through the main ward before anyone flagged it as a possible infectious case. What would you do next?",
+      "If several long-term patients you had cared for died in the same month, how would you look after yourself and still be fully present for the next client?"
+    ],
+    "views": [
+      "Why did you decide to become a veterinary technician?",
+      "Which types of animals do you most enjoy working with, and why?",
+      "Is there another position in the practice you hope to train for in the future?",
+      "Where do you see yourself in one year, five years and ten years?",
+      "Are you comfortable assisting with euthanasia appointments?",
+      "Are you able to work holidays and weekend boarding shifts?",
+      "What would you like to know about how our practice supports continuing education?",
+      "Are you willing to complete NAVTA's Approved Veterinary Assistant designation within your first year?"
+    ],
+    "experience": [
+      "What types of animals have you worked with previously?",
+      "Are you a credentialed veterinary technician in this state?",
+      "Tell me what tasks you have performed previously in a veterinary setting.",
+      "Tell me about a time you dealt with a difficult client and how you responded.",
+      "How many anesthetic procedures were you monitoring in a typical week at your last clinic?",
+      "What did a typical shift look like at the last boarding facility you worked at?",
+      "How would your previous supervisor describe your animal handling?",
+      "Have you placed IV catheters and run in-house bloodwork such as CBCs and chemistry panels?"
+    ]
+  }
+}

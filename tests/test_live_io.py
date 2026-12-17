@@ -247,7 +247,7 @@ def test_back_to_back_questions_answer_one_at_a_time(tmp_path):
     active, overlaps, lock = [0], [0], threading.Lock()
 
     class _SlowAnswerer:
-        def stream(self, question, qtype, recent):
+        def stream(self, question, qtype, recent, grounding="experience"):
             with lock:
                 active[0] += 1
                 overlaps[0] = max(overlaps[0], active[0])

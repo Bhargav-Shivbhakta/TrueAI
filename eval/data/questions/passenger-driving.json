@@ -1,0 +1,93 @@
+{
+  "area": "passenger-driving",
+  "title": "Bus, shuttle and passenger driving",
+  "soc": "53-0000",
+  "sources": [
+    {
+      "title": "APTA Recommended Practice: Transit bus operator selection, hiring and training (APTA-BTS-BO-RP-003-09)",
+      "url": "https://www.apta.com/wp-content/uploads/Standards_Documents/APTA-BTS-BO-RP-003-009.pdf"
+    },
+    {
+      "title": "Community Transit: Our bus driver hiring process",
+      "url": "https://www.communitytransit.org/HiringProcess"
+    },
+    {
+      "title": "New Hampshire DMV: School bus drivers (S and P endorsements, tests, ELDT)",
+      "url": "https://dmv.nh.gov/drivers-licensenon-driver-ids/commercial-driver-licenses/school-bus-drivers"
+    },
+    {
+      "title": "Missouri Department of Revenue: School bus endorsement FAQs",
+      "url": "https://dor.mo.gov/faq/driver-license/school-bus.html"
+    },
+    {
+      "title": "eCFR: 49 CFR 392.10, Railroad grade crossings; stopping required",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-392/subpart-B/section-392.10"
+    },
+    {
+      "title": "eCFR: 49 CFR 395.5, Maximum driving time for passenger-carrying vehicles",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/section-395.5"
+    },
+    {
+      "title": "Georgia DDS Commercial Driver's Manual, Section 2.7: Managing space (following distance)",
+      "url": "https://dds.georgia.gov/section-27"
+    },
+    {
+      "title": "Oregon DMV Commercial Driver Manual, Section 10: School buses (danger zones, railroad crossings, evacuation)",
+      "url": "https://www.oregon.gov/odot/DMV/Pages/Online_CDL_Manual_2/Section_10.aspx"
+    }
+  ],
+  "topics": [
+    "CDL passenger (P) and school bus (S) endorsements, ELDT and air brakes",
+    "pre-trip vehicle inspection",
+    "defensive driving and following distance",
+    "railroad crossings, loading and unloading and the danger zone",
+    "customer service and handling difficult or angry passengers",
+    "serving riders with disabilities (lifts, securement)",
+    "emergency procedures and incident reporting",
+    "schedules: split shifts, nights, weekends and holidays",
+    "driving record, DOT physical and drug testing"
+  ],
+  "notes": "Transit and school bus interviews are structured panels that weigh customer service and calm under pressure as heavily as driving, and they check schedule flexibility for split shifts and the extra board. Many agencies train new drivers to the CDL, so interviews test judgment and safety attitude more than prior bus time.",
+  "questions": {
+    "knowledge": [
+      "What does a CDL passenger endorsement cover, and when do you also need the school bus endorsement?",
+      "Under federal rules, how far from the tracks does a bus carrying passengers have to stop at a railroad crossing?",
+      "What is the danger zone around a school bus, and how do you use your mirrors to check it?",
+      "Using the CDL manual rule, how many seconds of following distance should a 40-foot bus keep at 50 miles per hour?",
+      "How would you do a pre-trip inspection on a transit bus, step by step?",
+      "Under the hours-of-service rules for passenger carriers, how many hours can you drive after eight consecutive hours off duty?",
+      "What are the steps for securing a wheelchair on a lift-equipped bus?",
+      "Which situations call for evacuating a school bus right away rather than keeping students on board?"
+    ],
+    "hypothetical": [
+      "If you got back to the yard and found a student had been left asleep on the bus, what would you do?",
+      "A passenger refuses to pay the fare and starts arguing with you. How would you handle it?",
+      "Suppose a rider tells you another passenger is harassing them. What would you do?",
+      "What would you do if a car blew past your stop arm while kids were crossing?",
+      "How do you stay on schedule on a route that keeps running late without cutting corners on safety?",
+      "Imagine your air pressure starts dropping on the highway with a full bus. What would you do?",
+      "If a chauffeur client told you to speed so they could make a flight, how would you respond?",
+      "A parent insists you drop their child at a different stop than the assigned one. How would you handle it?"
+    ],
+    "views": [
+      "What drew you to driving a school bus?",
+      "Are you okay with a split shift with a few hours off in the middle of the day?",
+      "Are you willing to work nights, weekends and holidays on the extra board?",
+      "Are you willing to get your commercial learner's permit with the passenger endorsement before training starts?",
+      "What do you think is the hardest part of serving riders with disabilities well?",
+      "Would you rather drive a fixed route or paratransit?",
+      "What hourly wage are you looking for?",
+      "Are you authorized to work in the US?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "What class of CDL do you hold, and with which endorsements?",
+      "What would your motor vehicle record show for the past three years: any tickets, at-fault crashes or suspensions?",
+      "Tell me about a time you dealt with an angry passenger.",
+      "How many students were on your route, and how many stops did it have?",
+      "Have you driven a 40-foot or articulated bus?",
+      "What kind of clients did you drive as a chauffeur, and for how long?",
+      "Tell me about a time you went beyond what the job required to help a rider."
+    ]
+  }
+}

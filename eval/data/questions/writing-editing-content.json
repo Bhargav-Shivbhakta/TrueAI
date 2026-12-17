@@ -1,0 +1,86 @@
+{
+  "area": "writing-editing-content",
+  "title": "Writing, editing and content",
+  "soc": "27-0000",
+  "sources": [
+    {
+      "title": "Toptal: 10 Essential Copy Editor Interview Questions",
+      "url": "https://www.toptal.com/marketing/copy-editors/interview-questions"
+    },
+    {
+      "title": "Toptal: 10 Essential Copywriter Interview Questions",
+      "url": "https://www.toptal.com/marketing/copywriters/interview-questions"
+    },
+    {
+      "title": "Write the Docs: Interview questions (Guide to hiring and getting hired)",
+      "url": "https://www.writethedocs.org/hiring-guide/interview-questions/"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Technical Writers",
+      "url": "https://www.bls.gov/ooh/media-and-communication/technical-writers.htm"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Writers and Authors",
+      "url": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm"
+    },
+    {
+      "title": "University of Minnesota University Marketing: Five differences between AP Style and Chicago Style",
+      "url": "https://umarcomm.umn.edu/blog/2022/11/14/five-differences-between-ap-style-and-chicago-style"
+    }
+  ],
+  "topics": [
+    "style guides (AP Stylebook, Chicago Manual of Style, house style)",
+    "levels of editing (structure first, then line edits, grammar and proofreading)",
+    "brand voice and tone",
+    "audience analysis, readability and plain language",
+    "fact-checking and accuracy",
+    "SEO writing and content metrics",
+    "technical documentation (topic-based authoring, SME review)",
+    "giving and taking feedback on drafts",
+    "prioritizing under tight deadlines",
+    "A/B testing and conversion copy"
+  ],
+  "notes": "Interviews usually include a writing sample review and often a timed editing or writing test, so knowledge questions are practical (fix this sentence, apply this style rule); the roles split between marketing copy judged on metrics and documentation or editing judged on accuracy and clarity.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a developmental edit, a copyedit and a proofread?",
+      "AP style and Chicago style treat the serial comma differently. Which one uses it by default?",
+      "What is topic-based authoring, and what are concept, task and reference topics?",
+      "How would you write a meta title and description for a product page without stuffing it with keywords?",
+      "Rewrite this in active voice: 'The report was reviewed by the committee and changes were requested.'",
+      "What's the difference between voice and tone in a brand style guide?",
+      "Walk me through the steps of fact-checking a feature article before it publishes.",
+      "What makes a numbered procedure in a user guide easy to follow? Think about step length, where the warnings go and what each step should start with."
+    ],
+    "hypothetical": [
+      "If a subject matter expert rejected your draft because it 'oversimplified' the feature, how would you handle it?",
+      "What would you do if a writer you're editing pushed back hard on the cuts you made to their piece?",
+      "Suppose you find a statistic in an article that's about to publish and you can't trace it to any source. What would you do?",
+      "How do you handle feedback from three stakeholders who contradict each other?",
+      "Imagine you're handed a brand with no style guide at all. How would you work out its voice?",
+      "If a client asked you to write a headline promising results the product can't guarantee, what would you say?",
+      "You have four deliverables due Friday and legal review just added two days to one of them. How would you reprioritize?",
+      "Say engineering changed a feature after your docs were published and nobody told you. What would you do once you noticed?"
+    ],
+    "views": [
+      "What kind of writing do you enjoy most?",
+      "What's your view on a brand bending AP style rules to fit its own voice?",
+      "What did you think of the copy on our homepage?",
+      "Are you comfortable with occasional evening work around product launches?",
+      "Would you be open to a role that's split between writing your own pieces and editing other writers?",
+      "What are your salary expectations?",
+      "Where do you want your writing career to be in five years?",
+      "What questions do you have about how our content team works?"
+    ],
+    "experience": [
+      "Tell me about the brief behind the writing sample you sent us.",
+      "Which content management systems and documentation tools have you worked in?",
+      "Tell me about a time you had to make a technical topic clear for a non-technical audience.",
+      "How much did the email's click-through rate change after the rewrite?",
+      "What was the hardest piece of feedback you ever had to give a writer?",
+      "Have you ever caught a factual error after something was already published? What happened?",
+      "How many writers were you editing at your last job?",
+      "Tell me about yourself and the kinds of content you've written."
+    ]
+  }
+}

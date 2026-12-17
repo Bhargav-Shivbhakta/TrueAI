@@ -1,0 +1,68 @@
+{
+  "area": "clinical-research",
+  "title": "Clinical research",
+  "soc": "19-0000",
+  "sources": [
+    {"title": "ACRP: Hiring Guidelines for Entry-Level Clinical Research Coordinators", "url": "https://acrpnet.org/download/hiring-guidelines-for-entry-level-clinical-research-coordinators"},
+    {"title": "Teal: Research Coordinator Interview Questions", "url": "https://www.tealhq.com/interview-questions/research-coordinator"},
+    {"title": "Yardstick: Clinical Research Associate Interview Questions", "url": "https://www.yardstick.team/interview-questions/clinical-research-associate"},
+    {"title": "FDA: Investigator Responsibilities: Regulations and FDA Expectations for the Conduct of Clinical Trials (CITC 2024)", "url": "https://www.fda.gov/media/185130/download"},
+    {"title": "SOCRA: CCRP Certification Exam Major Content Outline", "url": "https://socra.org/wp-content/uploads/2026/06/2501.1-Major-Content-Outline-241007.pdf"},
+    {"title": "ACRP: FDA Publishes ICH E6(R3): What It Means for U.S. Clinical Trials", "url": "https://acrpnet.org/2025/09/16/fda-publishes-ich-e6r3-what-it-means-for-u-s-clinical-trials"}
+  ],
+  "topics": [
+    "ICH E6 Good Clinical Practice",
+    "informed consent process",
+    "IRB submissions, amendments and continuing review",
+    "protocol deviations and corrective and preventive action (CAPA)",
+    "adverse event and serious adverse event reporting",
+    "source documentation, ALCOA and data quality (SDV, EDC)",
+    "regulatory documents (FDA 1572, delegation log, investigator site file)",
+    "participant recruitment and retention",
+    "confidentiality and HIPAA",
+    "site monitoring and risk-based monitoring"
+  ],
+  "notes": "Interviewers test regulatory precision (GCP, consent, AE reporting) as much as organization; ACRP recommends work-sample exercises such as an informed consent simulation, a prioritization in-box and a medical terminology quiz, and behavioral questions focus on catching and correcting errors.",
+  "questions": {
+    "knowledge": [
+      "What is an FDA Form 1572, and who signs it?",
+      "What does ALCOA stand for, and why does it matter for source documents?",
+      "What's the difference between an adverse event and a serious adverse event? What makes an event serious under ICH guidelines?",
+      "Walk me through the basic elements of informed consent required under 21 CFR 50.25.",
+      "What's the difference between source data verification and source data review?",
+      "How would you set up a delegation of authority log for a new study, and what has to be on it?",
+      "What's the difference between a minor protocol deviation and an important deviation, and which kinds typically must be reported promptly to the IRB?",
+      "What is risk-based monitoring, and how has ICH E6(R3) changed the expectations for sponsors and monitors?"
+    ],
+    "hypothetical": [
+      "What would you do if you realized a participant had been consented on an outdated version of the consent form?",
+      "Suppose a participant tells you at a follow-up visit that they were hospitalized two weeks ago, but begs you not to tell the PI because they're afraid of being dropped from the study. How would you handle it?",
+      "If the PI asked you to enroll a patient who misses one inclusion criterion by a small margin, how would you respond?",
+      "Imagine you're on a monitoring visit and the coordinator can't produce source documents for three visits. How would you handle it?",
+      "How do you handle a participant who keeps missing study visits?",
+      "What would you do if a patient who reads only Spanish wanted to enroll and your site had only an English consent form approved?",
+      "If you had an IRB renewal, a sponsor query and a screening visit all due on the same day, how would you prioritize?",
+      "The sponsor's CRA and your PI give you conflicting instructions on how to record a lab value. What would you do?"
+    ],
+    "views": [
+      "Why does a career in clinical research interest you?",
+      "Why do you want to work at a site rather than for a sponsor or CRO?",
+      "Which therapeutic areas would you most like to work in?",
+      "This CRA role involves 60 to 70 percent travel. Are you comfortable with that?",
+      "Are you able to come in early for fasting pharmacokinetic draws that start at 6 a.m.?",
+      "Do you plan to pursue ACRP or SOCRA certification, and on what timeline?",
+      "What are your short-term and long-term goals in clinical research?",
+      "What would you like to ask us about our study portfolio or team?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Which EDC systems have you used, for example REDCap, Medidata Rave or Oracle InForm?",
+      "Tell me about a time you caught a protocol deviation and what corrective action followed.",
+      "Describe a mistake you made in study documentation and how you corrected it.",
+      "How many studies were you coordinating at once in your last role?",
+      "What phase were the trials you supported?",
+      "Have you consented participants yourself? Walk me through how that went.",
+      "Did the site meet its enrollment target on the last study you worked on?"
+    ]
+  }
+}

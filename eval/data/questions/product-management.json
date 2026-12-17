@@ -1,0 +1,64 @@
+{
+  "area": "product-management",
+  "title": "Product management",
+  "soc": "11-0000",
+  "sources": [
+    {"title": "Aced (formerly Exponent): Types of PM interview questions", "url": "https://www.aced.io/courses/pm/pm-intro/types-of-questions"},
+    {"title": "Amplitude: 32 product management interview questions and how to answer", "url": "https://www.amplitude.com/blog/product-management-interview-questions"},
+    {"title": "Teal: Product Manager interview questions", "url": "https://www.tealhq.com/interview-questions/product-manager"}
+  ],
+  "topics": [
+    "product sense and product design (user empathy, improving a product)",
+    "prioritization frameworks (RICE, MoSCoW, weighted scoring) and roadmapping",
+    "metrics and KPIs (leading vs lagging, vanity metrics)",
+    "experimentation and A/B testing",
+    "execution and root-cause diagnosis of metric changes",
+    "product strategy, pricing and competitive analysis",
+    "technical literacy (APIs, technical trade-offs, build vs buy)",
+    "estimation questions",
+    "stakeholder management and influence without authority"
+  ],
+  "notes": "PM loops are split into named question types (product sense, execution, analytical, estimation, strategy, technical, behavioral), and many knowledge questions are open-ended cases where structure, user focus and metric choice matter more than one right answer.",
+  "questions": {
+    "knowledge": [
+      "How does the RICE prioritization framework work, and where does it tend to break down?",
+      "What's the difference between a leading and a lagging metric for a subscription product? Give me one of each.",
+      "How would you design a feature that helps first-time users of a budgeting app get to their first saved budget?",
+      "Weekly active users dropped 10% week over week. Walk me through how you'd diagnose it.",
+      "How do you set up an A/B test for a new checkout flow, and what determines the sample size you need?",
+      "Estimate how many ride-share trips happen in a large US city on a typical weekday.",
+      "Explain what an API is to someone on the sales team who has never written code.",
+      "What are the common pricing models for a B2B SaaS product, and when does each one fit?"
+    ],
+    "hypothetical": [
+      "Sales promised a major customer a feature that isn't on the roadmap. What do you do?",
+      "If engineering told you mid-sprint that a committed feature would take three times longer than estimated, how would you respond?",
+      "How do you handle a senior executive who keeps pushing their pet feature to the top of the backlog?",
+      "Imagine your user research and the quarterly revenue goal point in opposite directions. How would you decide what to build?",
+      "Suppose an experiment shows a significant lift in conversion but a small drop in 30-day retention. Would you ship it?",
+      "What would you do if you inherited a product with almost no analytics instrumentation and a launch in six weeks?",
+      "A competitor just launched a free version of our core feature. How would you respond?",
+      "If the designer and the tech lead on your team disagree on a solution and the deadline is Friday, how would you resolve it?"
+    ],
+    "views": [
+      "What's your favorite product, and why?",
+      "Why do you want to be a product manager at this company?",
+      "What kinds of products do you want to be working on in five years?",
+      "Which excites you more: taking a product from zero to one, or scaling a mature one?",
+      "Our team is in the office three days a week. Does that work for you?",
+      "What base salary range are you targeting?",
+      "When would you be able to start?",
+      "In your opinion, what separates a great PM from a good one?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Tell me about a product you took from idea to launch.",
+      "Tell me about a time you had a conflict with an engineering counterpart.",
+      "What metrics did that launch move, and by how much?",
+      "Have you ever had to say no to a senior stakeholder's feature request? What happened?",
+      "Which analytics tools have you used to track funnels and retention?",
+      "Describe a product decision you made that turned out to be wrong.",
+      "How big was the team you worked with on that product?"
+    ]
+  }
+}

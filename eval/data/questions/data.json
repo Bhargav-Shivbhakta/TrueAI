@@ -1,0 +1,68 @@
+{
+  "area": "data",
+  "title": "Data analysis and analytics",
+  "soc": "15-0000",
+  "sources": [
+    {
+      "title": "Aced (formerly Exponent): Data Analyst Interview Guide",
+      "url": "https://www.aced.io/blog/data-analyst-interview-guide"
+    },
+    {
+      "title": "Coursera: 15 Data Analyst Interview Questions and Answers",
+      "url": "https://www.coursera.org/articles/data-analyst-interview-questions-and-answers"
+    }
+  ],
+  "topics": [
+    "SQL joins, CTEs and window functions (RANK, DENSE_RANK, LAG)",
+    "Excel and Sheets (pivot tables, VLOOKUP/XLOOKUP/INDEX-MATCH)",
+    "dashboarding and choosing chart types",
+    "statistics and A/B testing (p-values, Type I/II errors, sample size)",
+    "business case questions (metric drops, churn, funnel KPIs)",
+    "data cleaning and handling incomplete data",
+    "stakeholder communication and conflicting requests",
+    "take-home case studies and presenting insights"
+  ],
+  "notes": "Analyst loops weigh business judgment as much as SQL: a timed query screen is usually followed by a metric or case round and a take-home where communication and storytelling to non-technical stakeholders are graded.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between RANK and DENSE_RANK?",
+      "Write a query that returns each customer's most recent order.",
+      "How would you calculate a 7-day rolling average of daily active users in SQL?",
+      "What's the difference between a Type I and a Type II error?",
+      "When would you use XLOOKUP or INDEX-MATCH instead of VLOOKUP?",
+      "What chart would you use to show retention by signup cohort, and why?",
+      "Why can putting a condition on the right-hand table in the WHERE clause turn a LEFT JOIN into an inner join?",
+      "Click-through rate went up but conversion stayed flat. What could explain that?"
+    ],
+    "hypothetical": [
+      "If you discovered that a KPI you reported last quarter was double-counting refunds, what would you do?",
+      "Suppose two VPs want different definitions of 'active user' on the same dashboard. How would you handle it?",
+      "How do you handle a dashboard request when the stakeholder can't say what decision it will support?",
+      "Imagine you're presenting results tomorrow morning and tonight you found a bug in one of your joins. What do you do?",
+      "What would you do if a stakeholder wanted to launch based on an A/B test that hadn't reached its planned sample size?",
+      "Say a dashboard you own got so slow that people stopped using it. How would you go about fixing it?",
+      "If your manager asked you to leave an unflattering metric out of the board deck, how would you respond?",
+      "In your first week here you find three revenue tables that disagree. What's your plan?"
+    ],
+    "views": [
+      "What drew you to analytics rather than data science or engineering?",
+      "What's your view on Tableau versus Power BI for a company that's just starting with BI?",
+      "What's your opinion on self-serve dashboards for non-technical teams?",
+      "What kinds of business problems do you find most interesting to analyze?",
+      "What salary range are you targeting?",
+      "Are you willing to relocate to our Chicago office?",
+      "How do you feel about a role that's half recurring reporting and half ad hoc analysis?",
+      "What would make you turn down an offer from us?"
+    ],
+    "experience": [
+      "Tell me about an analysis of yours that changed a business decision.",
+      "Walk me through the churn dashboard on your resume: who used it and for what?",
+      "What did the data show in that retention study?",
+      "How many rows were in the largest table you queried regularly?",
+      "Have you built a spreadsheet model that the finance team relied on?",
+      "Which SQL dialects have you worked in?",
+      "Describe a time a stakeholder pushed back on your numbers.",
+      "Tell me about an analysis that turned out to be wrong and how the mistake was caught."
+    ]
+  }
+}

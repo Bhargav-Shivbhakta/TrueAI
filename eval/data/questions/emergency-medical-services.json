@@ -1,0 +1,74 @@
+{
+  "area": "emergency-medical-services",
+  "title": "Emergency medical services",
+  "soc": "29-0000",
+  "sources": [
+    {"title": "Paradise Valley Community College: Successful Interview Tips (EMT | Fire Science | Paramedic)", "url": "https://www.paradisevalley.edu/academics/health-and-exercise-science/emt-fire-science-paramedic/successful-interview-tips"},
+    {
+      "title": "Workable: Paramedic Interview Questions",
+      "url": "https://resources.workable.com/paramedic-interview-questions"
+    },
+    {
+      "title": "Chron: Oral Interview Questions for EMS",
+      "url": "https://work.chron.com/oral-interview-questions-ems-24151.html"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: EMTs and Paramedics",
+      "url": "https://www.bls.gov/ooh/healthcare/emts-and-paramedics.htm"
+    }
+  ],
+  "topics": [
+    "patient assessment and treatment (fractures, burns, seizures, hypothermia, overdose)",
+    "multi-agency calls and incident command",
+    "scene safety and moving patients from dangerous situations",
+    "staying calm and managing stress after hard calls",
+    "ethics: impaired coworkers, chain of command",
+    "patient refusal and transport against a patient's will",
+    "continuing education and certification",
+    "challenging calls and lessons learned",
+    "professionalism under pressure"
+  ],
+  "notes": "EMS hiring often uses an oral board panel with scenario questions on ethics and chain of command plus clinical treatment questions, alongside a skills or scenario test; panels judge whether a candidate acts or escalates appropriately.",
+  "questions": {
+    "knowledge": [
+      "Walk me through the steps of a primary assessment on an unresponsive adult.",
+      "What does START triage look at, and how would you tag a walking patient versus one breathing 34 times a minute?",
+      "What are the components of high-quality CPR for an adult?",
+      "How do you manage a suspected opioid overdose, and why does supporting ventilation come before waiting for naloxone to work?",
+      "How should a severely hypothermic patient be handled and moved, and why is rough handling dangerous?",
+      "What is Cushing's triad, and what does it tell you about a patient with a head injury?",
+      "How is the incident command system set up at a multi-agency mass-casualty incident, and where does EMS fit in it?",
+      "What does BE-FAST assess, and why does last-known-well time matter for the destination decision?"
+    ],
+    "hypothetical": [
+      "You arrive on scene and a patient with chest pain refuses transport. What would you do?",
+      "If you noticed your partner smelled of alcohol at the start of a shift, how would you handle it?",
+      "A police officer wants you to transport a patient who is refusing and appears to have decision-making capacity. What would you do?",
+      "You're first on scene at a three-car crash with six patients. What do you do first?",
+      "Suppose you found out after a call that your partner had given the wrong medication and didn't report it. What would you do?",
+      "You're called to a 400-pound patient in a second-floor apartment with a narrow stairwell. They're stable but in pain, and the lift-assist crew is 40 minutes out. Would you wait or move them now with what you have, and how would you decide?",
+      "A family member on scene becomes hostile and blocks your access to the patient. How would you respond?",
+      "How do you handle the stress after a bad pediatric call?"
+    ],
+    "views": [
+      "Why did you decide to become a paramedic?",
+      "How do you feel about working within a strict chain of command?",
+      "Are you willing to work 24-hour shifts on a 24-on, 48-off schedule?",
+      "What trends do you think will affect EMS over the next few years?",
+      "Would you prefer to work in a busy urban 911 system or a rural service?",
+      "Do you plan to advance from EMT to paramedic, and on what timeline?",
+      "Why do you want to work for our agency rather than a fire-based service?",
+      "When could you start, and does our requirement to live within 30 minutes of your station work for you?"
+    ],
+    "experience": [
+      "Describe the most challenging call you've had and how you handled it.",
+      "What have you done in the last year to keep your skills current?",
+      "Is your NREMT certification current, and at what level?",
+      "What environments have you worked in: urban 911, rural or interfacility?",
+      "Have you ever responded to a crime scene? What did you do?",
+      "Tell me about a time you stayed professional even though a patient had upset you.",
+      "How many runs per shift was your previous service averaging?",
+      "Tell me about a time you did the right thing even though it was harder."
+    ]
+  }
+}

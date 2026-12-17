@@ -1,0 +1,73 @@
+{
+  "area": "administrative-assistant",
+  "title": "Administrative and executive assistance",
+  "soc": "43-0000",
+  "sources": [
+    {
+      "title": "Workable: Executive Assistant interview questions",
+      "url": "https://resources.workable.com/executive-assistant-interview-questions"
+    },
+    {
+      "title": "IAAP: Certified Administrative Professional (CAP) Body of Knowledge domains",
+      "url": "https://www.iaap-hq.org/page/CAPBOK"
+    },
+    {
+      "title": "IAAP: CAP Certification",
+      "url": "https://iaap-hq.org/page/CAP_Certification"
+    }
+  ],
+  "topics": [
+    "prioritization and time management under competing deadlines",
+    "calendar and conflicting-appointment management",
+    "confidentiality and discretion",
+    "business communication and written deliverables for an executive",
+    "meeting, event and travel planning",
+    "office and records management",
+    "software proficiency (Office suite, spreadsheets, shared drives)",
+    "supporting multiple people and handling conflicting directions",
+    "representing the executive professionally"
+  ],
+  "notes": "Interviews lean heavily on judgment and discretion: how the candidate guards confidential information, triages several 'urgent' asks, and speaks for an executive. Technical checks are practical office skills (calendars, spreadsheets, records, travel) rather than theory.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between CC and BCC, and when is BCC the right choice for an executive's email?",
+      "What should go into formal meeting minutes, and how are minutes different from an agenda?",
+      "What is a records retention schedule, and why can't you just shred old files when a cabinet fills up?",
+      "How would you set up a shared drive folder structure and file-naming convention so a whole team can find documents quickly?",
+      "In Excel, how would you build a pivot table to summarize quarterly expenses by department?",
+      "Walk me through how an expense report gets reconciled against corporate card statements and receipts.",
+      "What details belong on a complete travel itinerary for an executive's international trip?",
+      "What has to be accounted for when scheduling a recurring meeting across New York, London and Singapore, including daylight saving changes, so it doesn't land outside anyone's working hours?"
+    ],
+    "hypothetical": [
+      "Your executive is double-booked at 2 p.m. with the CEO and a key client. What would you do?",
+      "If you realized you had already sent the board packet with last quarter's financials attached instead of this quarter's, what would you do?",
+      "Suppose another executive stops by and asks whether the merger your boss has been meeting about is really happening. How would you respond?",
+      "How do you handle it when two managers you support both hand you urgent work due by end of day?",
+      "Imagine your executive's flight was canceled the night before a keynote in another city. Walk me through what you'd do.",
+      "What would you do if your executive asked you to backdate a document you believed should carry today's date?",
+      "A vendor calls insisting they were promised payment today, and your executive is unreachable on a flight. How would you handle it?",
+      "If you were asked to plan an offsite for 40 people with only three weeks' notice, where would you start?"
+    ],
+    "views": [
+      "Why do you want to be an executive assistant rather than move into another kind of role?",
+      "What kind of executive do you work best with?",
+      "Are you comfortable being reachable for occasional evening or weekend requests?",
+      "What appeals to you most about administrative work, and what appeals to you least?",
+      "Where would you like your career to be in five years?",
+      "What are your salary expectations for this role?",
+      "Are you legally authorized to work in the United States?",
+      "What questions do you have about the executives you'd be supporting?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Tell me about a time you handled a confidential matter for an executive.",
+      "How many people were you supporting in your last role?",
+      "Which calendar, travel and expense tools have you used day to day, such as Outlook, Google Workspace or Concur?",
+      "Describe the most complex event or offsite you've planned. What was the outcome?",
+      "Walk me through a typical day in your current job.",
+      "What was the biggest process improvement you made in your last admin role, and what difference did it make?",
+      "Do you hold any certifications, like the IAAP CAP or Microsoft Office Specialist?"
+    ]
+  }
+}

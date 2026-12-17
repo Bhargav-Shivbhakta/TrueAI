@@ -1,0 +1,81 @@
+{
+  "area": "manufacturing-production",
+  "title": "Manufacturing and production operations",
+  "soc": "51-0000",
+  "sources": [
+    {
+      "title": "Workable: Machine Operator interview questions and answers",
+      "url": "https://resources.workable.com/?p=4329"
+    },
+    {
+      "title": "X0PA: Production Operator interview questions hiring guide",
+      "url": "https://x0pa.com/hiring/production-operator-interview-questions/"
+    },
+    {
+      "title": "OSHA: Control of Hazardous Energy (Lockout/Tagout), 29 CFR 1910.147",
+      "url": "https://www.osha.gov/control-hazardous-energy"
+    },
+    {
+      "title": "Chron: Production Operator Interview Questions",
+      "url": "https://work.chron.com/production-operator-interview-questions-24325.html"
+    },
+    {
+      "title": "OEE.com: Calculating OEE",
+      "url": "https://www.oee.com/calculating-oee/"
+    }
+  ],
+  "topics": [
+    "lockout/tagout and machine safety",
+    "pre-shift machine setup and startup checks",
+    "in-process quality checks with calipers and micrometers",
+    "preventive maintenance and production logs",
+    "troubleshooting breakdowns and bottlenecks",
+    "lean and continuous improvement (5S, kaizen, waste reduction)",
+    "production KPIs (units per hour, defect rate, downtime)",
+    "quality versus quota judgment under pressure",
+    "shift handoffs and teamwork"
+  ],
+  "notes": "Interviews mix plain safety and reliability screening (shifts, overtime, attendance) with practical floor scenarios, and they lean hard on whether the candidate will stop a line for safety or quality even when a supervisor is pushing for quota.",
+  "questions": {
+    "knowledge": [
+      "What does 5S stand for, and why does it matter on a production line?",
+      "Walk me through the steps of a lockout/tagout procedure before someone reaches into a machine to clear a jam.",
+      "What's the difference between preventive maintenance and corrective maintenance, and which tasks usually fall to the operator?",
+      "How is OEE calculated, and which of its three factors takes the hit from short micro-stoppages?",
+      "What should be checked on a machine before you run the first part of a shift?",
+      "If a line's takt time is 60 seconds and one station's cycle time is 75 seconds, what does that tell you about the line?",
+      "How would you design a poka-yoke so an operator physically can't load a part backwards into a fixture?",
+      "When is a dial caliper not accurate enough and you need a micrometer instead?"
+    ],
+    "hypothetical": [
+      "Your supervisor tells you to keep running a press that's making a grinding noise until the shift quota is met. What do you do?",
+      "If you found out the previous shift had skipped the hourly quality checks, how would you handle it?",
+      "Suppose you notice a light curtain that someone had taped over to save time. What would you do?",
+      "Two machines in your cell go down at the same time. Which one do you deal with first, and how do you decide?",
+      "How do you handle a shift where you keep falling behind your units-per-hour target?",
+      "Imagine you run out of a component halfway through an order and the next delivery isn't until tomorrow. What's your next move?",
+      "What would you do if a first-piece check came back just outside tolerance but the lead says it's close enough to run?",
+      "How do you stay focused and accurate through a long run of the same repetitive task?"
+    ],
+    "views": [
+      "Why do you want to work in manufacturing, and why on our production floor specifically?",
+      "Are you comfortable working rotating shifts, including nights and some weekends?",
+      "Do you prefer running a machine on your own or working on an assembly team, and why?",
+      "Where do you see yourself in three to five years: line lead, setup tech, maintenance, or something else?",
+      "What does a good supervisor look like to you?",
+      "How do you feel about mandatory overtime during peak production?",
+      "What are your pay expectations, and when would you be able to start?",
+      "What questions do you have for me about the line or the shift?"
+    ],
+    "experience": [
+      "Tell me about yourself and how you got into production work.",
+      "Which machines or production lines have you run, and for how long?",
+      "Tell me about a time you spotted a safety hazard on the floor. What did you do about it?",
+      "Walk me through your setup and changeover routine on the last line you ran.",
+      "Have you ever made a measurement mistake that let bad parts through? What happened?",
+      "What was your typical daily output at your last job, and how did it compare to the target?",
+      "How long were you at your last plant, and which shift and position did you work there?",
+      "What's one change you made at your last job that improved quality or cut down on scrap?"
+    ]
+  }
+}

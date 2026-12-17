@@ -1,0 +1,93 @@
+{
+  "area": "flight-attendant",
+  "title": "Flight attendants",
+  "soc": "53-0000",
+  "sources": [
+    {
+      "title": "Workable: Flight Attendant interview questions",
+      "url": "https://resources.workable.com/flight-attendant-interview-questions"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Flight Attendants",
+      "url": "https://www.bls.gov/ooh/transportation-and-material-moving/flight-attendants.htm"
+    },
+    {
+      "title": "eCFR: 14 CFR 121.391, Flight attendants (required numbers)",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-121/subpart-M/section-121.391"
+    },
+    {
+      "title": "eCFR: 14 CFR 121.542, Flight crewmember duties (critical phases of flight)",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-121/subpart-T/section-121.542"
+    },
+    {
+      "title": "FAA AC 120-48A: Communication and Coordination Between Flightcrew Members and Flight Attendants",
+      "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_120-48A.pdf"
+    },
+    {
+      "title": "eCFR: 14 CFR 121.585, Exit seating",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-121/subpart-T/section-121.585"
+    },
+    {
+      "title": "eCFR: 14 CFR 25.803, Emergency evacuation (90-second demonstration)",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25/subpart-D/subject-group-ECFR3ecdb9ec1d5a6e4/section-25.803"
+    },
+    {
+      "title": "FAA AC 61-107B CHG 1: Aircraft operations above 25,000 feet (time of useful consciousness)",
+      "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-107B_CHG_1_FAA.pdf"
+    }
+  ],
+  "topics": [
+    "passenger safety and emergency procedures (evacuations, fires, decompression)",
+    "safety rules in the cabin (exit rows, seatbelts, carry-on stowage, sterile flight deck)",
+    "customer service under pressure",
+    "de-escalating rude, abusive or non-compliant passengers",
+    "teamwork and speaking up about crew safety issues",
+    "first aid and in-flight medical situations",
+    "communication with passengers who are hard to understand",
+    "schedule flexibility (reserve, nights, holidays, time away from home)",
+    "composure and judgment in a crisis"
+  ],
+  "notes": "Airlines screen heavily on customer-service temperament and composure (often in group or video interviews), and they test whether candidates will enforce safety rules on passengers and colleagues while staying polite; technical safety knowledge is taught in training but candidates are still probed on safety judgment.",
+  "questions": {
+    "knowledge": [
+      "What does the sterile flight deck rule mean for when a flight attendant can call the pilots?",
+      "What criteria does a passenger have to meet to sit in an exit row?",
+      "How many flight attendants are required on an aircraft with 150 passenger seats, and why that number?",
+      "What is the 90-second standard in evacuation certification?",
+      "What's the difference between a planned and an unplanned emergency from the cabin crew's point of view?",
+      "Walk me through the steps for fighting a fire in an overhead bin.",
+      "If the cabin loses pressure at cruise altitude, roughly how much useful consciousness time do people have, and why do crew put their own oxygen on first?",
+      "What has to be checked and stowed before the cabin can be reported secure for takeoff?"
+    ],
+    "hypothetical": [
+      "A passenger refuses to stow their bag as you're getting ready to close the door. What do you do?",
+      "If a passenger told you they'd just seen the person next to them take a handful of pills and now that person won't respond, how would you respond?",
+      "Suppose you see a small child sitting on the floor during takeoff while the seatbelt sign is on. What would you do?",
+      "How do you handle a passenger who is being verbally abusive to another passenger?",
+      "What would you do if a main cabin passenger kept using the forward lavatory reserved for first class?",
+      "If you learned that a crewmember had been drinking late before an early report, what would you do?",
+      "What would you do if a passenger seated in an exit row can't understand the exit row briefing?",
+      "How do you keep your composure when a flight has been delayed for hours and the whole cabin is frustrated?"
+    ],
+    "views": [
+      "Why do you want to be a flight attendant?",
+      "Why this airline rather than another one?",
+      "Are you comfortable being on reserve, with short call-out times, for your first year or more?",
+      "Are you willing to relocate to whichever base we assign, or commute to it?",
+      "How do you feel about working holidays, weekends, and overnights away from home?",
+      "What does great customer service mean to you?",
+      "If you could pick anyone to sit next to on a long flight, who would it be and why?",
+      "Are you able to attend our full multi-week training program without missing any days?"
+    ],
+    "experience": [
+      "Tell me about yourself and what you've been doing up to now.",
+      "Tell me about a time you went above and beyond for a customer.",
+      "Tell me about a time you calmed down an angry customer. What did you say?",
+      "Describe a crisis or emergency you were part of at work. What was the outcome?",
+      "How many years of customer service experience do you have, and in what settings?",
+      "Do you hold any first aid or CPR certification?",
+      "Tell me about a time a coworker wasn't pulling their weight and what you did about it.",
+      "Has a coworker or manager ever recognized you for your work? What was it for?"
+    ]
+  }
+}

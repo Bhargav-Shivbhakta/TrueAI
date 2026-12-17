@@ -1,0 +1,81 @@
+{
+  "area": "welding-machining",
+  "title": "Welding and machining",
+  "soc": "51-0000",
+  "sources": [
+    {
+      "title": "Workable: Welder interview questions",
+      "url": "https://resources.workable.com/welder-interview-questions"
+    },
+    {
+      "title": "X0PA: Welder interview questions hiring guide",
+      "url": "https://x0pa.com/hiring/welder-interview-questions/"
+    },
+    {
+      "title": "American Welding Society: Professional certification (Certified Welder program)",
+      "url": "https://www.aws.org/certification-and-education/professional-certification/"
+    },
+    {
+      "title": "CNCCookbook: 50 CNC machinist interview questions",
+      "url": "https://www.cnccookbook.com/?p=3481"
+    },
+    {
+      "title": "Miller Electric: How to read and understand weld symbols",
+      "url": "https://www.millerwelds.com/resources/article-library/how-to-read-and-understand-weld-symbols"
+    }
+  ],
+  "topics": [
+    "welding processes (GMAW/MIG, GTAW/TIG, SMAW/stick, FCAW)",
+    "blueprint reading and welding symbols",
+    "weld defects (porosity, cracks, distortion, lack of fusion) and their prevention",
+    "weld inspection and testing (visual, UT, RT, bend tests)",
+    "AWS welder qualification by process and position (D1.1, API 1104, 3G/6G)",
+    "welding safety (fumes, arc flash, hot work, confined spaces)",
+    "CNC programming and G-code, offsets and setups",
+    "feeds and speeds, tooling and fixturing",
+    "metrology and GD&T (true position, calipers, micrometers, CMM)"
+  ],
+  "notes": "Interviews are hands-on: shops often follow the talk with a weld test or a print-reading exercise, so the questions probe specific processes, positions, codes and machine controls, and whether the candidate will refuse to pass work that doesn't meet code.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between MIG and TIG welding, and when is TIG the better choice?",
+      "On a welding symbol, what does it mean when the fillet weld symbol sits below the reference line rather than above it?",
+      "What causes porosity in a GMAW weld, and how do you prevent it?",
+      "What does a 3G or 6G qualification mean, and why is the 6G pipe test considered the hardest?",
+      "Explain the difference between G90 and G91, and what G54 does in a program.",
+      "If you double the spindle RPM on a mill but keep the same chip load per tooth, what happens to the feed rate in inches per minute?",
+      "What's the difference between a true position callout and a plus-or-minus tolerance on a hole location, and where does bonus tolerance come from?",
+      "How would you design a fixture to hold a thin aluminum plate for machining without it distorting or chattering?"
+    ],
+    "hypothetical": [
+      "If you were handed a print where the weld symbol didn't match what the fitter had already tacked up, what would you do?",
+      "Your foreman wants a weld you don't think meets code passed through because the truck leaves in an hour. How do you respond?",
+      "Imagine the first part off the CNC measures 0.002 inch over on a bore with a plus-or-minus 0.001 tolerance. What's your next step?",
+      "What would you do if you were sent to weld inside a tank and nobody had pulled a confined-space or hot-work permit?",
+      "How do you handle it when a program you didn't write crashes a tool on the first run?",
+      "Suppose you're asked to weld a material you've never worked with, like duplex stainless. How would you prepare?",
+      "Halfway through a 300-piece run you start seeing chatter marks, and your lead tells you to keep running and sort the parts later so the order ships today. What would you do?",
+      "How do you decide whether to grind out and reweld a defect yourself or flag the part for the inspector?"
+    ],
+    "views": [
+      "What got you into welding or machining, and what keeps you in the trade?",
+      "Do you prefer long production runs or one-off job-shop work, and why?",
+      "Are you comfortable welding overhead, in tight spaces, or in a hot shop through the summer?",
+      "Would you be willing to test for an AWS certification here in your first 90 days?",
+      "Where would you like to be in five years: programming, inspection, supervising, or something else?",
+      "How do you feel about robotic welding and automation taking over some manual work?",
+      "Are you able to work second shift, and are you open to Saturday overtime?",
+      "What would you like to know about our shop before you make a decision?"
+    ],
+    "experience": [
+      "Which welding processes and positions are you currently certified in?",
+      "Tell me about the most complex weldment or part you've built and what made it hard.",
+      "Have you hand-written G-code, or have you only programmed through CAM software?",
+      "What CNC controls have you run, for example Fanuc, Haas, or Mazatrol?",
+      "Tell me about a time one of your welds failed inspection or a bend test. What happened next?",
+      "What was your scrap rate on your last job, and how was it tracked?",
+      "How long have you been welding professionally, and in what kinds of shops?",
+      "Walk me through how you set tool and work offsets on the last machine you ran."
+    ]
+  }
+}

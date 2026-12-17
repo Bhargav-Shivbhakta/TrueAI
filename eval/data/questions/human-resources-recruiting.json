@@ -1,0 +1,71 @@
+{
+  "area": "human-resources-recruiting",
+  "title": "Human resources and recruiting",
+  "soc": "13-0000",
+  "sources": [
+    {"title": "39 HR Generalist Interview Questions & How To Answer Them (AIHR)", "url": "https://www.aihr.com/blog/hr-generalist-interview-questions/"},
+    {"title": "10 Recruiter Interview Questions: Preparing for Your Next Recruiter Role (Coursera)", "url": "https://www.coursera.org/articles/recruiter-interview-questions"},
+    {"title": "HR Generalist Interview Questions and How to Answer Them (Coursera)", "url": "https://www.coursera.org/articles/hr-generalist-interview-questions"},
+    {"title": "Fact Sheet #28: The Family and Medical Leave Act (U.S. Department of Labor)", "url": "https://www.dol.gov/agencies/whd/fact-sheets/28-fmla"},
+    {"title": "Fact Sheet #17A: Exemption for Executive, Administrative, Professional, Computer & Outside Sales Employees Under the Fair Labor Standards Act (FLSA) (U.S. Department of Labor)", "url": "https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime"},
+    {"title": "Enforcement Guidance on Reasonable Accommodation and Undue Hardship under the ADA (U.S. EEOC)", "url": "https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada"},
+    {"title": "Locate the Right Talent with Basic Boolean Search Tips (SHRM)", "url": "https://shrm.org/topics-tools/news/talent-acquisition/locate-right-talent-basic-boolean-search-tips"},
+    {"title": "Time to Fill and Time to Hire Metrics | Recruiting Metrics FAQ (Workable)", "url": "https://resources.workable.com/tutorial/faq-time-to-fill-hire"},
+    {"title": "Harassment Prevention Guide for California Employers (California Civil Rights Department, 2025)", "url": "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2025/04/Harassment-Prevention-Guide-2025.pdf"}
+  ],
+  "topics": [
+    "employment law compliance: FLSA exemptions, FMLA leave, ADA accommodation",
+    "harassment and discrimination complaints and investigations",
+    "discipline, suspension and termination process",
+    "performance management, including 360-degree reviews",
+    "drafting and rolling out HR policies",
+    "HRIS, applicant tracking and payroll systems",
+    "HR metrics, analytics and pay equity",
+    "sourcing, Boolean search and passive-candidate outreach",
+    "partnering with hiring managers and structuring interviews",
+    "recruiting metrics: time to fill, cost per hire, quality of hire"
+  ],
+  "notes": "HR interviews test judgment on sensitive employee-relations situations and legal compliance as much as process knowledge, while recruiter interviews focus on sourcing tactics, hiring-manager partnership and pipeline metrics.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between exempt and non-exempt employees under the FLSA?",
+      "Under the FMLA, which employees are eligible and how much leave are they entitled to?",
+      "What steps should an employer follow when an employee asks for a reasonable accommodation under the ADA?",
+      "Write a Boolean search string to find senior Java developers in Austin while excluding staffing agency recruiters.",
+      "How do you calculate time to fill, and how is it different from time to hire?",
+      "How would you design a structured interview process for a customer service role so that it reduces bias?",
+      "What are the key steps in a workplace harassment investigation, from intake to closing the case?",
+      "What's the difference between a 360-degree review and a traditional manager review, and when is a 360 a good fit?"
+    ],
+    "hypothetical": [
+      "What would you do if an employee reported harassment by their manager but asked you to keep it completely confidential?",
+      "If a hiring manager had rejected every candidate you sent for a role that's been open 90 days, how would you handle it?",
+      "Suppose a manager wants to fire an employee the day after that employee requested FMLA leave. What would you advise?",
+      "How do you handle a candidate who accepts your offer and then tells you they've received a counteroffer?",
+      "If you found out a supervisor had been offering overtime to some employees and not others, what would you do?",
+      "Imagine turnover at one warehouse has doubled in six months. How would you figure out why?",
+      "An employee asks you what a coworker earns. How would you respond?",
+      "If you had to roll out an unpopular policy, such as a return-to-office mandate, how would you communicate it?"
+    ],
+    "views": [
+      "Why did you choose a career in HR?",
+      "Do you see yourself staying a generalist, or specializing in something like compensation, employee relations or talent acquisition?",
+      "What do you think makes a great candidate experience?",
+      "Are you comfortable conducting terminations and delivering difficult news?",
+      "Are you more interested in agency recruiting or in-house recruiting, and why?",
+      "Are you open to a hybrid schedule with three days a week in the office?",
+      "What's your view on using AI tools to screen resumes?",
+      "What salary range are you targeting for this role?"
+    ],
+    "experience": [
+      "Tell me about a time you mediated a conflict between two employees.",
+      "Which HRIS and applicant tracking systems have you used?",
+      "How many open requisitions were you carrying at once in your last recruiting role?",
+      "Walk me through the last employee relations investigation you conducted, without naming anyone.",
+      "Have you ever had to terminate an employee? How did you prepare for it?",
+      "What was your average time to fill last year, and how did it compare with the rest of the team?",
+      "Tell me about a time you used HR data to change a management decision.",
+      "Describe a hard-to-fill role you sourced and how you eventually found the hire."
+    ]
+  }
+}

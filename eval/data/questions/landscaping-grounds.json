@@ -1,0 +1,68 @@
+{
+  "area": "landscaping-grounds",
+  "title": "Landscaping and grounds",
+  "soc": "37-0000",
+  "sources": [
+    {"title": "Indeed for Employers: Landscaper Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/landscaper"},
+    {"title": "O*NET OnLine: Landscaping and Groundskeeping Workers (37-3011.00)", "url": "https://www.onetonline.org/link/details/37-3011.00"},
+    {"title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Grounds Maintenance Workers", "url": "https://www.bls.gov/ooh/building-and-grounds-cleaning/grounds-maintenance-workers.htm"},
+    {"title": "UC IPM (University of California): The one-third rule for mowing", "url": "https://ipm.ucanr.edu/TOOLS/TURF/ESTABLISH/onethird.html"},
+    {"title": "Penn State Extension: Pruning flowering shrubs", "url": "https://extension.psu.edu/pruning-flowering-shrubs"},
+    {"title": "EPA Explains: How to read a pesticide product label", "url": "https://epa.gov/earthday/epa-explainshow-read-pesticide-product-label"}
+  ],
+  "topics": [
+    "hands-on tasks: mowing, edging, planting, pruning, mulching",
+    "operating and maintaining power equipment",
+    "job-site safety, lifting and PPE",
+    "pesticide and herbicide use and state applicator licensing",
+    "pest and plant disease control",
+    "irrigation and watering",
+    "physical stamina and working in all weather",
+    "confirming instructions and handling client change requests",
+    "managing multiple properties or tasks in a day",
+    "keeping sites clean and checking work before leaving"
+  ],
+  "notes": "Landscaping and grounds interviews are short and hands-on: they focus on which equipment the candidate can actually run, safety habits, stamina in bad weather and reliability, with pesticide licensing and pest control coming up for groundskeeper and lawn-care roles.",
+  "questions": {
+    "knowledge": [
+      "What's the rule of thumb for how much of the grass blade to cut off in a single mowing?",
+      "What's the difference between a pre-emergent and a post-emergent herbicide?",
+      "What is integrated pest management?",
+      "Walk me through how to plant a balled-and-burlapped tree so it establishes well.",
+      "What PPE should you wear when running a string trimmer or a backpack blower?",
+      "How would you troubleshoot an irrigation zone that won't come on?",
+      "What does it mean when people say 'the label is the law' for pesticides?",
+      "When should spring-flowering shrubs like lilac or forsythia be pruned, and why?"
+    ],
+    "hypothetical": [
+      "A client asks you to add a flower bed that wasn't in the original plan. What do you do?",
+      "What would you do if you saw a crew member running a mower with the discharge guard removed?",
+      "Suppose you'd already started spraying a bed when the wind picked up. How would you handle it?",
+      "How do you handle a day when there are more properties on the route than you can finish?",
+      "If you nicked an irrigation line while edging, what would you do?",
+      "Imagine you find a wasp nest inside a hedge you're scheduled to trim. What would you do?",
+      "You arrive at a site and what the property manager is asking for doesn't match your supervisor's work order. How would you sort it out?",
+      "A thunderstorm rolls in while your crew is in the middle of a job. What do you do?"
+    ],
+    "views": [
+      "Why do you want to work in landscaping?",
+      "How do you feel about working outside in heat, cold and rain?",
+      "Are you available to work early mornings and Saturdays during peak season?",
+      "What's your honest opinion of how our grounds look right now?",
+      "Would you be interested in getting a pesticide applicator license if we sponsored it?",
+      "Do you prefer working on a crew or on your own?",
+      "Which kind of work would you most like to do here: maintenance, installs, hardscape or irrigation?",
+      "What pay and weekly hours are you looking for this season?"
+    ],
+    "experience": [
+      "Which landscaping tasks have you done regularly in past jobs?",
+      "What equipment are you comfortable operating, such as zero-turn mowers, skid steers or chainsaws?",
+      "Tell me about a time you noticed a safety issue on a job site.",
+      "Do you hold a state pesticide applicator license?",
+      "This job requires driving a truck and trailer. Do you have a valid driver's license?",
+      "What positive changes did you start at your previous position?",
+      "What was the most challenging part of your last landscaping job, and how did you overcome it?",
+      "How many properties were on your weekly route, and how big were they?"
+    ]
+  }
+}

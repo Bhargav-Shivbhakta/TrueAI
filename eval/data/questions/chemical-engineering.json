@@ -1,0 +1,65 @@
+{
+  "area": "chemical-engineering",
+  "title": "Chemical and process engineering",
+  "soc": "17-0000",
+  "sources": [
+    {"title": "AIChE CEP: What Do Hiring Managers Look For in Chemical Engineers?", "url": "https://www.aiche.org/resources/publications/cep/2023/october/what-do-hiring-managers-look-chemical-engineers"},
+    {"title": "NCEES PE Chemical exam specifications", "url": "https://ncees.org/wp-content/uploads/2022/09/PE-Che_Jan2020-1.pdf"},
+    {"title": "Teal: Process engineer interview questions", "url": "https://www.tealhq.com/interview-questions/process-engineer"}
+  ],
+  "topics": [
+    "mass and energy balances",
+    "thermodynamics, chemical and phase equilibria",
+    "heat transfer and heat exchanger design",
+    "reaction engineering and reactor selection",
+    "fluids: pumps, compressors and NPSH",
+    "separations, especially distillation troubleshooting",
+    "process safety: HAZOP, PHA and management of change",
+    "process control strategy",
+    "process simulation (Aspen Plus, HYSYS) and data analysis",
+    "scale-up and process optimization"
+  ],
+  "notes": "Process engineering interviews put unusual weight on process safety and plant troubleshooting (a flooding column, a lifting relief valve), and hiring managers want candidates who can tie fundamentals to plant economics and explain them clearly to operators.",
+  "questions": {
+    "knowledge": [
+      "Write a mass balance for a steady-state mixer with two inlet streams and one outlet. What are the unknowns, and how many independent equations do you have?",
+      "What's the difference between a CSTR and a plug flow reactor, and which gives higher conversion for a positive-order reaction at the same volume?",
+      "Explain what a McCabe-Thiele diagram shows and what happens to the number of stages as the reflux ratio approaches the minimum.",
+      "How would you size a shell-and-tube heat exchanger given the duty and the inlet and outlet temperatures of both streams?",
+      "What is NPSH, and why does a pump cavitate when NPSH available drops below NPSH required?",
+      "Walk me through how a HAZOP study is run and what the guide words are for.",
+      "Suppose a reaction is exothermic and reversible. How does raising the temperature affect the equilibrium conversion and the reaction rate?",
+      "What's the difference between feedback and feedforward control, and when would you add a cascade loop to a reactor temperature controller?"
+    ],
+    "hypothetical": [
+      "What would you do if a distillation column started flooding in the middle of the night shift and the operators called you?",
+      "If you found that a management-of-change review had been skipped on a piping modification, how would you handle it?",
+      "Imagine production wants to push throughput 10 percent above nameplate capacity. How would you evaluate whether that's safe?",
+      "How do you handle it when an experienced operator disagrees with your recommended setpoint change?",
+      "Suppose a result from the pilot plant doesn't reproduce at full scale. How would you approach it?",
+      "A relief valve on a reactor has lifted twice this week. What's your next step?",
+      "If your economic analysis showed a project wasn't worth funding but your manager wanted it approved anyway, what would you do?",
+      "What would you do if continuous emissions monitoring showed a stack was about to exceed its permit limit?"
+    ],
+    "views": [
+      "Why are you interested in a plant-based process engineering role instead of design or R&D?",
+      "Are you comfortable working rotating shifts or being on call during turnarounds?",
+      "This site is about an hour from the nearest city. Would you be willing to relocate?",
+      "Which industries interest you most: petrochemicals, pharmaceuticals, specialty chemicals or energy?",
+      "What do you think makes a strong process safety culture?",
+      "Where would you like your career to be in five years?",
+      "What salary range are you targeting?",
+      "What would you like to ask us about the site or the team?"
+    ],
+    "experience": [
+      "Tell me about a process you optimized and how you measured the improvement.",
+      "Have you built a process simulation in Aspen Plus or HYSYS?",
+      "Tell me about your internship or co-op and the most important thing you learned there.",
+      "What was the yield improvement at the end of that project?",
+      "Have you participated in a HAZOP or other process hazard analysis?",
+      "Tell me about a time you had to convince operators to adopt a process change.",
+      "How long was the turnaround you supported, and what was your part in it?",
+      "Tell me about a mistake you made in an analysis and how you handled it."
+    ]
+  }
+}

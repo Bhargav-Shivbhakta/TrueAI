@@ -1,0 +1,63 @@
+{
+  "area": "database-administration",
+  "title": "Database administration",
+  "soc": "15-0000",
+  "sources": [
+    {"title": "SolarWinds: How to Prepare for a SQL Server DBA Interview, and Questions", "url": "https://www.solarwinds.com/blog/how-to-prepare-for-a-sql-server-dba-interview-and-questions"},
+    {"title": "DataCamp: Top 30 Database Administrator Interview Questions", "url": "https://www.datacamp.com/blog/database-administrator-interview-questions"}
+  ],
+  "topics": [
+    "backup and recovery: full, differential and log backups, recovery models, RPO and RTO",
+    "high availability and replication (Availability Groups, log shipping, synchronous vs asynchronous)",
+    "query performance tuning: execution plans, indexes and statistics",
+    "transactions, ACID, locking and deadlocks",
+    "schema design, normalization and keys",
+    "database security: least privilege, encryption and auditing",
+    "storage and capacity: data and log files, growth settings",
+    "cloud migration and managed database services",
+    "monitoring and automation at scale (PowerShell, many instances)"
+  ],
+  "notes": "DBA interviews revolve around protecting data under failure: interviewers test whether a candidate can tie backup and HA choices to RPO and RTO, read an execution plan, and keep calm during an outage, often with platform-specific (SQL Server, PostgreSQL, Oracle) follow-ups.",
+  "questions": {
+    "knowledge": [
+      "What does each letter in ACID stand for?",
+      "What's the difference between a clustered and a non-clustered index?",
+      "Explain the difference between full, differential and transaction log backups in SQL Server.",
+      "If a database is in the SIMPLE recovery model, can you restore it to a specific point in time? Why or why not?",
+      "How would you design a backup strategy for a 2 TB OLTP database with an RPO of 15 minutes and an RTO of one hour?",
+      "What causes a deadlock, and how does SQL Server decide which session becomes the victim?",
+      "What's the trade-off between synchronous and asynchronous replication?",
+      "Why can out-of-date statistics make the optimizer choose a bad execution plan?"
+    ],
+    "hypothetical": [
+      "A query that ran in two seconds yesterday now takes two minutes. How would you figure out why?",
+      "What would you do if the transaction log drive filled up in the middle of the business day?",
+      "If a developer told you they had just run a DELETE without a WHERE clause on production, what would you do first, and who would you tell?",
+      "Suppose the primary replica in your Availability Group fails during month-end close. Walk me through your response.",
+      "How would you handle a developer who insists on an index you think will slow down writes on a busy table?",
+      "Imagine an analyst requests read access to a table that holds Social Security numbers. How would you handle it?",
+      "What would you do if the business asked you to move an on-prem SQL Server to the cloud with less than an hour of downtime and you didn't think that was realistic?",
+      "If two application teams both wanted the same maintenance window, how would you resolve it?"
+    ],
+    "views": [
+      "What do you enjoy most about database administration?",
+      "What's your view on PostgreSQL versus SQL Server for a new OLTP application?",
+      "What's your view on whether DBAs are still needed now that so many databases run as managed cloud services?",
+      "Do you think developers should have write access to production databases?",
+      "Are you comfortable being the on-call DBA one week a month?",
+      "Would you be open to a hybrid schedule with three days a week in the office?",
+      "What kind of work would you like to grow into over the next few years?",
+      "Are you legally authorized to work in the United States?"
+    ],
+    "experience": [
+      "Tell me about a time you had to restore a database under pressure.",
+      "How large was the biggest database you've managed?",
+      "Have you set up Always On Availability Groups yourself?",
+      "What was the performance gain after that stored procedure was rewritten?",
+      "Walk me through the monitoring setup you built for your SQL Server estate.",
+      "How many instances were in that estate?",
+      "Which database platforms have you administered in production?",
+      "Describe a time you pushed back on a developer's schema change."
+    ]
+  }
+}

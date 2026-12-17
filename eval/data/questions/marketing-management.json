@@ -1,0 +1,66 @@
+{
+  "area": "marketing-management",
+  "title": "Marketing",
+  "soc": "11-0000",
+  "sources": [
+    {"title": "Workable: 71+ real-life interview questions for marketing manager roles", "url": "https://resources.workable.com/tutorial/71-real-life-interview-questions-for-marketing-manager-roles"},
+    {"title": "Teal: Performance Marketing Manager interview questions", "url": "https://www.tealhq.com/interview-questions/performance-marketing-manager"},
+    {"title": "Teal: Brand Manager interview questions", "url": "https://www.tealhq.com/interview-questions/brand-manager"},
+    {"title": "The Muse: Brand management interview questions, answers and tips", "url": "https://www.themuse.com/advice/brand-management-interview-questions-answers-examples-tips"}
+  ],
+  "topics": [
+    "campaign KPIs and unit economics (CAC, CPA, ROAS, LTV, payback)",
+    "attribution models (last-click, multi-touch, time-decay) and incrementality (holdout and geo tests)",
+    "A/B testing, sample size and declaring a winner",
+    "channel strategy, budget allocation and paid search and social optimization",
+    "conversion tracking and analytics tools (GA4, Google Tag Manager, pixels)",
+    "brand positioning, positioning statements and brand architecture",
+    "brand equity, brand health and consistency across touchpoints",
+    "consumer research, segmentation and targeting (STP)",
+    "diagnosing underperforming campaigns, creative testing and brand crises",
+    "stakeholder, cross-functional and agency or freelancer management"
+  ],
+  "notes": "Marketing interviews pair creative and positioning questions with hard unit economics; brand-manager loops add case questions on positioning, brand equity and brand architecture, while performance and growth roles drill into attribution, incrementality and how the candidate ties ROAS or CAC to profit, especially since privacy changes broke tracking.",
+  "questions": {
+    "knowledge": [
+      "What goes into a brand positioning statement, and how is it different from a tagline?",
+      "If a campaign spent $20,000 and drove $80,000 in attributed revenue, what's the ROAS, and why might it still be unprofitable?",
+      "Compare last-click, linear and time-decay attribution. Which channels does last-click tend to over-credit?",
+      "How would you design an incrementality test for a paid social channel?",
+      "How do you calculate customer lifetime value, and how should the LTV-to-CAC ratio guide spend?",
+      "What's the difference between broad, phrase and exact match in paid search?",
+      "How would you measure brand equity for a consumer brand over time?",
+      "Walk me through setting up e-commerce conversion tracking with GA4 and Google Tag Manager."
+    ],
+    "hypothetical": [
+      "Halfway through a flight, your top campaign's CPA is 40% over target and the VP wants to pull it. What would you do?",
+      "If you found out a big ROAS jump last quarter had come from a tracking bug that double-counted conversions, how would you handle it with leadership?",
+      "How do you handle a creative director who won't change copy that keeps losing A/B tests?",
+      "Your budget is cut 30% mid-quarter. How would you decide what to protect and what to cut?",
+      "Suppose leadership wants to move the whole budget into one channel you think is already saturated. What would you say?",
+      "Imagine a well-known influencer posts a viral video trashing one of our products. What would you do in the first 24 hours?",
+      "Two executives want opposite positioning for the same launch. How would you resolve it?",
+      "If a platform privacy change suddenly wiped out half of your attributed conversions, how would you keep making budget decisions?"
+    ],
+    "views": [
+      "Why marketing, and why our brand?",
+      "Which marketing channel do you find most interesting right now, and why?",
+      "Are you more drawn to brand work or performance marketing?",
+      "Are you comfortable with occasional weekend work around product launches?",
+      "What salary range are you looking for?",
+      "Where do you see your marketing career in five years?",
+      "Would you want this role fully remote, hybrid or on-site?",
+      "What questions do you have about our marketing team?"
+    ],
+    "experience": [
+      "What's your most successful campaign, and what was your role in it?",
+      "Which analytics and ad platforms have you used hands-on?",
+      "What marketing techniques have you used in the past, and which didn't work?",
+      "What was the CAC on that campaign?",
+      "Tell me about a time a campaign underperformed and what you learned.",
+      "Have you managed freelancers or agencies? How did you keep the quality up?",
+      "How big was the budget you owned last year?",
+      "Tell me about a time you used data to change a stakeholder's mind about creative."
+    ]
+  }
+}

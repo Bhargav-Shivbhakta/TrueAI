@@ -1,0 +1,66 @@
+{
+  "area": "retail-store-management",
+  "title": "Retail store management",
+  "soc": "41-0000",
+  "sources": [
+    {"title": "Store Manager Interview Questions (Workable)", "url": "https://resources.workable.com/store-manager-interview-questions"},
+    {"title": "Retail Manager Interview Questions (Teal)", "url": "https://www.tealhq.com/interview-questions/retail-manager"},
+    {"title": "Overtime Pay (U.S. Department of Labor, Wage and Hour Division)", "url": "https://www.dol.gov/agencies/whd/overtime"},
+    {"title": "Inventory Turnover (Corporate Finance Institute)", "url": "https://corporatefinanceinstitute.com/resources/accounting/inventory-turnover/"},
+    {"title": "Sales per Square Foot (Klipfolio retail KPI examples)", "url": "https://www.klipfolio.com/resources/kpi-examples/retail/sales-per-square-foot"}
+  ],
+  "topics": [
+    "store KPIs: sales per square foot, inventory turnover, shrink rate, labor as a percent of sales",
+    "scheduling and labor cost control, including overtime rules",
+    "inventory process, receiving and cycle counts",
+    "shrink and loss prevention controls",
+    "visual merchandising, planograms and store resets",
+    "coaching, discipline and managing underperforming or late employees",
+    "conflict between team members and leading change",
+    "motivating a team to hit sales goals",
+    "balancing corporate directives with local store needs"
+  ],
+  "notes": "Store management interviews shift from selling to running the box: labor budgets, shrink, inventory and a staff of hourly associates who need scheduling, coaching and sometimes discipline. Expect many 'what would you do about an employee who…' scenarios and questions about the numbers on the weekly store report.",
+  "questions": {
+    "knowledge": [
+      "The store did $85,000 in sales this week and payroll was $10,200. What's labor as a percent of sales, and what would you do if the target is 11 percent?",
+      "How is inventory turnover calculated, and what does a low turnover number tell you about a department?",
+      "What's the difference between a cycle count and a full physical inventory, and why do stores do both?",
+      "An hourly associate works 46 hours one week and 34 the next. Under federal law, do you owe overtime, and why can't you just average the two weeks?",
+      "What controls would you put in place at the registers and the receiving door to reduce internal shrink?",
+      "How is sales per square foot calculated, and why would you compare it across areas of the store instead of only for the whole store?",
+      "How would you plan an overnight store reset from a new planogram?",
+      "How would you teach a new key holder to close out a register and drop the deposit?"
+    ],
+    "hypothetical": [
+      "What would you do about an associate who's frequently late but is your best salesperson?",
+      "If an employee refused to follow a new returns policy from corporate, how would you handle it?",
+      "Two of your department leads won't speak to each other and it's affecting the floor. What do you do?",
+      "Suppose the POS system goes down at noon on a Saturday. Walk me through the next hour.",
+      "If you found out an assistant manager had been giving friends employee discounts, what would you do?",
+      "A product sells well at the competitor down the street but not in your store. How would you figure out why?",
+      "Corporate wants a seasonal display at the entrance, but your store's best sellers are in that spot. How do you handle it?",
+      "How do you build next week's schedule when two associates have requested the same Saturday off?"
+    ],
+    "views": [
+      "What's your opinion on being friends with the people you supervise?",
+      "What do you think is the most important decision a store manager makes each day?",
+      "What's your view on using sales leaderboards to motivate associates?",
+      "Are you available to open and close, including weekends and holidays?",
+      "Are you open to relocating to another store in the district if a manager role opens there?",
+      "Why do you want to move from the sales floor into store management?",
+      "Who do you see as our main competitors in this area, and what do they do better?",
+      "What salary range are you expecting for this assistant store manager role?"
+    ],
+    "experience": [
+      "How would your associates describe you as a manager?",
+      "Describe the inventory process at your previous store.",
+      "Tell me about a time you resolved a conflict between two colleagues.",
+      "How many people have you had to let go, and why?",
+      "What was your store's shrink rate last year, and what did you do about it?",
+      "Tell me about a time you turned around an underperforming department.",
+      "How many associates did you supervise, and what was the store's annual volume?",
+      "Tell me about a change, like a new POS system, that you rolled out to a team."
+    ]
+  }
+}

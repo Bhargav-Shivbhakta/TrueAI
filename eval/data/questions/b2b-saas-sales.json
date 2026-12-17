@@ -1,0 +1,102 @@
+{
+  "area": "b2b-saas-sales",
+  "title": "B2B sales (software and services)",
+  "soc": "41-0000",
+  "sources": [
+    {
+      "title": "Teal: Sales Development Representative Interview Questions",
+      "url": "https://www.tealhq.com/interview-questions/sales-development-representative"
+    },
+    {
+      "title": "Salesforce: Account Executive Interview Questions",
+      "url": "https://www.salesforce.com/blog/account-executive-interview-questions/"
+    },
+    {
+      "title": "Teal: Sales Engineer Interview Questions",
+      "url": "https://www.tealhq.com/interview-questions/sales-engineer"
+    },
+    {
+      "title": "Workable: Advertising Account Executive interview questions",
+      "url": "https://resources.workable.com/advertising-account-executive-interview-questions"
+    },
+    {
+      "title": "O*NET OnLine: Advertising Sales Agents (41-3011.00)",
+      "url": "https://www.onetonline.org/link/summary/41-3011.00"
+    },
+    {
+      "title": "Salesforce: What is MEDDIC?",
+      "url": "https://www.salesforce.com/blog/meddic-sales/"
+    },
+    {
+      "title": "Chargebee: ACV vs ARR",
+      "url": "https://chargebee.com/resources/glossaries/acv-vs-arr"
+    },
+    {
+      "title": "Stripe: Annual contract value vs. total contract value",
+      "url": "https://stripe.com/en-cn/resources/more/annual-contract-value-vs-total-contract-value"
+    },
+    {
+      "title": "Search Engine Land: CPM definition",
+      "url": "https://searchengineland.com/guide/ppc-ad-pricing/cpm"
+    },
+    {
+      "title": "KPMG: SOC 2 System and Organization Controls reporting white paper",
+      "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2025/033144-1a-soc2-system-organization-controls-reporting-whitepaper-v6.pdf"
+    }
+  ],
+  "topics": [
+    "prospecting, ideal customer profile and outbound cadences",
+    "prospect research and personalized outreach",
+    "qualification frameworks (BANT, MEDDIC)",
+    "discovery calls",
+    "objection handling, including incumbent competitors and price",
+    "demos and proofs of concept",
+    "technical and security objections (scalability, SOC 2, integrations)",
+    "pipeline management and CRM tools",
+    "quota, KPIs and SaaS revenue metrics",
+    "advertising and services sales (media kits, CPM pricing, proposals, renewals)"
+  ],
+  "notes": "B2B sales interviews expect hard numbers (quota attainment, deal size, cycle length) and usually include a role play such as a cold call, discovery call or demo; sales engineer loops add technical scenarios on scale and security, and advertising and services reps are asked about pricing media, multi-channel proposals and keeping accounts renewing.",
+  "questions": {
+    "knowledge": [
+      "How is CPM calculated, and when would an advertiser care more about cost per click or cost per acquisition?",
+      "Walk me through what each letter in MEDDIC stands for.",
+      "What's the difference between ARR, ACV and TCV?",
+      "Write me a three-sentence cold email to a VP of Operations at a 500-person logistics company.",
+      "How would you structure a 30-minute discovery call?",
+      "What's the difference between a demo and a proof of concept, and why should a POC have agreed success criteria before it starts?",
+      "What is a SOC 2 Type II report, and why do security teams ask for it during a deal?",
+      "Sell me this pen."
+    ],
+    "hypothetical": [
+      "A prospect says, 'We already use a competitor and we're happy with it.' What do you say?",
+      "If a deal you'd forecast for this quarter suddenly went dark two weeks before the end, what would you do?",
+      "What would you do if your AE wanted to promise a prospect a feature that isn't on the roadmap?",
+      "If an advertiser's campaign underdelivered on the impressions in their insertion order, how would you handle the renewal conversation?",
+      "How do you handle a procurement team that asks for a 30 percent discount at the last minute?",
+      "Imagine you're handed a territory with no pipeline and a quota due in 90 days. What's your plan?",
+      "If a prospect's CTO doubted our platform could handle 10 million records, how would you prove it?",
+      "Say you realized after a demo that you'd given the prospect wrong information about an integration. What would you do?"
+    ],
+    "views": [
+      "Why do you want to sell software rather than some other product?",
+      "Why our company and this product specifically?",
+      "What kind of sales manager do you work best for?",
+      "What are your OTE expectations, and how do you feel about a 50/50 split between base and variable?",
+      "Are you comfortable with a quota that's measured monthly?",
+      "Would you rather run SMB deals with fast cycles or enterprise deals that take nine months?",
+      "What do you think about using AI tools for prospecting?",
+      "What questions do you have about the team, the territory or the comp plan?"
+    ],
+    "experience": [
+      "What was your quota attainment last year?",
+      "Walk me through your prospecting process in your current role.",
+      "Describe the clients you sell to now. Are they B2B or B2C, and are you selling software, services or advertising?",
+      "Which CRM and sales engagement tools have you used?",
+      "Tell me about a deal you lost and what you learned from it.",
+      "How big was your average deal, and how long was the sales cycle?",
+      "Tell me about a time you built trust with a difficult prospect.",
+      "Can you describe your current role, your responsibilities and how your success is measured?"
+    ]
+  }
+}

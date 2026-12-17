@@ -1,0 +1,73 @@
+{
+  "area": "ai_ml",
+  "title": "AI and machine learning engineering",
+  "soc": "15-0000",
+  "sources": [
+    {
+      "title": "Aced (formerly Exponent): Complete Guide to Machine Learning Engineering Interviews",
+      "url": "https://www.aced.io/blog/machine-learning-interview-guide"
+    },
+    {
+      "title": "IGotAnOffer: Machine Learning System Design Interview",
+      "url": "https://igotanoffer.com/en/advice/machine-learning-system-design-interview"
+    },
+    {
+      "title": "DataCamp: Top LLM Interview Questions and Answers",
+      "url": "https://www.datacamp.com/blog/llm-interview-questions"
+    }
+  ],
+  "topics": [
+    "ML system design (recommendation, ranking, retrieval)",
+    "ML coding with NumPy and pandas",
+    "regularization (L1 vs L2) and generalization",
+    "evaluation metrics and offline vs online evaluation",
+    "feature engineering and data pipelines",
+    "deployment, monitoring and model drift",
+    "trade-offs between accuracy, latency, cost and interpretability",
+    "deep learning and LLM concepts (transformers, RAG, fine-tuning)",
+    "data structures and algorithms coding"
+  ],
+  "notes": "ML engineering loops add an ML system design round and an ML-depth round tied to the candidate's own projects on top of standard coding, so interviewers keep moving between general theory and what the candidate actually built and measured.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between L1 and L2 regularization, and which one tends to give sparse weights?",
+      "What is training-serving skew, and how can a feature store help prevent it?",
+      "How does scaled dot-product attention compute its output, and why divide by the square root of the key dimension?",
+      "How would you design a similar-items recommendation system for a catalog of 500 million products?",
+      "Why is accuracy a poor metric for a fraud model where 0.1% of transactions are fraudulent, and what would you use instead?",
+      "How does retrieval-augmented generation work, and what can go wrong in the retrieval step?",
+      "What's the difference between offline and online evaluation for a ranking model, and why can they disagree?",
+      "Implement softmax in NumPy so it doesn't overflow for large logits."
+    ],
+    "hypothetical": [
+      "If you found out the validation set for a model you'd just shipped overlapped with the training data, what would you do?",
+      "Suppose an LLM feature you shipped starts quoting customers the wrong product prices. How would you respond?",
+      "How do you decide when a model just needs retraining and when it needs a redesign?",
+      "Imagine your GPU budget is cut in half halfway through a project. How would you adjust the training plan?",
+      "What would you do if a new recommendation model raised clicks but user complaints went up too?",
+      "Say a PM asks you to fine-tune a model on customer support transcripts. What would you ask before starting?",
+      "If inference latency had to drop from 300 ms to 50 ms, where would you look first?",
+      "How would you handle pressure to ship a model that performs noticeably worse for one group of users?"
+    ],
+    "views": [
+      "What excites you most about applied ML work here?",
+      "Do you think fine-tuning or better prompting and retrieval will matter more for most products over the next few years?",
+      "Would you prefer to work on research or on getting models into production?",
+      "What's your view on open-weight versus closed models for enterprise use?",
+      "What does responsible AI mean to you in day-to-day work?",
+      "Will you require employer sponsorship for an H-1B or other work visa?",
+      "What are your salary expectations for an ML engineer at this level?",
+      "Are you open to a role that's mostly ML infrastructure rather than modeling?"
+    ],
+    "experience": [
+      "Walk me through a model you took from prototype to production.",
+      "How did the online A/B result compare with what the offline metrics predicted?",
+      "Have you fine-tuned a large language model, with LoRA or full fine-tuning?",
+      "Tell me about a time a model failed in production and how you found out.",
+      "What hardware did you train on, and how long did a typical training run take?",
+      "What was the main finding of the paper listed on your resume?",
+      "How big was your labeled dataset, and who did the labeling?",
+      "Describe a time you convinced a team not to use machine learning for a problem."
+    ]
+  }
+}

@@ -1,0 +1,1762 @@
+[
+ {
+  "id": "1ab1d4cbde",
+  "area": "counseling",
+  "question": "How does a school counselor's role differ from a school psychologist's and a school social worker's?"
+ },
+ {
+  "id": "c447fa4ee7",
+  "area": "nonprofit-community-programs",
+  "question": "What's the difference between SNAP and WIC, and who is eligible for WIC?"
+ },
+ {
+  "id": "5834b7890c",
+  "area": "social-work",
+  "question": "What does the NASW Code say about ending services with a client who still needs help?"
+ },
+ {
+  "id": "56d88cd46d",
+  "area": "paralegal",
+  "question": "Why do you want to be a paralegal?"
+ },
+ {
+  "id": "54e4d909b3",
+  "area": "paralegal",
+  "question": "Two attorneys hand you urgent assignments due the same afternoon. How do you decide which comes first?"
+ },
+ {
+  "id": "2c6a7fe84e",
+  "area": "healthcare-administration",
+  "question": "Walk me through the revenue cycle from scheduling and insurance verification to final payment."
+ },
+ {
+  "id": "9a7c4baa4d",
+  "area": "marketing-management",
+  "question": "What's the difference between broad, phrase and exact match in paid search?"
+ },
+ {
+  "id": "da98fbe042",
+  "area": "product-management",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "9ccee1d117",
+  "area": "general-operations-management",
+  "question": "Another department asks to borrow two of your people right in the middle of your own peak season. How would you decide?"
+ },
+ {
+  "id": "c81c615289",
+  "area": "law",
+  "question": "Which of our offices would you consider, and are you open to relocating?"
+ },
+ {
+  "id": "acd36661c3",
+  "area": "product-management",
+  "question": "Tell me about a time you had a conflict with an engineering counterpart."
+ },
+ {
+  "id": "75cb7fe435",
+  "area": "paralegal",
+  "question": "Walk me through how to calendar a response deadline in federal court when the motion was served electronically."
+ },
+ {
+  "id": "a26d4196dc",
+  "area": "law",
+  "question": "Why did you go to law school?"
+ },
+ {
+  "id": "940f63da87",
+  "area": "nonprofit-community-programs",
+  "question": "Where do you want your career to be in five years?"
+ },
+ {
+  "id": "7f1bb7abcb",
+  "area": "healthcare-administration",
+  "question": "What are the four steps of a PDSA cycle?"
+ },
+ {
+  "id": "5903a9a385",
+  "area": "counseling",
+  "question": "Are you planning to pursue full licensure once you finish your supervised hours?"
+ },
+ {
+  "id": "ea84e820f0",
+  "area": "paralegal",
+  "question": "What areas of law interest you most?"
+ },
+ {
+  "id": "a8c28a269e",
+  "area": "marketing-management",
+  "question": "Your budget is cut 30% mid-quarter. How would you decide what to protect and what to cut?"
+ },
+ {
+  "id": "4ced89a261",
+  "area": "healthcare-administration",
+  "question": "Where do you see yourself in five years: practice manager, director or beyond?"
+ },
+ {
+  "id": "5453baa04f",
+  "area": "law",
+  "question": "How many depositions have you taken or defended?"
+ },
+ {
+  "id": "08b60a5248",
+  "area": "law",
+  "question": "Describe a challenging case you've worked on."
+ },
+ {
+  "id": "f848d8ac51",
+  "area": "social-work",
+  "question": "What does client self-determination mean under the NASW Code of Ethics, and when can a social worker limit it?"
+ },
+ {
+  "id": "e651c4ae0f",
+  "area": "general-operations-management",
+  "question": "What is a control chart, and how do you tell common-cause variation from special-cause variation?"
+ },
+ {
+  "id": "717ce0fe8b",
+  "area": "paralegal",
+  "question": "What's the difference between a complaint and an answer, and how long does a defendant usually have to answer a federal complaint after service?"
+ },
+ {
+  "id": "bcffabf4e5",
+  "area": "general-operations-management",
+  "question": "Why do you want to run operations here rather than at a larger company?"
+ },
+ {
+  "id": "5b2efa0770",
+  "area": "nonprofit-community-programs",
+  "question": "If a client asked you for medical advice that's beyond your scope as a community health worker, how would you respond?"
+ },
+ {
+  "id": "6d6a01d4b6",
+  "area": "marketing-management",
+  "question": "What questions do you have about our marketing team?"
+ },
+ {
+  "id": "1ad3203d9a",
+  "area": "law",
+  "question": "Are you admitted to the bar in this state?"
+ },
+ {
+  "id": "e9c846c085",
+  "area": "healthcare-administration",
+  "question": "How do you handle a physician who refuses to follow a new scheduling protocol that the rest of the practice has adopted?"
+ },
+ {
+  "id": "4557b87905",
+  "area": "product-management",
+  "question": "How would you design a feature that helps first-time users of a budgeting app get to their first saved budget?"
+ },
+ {
+  "id": "cf934208b1",
+  "area": "project-program-management",
+  "question": "If planned value is $200,000, earned value is $180,000 and actual cost is $225,000, what are the SPI and CPI, and what do they tell you?"
+ },
+ {
+  "id": "459bc70b6c",
+  "area": "nonprofit-community-programs",
+  "question": "If you found out a partner organization had been double-counting participants in the numbers they sent for your grant report, what would you do?"
+ },
+ {
+  "id": "f0ef53933a",
+  "area": "project-program-management",
+  "question": "Are you planning to pursue a PMP or another certification in the next year?"
+ },
+ {
+  "id": "cb61f539aa",
+  "area": "general-operations-management",
+  "question": "Would a schedule with weekend on-call coverage during peak season work for you?"
+ },
+ {
+  "id": "87217c0629",
+  "area": "product-management",
+  "question": "Describe a product decision you made that turned out to be wrong."
+ },
+ {
+  "id": "e9a68b3b60",
+  "area": "law",
+  "question": "Imagine a partner and a senior associate give you conflicting instructions on the same motion with the same deadline. What would you do?"
+ },
+ {
+  "id": "17686ff9b5",
+  "area": "marketing-management",
+  "question": "If a campaign spent $20,000 and drove $80,000 in attributed revenue, what's the ROAS, and why might it still be unprofitable?"
+ },
+ {
+  "id": "5fcd4622f6",
+  "area": "general-operations-management",
+  "question": "If you found out a shift lead had been skipping quality checks to hit throughput targets, how would you handle it?"
+ },
+ {
+  "id": "a38d013985",
+  "area": "healthcare-administration",
+  "question": "Tell me about a time you had to make a difficult decision quickly."
+ },
+ {
+  "id": "e46a3ac3e8",
+  "area": "general-operations-management",
+  "question": "Your largest supplier just announced a 15% price increase effective next month, and you're mid-contract with your biggest customer. What would you do?"
+ },
+ {
+  "id": "7468f85b35",
+  "area": "healthcare-administration",
+  "question": "What does OSHA's bloodborne pathogens standard require of an outpatient clinic?"
+ },
+ {
+  "id": "0708966f0d",
+  "area": "project-program-management",
+  "question": "How do you handle a sponsor who keeps adding requirements after the scope is baselined?"
+ },
+ {
+  "id": "a1c3b82c40",
+  "area": "project-program-management",
+  "question": "A team member asks for more time on a task and you have no buffer left. How would you respond?"
+ },
+ {
+  "id": "d8958f7b4b",
+  "area": "product-management",
+  "question": "When would you be able to start?"
+ },
+ {
+  "id": "4d28079b0c",
+  "area": "social-work",
+  "question": "Are you available for on-call rotations and occasional evening home visits?"
+ },
+ {
+  "id": "0fc4260101",
+  "area": "engineering-management",
+  "question": "How would you approach breaking a monolith into microservices, and how does Conway's law factor into the service boundaries?"
+ },
+ {
+  "id": "11d6bde2b2",
+  "area": "project-program-management",
+  "question": "What's the difference between a project, a program and a portfolio?"
+ },
+ {
+  "id": "44bacca56a",
+  "area": "engineering-management",
+  "question": "One of your strongest engineers tells you they're thinking about leaving. What do you do?"
+ },
+ {
+  "id": "6da825bd5c",
+  "area": "product-management",
+  "question": "Sales promised a major customer a feature that isn't on the roadmap. What do you do?"
+ },
+ {
+  "id": "85cb2e0824",
+  "area": "general-operations-management",
+  "question": "What was the result of that cost-reduction initiative?"
+ },
+ {
+  "id": "89ef3204fb",
+  "area": "paralegal",
+  "question": "Why did you apply to this firm?"
+ },
+ {
+  "id": "026518b474",
+  "area": "nonprofit-community-programs",
+  "question": "How many participants did that program serve in its first year?"
+ },
+ {
+  "id": "f90228e048",
+  "area": "general-operations-management",
+  "question": "Imagine you're rolling out a new ERP system and the warehouse team is openly pushing back. How would you get them on board?"
+ },
+ {
+  "id": "32eb2adc76",
+  "area": "healthcare-administration",
+  "question": "What's the difference between a claim rejection and a claim denial, and how is each worked?"
+ },
+ {
+  "id": "9cbca7b088",
+  "area": "project-program-management",
+  "question": "To you, what does success on a project look like beyond on-time and on-budget?"
+ },
+ {
+  "id": "53c3ad9d60",
+  "area": "product-management",
+  "question": "What kinds of products do you want to be working on in five years?"
+ },
+ {
+  "id": "ace6de9d56",
+  "area": "project-program-management",
+  "question": "Why project management, and why this organization?"
+ },
+ {
+  "id": "dc5099af81",
+  "area": "general-operations-management",
+  "question": "Beyond unit price, what goes into a total cost of ownership comparison between two suppliers?"
+ },
+ {
+  "id": "81f4fe1754",
+  "area": "social-work",
+  "question": "Tell me about a time you were juggling a full caseload and a sudden crisis came up."
+ },
+ {
+  "id": "4586db8302",
+  "area": "marketing-management",
+  "question": "Are you more drawn to brand work or performance marketing?"
+ },
+ {
+  "id": "bff935bab0",
+  "area": "counseling",
+  "question": "Your caseload is 400 students, and two crises come in during the week college applications are due. How would you prioritize?"
+ },
+ {
+  "id": "933b98434f",
+  "area": "nonprofit-community-programs",
+  "question": "Halfway through the grant year, the funder cuts your budget by 20%. How would you decide what to keep?"
+ },
+ {
+  "id": "487788e0e8",
+  "area": "social-work",
+  "question": "Why this agency, and why this population?"
+ },
+ {
+  "id": "4aade43401",
+  "area": "project-program-management",
+  "question": "Imagine a high-impact risk in your register materializes the week before go-live and leadership wants to launch anyway. What would you do?"
+ },
+ {
+  "id": "b0e03825ed",
+  "area": "engineering-management",
+  "question": "What are you looking for in your next engineering organization?"
+ },
+ {
+  "id": "0de9b59d07",
+  "area": "marketing-management",
+  "question": "What marketing techniques have you used in the past, and which didn't work?"
+ },
+ {
+  "id": "cd3264d2f0",
+  "area": "product-management",
+  "question": "Which analytics tools have you used to track funnels and retention?"
+ },
+ {
+  "id": "873d74ec4c",
+  "area": "social-work",
+  "question": "Where do you see your career in three, five and ten years?"
+ },
+ {
+  "id": "046b075c60",
+  "area": "counseling",
+  "question": "Imagine a client you've seen for three months isn't improving with your current approach. What would you do?"
+ },
+ {
+  "id": "db3139789e",
+  "area": "engineering-management",
+  "question": "Product wants a feature in two weeks and your team estimates six. What would you do?"
+ },
+ {
+  "id": "fa444096e7",
+  "area": "engineering-management",
+  "question": "Leadership asks you to cut 20% of your team's committed scope next quarter. How would you decide what goes and tell the team?"
+ },
+ {
+  "id": "a1bc76a86b",
+  "area": "counseling",
+  "question": "If a teacher kept pulling a student out of your small-group sessions for test prep, how would you handle it?"
+ },
+ {
+  "id": "b9ed19848b",
+  "area": "healthcare-administration",
+  "question": "Describe your experience with budget management in a healthcare setting."
+ },
+ {
+  "id": "4d8c802543",
+  "area": "project-program-management",
+  "question": "What happened to the schedule after that change request was approved?"
+ },
+ {
+  "id": "ef938e8d23",
+  "area": "general-operations-management",
+  "question": "How do you handle a department head who keeps missing their numbers but is well respected by their team?"
+ },
+ {
+  "id": "60772788b6",
+  "area": "law",
+  "question": "How would you evaluate whether a plaintiff's case is worth settling before discovery?"
+ },
+ {
+  "id": "b6f75f0227",
+  "area": "nonprofit-community-programs",
+  "question": "What questions do you have about our programs or our funding?"
+ },
+ {
+  "id": "07a1f8c4b6",
+  "area": "product-management",
+  "question": "Tell me about a product you took from idea to launch."
+ },
+ {
+  "id": "1265fb5042",
+  "area": "paralegal",
+  "question": "Are you planning to apply to law school?"
+ },
+ {
+  "id": "c6ea465ad8",
+  "area": "nonprofit-community-programs",
+  "question": "Imagine a program you just launched has very low turnout after the first month. What would you try?"
+ },
+ {
+  "id": "766d00aae1",
+  "area": "marketing-management",
+  "question": "Imagine a well-known influencer posts a viral video trashing one of our products. What would you do in the first 24 hours?"
+ },
+ {
+  "id": "7bd8a2d5f1",
+  "area": "nonprofit-community-programs",
+  "question": "What's the difference between program outputs and outcomes? Give me an example of each for a food-access program."
+ },
+ {
+  "id": "af44c8ee6c",
+  "area": "paralegal",
+  "question": "Which online legal research databases have you used?"
+ },
+ {
+  "id": "9c90be3beb",
+  "area": "nonprofit-community-programs",
+  "question": "A 15-year-old in the program keeps falling asleep in sessions and tells you they're hungry most mornings. What would you do?"
+ },
+ {
+  "id": "0816630a42",
+  "area": "project-program-management",
+  "question": "What compensation range are you targeting?"
+ },
+ {
+  "id": "9b762ea4d2",
+  "area": "engineering-management",
+  "question": "Are you willing to be part of the escalation on-call rotation?"
+ },
+ {
+  "id": "e899cc0c02",
+  "area": "engineering-management",
+  "question": "What are practical ways to quantify technical debt so it can be weighed against roadmap features?"
+ },
+ {
+  "id": "c8ac40cdfa",
+  "area": "counseling",
+  "question": "Walk me through the elements of a thorough suicide risk assessment."
+ },
+ {
+  "id": "60a230a375",
+  "area": "nonprofit-community-programs",
+  "question": "What is the teach-back method, and why is it useful with clients who have low health literacy?"
+ },
+ {
+  "id": "1341e6632b",
+  "area": "social-work",
+  "question": "How would you write a measurable service-plan objective for a client whose goal is stable housing?"
+ },
+ {
+  "id": "a839445547",
+  "area": "nonprofit-community-programs",
+  "question": "What are the main sections of a typical grant proposal?"
+ },
+ {
+  "id": "b82808e445",
+  "area": "product-management",
+  "question": "Which excites you more: taking a product from zero to one, or scaling a mature one?"
+ },
+ {
+  "id": "e7fa6248b4",
+  "area": "paralegal",
+  "question": "What is Bates numbering, and why is it used in document productions?"
+ },
+ {
+  "id": "683044657e",
+  "area": "paralegal",
+  "question": "What kinds of legal documents have you drafted?"
+ },
+ {
+  "id": "9d13ee51a9",
+  "area": "project-program-management",
+  "question": "Suppose two projects in your program need the same specialist in the same month. How would you decide who gets them?"
+ },
+ {
+  "id": "e5f6ab7952",
+  "area": "healthcare-administration",
+  "question": "Suppose you have to take 5% out of the operating budget without affecting patient care. Where would you look, and how would you tell the staff?"
+ },
+ {
+  "id": "ce6cdd2072",
+  "area": "healthcare-administration",
+  "question": "Can you describe your experience in healthcare administration?"
+ },
+ {
+  "id": "a20d795930",
+  "area": "social-work",
+  "question": "How large was your caseload in your last position?"
+ },
+ {
+  "id": "404c284867",
+  "area": "nonprofit-community-programs",
+  "question": "Your venue cancels two days before a community health fair. What do you do?"
+ },
+ {
+  "id": "1cbba05e03",
+  "area": "healthcare-administration",
+  "question": "Would you be open to splitting your time between our two clinic locations?"
+ },
+ {
+  "id": "5af0a5ed0e",
+  "area": "law",
+  "question": "Walk me through your research and writing process on your most recent memo."
+ },
+ {
+  "id": "5cc3042d4b",
+  "area": "marketing-management",
+  "question": "Tell me about a time you used data to change a stakeholder's mind about creative."
+ },
+ {
+  "id": "36f956db03",
+  "area": "counseling",
+  "question": "Are you available to run evening family sessions twice a month?"
+ },
+ {
+  "id": "0a9a37a8d5",
+  "area": "paralegal",
+  "question": "Describe a situation where you had to deal with a difficult client or attorney."
+ },
+ {
+  "id": "b26b332e0e",
+  "area": "marketing-management",
+  "question": "How do you calculate customer lifetime value, and how should the LTV-to-CAC ratio guide spend?"
+ },
+ {
+  "id": "6fa856065a",
+  "area": "healthcare-administration",
+  "question": "Which EHR systems have you worked with?"
+ },
+ {
+  "id": "ba170b7433",
+  "area": "marketing-management",
+  "question": "How would you measure brand equity for a consumer brand over time?"
+ },
+ {
+  "id": "46c44b2fec",
+  "area": "counseling",
+  "question": "What are the four components of the ASCA National Model?"
+ },
+ {
+  "id": "df17283275",
+  "area": "project-program-management",
+  "question": "Tell me about a time a project went wrong and what you did about it."
+ },
+ {
+  "id": "92f2500aff",
+  "area": "general-operations-management",
+  "question": "Suppose the board asks you to cut operating costs 10% this year without layoffs. Where would you start, and how would you bring the leadership team along?"
+ },
+ {
+  "id": "f43f8a4259",
+  "area": "social-work",
+  "question": "Are you planning to pursue your LCSW?"
+ },
+ {
+  "id": "93d68a3e58",
+  "area": "project-program-management",
+  "question": "Long term, are you more interested in running single projects or managing a program of related ones?"
+ },
+ {
+  "id": "90cdb281b8",
+  "area": "nonprofit-community-programs",
+  "question": "Tell me about a time you built trust with a community group or partner that was wary of your organization."
+ },
+ {
+  "id": "715f29ea66",
+  "area": "engineering-management",
+  "question": "Tell me about the most technically complex project you've worked on and why it was complex."
+ },
+ {
+  "id": "742ac5acec",
+  "area": "social-work",
+  "question": "If a teenager on your caseload disclosed that a parent had left them without food for days and begged you not to call anyone, how would you handle the conversation?"
+ },
+ {
+  "id": "497a02a971",
+  "area": "social-work",
+  "question": "Social workers are mandated reporters, and states word the threshold differently, such as 'reasonable cause to suspect' or 'reason to believe.' Do you need proof of abuse before you report, and who decides whether abuse actually happened?"
+ },
+ {
+  "id": "a06646d94a",
+  "area": "project-program-management",
+  "question": "How would you build a work breakdown structure for an office relocation?"
+ },
+ {
+  "id": "70a644d7e2",
+  "area": "engineering-management",
+  "question": "What happened to the team's attrition after you made those changes?"
+ },
+ {
+  "id": "29d3329be4",
+  "area": "counseling",
+  "question": "Tell me about an ethical dilemma you faced and how you handled it."
+ },
+ {
+  "id": "8aa4442247",
+  "area": "social-work",
+  "question": "What goes into a strengths-based assessment, and how does it differ from a deficits-focused intake?"
+ },
+ {
+  "id": "352629483c",
+  "area": "marketing-management",
+  "question": "What goes into a brand positioning statement, and how is it different from a tagline?"
+ },
+ {
+  "id": "61ef8f1d7a",
+  "area": "marketing-management",
+  "question": "Compare last-click, linear and time-decay attribution. Which channels does last-click tend to over-credit?"
+ },
+ {
+  "id": "3da40f3898",
+  "area": "general-operations-management",
+  "question": "How do you calculate inventory turnover, and what does a falling turn rate usually signal?"
+ },
+ {
+  "id": "876396a3db",
+  "area": "project-program-management",
+  "question": "Walk me through the critical path method. What does zero total float mean for an activity?"
+ },
+ {
+  "id": "83760b5e03",
+  "area": "social-work",
+  "question": "Walk me through how you developed a case plan for a client with complex needs."
+ },
+ {
+  "id": "ae4562ff80",
+  "area": "marketing-management",
+  "question": "Two executives want opposite positioning for the same launch. How would you resolve it?"
+ },
+ {
+  "id": "b2619f5b75",
+  "area": "law",
+  "question": "Leadership wants to launch a product next week, and you see a moderate regulatory risk. How would you frame your advice?"
+ },
+ {
+  "id": "093ee3be7c",
+  "area": "marketing-management",
+  "question": "Walk me through setting up e-commerce conversion tracking with GA4 and Google Tag Manager."
+ },
+ {
+  "id": "93ecc83e6f",
+  "area": "social-work",
+  "question": "Under the NASW Code, when may a social worker disclose confidential information without consent, and how much should be shared?"
+ },
+ {
+  "id": "c6e99ad522",
+  "area": "counseling",
+  "question": "What questions do you have about clinical supervision here?"
+ },
+ {
+  "id": "53338c9fa9",
+  "area": "marketing-management",
+  "question": "What was the CAC on that campaign?"
+ },
+ {
+  "id": "f2e19e747e",
+  "area": "product-management",
+  "question": "How do you set up an A/B test for a new checkout flow, and what determines the sample size you need?"
+ },
+ {
+  "id": "f5db6c94b1",
+  "area": "law",
+  "question": "What was the outcome of that motion?"
+ },
+ {
+  "id": "609cc651c8",
+  "area": "counseling",
+  "question": "What's the most challenging therapeutic skill you've had to develop?"
+ },
+ {
+  "id": "b250511f98",
+  "area": "social-work",
+  "question": "Walk me through the sections of a progress note in SOAP or DAP format."
+ },
+ {
+  "id": "5fd1638934",
+  "area": "engineering-management",
+  "question": "Tell me about a time you gave critical feedback to a senior engineer."
+ },
+ {
+  "id": "54bbff0f27",
+  "area": "engineering-management",
+  "question": "What would you like to know about how our engineering org is structured?"
+ },
+ {
+  "id": "2902659f6e",
+  "area": "counseling",
+  "question": "What's the difference between CBT and DBT, and for which presentations is DBT usually indicated?"
+ },
+ {
+  "id": "8b248b5fdb",
+  "area": "counseling",
+  "question": "How do you build rapport with a client who was court-mandated and doesn't want to be there?"
+ },
+ {
+  "id": "2e3fc361a2",
+  "area": "paralegal",
+  "question": "What's the difference between primary and secondary legal sources?"
+ },
+ {
+  "id": "4f4d379448",
+  "area": "engineering-management",
+  "question": "What project that you led are you most proud of, and why?"
+ },
+ {
+  "id": "11485b6fb1",
+  "area": "marketing-management",
+  "question": "Where do you see your marketing career in five years?"
+ },
+ {
+  "id": "d46f87b37f",
+  "area": "counseling",
+  "question": "Why did you choose counseling as a career?"
+ },
+ {
+  "id": "5135f63dc1",
+  "area": "project-program-management",
+  "question": "What's the difference between a risk and an issue?"
+ },
+ {
+  "id": "93622370fa",
+  "area": "marketing-management",
+  "question": "What's your most successful campaign, and what was your role in it?"
+ },
+ {
+  "id": "7e73c26047",
+  "area": "law",
+  "question": "If you discovered you had missed a discovery deadline, how would you tell the supervising partner and the client?"
+ },
+ {
+  "id": "f41dc19a39",
+  "area": "counseling",
+  "question": "What diversity and cultural competence training have you completed, and what did you take from it?"
+ },
+ {
+  "id": "a7a1601d87",
+  "area": "general-operations-management",
+  "question": "What drew you to general management instead of staying a functional specialist?"
+ },
+ {
+  "id": "68488d040a",
+  "area": "general-operations-management",
+  "question": "In the theory of constraints, what are the five focusing steps for dealing with a bottleneck?"
+ },
+ {
+  "id": "76d2a7b1e7",
+  "area": "project-program-management",
+  "question": "Are you a certified ScrumMaster or a PMP?"
+ },
+ {
+  "id": "b9bbe06f61",
+  "area": "law",
+  "question": "Tell me about a time your legal advice shaped a major business decision."
+ },
+ {
+  "id": "5d9e0ed3cf",
+  "area": "marketing-management",
+  "question": "If you found out a big ROAS jump last quarter had come from a tracking bug that double-counted conversions, how would you handle it with leadership?"
+ },
+ {
+  "id": "cb1f8944fb",
+  "area": "social-work",
+  "question": "If an adult client told you on a home visit that their partner had hit them last week but asked you not to tell anyone, how would you respond?"
+ },
+ {
+  "id": "7c42702d29",
+  "area": "marketing-management",
+  "question": "Which marketing channel do you find most interesting right now, and why?"
+ },
+ {
+  "id": "09ce0b3538",
+  "area": "general-operations-management",
+  "question": "What's the difference between a leading and a lagging KPI in operations? Give me one example of each."
+ },
+ {
+  "id": "e15f1dd243",
+  "area": "healthcare-administration",
+  "question": "Patient satisfaction scores dropped 15 points this quarter and the board wants answers next month. How would you respond?"
+ },
+ {
+  "id": "c8af430282",
+  "area": "healthcare-administration",
+  "question": "What drew you to a community hospital rather than a large health system?"
+ },
+ {
+  "id": "93fe05647f",
+  "area": "nonprofit-community-programs",
+  "question": "Tell me about a program you launched. What were the biggest challenges?"
+ },
+ {
+  "id": "354156dc51",
+  "area": "project-program-management",
+  "question": "What questions do you have about how our PMO works?"
+ },
+ {
+  "id": "161ed801c2",
+  "area": "general-operations-management",
+  "question": "Which ERP or MRP systems have you worked in day to day?"
+ },
+ {
+  "id": "ad902e6579",
+  "area": "paralegal",
+  "question": "Suppose you're a week out from trial and a key witness says they can't make their scheduled day. What would you do?"
+ },
+ {
+  "id": "67adb087b9",
+  "area": "engineering-management",
+  "question": "What's your management philosophy?"
+ },
+ {
+  "id": "1229bb61d1",
+  "area": "product-management",
+  "question": "What base salary range are you targeting?"
+ },
+ {
+  "id": "cd53ce96b3",
+  "area": "general-operations-management",
+  "question": "How would you describe your management philosophy?"
+ },
+ {
+  "id": "13f7c5de52",
+  "area": "paralegal",
+  "question": "What has your paralegal experience been so far?"
+ },
+ {
+  "id": "01bb82fb9f",
+  "area": "law",
+  "question": "Opposing counsel won't produce documents or meet and confer, and the partner wants to avoid the cost of motion practice. What do you do?"
+ },
+ {
+  "id": "2e2a2f4882",
+  "area": "counseling",
+  "question": "Which client populations are you most interested in working with?"
+ },
+ {
+  "id": "38af49717d",
+  "area": "healthcare-administration",
+  "question": "How do you calculate days in A/R, and what range would worry you for a physician practice?"
+ },
+ {
+  "id": "786c11b12d",
+  "area": "paralegal",
+  "question": "What's been your role in trial preparation?"
+ },
+ {
+  "id": "61bdd35a4e",
+  "area": "general-operations-management",
+  "question": "How large was the P&L you were accountable for in your last role?"
+ },
+ {
+  "id": "b7c6d8a693",
+  "area": "healthcare-administration",
+  "question": "What's your view on the shift toward value-based care?"
+ },
+ {
+  "id": "7222bd22b2",
+  "area": "law",
+  "question": "What belongs on a privilege log, and what's the risk if it's inadequate?"
+ },
+ {
+  "id": "1602448c59",
+  "area": "counseling",
+  "question": "What do the PHQ-9 and GAD-7 measure, and how do they fit into treatment planning?"
+ },
+ {
+  "id": "92fb4729ae",
+  "area": "counseling",
+  "question": "What are the stages of change, and how should a client's stage shape your first few sessions?"
+ },
+ {
+  "id": "74dd84d86a",
+  "area": "marketing-management",
+  "question": "If a platform privacy change suddenly wiped out half of your attributed conversions, how would you keep making budget decisions?"
+ },
+ {
+  "id": "819cd96fe9",
+  "area": "social-work",
+  "question": "Your supervisor tells you to close a case you believe the family still needs. What would you do?"
+ },
+ {
+  "id": "e43d3806fa",
+  "area": "engineering-management",
+  "question": "What team size would you most want to lead here, and why?"
+ },
+ {
+  "id": "d93459d279",
+  "area": "general-operations-management",
+  "question": "If you were out for two weeks with no notice, how would you want operations set up so things kept running?"
+ },
+ {
+  "id": "0f57497ca6",
+  "area": "healthcare-administration",
+  "question": "Nursing and the lab keep blaming each other for slow turnaround times. How would you resolve it?"
+ },
+ {
+  "id": "c180213b46",
+  "area": "healthcare-administration",
+  "question": "Our 30-day readmissions for heart failure and pneumonia are well above expected. What's the most that can cost us under CMS's Hospital Readmissions Reduction Program, and what usually drives readmissions like these?"
+ },
+ {
+  "id": "118395d877",
+  "area": "marketing-management",
+  "question": "How big was the budget you owned last year?"
+ },
+ {
+  "id": "c19a75dcf0",
+  "area": "marketing-management",
+  "question": "How would you design an incrementality test for a paid social channel?"
+ },
+ {
+  "id": "80c152aa9c",
+  "area": "healthcare-administration",
+  "question": "Why do you want to work in healthcare administration?"
+ },
+ {
+  "id": "32ea882a83",
+  "area": "law",
+  "question": "If a witness you were preparing for a deposition told you something that contradicted their earlier statement, how would you handle it?"
+ },
+ {
+  "id": "cb84835c7a",
+  "area": "project-program-management",
+  "question": "What kind of project are you most excited to take on next?"
+ },
+ {
+  "id": "f7dd013626",
+  "area": "marketing-management",
+  "question": "Why marketing, and why our brand?"
+ },
+ {
+  "id": "3c7d4db1fb",
+  "area": "counseling",
+  "question": "Suppose a parent demands to know everything their 16-year-old said in counseling. How would you handle it?"
+ },
+ {
+  "id": "e3f5d19328",
+  "area": "project-program-management",
+  "question": "Describe how you resolved a conflict between two people on your team."
+ },
+ {
+  "id": "ed4b0de36f",
+  "area": "marketing-management",
+  "question": "Halfway through a flight, your top campaign's CPA is 40% over target and the VP wants to pull it. What would you do?"
+ },
+ {
+  "id": "251049f7d9",
+  "area": "engineering-management",
+  "question": "Imagine you inherit a team that has missed its last three release dates and morale is low. What would you focus on in your first 30 days?"
+ },
+ {
+  "id": "3cfdfdbf18",
+  "area": "nonprofit-community-programs",
+  "question": "Are you comfortable working some evenings and Saturdays for community events?"
+ },
+ {
+  "id": "28bfa8e52d",
+  "area": "general-operations-management",
+  "question": "Explain the five steps of 5S."
+ },
+ {
+  "id": "58fdffe73d",
+  "area": "counseling",
+  "question": "What are your salary expectations?"
+ },
+ {
+  "id": "33ff3c20a6",
+  "area": "project-program-management",
+  "question": "How does three-point PERT estimation work, and what's the formula?"
+ },
+ {
+  "id": "2a7a01f911",
+  "area": "paralegal",
+  "question": "Imagine the firm switches case management software in the middle of trial prep. How would you keep things from falling through the cracks?"
+ },
+ {
+  "id": "2c8f15a332",
+  "area": "marketing-management",
+  "question": "Would you want this role fully remote, hybrid or on-site?"
+ },
+ {
+  "id": "5a8e053c62",
+  "area": "nonprofit-community-programs",
+  "question": "What's the biggest contribution you've made to a program?"
+ },
+ {
+  "id": "036db974d3",
+  "area": "general-operations-management",
+  "question": "How would you design a safety stock policy for a SKU with variable demand and an unreliable supplier lead time?"
+ },
+ {
+  "id": "29baf6f692",
+  "area": "social-work",
+  "question": "A client turns down the housing placement you spent weeks securing. What do you do?"
+ },
+ {
+  "id": "e98c8407a8",
+  "area": "healthcare-administration",
+  "question": "If you learned that a staff member had opened a well-known local patient's chart out of curiosity, what would you do?"
+ },
+ {
+  "id": "5c0ab9b473",
+  "area": "social-work",
+  "question": "Imagine your caseload jumps from 25 to 40 after a colleague leaves. How would you keep anything critical from slipping?"
+ },
+ {
+  "id": "bae3c496ce",
+  "area": "social-work",
+  "question": "You're asked to build a resource list for clients in a neighborhood where you have no relationships. How would you start?"
+ },
+ {
+  "id": "fdd72923de",
+  "area": "product-management",
+  "question": "What would you do if you inherited a product with almost no analytics instrumentation and a launch in six weeks?"
+ },
+ {
+  "id": "7cafb77ec4",
+  "area": "general-operations-management",
+  "question": "What are your salary expectations for this position?"
+ },
+ {
+  "id": "e0c35ffdd6",
+  "area": "product-management",
+  "question": "Explain what an API is to someone on the sales team who has never written code."
+ },
+ {
+  "id": "6f21046124",
+  "area": "product-management",
+  "question": "What metrics did that launch move, and by how much?"
+ },
+ {
+  "id": "e9694bc49c",
+  "area": "engineering-management",
+  "question": "How would you design a notification service that sends 50 million push and email notifications a day?"
+ },
+ {
+  "id": "e46912d3fd",
+  "area": "counseling",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "44682ed300",
+  "area": "project-program-management",
+  "question": "How large was the biggest budget you've been responsible for?"
+ },
+ {
+  "id": "6491549c35",
+  "area": "engineering-management",
+  "question": "How do you handle an underperformer who is well liked by the rest of the team?"
+ },
+ {
+  "id": "c694957cab",
+  "area": "healthcare-administration",
+  "question": "What salary range are you targeting?"
+ },
+ {
+  "id": "e7792b9478",
+  "area": "social-work",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "0f3af38608",
+  "area": "paralegal",
+  "question": "A frustrated client calls and demands to know whether they're going to win. How would you respond?"
+ },
+ {
+  "id": "f7d907b152",
+  "area": "engineering-management",
+  "question": "If two engineers were in open conflict over a design decision and it was stalling the sprint, how would you resolve it?"
+ },
+ {
+  "id": "8789d5cfc6",
+  "area": "social-work",
+  "question": "What drew you to social work?"
+ },
+ {
+  "id": "c493211170",
+  "area": "paralegal",
+  "question": "Are you able to stay late during trial weeks?"
+ },
+ {
+  "id": "a07664fcef",
+  "area": "project-program-management",
+  "question": "What is a power-interest grid, and how does it shape a stakeholder communication plan?"
+ },
+ {
+  "id": "aa82a7e673",
+  "area": "marketing-management",
+  "question": "Suppose leadership wants to move the whole budget into one channel you think is already saturated. What would you say?"
+ },
+ {
+  "id": "b0c588c182",
+  "area": "engineering-management",
+  "question": "Production defects doubled over two quarters. What are the usual root causes, and which process changes tend to address them?"
+ },
+ {
+  "id": "789f2d5734",
+  "area": "counseling",
+  "question": "Why do you want to work at this school in particular?"
+ },
+ {
+  "id": "9e8a75bc2c",
+  "area": "product-management",
+  "question": "How do you handle a senior executive who keeps pushing their pet feature to the top of the backlog?"
+ },
+ {
+  "id": "6497dd8485",
+  "area": "nonprofit-community-programs",
+  "question": "How do you handle a community member who distrusts our organization and won't return your calls?"
+ },
+ {
+  "id": "3b3559f93b",
+  "area": "law",
+  "question": "Tell me about a time you made a mistake on a matter and how you fixed it."
+ },
+ {
+  "id": "aaa3bf781f",
+  "area": "social-work",
+  "question": "What happened with that family after the case was closed?"
+ },
+ {
+  "id": "e6a211b31f",
+  "area": "engineering-management",
+  "question": "What factors go into a build-versus-buy decision for an internal platform?"
+ },
+ {
+  "id": "15282c89f0",
+  "area": "engineering-management",
+  "question": "Design a typeahead search box for a search engine."
+ },
+ {
+  "id": "bb96f82a95",
+  "area": "paralegal",
+  "question": "What are the key clauses to check in a standard nondisclosure agreement before it goes to the attorney for signature?"
+ },
+ {
+  "id": "d3f8157dea",
+  "area": "healthcare-administration",
+  "question": "How many FTEs reported to you at your last clinic?"
+ },
+ {
+  "id": "949fd33157",
+  "area": "counseling",
+  "question": "How did that group end up doing by the end of the semester?"
+ },
+ {
+  "id": "8ffe5694a3",
+  "area": "law",
+  "question": "What questions do you have about associate life or pro bono work here?"
+ },
+ {
+  "id": "f7e57684dd",
+  "area": "social-work",
+  "question": "What is a dual relationship, and why is it harder to avoid in a small rural community?"
+ },
+ {
+  "id": "854f22a9ab",
+  "area": "product-management",
+  "question": "In your opinion, what separates a great PM from a good one?"
+ },
+ {
+  "id": "8383435974",
+  "area": "nonprofit-community-programs",
+  "question": "According to the C3 Project, what are the core roles of a community health worker?"
+ },
+ {
+  "id": "75ddf0a609",
+  "area": "engineering-management",
+  "question": "Describe a time you pushed back on leadership on behalf of your team."
+ },
+ {
+  "id": "2329706811",
+  "area": "paralegal",
+  "question": "What salary are you looking for?"
+ },
+ {
+  "id": "6c621ee897",
+  "area": "marketing-management",
+  "question": "Tell me about a time a campaign underperformed and what you learned."
+ },
+ {
+  "id": "f409fb7b25",
+  "area": "product-management",
+  "question": "Imagine your user research and the quarterly revenue goal point in opposite directions. How would you decide what to build?"
+ },
+ {
+  "id": "b8a3beec52",
+  "area": "project-program-management",
+  "question": "What was your most successful project, and how did you measure success?"
+ },
+ {
+  "id": "f91a11a4ad",
+  "area": "engineering-management",
+  "question": "What total compensation are you expecting, including equity?"
+ },
+ {
+  "id": "3ab5a01c9e",
+  "area": "general-operations-management",
+  "question": "Gross margin held flat this year but the operating expense ratio climbed three points. What does that tell you about the business, and which line items usually drive it?"
+ },
+ {
+  "id": "58561f8a10",
+  "area": "project-program-management",
+  "question": "Tell me about your last project: the scope, the team size and the budget."
+ },
+ {
+  "id": "fce70599b6",
+  "area": "healthcare-administration",
+  "question": "Imagine the power goes out during peak flu season and the backup generator is struggling. Who do you call first, and what decisions would you make in the first hour?"
+ },
+ {
+  "id": "19a2b5570c",
+  "area": "counseling",
+  "question": "How would you distinguish an adjustment disorder from a normal stress response using DSM-5 criteria?"
+ },
+ {
+  "id": "5eb01b9073",
+  "area": "engineering-management",
+  "question": "What are DORA's software delivery metrics, such as deployment frequency, change lead time and change fail rate, and how can a team end up gaming them?"
+ },
+ {
+  "id": "ee73452587",
+  "area": "healthcare-administration",
+  "question": "What would you like to ask us about our strategic priorities?"
+ },
+ {
+  "id": "fb14bdc28a",
+  "area": "project-program-management",
+  "question": "A vendor tells you they'll be three weeks late on a deliverable that sits on the critical path. What do you do?"
+ },
+ {
+  "id": "2ee052aee4",
+  "area": "paralegal",
+  "question": "How would you set up a document review workflow for a large e-discovery production?"
+ },
+ {
+  "id": "a67ad7502f",
+  "area": "social-work",
+  "question": "What kind of supervision helps you do your best work?"
+ },
+ {
+  "id": "ea190fe824",
+  "area": "nonprofit-community-programs",
+  "question": "What areas does a health-related social needs screening usually cover?"
+ },
+ {
+  "id": "1f90ffaf3a",
+  "area": "law",
+  "question": "What are your long-term goals: partnership, in-house or public interest?"
+ },
+ {
+  "id": "c5bdf7d680",
+  "area": "paralegal",
+  "question": "How large was the document production on that case?"
+ },
+ {
+  "id": "420df2ed19",
+  "area": "project-program-management",
+  "question": "If a key stakeholder challenged your approach in front of the steering committee, how would you respond?"
+ },
+ {
+  "id": "90025c5de3",
+  "area": "nonprofit-community-programs",
+  "question": "What first got you interested in community work?"
+ },
+ {
+  "id": "04dfd85f95",
+  "area": "paralegal",
+  "question": "What questions do you have about the attorneys and team you'd be supporting?"
+ },
+ {
+  "id": "571020f056",
+  "area": "general-operations-management",
+  "question": "Demand jumps 50% overnight and looks like it will stay there, but your team is already at capacity and morale is low. How would you approach the first two weeks?"
+ },
+ {
+  "id": "d920535e2c",
+  "area": "product-management",
+  "question": "What's the difference between a leading and a lagging metric for a subscription product? Give me one of each."
+ },
+ {
+  "id": "46c9cf9bcd",
+  "area": "counseling",
+  "question": "Which theoretical orientation do you identify with most, and why?"
+ },
+ {
+  "id": "c1abcdcb35",
+  "area": "marketing-management",
+  "question": "How do you handle a creative director who won't change copy that keeps losing A/B tests?"
+ },
+ {
+  "id": "23c74d91ac",
+  "area": "product-management",
+  "question": "If the designer and the tech lead on your team disagree on a solution and the deadline is Friday, how would you resolve it?"
+ },
+ {
+  "id": "6528e7f1ea",
+  "area": "paralegal",
+  "question": "How do you stay accurate when you're logging and Bates-stamping thousands of pages?"
+ },
+ {
+  "id": "03167a50f3",
+  "area": "counseling",
+  "question": "If a client revealed that they had relapsed last weekend and hidden it from their probation officer, how would you respond in session?"
+ },
+ {
+  "id": "5c645cc5e8",
+  "area": "law",
+  "question": "Walk me through the elements of a breach of contract claim."
+ },
+ {
+  "id": "64dea73190",
+  "area": "healthcare-administration",
+  "question": "Are you available to take part in the administrator-on-call rotation?"
+ },
+ {
+  "id": "28f902de0c",
+  "area": "healthcare-administration",
+  "question": "One payer's denials doubled in a month and the billing team says it's the payer's fault. What would you do?"
+ },
+ {
+  "id": "46a835ec4c",
+  "area": "law",
+  "question": "How do you confirm a case is still good law before citing it, and what do the citator's warning flags mean?"
+ },
+ {
+  "id": "d27f94809c",
+  "area": "product-management",
+  "question": "What are the common pricing models for a B2B SaaS product, and when does each one fit?"
+ },
+ {
+  "id": "0a476bbb78",
+  "area": "general-operations-management",
+  "question": "How much decision-making authority do you need to be effective in a role like this?"
+ },
+ {
+  "id": "6622e9e931",
+  "area": "social-work",
+  "question": "What questions do you have about supervision and case consultation here?"
+ },
+ {
+  "id": "4cd381cfb8",
+  "area": "counseling",
+  "question": "Describe a disagreement you had with a supervisor and how it was resolved."
+ },
+ {
+  "id": "124d0f834e",
+  "area": "paralegal",
+  "question": "Have you worked in Clio, MyCase or another practice management system?"
+ },
+ {
+  "id": "8128f15022",
+  "area": "nonprofit-community-programs",
+  "question": "Are you planning to complete CHW certification within your first year?"
+ },
+ {
+  "id": "a281107836",
+  "area": "project-program-management",
+  "question": "How do you feel about traveling to client sites up to 25% of the time?"
+ },
+ {
+  "id": "2aab755089",
+  "area": "law",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "42ec209cc8",
+  "area": "nonprofit-community-programs",
+  "question": "Walk me through how to build a line-item budget for a 12-week after-school workshop series."
+ },
+ {
+  "id": "99c2567dee",
+  "area": "law",
+  "question": "What draws you to an in-house role rather than law firm practice?"
+ },
+ {
+  "id": "4bf2322d40",
+  "area": "paralegal",
+  "question": "Tell me about a time you managed multiple deadlines at once."
+ },
+ {
+  "id": "8ff8bb1bc7",
+  "area": "marketing-management",
+  "question": "Are you comfortable with occasional weekend work around product launches?"
+ },
+ {
+  "id": "114fe57699",
+  "area": "counseling",
+  "question": "Explain the core principles of motivational interviewing."
+ },
+ {
+  "id": "b31bee9b78",
+  "area": "healthcare-administration",
+  "question": "If a nurse came to you after a medication error that reached the patient but caused no harm, how would you handle it with the nurse and the family?"
+ },
+ {
+  "id": "31cb8059c4",
+  "area": "counseling",
+  "question": "How many clients were on your caseload during your internship?"
+ },
+ {
+  "id": "10829da4ea",
+  "area": "nonprofit-community-programs",
+  "question": "Suppose sign-ups for a free workshop are three times what your funding covers. How would you handle the waitlist fairly?"
+ },
+ {
+  "id": "9d34b52aff",
+  "area": "law",
+  "question": "Are you more interested in litigation or transactional work?"
+ },
+ {
+  "id": "3b363b837f",
+  "area": "product-management",
+  "question": "If engineering told you mid-sprint that a committed feature would take three times longer than estimated, how would you respond?"
+ },
+ {
+  "id": "82ff624200",
+  "area": "engineering-management",
+  "question": "Tell me about a mistake you made as a manager."
+ },
+ {
+  "id": "4c2a82fef7",
+  "area": "law",
+  "question": "What attracted you to our firm?"
+ },
+ {
+  "id": "93e0e5e881",
+  "area": "engineering-management",
+  "question": "Have you ever had to manage someone out? Walk me through it."
+ },
+ {
+  "id": "a8246f4d38",
+  "area": "marketing-management",
+  "question": "Which analytics and ad platforms have you used hands-on?"
+ },
+ {
+  "id": "8229955e7c",
+  "area": "healthcare-administration",
+  "question": "Tell me about a time you managed a conflict within your team."
+ },
+ {
+  "id": "1ece1b0b2e",
+  "area": "counseling",
+  "question": "A middle schooler tells you they've been thinking about killing themselves and makes you promise not to tell their parents. What do you do?"
+ },
+ {
+  "id": "90c7ee8e4c",
+  "area": "counseling",
+  "question": "A client invites you to their graduation party. What would you do?"
+ },
+ {
+  "id": "35ef0af58d",
+  "area": "healthcare-administration",
+  "question": "What does HIPAA's minimum necessary standard mean for front-desk and billing staff?"
+ },
+ {
+  "id": "e68fd62bf2",
+  "area": "social-work",
+  "question": "Do you hold a current LSW or LCSW license?"
+ },
+ {
+  "id": "484eaebff9",
+  "area": "nonprofit-community-programs",
+  "question": "Why do you want to work for this organization's mission?"
+ },
+ {
+  "id": "51b93701c8",
+  "area": "counseling",
+  "question": "Are you licensed as a professional counselor in this state?"
+ },
+ {
+  "id": "57b33949f8",
+  "area": "engineering-management",
+  "question": "If you discovered a senior engineer had been merging their own pull requests to get around code review, how would you handle it?"
+ },
+ {
+  "id": "094bce6ed1",
+  "area": "paralegal",
+  "question": "If you noticed after filing that an exhibit had gone out with a client's Social Security number unredacted, what would you do?"
+ },
+ {
+  "id": "8ab4fc8871",
+  "area": "law",
+  "question": "What's the difference between mediation and arbitration?"
+ },
+ {
+  "id": "e41eba90ca",
+  "area": "product-management",
+  "question": "How does the RICE prioritization framework work, and where does it tend to break down?"
+ },
+ {
+  "id": "7288568348",
+  "area": "nonprofit-community-programs",
+  "question": "Tell me about yourself and your work in community programs."
+ },
+ {
+  "id": "3ab7abeead",
+  "area": "product-management",
+  "question": "Why do you want to be a product manager at this company?"
+ },
+ {
+  "id": "257152892b",
+  "area": "healthcare-administration",
+  "question": "What was the outcome of that denial-reduction project?"
+ },
+ {
+  "id": "6d2209d3c8",
+  "area": "engineering-management",
+  "question": "What makes a one-on-one valuable, and how should it differ from a status meeting?"
+ },
+ {
+  "id": "2b0f4d6039",
+  "area": "law",
+  "question": "Are you comfortable with a 1,900-hour annual billable target?"
+ },
+ {
+  "id": "229dc912c4",
+  "area": "law",
+  "question": "If you realized the night before a filing deadline that a case cited in the brief had been overturned, what would you do?"
+ },
+ {
+  "id": "0574cba20f",
+  "area": "product-management",
+  "question": "Our team is in the office three days a week. Does that work for you?"
+ },
+ {
+  "id": "9c8521ceaa",
+  "area": "project-program-management",
+  "question": "Which tools have you used to plan and track projects, such as MS Project, Jira or Smartsheet?"
+ },
+ {
+  "id": "44d4f93eb3",
+  "area": "nonprofit-community-programs",
+  "question": "This role serves a mostly Spanish-speaking community. Are you fluent in Spanish?"
+ },
+ {
+  "id": "5410a5f22b",
+  "area": "marketing-management",
+  "question": "Have you managed freelancers or agencies? How did you keep the quality up?"
+ },
+ {
+  "id": "e3dc0a2282",
+  "area": "law",
+  "question": "What's the difference between attorney-client privilege and the work-product doctrine?"
+ },
+ {
+  "id": "c5b3587eb0",
+  "area": "product-management",
+  "question": "Have you ever had to say no to a senior stakeholder's feature request? What happened?"
+ },
+ {
+  "id": "d1685d4b8b",
+  "area": "nonprofit-community-programs",
+  "question": "What does health equity mean to you?"
+ },
+ {
+  "id": "2390bd494d",
+  "area": "project-program-management",
+  "question": "If you learned a team member had been reporting their tasks as green when they were actually blocked, how would you handle it?"
+ },
+ {
+  "id": "c7b69cd9c3",
+  "area": "paralegal",
+  "question": "You realize a deadline was entered wrong on the firm calendar and it's actually tomorrow. What do you do?"
+ },
+ {
+  "id": "fa499a67f6",
+  "area": "marketing-management",
+  "question": "What salary range are you looking for?"
+ },
+ {
+  "id": "94fc11d7b0",
+  "area": "project-program-management",
+  "question": "What are the Scrum events, and what are their maximum timeboxes for a one-month sprint?"
+ },
+ {
+  "id": "1e63af0c40",
+  "area": "nonprofit-community-programs",
+  "question": "Which tools have you used to track participants and outcomes?"
+ },
+ {
+  "id": "5f16fbfbad",
+  "area": "general-operations-management",
+  "question": "What questions do you have for me about the business or the leadership team?"
+ },
+ {
+  "id": "d673c13dad",
+  "area": "engineering-management",
+  "question": "Why do you want the engineering management track rather than a staff or principal engineer path?"
+ },
+ {
+  "id": "d00971220c",
+  "area": "general-operations-management",
+  "question": "Tell me about a time you improved an underperforming process. What were the numbers before and after?"
+ },
+ {
+  "id": "566db09e12",
+  "area": "social-work",
+  "question": "Suppose you run into a current client at a community event in the small town where you both live. How would you handle it?"
+ },
+ {
+  "id": "e470b20b1b",
+  "area": "law",
+  "question": "Suppose the head of sales wants to sign a customer contract today with uncapped indemnity. How would you advise them?"
+ },
+ {
+  "id": "f6b54846ef",
+  "area": "law",
+  "question": "What's the difference between an indemnification clause and a limitation of liability clause?"
+ },
+ {
+  "id": "ecb7c95be2",
+  "area": "general-operations-management",
+  "question": "Walk me through the biggest operational crisis you've had to manage."
+ },
+ {
+  "id": "8abb435c01",
+  "area": "paralegal",
+  "question": "Are you interested in earning a credential such as NALA's Certified Paralegal?"
+ },
+ {
+  "id": "47bfb27850",
+  "area": "paralegal",
+  "question": "What's the difference between interrogatories, requests for production and requests for admission?"
+ },
+ {
+  "id": "7aa012a84a",
+  "area": "paralegal",
+  "question": "What goes into a trial notebook?"
+ },
+ {
+  "id": "a78f7df37b",
+  "area": "engineering-management",
+  "question": "How hands-on in the code do you want to be in this role?"
+ },
+ {
+  "id": "ed0fefa542",
+  "area": "product-management",
+  "question": "How big was the team you worked with on that product?"
+ },
+ {
+  "id": "caf4c11894",
+  "area": "law",
+  "question": "Under Rule 1.7, when does a concurrent conflict of interest exist, and under what conditions can you still take the representation?"
+ },
+ {
+  "id": "aa81a3638c",
+  "area": "general-operations-management",
+  "question": "How many direct and indirect reports did you have at your last company?"
+ },
+ {
+  "id": "4680c70ba8",
+  "area": "social-work",
+  "question": "What experience do you have working with this population?"
+ },
+ {
+  "id": "5508949885",
+  "area": "nonprofit-community-programs",
+  "question": "Have you written or contributed to a grant proposal? What was the outcome?"
+ },
+ {
+  "id": "b8a7cfa3c9",
+  "area": "product-management",
+  "question": "A competitor just launched a free version of our core feature. How would you respond?"
+ },
+ {
+  "id": "d0a4c44906",
+  "area": "engineering-management",
+  "question": "How many engineers reported to you in your last role?"
+ },
+ {
+  "id": "95dd5fa676",
+  "area": "product-management",
+  "question": "Weekly active users dropped 10% week over week. Walk me through how you'd diagnose it."
+ },
+ {
+  "id": "84749f9d99",
+  "area": "social-work",
+  "question": "How do you feel about the amount of documentation this job requires?"
+ },
+ {
+  "id": "37909b9af5",
+  "area": "social-work",
+  "question": "Describe an ethical dilemma you faced in practice and how you resolved it."
+ },
+ {
+  "id": "fde28dfff1",
+  "area": "product-management",
+  "question": "Suppose an experiment shows a significant lift in conversion but a small drop in 30-day retention. Would you ship it?"
+ },
+ {
+  "id": "86f51b68d0",
+  "area": "general-operations-management",
+  "question": "Are you open to relocating to our regional distribution hub?"
+ },
+ {
+  "id": "dc9cc36a72",
+  "area": "engineering-management",
+  "question": "Suppose you had to grow the team from 5 to 15 engineers in a year. How would you change the team structure and your own role?"
+ },
+ {
+  "id": "e28f85c14a",
+  "area": "nonprofit-community-programs",
+  "question": "How would you design an outreach plan to reach families with limited English proficiency in a neighborhood that's new to our organization?"
+ },
+ {
+  "id": "2c43de212e",
+  "area": "general-operations-management",
+  "question": "Describe a decision you made with incomplete information and how it turned out."
+ },
+ {
+  "id": "b494451098",
+  "area": "law",
+  "question": "How do you handle a client who insists on a litigation strategy you think is a mistake?"
+ },
+ {
+  "id": "4a2f7e88fd",
+  "area": "healthcare-administration",
+  "question": "Tell me about a successful project you led in healthcare."
+ },
+ {
+  "id": "580c390d06",
+  "area": "product-management",
+  "question": "What's your favorite product, and why?"
+ },
+ {
+  "id": "1f698abc3f",
+  "area": "nonprofit-community-programs",
+  "question": "Are there any groups you would feel uncomfortable working with?"
+ },
+ {
+  "id": "493ba0a31b",
+  "area": "product-management",
+  "question": "Estimate how many ride-share trips happen in a large US city on a typical weekday."
+ },
+ {
+  "id": "774ccf6039",
+  "area": "general-operations-management",
+  "question": "Tell me about yourself and your operations background."
+ },
+ {
+  "id": "2e08d9518d",
+  "area": "paralegal",
+  "question": "If an attorney asked you to change the date on a document so it looked like it had been sent earlier, how would you handle it?"
+ },
+ {
+  "id": "e32e9c7cb4",
+  "area": "social-work",
+  "question": "How do you handle a disagreement with a client's psychiatrist about the treatment plan?"
+ },
+ {
+  "id": "ae4358c528",
+  "area": "project-program-management",
+  "question": "As a scrum master, what would you do if the product owner kept adding work to the sprint after planning?"
+ },
+ {
+  "id": "0c56c8df35",
+  "area": "healthcare-administration",
+  "question": "How would you structure a phased EHR rollout across a multi-site clinic group?"
+ }
+]

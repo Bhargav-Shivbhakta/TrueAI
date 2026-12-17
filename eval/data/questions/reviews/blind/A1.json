@@ -1,0 +1,2082 @@
+[
+ {
+  "id": "444d14e872",
+  "area": "database-administration",
+  "question": "If a developer had accidentally run a DELETE without a WHERE clause on production, how would you get the data back?"
+ },
+ {
+  "id": "7040b0158d",
+  "area": "it_devops",
+  "question": "Have you written Helm charts from scratch, or mostly edited existing ones?"
+ },
+ {
+  "id": "c8b95f6515",
+  "area": "ai_ml",
+  "question": "What's the difference between offline and online evaluation for a ranking model, and why can they disagree?"
+ },
+ {
+  "id": "9e25828598",
+  "area": "data",
+  "question": "Describe a time a stakeholder pushed back on your numbers."
+ },
+ {
+  "id": "cbc9cb835d",
+  "area": "it-support-sysadmin",
+  "question": "Explain what Group Policy is and the order in which GPOs are applied."
+ },
+ {
+  "id": "46ebcab596",
+  "area": "it_devops",
+  "question": "What are your salary expectations for this role?"
+ },
+ {
+  "id": "507478ad76",
+  "area": "mobile-development",
+  "question": "What are you hoping to learn in your next role?"
+ },
+ {
+  "id": "0fa010d9dd",
+  "area": "it-support-sysadmin",
+  "question": "Imagine a user insists on keeping local admin rights on their workstation. How would you handle that conversation?"
+ },
+ {
+  "id": "5a2cb3cbb2",
+  "area": "data-engineering",
+  "question": "How would you design a pipeline that ingests clickstream events from Kafka and makes them queryable in the warehouse within five minutes?"
+ },
+ {
+  "id": "ddfbcadf68",
+  "area": "cybersecurity",
+  "question": "Why is shutting down a compromised server often the wrong first move?"
+ },
+ {
+  "id": "9c02c219e0",
+  "area": "database-administration",
+  "question": "Imagine an analyst requests read access to a table that holds Social Security numbers. How would you handle it?"
+ },
+ {
+  "id": "83f97ae32d",
+  "area": "actuarial",
+  "question": "What do you think is the biggest challenge facing the insurance industry right now?"
+ },
+ {
+  "id": "bdd20d2ef2",
+  "area": "actuarial",
+  "question": "Tell me about a time you explained a technical result to a non-technical audience."
+ },
+ {
+  "id": "7af72e0c92",
+  "area": "data-engineering",
+  "question": "Describe the data model you designed for the inventory warehouse on your resume."
+ },
+ {
+  "id": "370a85803d",
+  "area": "ai_ml",
+  "question": "What are your salary expectations for an ML engineer at this level?"
+ },
+ {
+  "id": "e513a8ca83",
+  "area": "actuarial",
+  "question": "What does a credibility factor do in ratemaking?"
+ },
+ {
+  "id": "4e46a77bd3",
+  "area": "data-engineering",
+  "question": "Imagine the analysts tell you the warehouse bill doubled this month. Where would you look?"
+ },
+ {
+  "id": "972f6e2d5b",
+  "area": "ai_ml",
+  "question": "Walk me through a model you took from prototype to production."
+ },
+ {
+  "id": "3e1ce2da7c",
+  "area": "data-engineering",
+  "question": "What's your favorite orchestration tool, and what do you dislike about it?"
+ },
+ {
+  "id": "d122b00927",
+  "area": "mobile-development",
+  "question": "If crash reports spiked right after a release that had already rolled out to 20% of users, what would you do?"
+ },
+ {
+  "id": "d0811bc9b3",
+  "area": "mobile-development",
+  "question": "Describe a time you had to keep supporting an old OS version longer than you wanted."
+ },
+ {
+  "id": "4dfecfd50e",
+  "area": "it-support-sysadmin",
+  "question": "What PowerShell cmdlet would you use to find a user's last logon in Active Directory, and why can the LastLogon value differ between domain controllers?"
+ },
+ {
+  "id": "e72367845a",
+  "area": "software",
+  "question": "Say you inherit a service with no tests and need to change its billing logic. Where do you start?"
+ },
+ {
+  "id": "c5b9b97562",
+  "area": "software",
+  "question": "Suppose a migration you shipped last night left rows missing from the orders table this morning. What do you do first?"
+ },
+ {
+  "id": "ec318711ae",
+  "area": "software",
+  "question": "What does a healthy code review culture look like to you?"
+ },
+ {
+  "id": "39212422c0",
+  "area": "database-administration",
+  "question": "What's the trade-off between synchronous and asynchronous replication?"
+ },
+ {
+  "id": "abfdb4667a",
+  "area": "qa",
+  "question": "What drew you to quality engineering?"
+ },
+ {
+  "id": "98db92e6d1",
+  "area": "qa",
+  "question": "How would you get developers to write more of their own tests?"
+ },
+ {
+  "id": "4458b1d2a6",
+  "area": "database-administration",
+  "question": "Have you set up Always On Availability Groups yourself?"
+ },
+ {
+  "id": "bb9047ca5d",
+  "area": "actuarial",
+  "question": "If your manager wanted to use a pricing assumption you believed was too optimistic, how would you raise it?"
+ },
+ {
+  "id": "8f1a4db46d",
+  "area": "it-support-sysadmin",
+  "question": "What would you do if you couldn't solve a ticket and the senior admin was out for the day?"
+ },
+ {
+  "id": "b15995961b",
+  "area": "mobile-development",
+  "question": "How does ARC work, and how does capturing [weak self] in a closure break a retain cycle?"
+ },
+ {
+  "id": "9df24ee315",
+  "area": "software",
+  "question": "When would you add an index to a table, and what does it cost you on writes?"
+ },
+ {
+  "id": "156d828fd9",
+  "area": "it-support-sysadmin",
+  "question": "How many users and endpoints did that environment have?"
+ },
+ {
+  "id": "2956d9f5ed",
+  "area": "cybersecurity",
+  "question": "Walk me through the most interesting finding from a pentest you ran."
+ },
+ {
+  "id": "71dfbb0b7d",
+  "area": "cybersecurity",
+  "question": "Tell me about an incident you investigated from the first alert through to closure."
+ },
+ {
+  "id": "36e1783773",
+  "area": "it_devops",
+  "question": "What would you do if you kept getting paged at 3 a.m. by an alert that never turns out to need action?"
+ },
+ {
+  "id": "6f3f1adef7",
+  "area": "qa",
+  "question": "Do you prefer Playwright or Cypress, and why?"
+ },
+ {
+  "id": "6faf61d769",
+  "area": "it-support-sysadmin",
+  "question": "If a file server's system drive hit 98% and the alerts kept firing, how would you free up space safely?"
+ },
+ {
+  "id": "2f4c3b14c2",
+  "area": "software",
+  "question": "Your tech lead wants to break the monolith into microservices next quarter and you think it's premature. What do you say?"
+ },
+ {
+  "id": "0febb5f948",
+  "area": "database-administration",
+  "question": "What's your view on PostgreSQL versus SQL Server for a new OLTP application?"
+ },
+ {
+  "id": "c2247d1ff7",
+  "area": "data-science",
+  "question": "How would you calculate the sample size needed to detect a 2% relative lift in conversion?"
+ },
+ {
+  "id": "8d6d40a764",
+  "area": "database-administration",
+  "question": "Are you legally authorized to work in the United States?"
+ },
+ {
+  "id": "1d344c6aaf",
+  "area": "database-administration",
+  "question": "What kind of work would you like to grow into over the next few years?"
+ },
+ {
+  "id": "e8cf18ad4f",
+  "area": "database-administration",
+  "question": "How large was the biggest database you've managed?"
+ },
+ {
+  "id": "1cdfe7cdb7",
+  "area": "data-engineering",
+  "question": "If a source system started sending personal data you weren't supposed to receive, how would you respond?"
+ },
+ {
+  "id": "454d24ba8b",
+  "area": "actuarial",
+  "question": "How many policies were in the data set for that analysis?"
+ },
+ {
+  "id": "a892f86526",
+  "area": "data-engineering",
+  "question": "How do you handle a request to backfill three years of data on a cluster that's already near capacity?"
+ },
+ {
+  "id": "145a038d15",
+  "area": "mobile-development",
+  "question": "How do you handle a designer's mockup that ignores platform conventions like the iOS swipe-back gesture?"
+ },
+ {
+  "id": "9e4f4a0606",
+  "area": "data-engineering",
+  "question": "Are you comfortable being paged for pipeline failures outside business hours?"
+ },
+ {
+  "id": "250cea199b",
+  "area": "data-science",
+  "question": "What would you do if two analyses of the same question reached opposite conclusions?"
+ },
+ {
+  "id": "c5e0687200",
+  "area": "network-engineering",
+  "question": "Tell me about the toughest network outage you've troubleshot."
+ },
+ {
+  "id": "2b9b0933aa",
+  "area": "it-support-sysadmin",
+  "question": "How would you set up backups for a file server so you can restore any day's version from the last month?"
+ },
+ {
+  "id": "abc10c620a",
+  "area": "actuarial",
+  "question": "Imagine an underwriter asks why their indicated rate increase came out lower than expected. How would you explain it to them?"
+ },
+ {
+  "id": "f0f14d8d89",
+  "area": "actuarial",
+  "question": "If you roll two fair dice, what's the probability the sum is 7, and what's the expected value of the sum?"
+ },
+ {
+  "id": "bdddd2c5b3",
+  "area": "data",
+  "question": "Which BI tool do you prefer, Tableau, Power BI or Looker, and why?"
+ },
+ {
+  "id": "7bf7e7e618",
+  "area": "data",
+  "question": "If you discovered that a KPI you reported last quarter was double-counting refunds, what would you do?"
+ },
+ {
+  "id": "16bd3d48aa",
+  "area": "network-engineering",
+  "question": "Do you think it's better to standardize on a single network vendor or run a mix of vendors?"
+ },
+ {
+  "id": "65d347fe45",
+  "area": "software",
+  "question": "If a reviewer blocked your pull request over a style choice you disagree with, how would you respond?"
+ },
+ {
+  "id": "24aebbc947",
+  "area": "it-support-sysadmin",
+  "question": "In your opinion, what separates a great help desk technician from an average one?"
+ },
+ {
+  "id": "06a1de7a3a",
+  "area": "data-science",
+  "question": "Are you able to work from our New York office two days a week?"
+ },
+ {
+  "id": "708dc76fc1",
+  "area": "it_devops",
+  "question": "What's the difference between an SLI, an SLO and an SLA?"
+ },
+ {
+  "id": "9378d44597",
+  "area": "cybersecurity",
+  "question": "How would you design logging so the SOC can detect lateral movement in a Windows domain?"
+ },
+ {
+  "id": "56f00391a6",
+  "area": "network-engineering",
+  "question": "Which certifications do you hold, like the CCNA or CCNP?"
+ },
+ {
+  "id": "f51dec9baa",
+  "area": "it_devops",
+  "question": "How would you design a CI/CD pipeline that builds a container image once and promotes the same artifact from staging to production?"
+ },
+ {
+  "id": "41a5fb87e5",
+  "area": "qa",
+  "question": "Tell me about a bug that slipped past you into production."
+ },
+ {
+  "id": "7f3957a625",
+  "area": "data",
+  "question": "Write a query that returns each customer's most recent order."
+ },
+ {
+  "id": "15414fc0dd",
+  "area": "it_devops",
+  "question": "What was the root cause of that outage, and what changed afterward?"
+ },
+ {
+  "id": "e0114fc7f4",
+  "area": "data",
+  "question": "What drew you to analytics rather than data science or engineering?"
+ },
+ {
+  "id": "fdb66a17a0",
+  "area": "data",
+  "question": "What's your opinion on self-serve dashboards for non-technical teams?"
+ },
+ {
+  "id": "220a2df678",
+  "area": "data-engineering",
+  "question": "If an upstream team renamed a column without telling anyone and your nightly job failed, what would you do?"
+ },
+ {
+  "id": "e9eae2f2c7",
+  "area": "data-science",
+  "question": "Walk me through an experiment you designed, from hypothesis to decision."
+ },
+ {
+  "id": "21fff162e9",
+  "area": "it_devops",
+  "question": "What would you most want to learn in your first year on our platform team?"
+ },
+ {
+  "id": "e0c0ac1c5e",
+  "area": "data-science",
+  "question": "What's the difference between a p-value and the probability that the null hypothesis is true?"
+ },
+ {
+  "id": "188ee60153",
+  "area": "data-science",
+  "question": "Tell me about a time a model you built never got used."
+ },
+ {
+  "id": "c40e5b6b46",
+  "area": "data-engineering",
+  "question": "Explain a Type 2 slowly changing dimension and how you'd implement it for customer addresses."
+ },
+ {
+  "id": "86be21b527",
+  "area": "cybersecurity",
+  "question": "Describe a time you explained a security risk to managers without a technical background."
+ },
+ {
+  "id": "054d1ca2d6",
+  "area": "data",
+  "question": "What chart would you use to show retention by signup cohort, and why?"
+ },
+ {
+  "id": "1d8f571c21",
+  "area": "network-engineering",
+  "question": "Are you comfortable doing after-hours maintenance windows a couple of times a month?"
+ },
+ {
+  "id": "946229a2cc",
+  "area": "qa",
+  "question": "What's the difference between verification and validation?"
+ },
+ {
+  "id": "d040c312eb",
+  "area": "ai_ml",
+  "question": "Suppose an LLM feature you shipped starts quoting customers the wrong product prices. How would you respond?"
+ },
+ {
+  "id": "2def7a452e",
+  "area": "data-science",
+  "question": "How does a random forest reduce variance compared with a single decision tree?"
+ },
+ {
+  "id": "76b23adbcc",
+  "area": "qa",
+  "question": "What's your notice period at your current job?"
+ },
+ {
+  "id": "ced1ae1b06",
+  "area": "ai_ml",
+  "question": "Have you fine-tuned a large language model, with LoRA or full fine-tuning?"
+ },
+ {
+  "id": "32367c809b",
+  "area": "network-engineering",
+  "question": "A branch office reports that video calls get choppy every afternoon. Where would you start?"
+ },
+ {
+  "id": "b09cdfac56",
+  "area": "database-administration",
+  "question": "Why can out-of-date statistics make the optimizer choose a bad execution plan?"
+ },
+ {
+  "id": "4107f93326",
+  "area": "database-administration",
+  "question": "How many instances were in that estate?"
+ },
+ {
+  "id": "9cfa4f1983",
+  "area": "it-support-sysadmin",
+  "question": "What's the difference between a router, a switch and a hub?"
+ },
+ {
+  "id": "cf2a9dd743",
+  "area": "actuarial",
+  "question": "What was the outcome of that reserving project?"
+ },
+ {
+  "id": "9627d46920",
+  "area": "mobile-development",
+  "question": "How much notice do you need to give your current employer?"
+ },
+ {
+  "id": "1142429e34",
+  "area": "database-administration",
+  "question": "What's the difference between a clustered and a non-clustered index?"
+ },
+ {
+  "id": "fe8b6d50b9",
+  "area": "qa",
+  "question": "How would you test a REST endpoint that creates a user account?"
+ },
+ {
+  "id": "9984b2c043",
+  "area": "it-support-sysadmin",
+  "question": "Walk me through the laptop imaging process you set up that's listed on your resume."
+ },
+ {
+  "id": "0d85728fa1",
+  "area": "data-engineering",
+  "question": "What would you do if a stakeholder asked for real-time data but the use case only needs a daily refresh?"
+ },
+ {
+  "id": "849a0fba43",
+  "area": "data-engineering",
+  "question": "Will you now or in the future require visa sponsorship to work for us?"
+ },
+ {
+  "id": "2f3d92dbd1",
+  "area": "software",
+  "question": "How would you design a rate limiter for a public API that takes 50,000 requests per second?"
+ },
+ {
+  "id": "6008952cec",
+  "area": "cybersecurity",
+  "question": "During a pentest, suppose you came across what looks like customer card data on an open file share. How would you handle it?"
+ },
+ {
+  "id": "38dba81486",
+  "area": "data-science",
+  "question": "Why are you interested in our data science group?"
+ },
+ {
+  "id": "3a5953b9c3",
+  "area": "data-science",
+  "question": "Describe a time you had to present a null result to leadership."
+ },
+ {
+  "id": "b57b4739c5",
+  "area": "database-administration",
+  "question": "A query that ran in two seconds yesterday now takes two minutes. How would you figure out why?"
+ },
+ {
+  "id": "71f856b368",
+  "area": "it_devops",
+  "question": "If you discovered that a teammate had pushed an AWS access key to a public repo last week, what would you do first?"
+ },
+ {
+  "id": "cfa011ed80",
+  "area": "actuarial",
+  "question": "Which practice area interests you most: property and casualty, life, health or retirement?"
+ },
+ {
+  "id": "1c4109c25d",
+  "area": "ai_ml",
+  "question": "If you found out the validation set for a model you'd just shipped overlapped with the training data, what would you do?"
+ },
+ {
+  "id": "5bfdc71c6c",
+  "area": "cybersecurity",
+  "question": "How do you handle a queue of 500 alerts at the start of your shift?"
+ },
+ {
+  "id": "247ff2337b",
+  "area": "actuarial",
+  "question": "What factors would you consider when pricing a new insurance product for smartphones?"
+ },
+ {
+  "id": "0df96e6262",
+  "area": "database-administration",
+  "question": "If a database is in the SIMPLE recovery model, can you restore it to a specific point in time? Why or why not?"
+ },
+ {
+  "id": "63fe6596bd",
+  "area": "data",
+  "question": "If your manager asked you to leave an unflattering metric out of the board deck, how would you respond?"
+ },
+ {
+  "id": "1d423a7aa2",
+  "area": "qa",
+  "question": "Have you set up tests to run in a CI pipeline like GitHub Actions or Jenkins?"
+ },
+ {
+  "id": "ffd1bda74a",
+  "area": "data",
+  "question": "What kinds of business problems do you find most interesting to analyze?"
+ },
+ {
+  "id": "8800c9c7be",
+  "area": "data-engineering",
+  "question": "How do table formats like Iceberg or Delta Lake handle schema evolution and concurrent writes?"
+ },
+ {
+  "id": "d37f269910",
+  "area": "qa",
+  "question": "If the product manager wanted to release with a known medium-severity bug, how would you respond?"
+ },
+ {
+  "id": "b479f1e3a3",
+  "area": "data",
+  "question": "Imagine you're presenting results tomorrow morning and tonight you found a bug in one of your joins. What do you do?"
+ },
+ {
+  "id": "5e4022dee4",
+  "area": "actuarial",
+  "question": "Why would you rather work at a consulting firm than at an insurance carrier?"
+ },
+ {
+  "id": "74aff48076",
+  "area": "software",
+  "question": "Given an array of integers and a target, return the indices of the two numbers that add up to the target in better than O(n\u00b2) time."
+ },
+ {
+  "id": "1bff32e8a2",
+  "area": "software",
+  "question": "Why do you want to join our backend team in particular?"
+ },
+ {
+  "id": "b2c2aa8108",
+  "area": "it-support-sysadmin",
+  "question": "A user calls and says the internet is down, but everyone around them is working fine. How would you troubleshoot it?"
+ },
+ {
+  "id": "cd79d92b37",
+  "area": "data-science",
+  "question": "Would you rather sit on a product analytics team or a modeling team?"
+ },
+ {
+  "id": "1ede46ba54",
+  "area": "ai_ml",
+  "question": "How do you decide when a model just needs retraining and when it needs a redesign?"
+ },
+ {
+  "id": "8deea053f4",
+  "area": "software",
+  "question": "Imagine p99 latency on the checkout service doubles after a deploy but nothing is erroring. How would you track it down?"
+ },
+ {
+  "id": "c31dd639a0",
+  "area": "data",
+  "question": "Tell me about an analysis that turned out to be wrong and how the mistake was caught."
+ },
+ {
+  "id": "d9a148bf59",
+  "area": "data-science",
+  "question": "Machine A makes 60% of the bulbs with a 2% defect rate and machine B makes 40% with a 5% defect rate. Given a defective bulb, what's the probability it came from B?"
+ },
+ {
+  "id": "27d132d988",
+  "area": "network-engineering",
+  "question": "How many sites were on the WAN you supported?"
+ },
+ {
+  "id": "cc2d48d527",
+  "area": "data-science",
+  "question": "Say you're asked to forecast demand for a product that launched two weeks ago. How would you approach it?"
+ },
+ {
+  "id": "2b6b3fa61f",
+  "area": "actuarial",
+  "question": "Do you have any questions for us about our exam support program?"
+ },
+ {
+  "id": "84f358b3cb",
+  "area": "qa",
+  "question": "Which matters more to you, finding bugs or preventing them?"
+ },
+ {
+  "id": "dbd14e6a1a",
+  "area": "ai_ml",
+  "question": "Implement softmax in NumPy so it doesn't overflow for large logits."
+ },
+ {
+  "id": "9a9bc41c93",
+  "area": "network-engineering",
+  "question": "How do you decide when to escalate a circuit problem to the carrier?"
+ },
+ {
+  "id": "0c082840ed",
+  "area": "actuarial",
+  "question": "What is the angle between the hour and minute hands of a clock at 3:15?"
+ },
+ {
+  "id": "b583e35463",
+  "area": "cybersecurity",
+  "question": "What's the difference between encryption and hashing?"
+ },
+ {
+  "id": "3b1b584078",
+  "area": "mobile-development",
+  "question": "Say product wants a feature on iOS and Android at the same time but you only know one platform well. How would you approach it?"
+ },
+ {
+  "id": "cf5386c206",
+  "area": "ai_ml",
+  "question": "Imagine your GPU budget is cut in half halfway through a project. How would you adjust the training plan?"
+ },
+ {
+  "id": "363df03f01",
+  "area": "network-engineering",
+  "question": "Describe a network task you automated with Python or Ansible."
+ },
+ {
+  "id": "ac9455bb4e",
+  "area": "data-engineering",
+  "question": "What causes data skew in a Spark join, and how does salting help?"
+ },
+ {
+  "id": "4677f944e5",
+  "area": "cybersecurity",
+  "question": "Are you willing to work overnight shifts in our 24/7 SOC?"
+ },
+ {
+  "id": "aab9163ded",
+  "area": "qa",
+  "question": "Suppose a developer closes your bug as 'works as designed' and you disagree. How would you handle it?"
+ },
+ {
+  "id": "5b7da888ba",
+  "area": "data-science",
+  "question": "What compensation are you looking for?"
+ },
+ {
+  "id": "d5258ef8a8",
+  "area": "it-support-sysadmin",
+  "question": "Are you able to work a rotating shift that includes some evenings?"
+ },
+ {
+  "id": "15928d76cf",
+  "area": "it_devops",
+  "question": "Name the four golden signals of monitoring and explain what saturation tells you that latency doesn't."
+ },
+ {
+  "id": "0c1e5218b0",
+  "area": "actuarial",
+  "question": "What would you do if you found a calculation error in a report that had already gone to a client?"
+ },
+ {
+  "id": "71272499b2",
+  "area": "qa",
+  "question": "What is contract testing, and when is it a better choice than end-to-end tests between microservices?"
+ },
+ {
+  "id": "5a13606107",
+  "area": "database-administration",
+  "question": "What would you do if you were asked to move an on-prem SQL Server to the cloud with less than an hour of downtime?"
+ },
+ {
+  "id": "9a63483478",
+  "area": "mobile-development",
+  "question": "What's your opinion of cross-platform frameworks like Flutter and React Native?"
+ },
+ {
+  "id": "622f274403",
+  "area": "it-support-sysadmin",
+  "question": "What happened after you escalated that ticket to tier 2?"
+ },
+ {
+  "id": "4372b64071",
+  "area": "ai_ml",
+  "question": "What is training-serving skew, and how can a feature store help prevent it?"
+ },
+ {
+  "id": "4d36c44bbf",
+  "area": "network-engineering",
+  "question": "Do you think a network engineer today needs to know Python?"
+ },
+ {
+  "id": "5a6426f579",
+  "area": "mobile-development",
+  "question": "Walk me through an app you've shipped to the App Store or Google Play."
+ },
+ {
+  "id": "98fc7eb3a9",
+  "area": "cybersecurity",
+  "question": "What's the difference between stored and reflected cross-site scripting?"
+ },
+ {
+  "id": "05cf46692b",
+  "area": "database-administration",
+  "question": "How do you decide whether to add an index a developer is asking for?"
+ },
+ {
+  "id": "1f4eebab00",
+  "area": "data",
+  "question": "Walk me through the churn dashboard on your resume: who used it and for what?"
+ },
+ {
+  "id": "71d3a9db77",
+  "area": "actuarial",
+  "question": "Why does the reserve on a level-premium whole life policy generally grow over time?"
+ },
+ {
+  "id": "49d4fc93e2",
+  "area": "it-support-sysadmin",
+  "question": "Which certification are you planning to go for next, Network+ or something else?"
+ },
+ {
+  "id": "0e482865d2",
+  "area": "ai_ml",
+  "question": "What does responsible AI mean to you in day-to-day work?"
+ },
+ {
+  "id": "2d6c17a32c",
+  "area": "qa",
+  "question": "Using a quantity field that accepts 1 to 100, explain boundary value analysis and equivalence partitioning."
+ },
+ {
+  "id": "b0e24bdd90",
+  "area": "data-engineering",
+  "question": "Walk me through a data pipeline you built, from source to the dashboard that used it."
+ },
+ {
+  "id": "823bccd0b6",
+  "area": "data",
+  "question": "Click-through rate went up but conversion stayed flat. What could explain that?"
+ },
+ {
+  "id": "25bd4f7c45",
+  "area": "actuarial",
+  "question": "What did you find hardest when preparing for Exam P?"
+ },
+ {
+  "id": "160ebb8f81",
+  "area": "software",
+  "question": "In React, what causes a component to re-render, and how do React.memo and useMemo help?"
+ },
+ {
+  "id": "6336fea2d7",
+  "area": "ai_ml",
+  "question": "Say a PM asks you to fine-tune a model on customer support transcripts. What would you ask before starting?"
+ },
+ {
+  "id": "c19c20dca8",
+  "area": "network-engineering",
+  "question": "Explain what Spanning Tree Protocol prevents and how the root bridge gets elected."
+ },
+ {
+  "id": "139cb5011e",
+  "area": "cybersecurity",
+  "question": "Have you ever had a false positive get escalated further than it should have?"
+ },
+ {
+  "id": "81664c9d4c",
+  "area": "mobile-development",
+  "question": "In your view, what makes a mobile app feel good to use?"
+ },
+ {
+  "id": "c20ca4b469",
+  "area": "mobile-development",
+  "question": "Are you comfortable owning both the iOS and Android codebases?"
+ },
+ {
+  "id": "7078d64ada",
+  "area": "it_devops",
+  "question": "Say finance asks you to cut the cloud bill by a quarter next quarter. Where would you look first?"
+ },
+ {
+  "id": "0a72d852c0",
+  "area": "mobile-development",
+  "question": "Which crash reporting and analytics tools did your team use?"
+ },
+ {
+  "id": "2d5f3f66af",
+  "area": "database-administration",
+  "question": "What would you do if the transaction log drive filled up in the middle of the business day?"
+ },
+ {
+  "id": "a84c7d153f",
+  "area": "data-science",
+  "question": "Which statistical software did you use in your thesis or your last role?"
+ },
+ {
+  "id": "38437dd530",
+  "area": "ai_ml",
+  "question": "What would you do if a new recommendation model raised clicks but user complaints went up too?"
+ },
+ {
+  "id": "0ff0d76c78",
+  "area": "it-support-sysadmin",
+  "question": "What are the six steps of the CompTIA troubleshooting methodology?"
+ },
+ {
+  "id": "cc2bd4a416",
+  "area": "cybersecurity",
+  "question": "You see one user's account sign in from two different countries ten minutes apart. How would you investigate?"
+ },
+ {
+  "id": "2af9e540e0",
+  "area": "data-science",
+  "question": "Explain the central limit theorem and why it matters for A/B testing."
+ },
+ {
+  "id": "dd07a52bcd",
+  "area": "network-engineering",
+  "question": "Where would you like your career to be in five years: architecture, security or cloud networking?"
+ },
+ {
+  "id": "4a3b8eabca",
+  "area": "data-science",
+  "question": "If an experiment you launched showed a significant lift but the traffic split came out 52/48 instead of 50/50, what would you do?"
+ },
+ {
+  "id": "4534cd8438",
+  "area": "mobile-development",
+  "question": "What was the crash-free session rate before and after your fix?"
+ },
+ {
+  "id": "1b9e35eb1d",
+  "area": "data",
+  "question": "How many rows were in the largest table you queried regularly?"
+ },
+ {
+  "id": "c2a42dece1",
+  "area": "database-administration",
+  "question": "What does each letter in ACID stand for?"
+ },
+ {
+  "id": "d48b820895",
+  "area": "qa",
+  "question": "What's your opinion on aiming for 100% test automation?"
+ },
+ {
+  "id": "63de7467a5",
+  "area": "qa",
+  "question": "What usually makes UI automation tests flaky, and why do explicit waits help?"
+ },
+ {
+  "id": "a69f7b5446",
+  "area": "network-engineering",
+  "question": "Why would two OSPF neighbors get stuck in the EXSTART state?"
+ },
+ {
+  "id": "d86c1f10fe",
+  "area": "ai_ml",
+  "question": "Would you prefer to work on research or on getting models into production?"
+ },
+ {
+  "id": "5b54eeedfb",
+  "area": "database-administration",
+  "question": "Walk me through the monitoring setup you built for your SQL Server estate."
+ },
+ {
+  "id": "b7e5e06cb5",
+  "area": "ai_ml",
+  "question": "Why is accuracy a poor metric for a fraud model where 0.1% of transactions are fraudulent, and what would you use instead?"
+ },
+ {
+  "id": "af2a605c93",
+  "area": "data",
+  "question": "What would you do if a stakeholder wanted to launch based on an A/B test that hadn't reached its planned sample size?"
+ },
+ {
+  "id": "791772aef4",
+  "area": "ai_ml",
+  "question": "What hardware did you train on, and how long did a typical training run take?"
+ },
+ {
+  "id": "3240be09d9",
+  "area": "it-support-sysadmin",
+  "question": "When would you be available to start?"
+ },
+ {
+  "id": "a3b7450b1f",
+  "area": "data-science",
+  "question": "Imagine your churn model's top feature turns out to be something only recorded after the customer left. What next?"
+ },
+ {
+  "id": "1feae71e02",
+  "area": "ai_ml",
+  "question": "What excites you most about applied ML work here?"
+ },
+ {
+  "id": "5cf6b1538a",
+  "area": "cybersecurity",
+  "question": "What would you do if a critical patch came out but the application owner refused any downtime this week?"
+ },
+ {
+  "id": "2663e19c48",
+  "area": "cybersecurity",
+  "question": "What salary range are you targeting for this position?"
+ },
+ {
+  "id": "1b9f5112f8",
+  "area": "data-science",
+  "question": "How would you measure the success of a new 'save for later' feature in a shopping app?"
+ },
+ {
+  "id": "1638ad6e98",
+  "area": "database-administration",
+  "question": "If two application teams both wanted the same maintenance window, how would you resolve it?"
+ },
+ {
+  "id": "be979d80c0",
+  "area": "software",
+  "question": "Why should a PUT endpoint be idempotent, and why usually isn't POST?"
+ },
+ {
+  "id": "b7626aedb2",
+  "area": "data-science",
+  "question": "What are MCAR, MAR and MNAR, and why does the distinction matter when you impute?"
+ },
+ {
+  "id": "9217e0f53b",
+  "area": "it_devops",
+  "question": "By how much did deployment frequency go up after the pipeline rework on your resume?"
+ },
+ {
+  "id": "59e40d2c0c",
+  "area": "network-engineering",
+  "question": "Imagine an application team asks you to open an any-any firewall rule to fix their issue. How would you respond?"
+ },
+ {
+  "id": "557c4127a9",
+  "area": "it-support-sysadmin",
+  "question": "If a user who had locked themselves out three times asked you to reset their password over the phone, how would you verify who they are?"
+ },
+ {
+  "id": "d580b86ff5",
+  "area": "data",
+  "question": "What's the difference between a Type I and a Type II error?"
+ },
+ {
+  "id": "14586d741b",
+  "area": "actuarial",
+  "question": "Are you willing to keep sitting for exams while working full time?"
+ },
+ {
+  "id": "3399e5d900",
+  "area": "it_devops",
+  "question": "What's wrong with baking secrets into a Docker image as environment variables, and what should you use instead?"
+ },
+ {
+  "id": "d3e920899b",
+  "area": "ai_ml",
+  "question": "Describe a time you convinced a team not to use machine learning for a problem."
+ },
+ {
+  "id": "20ca466b97",
+  "area": "database-administration",
+  "question": "How would you design a backup strategy for a 2 TB OLTP database with an RPO of 15 minutes and an RTO of one hour?"
+ },
+ {
+  "id": "7e55b4a091",
+  "area": "mobile-development",
+  "question": "When would you use launch versus async in Kotlin coroutines, and what does withContext do?"
+ },
+ {
+  "id": "dd866e4a5e",
+  "area": "software",
+  "question": "Are you legally authorized to work in the United States?"
+ },
+ {
+  "id": "ccedb1a50f",
+  "area": "data",
+  "question": "In your first week here you find three revenue tables that disagree. What's your plan?"
+ },
+ {
+  "id": "6ce5994994",
+  "area": "it_devops",
+  "question": "Do you think development teams should be on call for their own services, or should that sit with a central ops team?"
+ },
+ {
+  "id": "38f6e7a67c",
+  "area": "data-engineering",
+  "question": "Have you run Spark jobs on Databricks or EMR?"
+ },
+ {
+  "id": "78d6186253",
+  "area": "cybersecurity",
+  "question": "What level of risk do you think an organization should be willing to accept?"
+ },
+ {
+  "id": "a6f8b2610a",
+  "area": "cybersecurity",
+  "question": "Which security certification are you working toward next?"
+ },
+ {
+  "id": "834d787ba2",
+  "area": "actuarial",
+  "question": "Would you be open to a rotational program that moves you across three departments in two years?"
+ },
+ {
+  "id": "5c2abce2ee",
+  "area": "network-engineering",
+  "question": "How do you feel about SD-WAN replacing traditional MPLS circuits?"
+ },
+ {
+  "id": "fd6133e47b",
+  "area": "data-engineering",
+  "question": "How many terabytes a day did that pipeline process?"
+ },
+ {
+  "id": "d65a1ddfb3",
+  "area": "cybersecurity",
+  "question": "Would you rather be on a red team or a blue team, and why?"
+ },
+ {
+  "id": "daf7740519",
+  "area": "data-science",
+  "question": "Have you applied causal inference methods like difference-in-differences or propensity score matching to real data?"
+ },
+ {
+  "id": "159d4cbcb4",
+  "area": "data",
+  "question": "Tell me about an analysis of yours that changed a business decision."
+ },
+ {
+  "id": "08a3e6ab3b",
+  "area": "it-support-sysadmin",
+  "question": "A Windows PC is showing a 169.254.x.x address. What does that tell you?"
+ },
+ {
+  "id": "4e608ccad3",
+  "area": "it_devops",
+  "question": "What draws you to site reliability engineering rather than pure software development?"
+ },
+ {
+  "id": "93a6f02dfe",
+  "area": "it_devops",
+  "question": "If a service has a 99.9% availability SLO over 30 days, how many minutes of downtime does the error budget allow?"
+ },
+ {
+  "id": "4a47276aa4",
+  "area": "database-administration",
+  "question": "Suppose the primary replica in your Availability Group fails during month-end close. Walk me through your response."
+ },
+ {
+  "id": "e0db40ec40",
+  "area": "qa",
+  "question": "What root cause analysis technique have you used on a recurring defect?"
+ },
+ {
+  "id": "48201790bb",
+  "area": "it_devops",
+  "question": "How do you decide whether a recurring manual task is worth automating?"
+ },
+ {
+  "id": "12b3d6d0f2",
+  "area": "software",
+  "question": "Are you open to being part of an on-call rotation?"
+ },
+ {
+  "id": "5026af7d34",
+  "area": "it-support-sysadmin",
+  "question": "How do you prioritize when you have a department-wide email outage, an executive's printer problem and ten password resets in the queue?"
+ },
+ {
+  "id": "72e768b585",
+  "area": "database-administration",
+  "question": "Do you think developers should have write access to production databases?"
+ },
+ {
+  "id": "e7b7650ad8",
+  "area": "it-support-sysadmin",
+  "question": "How would you calm down a manager who is furious that their laptop crashed right before a big presentation?"
+ },
+ {
+  "id": "fb2cdf67a3",
+  "area": "database-administration",
+  "question": "Which database platforms have you administered in production?"
+ },
+ {
+  "id": "d1f09bd302",
+  "area": "data-science",
+  "question": "Suppose a PM wants to stop a test on day three because it already looks like a winner. How would you respond?"
+ },
+ {
+  "id": "e2268c1493",
+  "area": "mobile-development",
+  "question": "Why does a long FlatList in React Native start dropping frames, and which props help?"
+ },
+ {
+  "id": "e27137c745",
+  "area": "network-engineering",
+  "question": "What would you do if a senior engineer told you to skip the change approval process for an urgent fix?"
+ },
+ {
+  "id": "08397cdf0e",
+  "area": "software",
+  "question": "What's the difference between a process and a thread, and what do threads in the same process share?"
+ },
+ {
+  "id": "21404be581",
+  "area": "network-engineering",
+  "question": "Is relocating to our Dallas data center site something you'd consider?"
+ },
+ {
+  "id": "97c66f55e9",
+  "area": "software",
+  "question": "What would you do if you noticed the endpoint you're building returns other users' email addresses?"
+ },
+ {
+  "id": "fad3bf2e41",
+  "area": "cybersecurity",
+  "question": "What's your take on requiring MFA for every internal application?"
+ },
+ {
+  "id": "b7ff88531a",
+  "area": "data",
+  "question": "What would make you turn down an offer from us?"
+ },
+ {
+  "id": "e1ba4b9757",
+  "area": "software",
+  "question": "Have you ever had to roll back a production deploy?"
+ },
+ {
+  "id": "0f7e382d20",
+  "area": "database-administration",
+  "question": "What's your view on whether DBAs are still needed now that so many databases run as managed cloud services?"
+ },
+ {
+  "id": "2038cd9855",
+  "area": "data-engineering",
+  "question": "Why data engineering instead of software engineering or analytics?"
+ },
+ {
+  "id": "127e9e158c",
+  "area": "mobile-development",
+  "question": "This role is hybrid, three days a week in our office. Does that work for you?"
+ },
+ {
+  "id": "fe4e51c493",
+  "area": "software",
+  "question": "What's your take on monorepos versus polyrepos?"
+ },
+ {
+  "id": "723ce3a8cb",
+  "area": "actuarial",
+  "question": "Which actuarial exams have you passed so far?"
+ },
+ {
+  "id": "f5fb147345",
+  "area": "software",
+  "question": "How would you approach your first on-call shift for a system you didn't build?"
+ },
+ {
+  "id": "95f1cca2e7",
+  "area": "it_devops",
+  "question": "Are you comfortable with a weekly on-call rotation that includes weekends?"
+ },
+ {
+  "id": "a32853d35b",
+  "area": "ai_ml",
+  "question": "How does scaled dot-product attention compute its output, and why divide by the square root of the key dimension?"
+ },
+ {
+  "id": "35678f1b28",
+  "area": "actuarial",
+  "question": "How would you balance studying for an exam with a heavy quarter-end reporting workload?"
+ },
+ {
+  "id": "9fad657a0b",
+  "area": "software",
+  "question": "What was the outcome of that database migration?"
+ },
+ {
+  "id": "a2d348b0ef",
+  "area": "it_devops",
+  "question": "Will you now or in the future require visa sponsorship to work in the US?"
+ },
+ {
+  "id": "ec1847c41d",
+  "area": "data-engineering",
+  "question": "What does it mean for a pipeline task to be idempotent, and why does that matter for backfills?"
+ },
+ {
+  "id": "7edc879b6f",
+  "area": "data-engineering",
+  "question": "Write a SQL query that deduplicates an events table, keeping the latest row per event_id by ingestion time."
+ },
+ {
+  "id": "7867f28479",
+  "area": "data-engineering",
+  "question": "What is a watermark in stream processing, and how does it deal with late-arriving events?"
+ },
+ {
+  "id": "78c2290d8a",
+  "area": "data-science",
+  "question": "Your model beats the current rules-based system slightly but is much harder to explain to the operations team. Would you push to replace it?"
+ },
+ {
+  "id": "5fed46167e",
+  "area": "qa",
+  "question": "What would you do if a feature you had to test had no written requirements?"
+ },
+ {
+  "id": "65f2a55754",
+  "area": "network-engineering",
+  "question": "What turned out to be the root cause of that packet loss?"
+ },
+ {
+  "id": "5cf66a0c82",
+  "area": "qa",
+  "question": "Describe a time you convinced a team to delay a release."
+ },
+ {
+  "id": "665a1eda4a",
+  "area": "it_devops",
+  "question": "What's your take on going multi-cloud versus committing to a single cloud provider?"
+ },
+ {
+  "id": "27693d4a8a",
+  "area": "qa",
+  "question": "What status code should an API return for a malformed request body, and what about a request with no valid credentials?"
+ },
+ {
+  "id": "e50b53d4f8",
+  "area": "actuarial",
+  "question": "Why do you want to become an actuary rather than go into data science?"
+ },
+ {
+  "id": "f944336e00",
+  "area": "it_devops",
+  "question": "Walk me through how a canary release differs from a blue-green deployment."
+ },
+ {
+  "id": "e32f68efed",
+  "area": "network-engineering",
+  "question": "Have you configured BGP in production, or only in a lab?"
+ },
+ {
+  "id": "c84883975a",
+  "area": "software",
+  "question": "How many requests per second did that API handle at peak?"
+ },
+ {
+  "id": "54ec525183",
+  "area": "data",
+  "question": "What's the difference between RANK and DENSE_RANK?"
+ },
+ {
+  "id": "ad4892da69",
+  "area": "ai_ml",
+  "question": "How would you design a similar-items recommendation system for a catalog of 500 million products?"
+ },
+ {
+  "id": "3b2f69958c",
+  "area": "ai_ml",
+  "question": "What was the main finding of the paper listed on your resume?"
+ },
+ {
+  "id": "27046a7e73",
+  "area": "cybersecurity",
+  "question": "If you found that a phishing email had already been opened by 40 employees, what would you do next?"
+ },
+ {
+  "id": "6f6dc8fa3a",
+  "area": "data",
+  "question": "How do you handle a dashboard request when the stakeholder can't say what decision it will support?"
+ },
+ {
+  "id": "debe9d4311",
+  "area": "software",
+  "question": "Explain the CAP theorem. When a network partition happens, what are you actually choosing between?"
+ },
+ {
+  "id": "c44a96cf24",
+  "area": "data-science",
+  "question": "What kinds of problems do you want to be working on as a data scientist?"
+ },
+ {
+  "id": "019547d5a2",
+  "area": "data-science",
+  "question": "What assumptions does ordinary least squares make, and which violations bias the coefficients rather than just the standard errors?"
+ },
+ {
+  "id": "c17743a40f",
+  "area": "data",
+  "question": "Which SQL dialects have you worked in?"
+ },
+ {
+  "id": "3e69c7cb4e",
+  "area": "it_devops",
+  "question": "Tell me about the worst production incident you were on call for."
+ },
+ {
+  "id": "206a7b1e57",
+  "area": "software",
+  "question": "How would you implement an LRU cache with O(1) get and put?"
+ },
+ {
+  "id": "affede28e2",
+  "area": "data-engineering",
+  "question": "What's the earliest date you could start?"
+ },
+ {
+  "id": "09b38ca80c",
+  "area": "actuarial",
+  "question": "Tell me about your actuarial internship and what you were responsible for."
+ },
+ {
+  "id": "fea2f6137f",
+  "area": "it-support-sysadmin",
+  "question": "What do you enjoy most about helping non-technical users?"
+ },
+ {
+  "id": "ded6347599",
+  "area": "data",
+  "question": "What did the data show in that retention study?"
+ },
+ {
+  "id": "9542bc6a92",
+  "area": "mobile-development",
+  "question": "Imagine users on older Android phones report that the app takes eight seconds to start. How would you investigate?"
+ },
+ {
+  "id": "ae3cc9cfb7",
+  "area": "cybersecurity",
+  "question": "What is Kerberoasting, and why are service accounts with weak passwords the target?"
+ },
+ {
+  "id": "61820c0d41",
+  "area": "data-engineering",
+  "question": "What does a well-run data platform team look like to you?"
+ },
+ {
+  "id": "c5bc1e40f2",
+  "area": "qa",
+  "question": "What's the difference between a test strategy and a test plan?"
+ },
+ {
+  "id": "4575a26478",
+  "area": "ai_ml",
+  "question": "Are you open to a role that's mostly ML infrastructure rather than modeling?"
+ },
+ {
+  "id": "29af6bf6d7",
+  "area": "qa",
+  "question": "What does a good working relationship between QA and developers look like to you?"
+ },
+ {
+  "id": "905b700175",
+  "area": "actuarial",
+  "question": "How do you handle it when the data you need for a model has large gaps?"
+ },
+ {
+  "id": "2412165211",
+  "area": "qa",
+  "question": "How many test cases were in the regression suite, and how long did it take to run?"
+ },
+ {
+  "id": "ac3c35fa44",
+  "area": "data",
+  "question": "Why can putting a condition on the right-hand table in the WHERE clause turn a LEFT JOIN into an inner join?"
+ },
+ {
+  "id": "350e9eae2f",
+  "area": "data-science",
+  "question": "If leadership asked you to report only the metrics that improved in a test, how would you handle that?"
+ },
+ {
+  "id": "6dc01f0492",
+  "area": "it-support-sysadmin",
+  "question": "Which ticketing systems have you worked in, such as ServiceNow or Jira Service Management?"
+ },
+ {
+  "id": "3849e7cf5c",
+  "area": "qa",
+  "question": "Say you're the only tester on a team that wants to ship every day. How would you set up quality checks?"
+ },
+ {
+  "id": "1936a74ac7",
+  "area": "cybersecurity",
+  "question": "How would you respond if a client asked you to start testing a system that isn't in the signed scope?"
+ },
+ {
+  "id": "ac2c061a4a",
+  "area": "data",
+  "question": "Are you willing to relocate to our Chicago office?"
+ },
+ {
+  "id": "68dd7ed522",
+  "area": "cybersecurity",
+  "question": "This role requires a government security clearance. Are you willing to go through the clearance process?"
+ },
+ {
+  "id": "828f30f7fa",
+  "area": "network-engineering",
+  "question": "What monitoring tools did your NOC rely on?"
+ },
+ {
+  "id": "892bfd06a8",
+  "area": "qa",
+  "question": "If a bug you'd signed off on showed up in production, what would you do?"
+ },
+ {
+  "id": "4ac2ae7da1",
+  "area": "database-administration",
+  "question": "Describe a time you pushed back on a developer's schema change."
+ },
+ {
+  "id": "8996aa96fb",
+  "area": "data-engineering",
+  "question": "How much did that migration save in compute cost?"
+ },
+ {
+  "id": "e541bd7e81",
+  "area": "data",
+  "question": "How would you calculate a 7-day rolling average of daily active users in SQL?"
+ },
+ {
+  "id": "291816c7c5",
+  "area": "cybersecurity",
+  "question": "If EDR flagged Mimikatz running on a developer's laptop, what would your first three steps be?"
+ },
+ {
+  "id": "fd67028519",
+  "area": "data-engineering",
+  "question": "How would you prioritize between fixing a flaky pipeline and building the new one the business is asking for?"
+ },
+ {
+  "id": "3eba28d04b",
+  "area": "database-administration",
+  "question": "What causes a deadlock, and how does SQL Server decide which session becomes the victim?"
+ },
+ {
+  "id": "2c218abcd0",
+  "area": "it_devops",
+  "question": "Walk me through the Terraform module layout you used at your last company."
+ },
+ {
+  "id": "8f521b559f",
+  "area": "mobile-development",
+  "question": "Tell me about the hardest memory leak you've tracked down."
+ },
+ {
+  "id": "a206626c02",
+  "area": "data",
+  "question": "How do you feel about a role that's half recurring reporting and half ad hoc analysis?"
+ },
+ {
+  "id": "f73cae427d",
+  "area": "ai_ml",
+  "question": "Will you require employer sponsorship for an H-1B or other work visa?"
+ },
+ {
+  "id": "e049724996",
+  "area": "it_devops",
+  "question": "Imagine terraform plan says it will destroy and recreate the production database. How would you proceed?"
+ },
+ {
+  "id": "f7b9bd9b33",
+  "area": "software",
+  "question": "How do you handle a ticket with vague requirements when the product manager is out for a week?"
+ },
+ {
+  "id": "d6e19d021c",
+  "area": "ai_ml",
+  "question": "Do you think fine-tuning or better prompting and retrieval will matter more for most products over the next few years?"
+ },
+ {
+  "id": "7b6eb8d73e",
+  "area": "qa",
+  "question": "What's the difference between load testing and stress testing?"
+ },
+ {
+  "id": "7ceb08bb23",
+  "area": "data-science",
+  "question": "Are you more of a frequentist or a Bayesian, and why?"
+ },
+ {
+  "id": "3667baa1d4",
+  "area": "it_devops",
+  "question": "What is Terraform state, and why do teams keep it in a remote backend with locking?"
+ },
+ {
+  "id": "52d7dc34ae",
+  "area": "actuarial",
+  "question": "Explain what IBNR reserves are and why an insurer needs to hold them."
+ },
+ {
+  "id": "2c14bee702",
+  "area": "data-science",
+  "question": "How large was the sample in that survey study?"
+ },
+ {
+  "id": "13f5768210",
+  "area": "actuarial",
+  "question": "Walk me through how the chain-ladder method projects ultimate losses from a loss development triangle."
+ },
+ {
+  "id": "839a995a7d",
+  "area": "mobile-development",
+  "question": "What happens to an Activity when the user rotates the screen, and how does a ViewModel survive it?"
+ },
+ {
+  "id": "e3ce7bb8f6",
+  "area": "it_devops",
+  "question": "What's your opinion on running Kubernetes at a startup that only has three services?"
+ },
+ {
+  "id": "4fc92a44e1",
+  "area": "data-science",
+  "question": "How do you handle a stakeholder who wants a causal answer when all you have is observational data?"
+ },
+ {
+  "id": "9832980b4b",
+  "area": "mobile-development",
+  "question": "Your PM wants the app to ask for location permission on first launch. How would you respond?"
+ },
+ {
+  "id": "ac02b2ddaf",
+  "area": "actuarial",
+  "question": "What would you do if two senior actuaries gave you conflicting instructions on the same reserve review?"
+ },
+ {
+  "id": "f9d55780c9",
+  "area": "it_devops",
+  "question": "Suppose a deploy went out an hour ago and p99 latency on the checkout service has doubled. Walk me through how you'd triage it."
+ },
+ {
+  "id": "872b07f764",
+  "area": "network-engineering",
+  "question": "Users in one VLAN can reach the internet but not a server in another VLAN. How would you troubleshoot it?"
+ },
+ {
+  "id": "536eb66b59",
+  "area": "database-administration",
+  "question": "Explain the difference between full, differential and transaction log backups in SQL Server."
+ },
+ {
+  "id": "8f97a3b7bd",
+  "area": "network-engineering",
+  "question": "What got you interested in networking as a career?"
+ },
+ {
+  "id": "f539818c44",
+  "area": "ai_ml",
+  "question": "What's your view on open-weight versus closed models for enterprise use?"
+ },
+ {
+  "id": "fcd48138fc",
+  "area": "ai_ml",
+  "question": "If inference latency had to drop from 300 ms to 50 ms, where would you look first?"
+ },
+ {
+  "id": "72e663cb92",
+  "area": "cybersecurity",
+  "question": "Do you hold the OSCP, Security+ or any other security certifications?"
+ },
+ {
+  "id": "499422c8fa",
+  "area": "network-engineering",
+  "question": "How would you design a redundant default gateway for a campus access layer?"
+ },
+ {
+  "id": "d9e59b9a50",
+  "area": "database-administration",
+  "question": "What was the performance gain after that stored procedure was rewritten?"
+ },
+ {
+  "id": "bb2c2ab964",
+  "area": "mobile-development",
+  "question": "How would you load and cache thumbnails in a fast-scrolling list without running out of memory?"
+ },
+ {
+  "id": "b5c7c0a6bf",
+  "area": "software",
+  "question": "What base salary range are you expecting for this role?"
+ },
+ {
+  "id": "fe5bf631c1",
+  "area": "qa",
+  "question": "Are you okay with occasional evening releases?"
+ },
+ {
+  "id": "4a14b06348",
+  "area": "it_devops",
+  "question": "How big was the largest Kubernetes cluster you were responsible for?"
+ },
+ {
+  "id": "47295551a9",
+  "area": "actuarial",
+  "question": "Walk me through the pricing model on your resume."
+ },
+ {
+  "id": "0910ef9d0f",
+  "area": "cybersecurity",
+  "question": "Why did you choose cybersecurity as a career?"
+ },
+ {
+  "id": "e119c28d97",
+  "area": "data",
+  "question": "What salary range are you targeting?"
+ },
+ {
+  "id": "a54baf6b61",
+  "area": "database-administration",
+  "question": "Tell me about a time you had to restore a database under pressure."
+ },
+ {
+  "id": "312b5dd98e",
+  "area": "it-support-sysadmin",
+  "question": "What are the FSMO roles, and which one is involved in password changes and account lockouts?"
+ },
+ {
+  "id": "1510e6e3ce",
+  "area": "database-administration",
+  "question": "Would you be open to a hybrid schedule with three days a week in the office?"
+ },
+ {
+  "id": "28a871d45a",
+  "area": "actuarial",
+  "question": "Have you built a model in R or Python, or mainly in Excel?"
+ },
+ {
+  "id": "d465734cab",
+  "area": "network-engineering",
+  "question": "What questions do you have for us about the network team?"
+ },
+ {
+  "id": "0d31b7a86f",
+  "area": "data-science",
+  "question": "What's your favorite statistical method, and why?"
+ },
+ {
+  "id": "d962aec88d",
+  "area": "it_devops",
+  "question": "In Kubernetes, what's the difference between a liveness probe and a readiness probe?"
+ },
+ {
+  "id": "c8c891cb43",
+  "area": "ai_ml",
+  "question": "How would you handle pressure to ship a model that performs noticeably worse for one group of users?"
+ },
+ {
+  "id": "881d1c640b",
+  "area": "it_devops",
+  "question": "What did the on-call rotation look like in your previous role?"
+ },
+ {
+  "id": "13d3dceaad",
+  "area": "it-support-sysadmin",
+  "question": "Suppose you pushed a Group Policy change and now half the office can't map their network drives. What's your next move?"
+ },
+ {
+  "id": "f1d168157d",
+  "area": "cybersecurity",
+  "question": "Which SIEM platforms have you written detection rules in?"
+ },
+ {
+  "id": "73b05d8fb9",
+  "area": "network-engineering",
+  "question": "What does PAT do, and how does it let hundreds of private hosts share one public IP address?"
+ },
+ {
+  "id": "b66076bfff",
+  "area": "mobile-development",
+  "question": "Suppose App Store review rejected your build the day before a marketing launch. How would you handle it?"
+ },
+ {
+  "id": "2f0cd81780",
+  "area": "data-engineering",
+  "question": "What orchestration tool did your last team use?"
+ },
+ {
+  "id": "0ac5a19e69",
+  "area": "database-administration",
+  "question": "What do you enjoy most about database administration?"
+ },
+ {
+  "id": "c1ce379afa",
+  "area": "data-engineering",
+  "question": "Tell me about a time you had to say no to a data request."
+ },
+ {
+  "id": "7093e1f582",
+  "area": "data-science",
+  "question": "What was the effect size, and was it practically meaningful?"
+ },
+ {
+  "id": "9b3290d971",
+  "area": "ai_ml",
+  "question": "How did the online A/B result compare with what the offline metrics predicted?"
+ },
+ {
+  "id": "7ae2e46b79",
+  "area": "it_devops",
+  "question": "Your team has burned 80% of its monthly error budget in the first week. What would you do about the releases planned for this sprint?"
+ },
+ {
+  "id": "12146abe1e",
+  "area": "actuarial",
+  "question": "What's the difference between claim frequency and claim severity, and how do they combine into a pure premium?"
+ },
+ {
+  "id": "487a9052a1",
+  "area": "it_devops",
+  "question": "A product manager wants a 99.99% SLO for an internal reporting tool. How would you respond?"
+ },
+ {
+  "id": "269ad474cc",
+  "area": "ai_ml",
+  "question": "What's the difference between L1 and L2 regularization, and which one tends to give sparse weights?"
+ },
+ {
+  "id": "2d0ef3c137",
+  "area": "qa",
+  "question": "Which tools did you use for API testing?"
+ },
+ {
+  "id": "1482cc4a9e",
+  "area": "it-support-sysadmin",
+  "question": "Why do you want to work in IT support?"
+ },
+ {
+  "id": "81953876fd",
+  "area": "cybersecurity",
+  "question": "How many endpoints was your SOC monitoring?"
+ },
+ {
+  "id": "aca445eb2d",
+  "area": "it_devops",
+  "question": "Describe a piece of toil you automated away and how much time it saved."
+ },
+ {
+  "id": "5feae9d2be",
+  "area": "data-engineering",
+  "question": "Suppose a daily Airflow DAG has been silently writing duplicate rows for a week. How would you clean it up?"
+ },
+ {
+  "id": "eb7f5e6401",
+  "area": "network-engineering",
+  "question": "Walk me through the campus network redesign listed on your resume."
+ },
+ {
+  "id": "7b8601ed35",
+  "area": "actuarial",
+  "question": "Suppose the loss ratio in one state jumped 15 points last quarter. How would you go about explaining it?"
+ },
+ {
+  "id": "3c52c4e82e",
+  "area": "network-engineering",
+  "question": "How many usable host addresses are in a /27 subnet?"
+ },
+ {
+  "id": "fce90158a7",
+  "area": "mobile-development",
+  "question": "What's the difference between a struct and a class in Swift, and where does copy-on-write come in?"
+ },
+ {
+  "id": "e28f6fd307",
+  "area": "it-support-sysadmin",
+  "question": "Tell me about a time you had to explain a technical fix to someone who wasn't comfortable with computers."
+ },
+ {
+  "id": "a360baad65",
+  "area": "mobile-development",
+  "question": "Do you prefer SwiftUI or UIKit for new screens, and why?"
+ },
+ {
+  "id": "5effdd9b17",
+  "area": "ai_ml",
+  "question": "How big was your labeled dataset, and who did the labeling?"
+ },
+ {
+  "id": "3f10fe690d",
+  "area": "data-engineering",
+  "question": "What's the difference between an OLTP and an OLAP system?"
+ },
+ {
+  "id": "a87be6c76a",
+  "area": "cybersecurity",
+  "question": "Walk me through the phases of a penetration testing engagement."
+ },
+ {
+  "id": "83df306ce0",
+  "area": "database-administration",
+  "question": "Are you comfortable being the on-call DBA one week a month?"
+ },
+ {
+  "id": "a45eff0c46",
+  "area": "network-engineering",
+  "question": "If a BGP session to one of your ISPs had been flapping all morning, what would you check first?"
+ },
+ {
+  "id": "99e85993e3",
+  "area": "mobile-development",
+  "question": "Are you open to joining the on-call rotation during app launches?"
+ },
+ {
+  "id": "8708a521c8",
+  "area": "data",
+  "question": "Have you built a spreadsheet model that the finance team relied on?"
+ },
+ {
+  "id": "b2d7b73b3c",
+  "area": "cybersecurity",
+  "question": "What did the root cause analysis show for that ransomware case?"
+ },
+ {
+  "id": "350f7b66bb",
+  "area": "it-support-sysadmin",
+  "question": "What's the most stubborn hardware problem you've had to diagnose?"
+ },
+ {
+  "id": "abb003f10b",
+  "area": "data-science",
+  "question": "Tell me about yourself and how you got into statistics."
+ },
+ {
+  "id": "46e1120361",
+  "area": "network-engineering",
+  "question": "What's the difference between iBGP and eBGP, and why does iBGP need a full mesh or route reflectors?"
+ },
+ {
+  "id": "59296c635f",
+  "area": "mobile-development",
+  "question": "How many monthly active users did the app have?"
+ },
+ {
+  "id": "5700e43909",
+  "area": "it-support-sysadmin",
+  "question": "Are you willing to travel between our three branch offices during the week?"
+ },
+ {
+  "id": "365cf3cee6",
+  "area": "data",
+  "question": "Suppose two VPs want different definitions of 'active user' on the same dashboard. How would you handle it?"
+ },
+ {
+  "id": "82ff9f104f",
+  "area": "actuarial",
+  "question": "If a deadline was close and your model still didn't reconcile to the general ledger, what would you do?"
+ },
+ {
+  "id": "deaf51ebf4",
+  "area": "data-science",
+  "question": "What do you think data scientists most often get wrong about experimentation?"
+ },
+ {
+  "id": "8b9052fdd9",
+  "area": "data",
+  "question": "When would you use XLOOKUP or INDEX-MATCH instead of VLOOKUP?"
+ },
+ {
+  "id": "e71ced72da",
+  "area": "it-support-sysadmin",
+  "question": "Have you ever administered Active Directory, or only used it as an end user?"
+ },
+ {
+  "id": "a661306ca0",
+  "area": "software",
+  "question": "What questions do you have for me about the team or how we ship?"
+ },
+ {
+  "id": "8b1a977fe7",
+  "area": "data-engineering",
+  "question": "What's your view on ELT versus ETL for a cloud warehouse?"
+ },
+ {
+  "id": "a22b95c91f",
+  "area": "software",
+  "question": "Walk me through the architecture of the payments service on your resume."
+ },
+ {
+  "id": "685b6a9b1d",
+  "area": "qa",
+  "question": "Imagine 15% of the nightly regression suite fails at random. Where do you start?"
+ },
+ {
+  "id": "89417db561",
+  "area": "network-engineering",
+  "question": "What would you do if a change you made during a maintenance window took down a branch office's WAN link?"
+ },
+ {
+  "id": "d8c249941a",
+  "area": "network-engineering",
+  "question": "At which OSI layers do a switch, a router and a stateful firewall make their forwarding decisions?"
+ },
+ {
+  "id": "b57f2b4eaf",
+  "area": "software",
+  "question": "How big was the engineering team on that project, and which part did you own?"
+ },
+ {
+  "id": "4b20b3aa27",
+  "area": "actuarial",
+  "question": "What does success look like to you in your first year here?"
+ },
+ {
+  "id": "3d62f3cac8",
+  "area": "cybersecurity",
+  "question": "Explain the difference between an IDS and an IPS."
+ },
+ {
+  "id": "d59cd9ae4f",
+  "area": "cybersecurity",
+  "question": "How does a union-based SQL injection pull data out of a database, and how do parameterized queries stop it?"
+ },
+ {
+  "id": "0ce27013a8",
+  "area": "data-engineering",
+  "question": "Do you prefer batch or streaming work?"
+ },
+ {
+  "id": "4c89109f37",
+  "area": "mobile-development",
+  "question": "What part did you own in the React Native upgrade listed on your resume?"
+ },
+ {
+  "id": "dd9b6500d8",
+  "area": "network-engineering",
+  "question": "What's the difference between an access port and a trunk port?"
+ },
+ {
+  "id": "40cd1f219c",
+  "area": "software",
+  "question": "Which languages have you written production code in?"
+ },
+ {
+  "id": "bf30bab744",
+  "area": "qa",
+  "question": "Walk me through an automation framework you built or maintained."
+ },
+ {
+  "id": "0598057a6c",
+  "area": "it-support-sysadmin",
+  "question": "Roughly how many tickets a day were you closing at your last help desk job?"
+ },
+ {
+  "id": "99ae089acb",
+  "area": "mobile-development",
+  "question": "If you had to choose between React Native and fully native for a new banking app, how would you make the call?"
+ },
+ {
+  "id": "d329041282",
+  "area": "data-engineering",
+  "question": "Tell me about a time bad data made it into production reports."
+ },
+ {
+  "id": "de97ac4084",
+  "area": "mobile-development",
+  "question": "How would you design an offline-first notes app that syncs changes when connectivity comes back?"
+ },
+ {
+  "id": "4254f78c01",
+  "area": "qa",
+  "question": "Are you comfortable doing manual exploratory testing alongside automation?"
+ },
+ {
+  "id": "ba04647943",
+  "area": "qa",
+  "question": "What was the defect escape rate before and after your changes?"
+ },
+ {
+  "id": "3975dc34dd",
+  "area": "mobile-development",
+  "question": "What would you do if the backend team wanted to change an API that older app versions still call?"
+ },
+ {
+  "id": "edf2d4d0e0",
+  "area": "software",
+  "question": "Would you rather go deep on one part of the stack or work across frontend and backend?"
+ },
+ {
+  "id": "1f59f41f1a",
+  "area": "data-engineering",
+  "question": "Say you need to move a legacy ETL job to dbt without breaking the reports that depend on it. How would you plan it?"
+ },
+ {
+  "id": "2069a8bd78",
+  "area": "it-support-sysadmin",
+  "question": "What's the difference between DNS and DHCP, and what breaks for users when each one fails?"
+ },
+ {
+  "id": "430c7131fe",
+  "area": "software",
+  "question": "Tell me about a time you pushed back on a technical decision and turned out to be wrong."
+ },
+ {
+  "id": "4b1b5421b2",
+  "area": "network-engineering",
+  "question": "Suppose you have to push an ACL change to 200 switches tonight. How would you plan it so you don't lock yourself out?"
+ },
+ {
+  "id": "49335f37c0",
+  "area": "ai_ml",
+  "question": "Tell me about a time a model failed in production and how you found out."
+ },
+ {
+  "id": "2fa665e33e",
+  "area": "mobile-development",
+  "question": "Why mobile rather than web or backend work?"
+ },
+ {
+  "id": "d5360bb298",
+  "area": "it-support-sysadmin",
+  "question": "Do you prefer working the phones on a help desk or doing hands-on desktop support?"
+ },
+ {
+  "id": "79921b8599",
+  "area": "mobile-development",
+  "question": "In SwiftUI, what's the difference between @State, @Binding and @StateObject?"
+ },
+ {
+  "id": "bd9c4bb5f6",
+  "area": "software",
+  "question": "Tell me about yourself and what you've been building lately."
+ },
+ {
+  "id": "2c3d5e1b4a",
+  "area": "cybersecurity",
+  "question": "Imagine the CFO asks whether we've been breached and you're only halfway through the investigation. What would you tell them?"
+ },
+ {
+  "id": "077afa0bd4",
+  "area": "qa",
+  "question": "How do you decide what to test when there's only one day left before release?"
+ },
+ {
+  "id": "55585712e0",
+  "area": "data",
+  "question": "Say a dashboard you own got so slow that people stopped using it. How would you go about fixing it?"
+ },
+ {
+  "id": "b93662274b",
+  "area": "ai_ml",
+  "question": "How does retrieval-augmented generation work, and what can go wrong in the retrieval step?"
+ }
+]

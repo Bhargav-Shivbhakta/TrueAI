@@ -1,0 +1,72 @@
+{
+  "area": "insurance-claims-underwriting",
+  "title": "Insurance claims and underwriting",
+  "soc": "13-0000",
+  "sources": [
+    {"title": "Claims Adjuster Interview Questions (TestGorilla)", "url": "https://www.testgorilla.com/blog/claims-adjuster-interview-questions/"},
+    {"title": "Underwriter Interview Questions (Workable)", "url": "https://resources.workable.com/underwriter-interview-questions"},
+    {"title": "Insurance Adjuster Licensing Information (California Department of Insurance)", "url": "https://www.insurance.ca.gov/0200-industry/0050-renew-license/0200-requirements/insurance-adjuster.cfm"},
+    {"title": "Home insurance policies: replacement cost or actual cash value? (Texas Department of Insurance)", "url": "https://www.tdi.texas.gov/tips/home-insurance-policies-replacement-cost-or-actual-cash-value.html"},
+    {"title": "Unfair Claims Settlement Practices Act, Model 900 (NAIC)", "url": "https://content.naic.org:443/sites/default/files/model-law-900.pdf"},
+    {"title": "Insurance fundamentals: interpreting combined ratios and related metrics (Verisk)", "url": "https://www.verisk.com/blog/insurance-fundamentals-interpret-combined-ratios-related-metrics/"},
+    {"title": "What is subrogation? (Washington Office of the Insurance Commissioner)", "url": "https://insurance.wa.gov/what-subrogation"},
+    {"title": "When are water damage and mold covered by insurance? (Texas Department of Insurance)", "url": "https://agate.tdi.texas.gov/tips/when-are-water-damage-and-mold-covered-by-insurance.html"},
+    {"title": "Knowing Your Insurance Policy: Actual Cash Value v. Replacement Cost (Tennessee Department of Commerce and Insurance)", "url": "https://www.tn.gov/commerce/insurance/consumer-edu/homeowners/cash-replacement.html"},
+    {"title": "Construction, Occupancy, Protection, and Exposure (COPE) (IRMI glossary)", "url": "https://www.irmi.com/term/insurance-definitions/construction-occupancy-protection-and-exposure"}
+  ],
+  "topics": [
+    "determining coverage and reading ambiguous policy language",
+    "investigating and validating claims, including conflicting accounts",
+    "damage assessment and settlement value (ACV, replacement cost, depreciation holdback, deductibles)",
+    "fraud red flags and suspicious claims",
+    "negotiating settlements and explaining denials",
+    "fair claims handling rules and state adjuster licensing",
+    "catastrophe claims and heavy caseloads",
+    "underwriting decisions: accept, decline or rate a risk (COPE) with incomplete information",
+    "underwriting profitability metrics (loss ratio, combined ratio)",
+    "documentation, record-keeping and regulatory compliance"
+  ],
+  "notes": "Claims interviews put empathy for someone who just had a loss next to firm coverage decisions, fraud awareness and the state's fair-claims rules; underwriting interviews test risk judgment with incomplete data and whether the candidate can say no and explain it. Licensing questions are common because most states license independent adjusters.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between actual cash value and replacement cost coverage on a homeowners policy?",
+      "A roof costs $10,000 to replace and has $5,000 of depreciation, and the deductible is $1,000. On a replacement cost policy that pays actual cash value first and holds back depreciation until the roof is replaced, what's the first payment, and how much more is paid once the work is done?",
+      "What's the difference between a loss ratio and a combined ratio, and what does a combined ratio of 104 percent tell you?",
+      "What is subrogation, and when would an auto claims adjuster pursue it?",
+      "Name four practices the NAIC's Unfair Claims Settlement Practices model act treats as unfair.",
+      "What are some common red flags of a fraudulent auto or property claim?",
+      "How would you determine whether a water damage loss is covered under a standard homeowners policy?",
+      "What does COPE stand for in commercial property underwriting, and how does each factor affect how you'd rate a risk?"
+    ],
+    "hypothetical": [
+      "Two drivers give completely different accounts of who ran the red light, and there's no police report. How would you investigate?",
+      "If you suspected a contractor was inflating the repair estimate on a claim, what would you do?",
+      "A policyholder whose kitchen burned down is crying on the phone and asking when they'll get a check. How would you handle the call?",
+      "Suppose a claimant rejects your settlement offer and says they'll get a lawyer. What would you do next?",
+      "If you found out after paying a claim that the insured had misstated how the damage happened, how would you proceed?",
+      "A hurricane hits and your caseload goes from 80 open claims to 300 overnight. How do you keep up?",
+      "You can't decide whether a risk is worth writing, and the agent is pushing for an answer today. What do you do?",
+      "If an applicant had gone through a bankruptcy ten years ago but has been financially healthy since, would you recommend coverage?"
+    ],
+    "views": [
+      "What drew you to claims adjusting?",
+      "How do you think an adjuster should balance empathy for the policyholder with protecting the company from overpaying?",
+      "Would you rather work field claims or desk claims, and why?",
+      "Are you willing to deploy to catastrophe sites for two to three weeks at a time?",
+      "Are you comfortable driving to inspections every day in your own vehicle with mileage reimbursement?",
+      "Are you willing to get your adjuster license in our state within 90 days of starting?",
+      "Underwriting can be repetitive. What keeps you engaged doing file reviews all day?",
+      "Where do you want your career to be in five years: senior adjuster, underwriting or claims management?"
+    ],
+    "experience": [
+      "What types of claims have you handled: auto, property, liability or workers' comp?",
+      "Do you hold an adjuster license in this state or a designated home state license?",
+      "Tell me about a time you uncovered a fraudulent claim.",
+      "How many open claims did you typically carry, and what was your average cycle time?",
+      "Which estimating or claims systems have you used, such as Xactimate or Guidewire?",
+      "Tell me about a time you had to deny a claim and the policyholder pushed back.",
+      "Describe a time you disagreed with your manager about an underwriting decision.",
+      "What was your loss ratio on the book you underwrote last year?"
+    ]
+  }
+}

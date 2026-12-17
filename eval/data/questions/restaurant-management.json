@@ -1,0 +1,86 @@
+{
+  "area": "restaurant-management",
+  "title": "Restaurant and food service management",
+  "soc": "35-0000",
+  "sources": [
+    {
+      "title": "Restaurant Manager Interview Questions (Workable)",
+      "url": "https://resources.workable.com/restaurant-manager-interview-questions"
+    },
+    {
+      "title": "How to Conduct an Interview for a Restaurant Management Role (Toast)",
+      "url": "https://pos.toasttab.com/blog/on-the-line/restaurant-manager-interview"
+    },
+    {
+      "title": "Restaurant Food Cost Percentage (Toast)",
+      "url": "https://pos.toasttab.com/blog/on-the-line/restaurant-food-cost-percentage"
+    },
+    {
+      "title": "Fact Sheet #15: Tipped Employees Under the FLSA (U.S. Department of Labor)",
+      "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-flsa"
+    },
+    {
+      "title": "Food Allergies: What You Need to Know (U.S. Food and Drug Administration)",
+      "url": "https://www.fda.gov/food/food-labeling-nutrition/food-allergies"
+    },
+    {
+      "title": "Employee Illness Reporting Requirements (California Department of Public Health)",
+      "url": "https://www.cdph.ca.gov/Programs/CEH/DFDCS/CDPH%20Document%20Library/FDB/FoodSafetyProgram/RetailFood/IllRepReq.pdf"
+    }
+  ],
+  "topics": [
+    "food cost, actual vs ideal cost and inventory",
+    "labor cost, scheduling and staying on budget",
+    "accurate revenue, inventory and payroll reporting",
+    "tipped wages, tip credit and tip pools",
+    "food allergens and special diets",
+    "employee illness reporting and the person in charge",
+    "hiring, mentoring and firing staff",
+    "staff conflict and retention",
+    "guest recovery and handling guests who aren't right",
+    "working with the chef on menu performance"
+  ],
+  "notes": "Restaurant management interviews test whether a candidate can run the numbers (food cost, labor, budget) and the people (hiring, conflict, firing) at the same time, often on a busy shift. US wage-and-hour rules for tipped staff and health code duties of the person in charge come up because managers carry the legal risk.",
+  "questions": {
+    "knowledge": [
+      "Beginning inventory was $8,000, purchases were $12,000, ending inventory was $7,400 and food sales were $42,000. What's the food cost percentage?",
+      "Your actual food cost is running three points above your ideal food cost. What are the usual causes of that gap?",
+      "Under federal law, what's the minimum cash wage for a tipped server, and what does the restaurant have to tell servers before it takes a tip credit?",
+      "Under the FLSA, can a manager who directs the servers' work and has a say in hiring and firing share in their tip pool? What's the one kind of tip that manager can keep?",
+      "What are the nine major food allergens under US law?",
+      "Under California's retail food code, which illnesses and symptoms must a cook report to the person in charge, and when does the manager have to notify the health department?",
+      "How would you build a weekly schedule for a restaurant that does 60 percent of its sales Friday through Sunday without blowing the labor budget?",
+      "Which reports would you check daily and weekly to keep revenue, inventory and payroll accurate?"
+    ],
+    "hypothetical": [
+      "A menu item that the chef loves isn't selling. How would you bring it up with the chef?",
+      "If a line cook told you at the start of the shift that he'd been vomiting the night before, what would you do?",
+      "A guest says she has a sesame allergy and asks whether the house dressing is safe. Walk me through what happens next.",
+      "Two of your servers are fighting over section assignments in front of guests. How do you handle it?",
+      "If the POS report showed a server had been voiding items after cash tables paid, what would you do?",
+      "Your labor is running 4 points over budget halfway through the month. What would you change?",
+      "A guest is clearly wrong about being overcharged but is getting loud in the dining room. How do you handle it?",
+      "How do you handle it when the kitchen runs out of a key ingredient in the middle of a Saturday rush?"
+    ],
+    "views": [
+      "Why do you want to manage this restaurant in particular?",
+      "Looking at our menu and dining room, what would you change, and what do you think we do well?",
+      "What do you think is the hardest part of being a restaurant manager?",
+      "How do you see our main competitors and customers in this neighborhood?",
+      "Are you able to work closing shifts that end after midnight, plus weekends and holidays?",
+      "What's your view on restaurant automation tools like kitchen display systems and handheld POS?",
+      "What salary and bonus structure are you expecting for a kitchen manager role?",
+      "What questions do you have for me about the team or the concept?"
+    ],
+    "experience": [
+      "How many employees were on the schedule at your last restaurant, and how many managers ran it with you?",
+      "When did you last fire someone, and why?",
+      "Tell me about the best employee you've ever hired.",
+      "Tell me about a time you mentored a team member. How did they progress?",
+      "Have you been the manager on duty during a health inspection? What did the inspector find?",
+      "Tell me about the last team you led. Did you hit your goals?",
+      "What was the food cost percentage when you took over the kitchen, and where was it when you left?",
+      "Tell me about your experience recruiting staff during a busy season."
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "area": "tutoring-enrichment-instruction",
+  "title": "Tutoring and enrichment instruction",
+  "soc": "25-0000",
+  "sources": [
+    {"title": "Teal: Tutor Interview Questions", "url": "https://www.tealhq.com/interview-questions/tutor"},
+    {"title": "Fresno State Learning Resource Center: CRLA-certified Tutor Training", "url": "https://studentaffairs.fresnostate.edu/lrc/tutoring/tutortraining.html"},
+    {"title": "College Board: What Is Digital SAT Adaptive Testing?", "url": "https://blog.collegeboard.org/what-digital-sat-adaptive-testing"},
+    {"title": "Berklee: What Does a Private Music Instructor Do?", "url": "https://www.berklee.edu/careers/roles/private-instructor"}
+  ],
+  "topics": [
+    "assessing a student's needs and checking for understanding",
+    "structuring a session and questioning for critical thinking",
+    "scaffolding, breaking concepts into steps and adapting for learning differences",
+    "building independent, self-regulated learners rather than doing the work",
+    "handling frustrated, upset or uncooperative students",
+    "communicating progress and setting expectations with parents",
+    "test prep: digital SAT structure and score goals",
+    "online tutoring tools and backups",
+    "private music instruction: technique, fundamentals and practice motivation"
+  ],
+  "notes": "Tutoring interviews are short and practical, often with a mock session or subject check; they test whether the candidate can diagnose gaps, guide with questions instead of giving answers, and manage parents' expectations, with test-prep and music roles adding exam-format or instrument-specific knowledge.",
+  "questions": {
+    "knowledge": [
+      "On the digital SAT, how is the second module of each section chosen, and what does that mean for how you coach a student through the first module?",
+      "What strategies help a student with dyslexia get through a reading-heavy session, for example in history or biology?",
+      "Why is it usually better to ask guiding questions than to explain the solution, and what does a good guiding question sound like?",
+      "What is self-regulated learning, and how can a tutor build it so the student needs them less over time?",
+      "How would you structure a 60-minute session for a ninth grader who is behind in algebra?",
+      "What are some quick ways to check whether a student actually understood a concept before you move on?",
+      "For a beginning piano student, which fundamentals should the first few months of lessons cover?",
+      "Why do some music students who learned by ear struggle to read notation, and what approaches help them catch up?"
+    ],
+    "hypothetical": [
+      "What would you do if a student you were helping became very rude, or was about to burst into tears?",
+      "A college student brings you a take-home exam and asks you to help with it. What do you do?",
+      "What would you do if a student still wasn't making progress after six weeks of sessions?",
+      "A parent paying for SAT prep expects a 200-point increase in one month. How would you handle that conversation?",
+      "Suppose a student's practice-test score had dropped since your last session. What would you do in today's session?",
+      "How do you handle a student who clearly only shows up because a parent makes them?",
+      "If the video kept freezing halfway through an online session, how would you keep the session going?",
+      "A guitar student hasn't practiced for the third week in a row and wants to quit. How would you handle the lesson?"
+    ],
+    "views": [
+      "Why do you want to be a tutor?",
+      "Which subjects are you most interested in tutoring, and why?",
+      "What do you think the role of a tutor is?",
+      "Are you available weekday evenings and Saturday mornings during the school year?",
+      "What's your view on in-person versus online tutoring, and which kinds of students do you think each format suits best?",
+      "Should test prep focus more on content knowledge or on test-taking strategy?",
+      "We pay per session, and families sometimes cancel on short notice. Does that arrangement work for you?",
+      "What age group of music students would you most like to teach?"
+    ],
+    "experience": [
+      "Tell me about a time you made a mistake in a tutoring session and how you recovered from it.",
+      "Tell me about a time you changed your teaching approach in the middle of a session.",
+      "What was your own score on the SAT or ACT?",
+      "Describe a challenging goal you set for a student and whether they reached it.",
+      "Have you completed CRLA tutor training, and at what level?",
+      "Which instruments do you play, and how many years have you studied them?",
+      "How many students were you working with each week at your last tutoring job?",
+      "How did that student do on the exam after you finished working together?"
+    ]
+  }
+}

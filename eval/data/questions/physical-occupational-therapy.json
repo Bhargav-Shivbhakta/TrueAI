@@ -1,0 +1,65 @@
+{
+  "area": "physical-occupational-therapy",
+  "title": "Physical and occupational therapy",
+  "soc": "29-0000",
+  "sources": [
+    {"title": "AOTA Career Center: Mock Interview Questions", "url": "https://aota.org/career/career-center/mock-interview-questions"},
+    {"title": "Workable: Physical Therapist Interview Questions", "url": "https://resources.workable.com/physical-therapist-interview-questions"},
+    {"title": "West Virginia University: OT/PT Practice Interview Questions", "url": "https://appliedhumansciences.wvu.edu/files/d/46c8c518-854f-4076-ac10-bde6b3a94d6b/ot-pt-practice-interview-questions.pdf"}
+  ],
+  "topics": [
+    "fieldwork and clinical rotation experience and caseload",
+    "documentation quality",
+    "post-surgical treatment and precautions",
+    "geriatric and long-term care, movement disorders",
+    "handling agitated, refusing or non-compliant patients",
+    "professional ethics and boundaries",
+    "communication across language and cultural differences",
+    "defining the profession and the therapist's role",
+    "supervision style and professional development",
+    "specialty interests"
+  ],
+  "notes": "PT and OT interviews lean on fieldwork experience, documentation and patient-handling scenarios (refusals, aggression, boundaries), and often ask the candidate to define the profession; clinical questions center on precautions, functional assessment and supervision rules for assistants.",
+  "questions": {
+    "knowledge": [
+      "How do you define occupational therapy for a patient who has never heard of it?",
+      "What are the hip precautions after a posterior-approach total hip arthroplasty, and how do they change ADL training?",
+      "What red flags in a low back pain evaluation would make you refer the patient out right away?",
+      "Walk me through what belongs in each section of a SOAP note and how you show medical necessity.",
+      "Which standardized tests would you use to assess fall risk in an older adult, and what does each one tell you?",
+      "What can a PTA or COTA do, and what must the supervising PT or OT do personally, such as the initial evaluation and changes to the plan of care?",
+      "Under Medicare, when is maintenance therapy considered skilled, and how should it be documented?",
+      "What treatment strategies help with freezing of gait in a patient with Parkinson's disease?"
+    ],
+    "hypothetical": [
+      "A patient becomes agitated and aggressive during a transfer. What would you do?",
+      "A patient refuses to get out of bed for therapy today. How would you respond?",
+      "A patient asks to finish their TV show before you start the session. What do you say?",
+      "If you found out a colleague had billed for treatment they never provided, what would you do?",
+      "A long-term patient sends you a friend request on social media. How would you handle it?",
+      "Suppose you're assigned a patient with a diagnosis you've never treated. How would you prepare?",
+      "Your patient speaks limited English, and no interpreter is available for the next hour. How would you proceed?",
+      "How do you handle a day when your productivity target conflicts with a patient who needs extra time?"
+    ],
+    "views": [
+      "Why did you go into physical therapy?",
+      "What specialty areas interest you most, and why?",
+      "What type of supervision works best for you as a new graduate?",
+      "Where do you see yourself in five years, and what does your professional development plan look like?",
+      "What draws you to our facility and this position?",
+      "Would you be open to splitting your week between our outpatient clinic and our skilled nursing facility?",
+      "What do you think are the most important qualities of a good therapist?",
+      "What are your expectations for salary and continuing-education support?"
+    ],
+    "experience": [
+      "Tell me about your fieldwork placements: the settings, client types and typical caseload.",
+      "What feedback did your fieldwork supervisors give you about your documentation?",
+      "Have you passed the NBCOT exam yet?",
+      "What's your experience with long-term care residents?",
+      "Tell me about a time you advocated for a patient's therapy services or for the profession.",
+      "Describe a moment in fieldwork when you felt most proud to be a therapist.",
+      "Tell me about a time you helped a patient through a difficult setback and kept them motivated.",
+      "What did a typical day look like on your last clinical rotation?"
+    ]
+  }
+}

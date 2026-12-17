@@ -1,0 +1,66 @@
+{
+  "area": "customer-success-account-management",
+  "title": "Customer success and account management",
+  "soc": "13-0000",
+  "sources": [
+    {"title": "27 Customer Success Interview Questions to Ask Your Next Candidate (HubSpot)", "url": "https://blog.hubspot.com/service/customer-success-manager-interview-questions"},
+    {"title": "Customer Success Manager Interview Questions (Teal)", "url": "https://www.tealhq.com/interview-questions/customer-success-manager"},
+    {"title": "Net Revenue Retention: How to Calculate NRR with Benchmarks (Gainsight)", "url": "https://www.gainsight.com/glossary/entry/net-retention/"},
+    {"title": "What is customer (logo) churn? (Sage)", "url": "https://www.sage.com/en-us/blog/glossary/what-is-customer-logo-churn/"}
+  ],
+  "topics": [
+    "customer onboarding and time to value",
+    "customer health scores and usage data",
+    "churn prevention and retention",
+    "renewals, upsell and expansion",
+    "quarterly business reviews (QBRs)",
+    "escalations and de-escalating frustrated customers",
+    "communicating bad news and outages",
+    "advocating for customers with internal teams",
+    "managing and prioritizing a portfolio of accounts",
+    "retention metrics (GRR, NRR, logo vs. revenue churn) and customer lifetime value"
+  ],
+  "notes": "CS and account management interviews focus on how candidates protect and grow recurring revenue: retention math, reading usage signals, and handling at-risk or angry customers, usually with role-play style scenarios.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between gross revenue retention and net revenue retention?",
+      "What signals would you put into a customer health score?",
+      "How do you calculate customer lifetime value?",
+      "What's the difference between customer success, customer support and account management?",
+      "How would you structure a quarterly business review for an enterprise customer?",
+      "What are the main stages of an onboarding plan for a SaaS product, and what does 'time to value' mean?",
+      "If a customer starts the year at $100,000 in ARR, expands by $20,000 and contracts by $10,000, what's the net revenue retention for that account?",
+      "What's the difference between logo churn and revenue churn, and why can they tell different stories?"
+    ],
+    "hypothetical": [
+      "What would you do if a customer threatened to cancel two months before renewal?",
+      "Suppose usage data shows a customer barely logs in, but your champion says everything is fine. How would you handle it?",
+      "If a customer was using more seats than they pay for, how would you bring it up?",
+      "How do you deliver bad news, like a delay on a feature the customer was counting on?",
+      "If you found out a sales rep had promised a customer a feature that doesn't exist, what would you do?",
+      "Imagine a major outage hits during your customer's busiest week. How would you communicate with them?",
+      "Your champion at a key account just left the company. What would you do in the next two weeks?",
+      "How do you prioritize when you have 60 accounts and three of them escalate on the same day?"
+    ],
+    "views": [
+      "What does customer success mean to you?",
+      "What motivates you about a career in customer success?",
+      "Are you comfortable carrying a renewal or expansion quota?",
+      "What skills are you hoping to develop in this role?",
+      "Based on what you've seen of our product, how could it improve?",
+      "Are you open to traveling to customer sites a few times a quarter?",
+      "Would you rather manage a small book of enterprise accounts or a large book of SMB accounts?",
+      "What are your expectations for base salary and variable compensation?"
+    ],
+    "experience": [
+      "Tell me about the most challenging customer you've handled.",
+      "How is success measured in your current role?",
+      "What was your gross retention rate last year?",
+      "Tell me about a time you turned an unhappy customer into an advocate.",
+      "Which CS platforms or CRMs have you used, such as Gainsight or Salesforce?",
+      "Describe a time you advocated internally to get a fix prioritized for a customer.",
+      "How many accounts were in your book, and what was the total ARR?",
+      "Tell me about a time you spotted a churn risk before the customer raised it."
+    ]
+  }
+}

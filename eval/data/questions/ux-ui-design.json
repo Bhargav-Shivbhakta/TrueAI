@@ -1,0 +1,102 @@
+{
+  "area": "ux-ui-design",
+  "title": "UX, UI and product design",
+  "soc": "27-0000",
+  "sources": [
+    {
+      "title": "Toptal: 15 Essential UX Design Interview Questions",
+      "url": "https://www.toptal.com/designers/ux/interview-questions"
+    },
+    {
+      "title": "Toptal: 14 Essential Product Design Interview Questions",
+      "url": "https://www.toptal.com/designers/product-design/interview-questions"
+    },
+    {
+      "title": "Coursera: UX Designer Interview Questions and Answers",
+      "url": "https://www.coursera.org/articles/ux-designer-interview-questions-and-answers"
+    },
+    {
+      "title": "Teal: UX Designer Interview Questions",
+      "url": "https://www.tealhq.com/interview-questions/ux-designer"
+    },
+    {
+      "title": "Robert Half: 20 UX designer interview questions to ask candidates",
+      "url": "https://www.roberthalf.com/us/en/insights/hiring-help/20-ux-designer-interview-questions-to-ask-candidates"
+    },
+    {
+      "title": "Nielsen Norman Group: 10 Usability Heuristics for User Interface Design",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    {
+      "title": "Nielsen Norman Group: Card Sorting vs. Tree Testing",
+      "url": "https://www.nngroup.com/articles/card-sorting-tree-testing-differences/"
+    },
+    {
+      "title": "W3C WAI: Understanding WCAG 2.1 SC 1.4.3 Contrast (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html"
+    },
+    {
+      "title": "W3C WAI: Understanding WCAG 2.1 SC 2.1.1 Keyboard",
+      "url": "https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html"
+    },
+    {
+      "title": "Adobe Spectrum: Design tokens",
+      "url": "https://spectrum.adobe.com/page/design-tokens"
+    }
+  ],
+  "topics": [
+    "end-to-end design process (research, wireframes, prototypes, testing, iteration)",
+    "user research methods (interviews, surveys, diary studies, contextual inquiry)",
+    "usability testing (moderated vs unmoderated) and heuristic evaluation",
+    "information architecture (card sorting, tree testing, user flows)",
+    "accessibility and WCAG",
+    "UX metrics, analytics and A/B testing",
+    "UX vs UI vs product design",
+    "design systems and design tokens",
+    "collaboration and handoff with engineering",
+    "stakeholder feedback, portfolio case studies and whiteboard challenges"
+  ],
+  "notes": "Interviews combine a portfolio case-study presentation, a live whiteboard or design challenge, and questions on research method choice and metrics; interviewers care more about the reasoning behind decisions than about tool names.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between UX design and UI design?",
+      "What's the difference between card sorting and tree testing, and when would you use each?",
+      "Name a few of Nielsen's ten usability heuristics and give an example of a screen that violates one.",
+      "How would you design a checkout flow for a grocery delivery app whose users reorder mostly the same items every week?",
+      "What does WCAG 2.1 AA require for text contrast and for keyboard access?",
+      "When is a moderated usability test a better choice than an unmoderated one?",
+      "An A/B test shows a 3 percent lift in conversion with a p-value of 0.2. What can you conclude from that?",
+      "What are design tokens, and how do global, semantic and component tokens relate to each other?"
+    ],
+    "hypothetical": [
+      "What would you do if a PM wanted to skip research and ship your design next sprint?",
+      "If usability testing showed that five of eight participants missed the call to action you'd argued for, how would you respond?",
+      "Suppose engineering tells you the interaction you designed will take three sprints instead of one. How would you handle that?",
+      "How do you handle a stakeholder who looks at your design and says, 'I just don't like it'?",
+      "Imagine you join and find there's no design system and three different button styles in production. Where would you start?",
+      "A director wants an upsell modal on the very first screen of onboarding. What would you say to them?",
+      "If you had two days and no budget to learn why users drop off on our signup page, what would you do?",
+      "Say a developer shipped your design with the wrong spacing and missing states, and it's already live. How would you raise it?"
+    ],
+    "views": [
+      "What's a product you think has excellent UX, and why?",
+      "Do you prefer being a generalist product designer, or would you rather specialize in research or UI?",
+      "What did you think of the onboarding in our app when you tried it?",
+      "Are you open to a hybrid schedule with two days a week in the office?",
+      "What are you looking for in your next design team?",
+      "What would you most want to get better at as a designer over the next year?",
+      "When could you start if we made you an offer?",
+      "Are you authorized to work in the United States?"
+    ],
+    "experience": [
+      "Walk me through a case study in your portfolio.",
+      "Which research methods have you run yourself, rather than just observed?",
+      "Tell me about a time research changed the direction of a design.",
+      "How many participants were in that study, and how were they recruited?",
+      "What happened to the completion rate after the redesign shipped?",
+      "Have you worked in a Figma design system, and did you contribute components to it?",
+      "Tell me about a time you disagreed with an engineer on a design decision.",
+      "Give me a quick overview of your background in design."
+    ]
+  }
+}

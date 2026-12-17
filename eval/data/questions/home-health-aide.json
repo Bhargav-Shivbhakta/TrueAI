@@ -1,0 +1,86 @@
+{
+  "area": "home-health-aide",
+  "title": "Home health, personal care and direct care aides",
+  "soc": "31-0000",
+  "sources": [
+    {
+      "title": "Workable: Home Health Aide Interview Questions",
+      "url": "https://resources.workable.com/home-health-aide-interview-questions"
+    },
+    {
+      "title": "CareAcademy: 76 Best Caregiver Interview Questions for Agency Owners",
+      "url": "https://careacademy.com/blog/caregiver-interview-questions/"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Home Health and Personal Care Aides",
+      "url": "https://www.bls.gov/ooh/healthcare/home-health-aides-and-personal-care-aides.htm"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Psychiatric Technicians and Aides",
+      "url": "https://www.bls.gov/ooh/healthcare/psychiatric-technicians-and-aides.htm"
+    },
+    {
+      "title": "New Jersey Department of Human Services: Sample DSP Job Interview Questions",
+      "url": "https://www.nj.gov/humanservices/jobsthatcare/employers/docs/DSPJobInterviewQuestions_Sample.pdf"
+    },
+    {
+      "title": "NADSP: The NADSP Competency Areas",
+      "url": "https://nadsp.org/resources/the-nadsp-competency-areas/"
+    }
+  ],
+  "topics": [
+    "safe transfers and lifting",
+    "personal care, privacy and dignity",
+    "dementia, Alzheimer's and chronic illness care",
+    "handling medical emergencies alone",
+    "keeping the client's family informed and resolving family conflict",
+    "clients who refuse care, food or medication",
+    "person-centered support and choice for people with disabilities",
+    "de-escalation and crisis prevention",
+    "documentation, confidentiality and reporting",
+    "reliability: availability, transportation and covering shifts"
+  ],
+  "notes": "Home care and direct support interviews stress working alone with the person served: safety, emergencies without backup, refusals of care, family dynamics and boundaries, plus heavy screening on reliability, transportation and schedule; DSP interviews add person-centered choice and challenging behavior, and psychiatric technician interviews add de-escalation and restraint as a last resort.",
+  "questions": {
+    "knowledge": [
+      "Describe, step by step, how to move a client safely from a wheelchair into bed.",
+      "What's the difference between reminding a client to take their medication and administering it, and why does it matter for a home health aide?",
+      "What are the warning signs of a stroke, and what's the first thing you should do?",
+      "What are common fall hazards in a client's home, and how would you reduce them?",
+      "What signs of elder abuse or neglect should an aide report, and to whom?",
+      "How do you prevent pressure injuries in a client who spends most of the day in bed?",
+      "On a psychiatric unit, what does 'least restrictive intervention' mean, and why is physical restraint used only after de-escalation has failed?",
+      "What does person-centered support mean for a direct support professional, and how does it change the way you plan someone's day?"
+    ],
+    "hypothetical": [
+      "A client refuses to take a bath. What would you do?",
+      "A patient on the unit is getting louder and threatening another patient in the day room. What would you do?",
+      "If you arrived at a visit and found your client on the floor, what would you do?",
+      "A client's daughter shouts at you because she didn't like the meal you made her father. How would you respond?",
+      "A client with dementia keeps trying to leave the house at night. How would you keep them safe?",
+      "A client offers you an expensive piece of jewelry as a thank-you. What would you do?",
+      "A man you support in a group home tells you he's bored and never gets to do anything fun. How would you respond?",
+      "Suppose you noticed that a client's pain pills were running out faster than they should. What would you do?"
+    ],
+    "views": [
+      "Why have you chosen to work in home care?",
+      "What attracted you to supporting people with intellectual and developmental disabilities?",
+      "Are you available for overnight and weekend shifts?",
+      "How far are you willing to travel between client homes?",
+      "Are you comfortable working in homes with pets?",
+      "What are your pay expectations?",
+      "How do you feel about working with little direct supervision?",
+      "What kind of clients would you most like to work with?"
+    ],
+    "experience": [
+      "Describe your experience with elderly clients.",
+      "How was your time split between personal care and household tasks at your last job?",
+      "Have you cared for clients with Alzheimer's or other dementias?",
+      "Tell me about a time a client refused care and how you handled it.",
+      "Are your CPR, first aid and any de-escalation training, such as CPI, current?",
+      "Tell me about a time what a person you supported wanted conflicted with what their family wanted. How was it resolved?",
+      "How would the people you've supported describe you?",
+      "This role involves driving clients to appointments. Do you have a valid driver's license and a clean driving record?"
+    ]
+  }
+}

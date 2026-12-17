@@ -1,0 +1,1326 @@
+{
+ "about": "Every job area TrueAI is tested on. Round 1 is the 23 major groups of the 2018 US Standard Occupational Classification (BLS/O*NET). Round 2 splits each group into areas whose interviews differ in a real way (different knowledge, different situations). Each area has a question file in eval/data/questions/<slug>.json. Round 3 (a gap review against all 98 SOC minor groups and BLS employment counts) added 33 areas for large uncovered jobs and for areas whose interviews split in two.",
+ "source": "https://www.bls.gov/soc/2018/major_groups.htm",
+ "groups": [
+  {
+   "soc": "11-0000",
+   "title": "Management",
+   "areas": [
+    {
+     "slug": "general-operations-management",
+     "title": "General and operations management",
+     "examples": [
+      "operations manager",
+      "general manager",
+      "chief executive"
+     ]
+    },
+    {
+     "slug": "product-management",
+     "title": "Product management",
+     "examples": [
+      "product manager",
+      "product owner",
+      "technical product manager"
+     ]
+    },
+    {
+     "slug": "project-program-management",
+     "title": "Project and program management",
+     "examples": [
+      "project manager",
+      "program manager",
+      "scrum master"
+     ]
+    },
+    {
+     "slug": "engineering-management",
+     "title": "Engineering management",
+     "examples": [
+      "engineering manager",
+      "director of engineering"
+     ]
+    },
+    {
+     "slug": "marketing-management",
+     "title": "Marketing",
+     "examples": [
+      "marketing manager",
+      "growth marketer",
+      "brand manager",
+      "digital marketing specialist"
+     ]
+    },
+    {
+     "slug": "healthcare-administration",
+     "title": "Healthcare administration",
+     "examples": [
+      "practice manager",
+      "hospital administrator",
+      "clinic manager"
+     ]
+    },
+    {
+     "slug": "sales-management",
+     "title": "Sales management and leadership",
+     "examples": [
+      "sales manager",
+      "regional sales director",
+      "sales team lead"
+     ]
+    },
+    {
+     "slug": "education-administration",
+     "title": "School and academic administration",
+     "examples": [
+      "assistant principal",
+      "dean of students",
+      "preschool director"
+     ]
+    },
+    {
+     "slug": "property-management",
+     "title": "Property and community association management",
+     "examples": [
+      "property manager",
+      "community manager",
+      "assistant property manager"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "13-0000",
+   "title": "Business and financial operations",
+   "areas": [
+    {
+     "slug": "accounting-audit",
+     "title": "Accounting and audit",
+     "examples": [
+      "staff accountant",
+      "auditor",
+      "tax associate",
+      "CPA"
+     ]
+    },
+    {
+     "slug": "financial-analysis-banking",
+     "title": "Investment banking, markets and credit analysis",
+     "examples": [
+      "investment banking analyst",
+      "equity research analyst",
+      "credit analyst",
+      "sales and trading analyst"
+     ]
+    },
+    {
+     "slug": "management-consulting",
+     "title": "Management consulting",
+     "examples": [
+      "consultant",
+      "strategy analyst",
+      "case interviews"
+     ]
+    },
+    {
+     "slug": "human-resources-recruiting",
+     "title": "Human resources and recruiting",
+     "examples": [
+      "HR generalist",
+      "recruiter",
+      "HR business partner"
+     ]
+    },
+    {
+     "slug": "business-analysis",
+     "title": "Business analysis",
+     "examples": [
+      "business analyst",
+      "systems analyst",
+      "requirements analyst"
+     ]
+    },
+    {
+     "slug": "supply-chain-procurement",
+     "title": "Supply chain, logistics and procurement",
+     "examples": [
+      "supply chain analyst",
+      "buyer",
+      "logistician",
+      "procurement specialist"
+     ]
+    },
+    {
+     "slug": "compliance-risk",
+     "title": "Compliance and risk",
+     "examples": [
+      "compliance analyst",
+      "risk analyst",
+      "AML analyst"
+     ]
+    },
+    {
+     "slug": "customer-success-account-management",
+     "title": "Customer success and account management",
+     "examples": [
+      "customer success manager",
+      "account manager"
+     ]
+    },
+    {
+     "slug": "corporate-finance-fpa",
+     "title": "Corporate finance, FP&A and controllership",
+     "examples": [
+      "FP&A analyst",
+      "finance manager",
+      "controller"
+     ]
+    },
+    {
+     "slug": "retail-banking-lending",
+     "title": "Retail banking and lending",
+     "examples": [
+      "bank teller",
+      "personal banker",
+      "loan officer"
+     ]
+    },
+    {
+     "slug": "insurance-claims-underwriting",
+     "title": "Insurance claims and underwriting",
+     "examples": [
+      "claims adjuster",
+      "underwriter",
+      "claims processor"
+     ]
+    },
+    {
+     "slug": "event-planning",
+     "title": "Event and meeting planning",
+     "examples": [
+      "event planner",
+      "conference planner",
+      "wedding coordinator"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "15-0000",
+   "title": "Computer and mathematical",
+   "areas": [
+    {
+     "slug": "software",
+     "title": "Software engineering",
+     "examples": [
+      "backend engineer",
+      "full-stack engineer",
+      "frontend engineer"
+     ]
+    },
+    {
+     "slug": "mobile-development",
+     "title": "Mobile development",
+     "examples": [
+      "iOS engineer",
+      "Android engineer",
+      "React Native developer"
+     ]
+    },
+    {
+     "slug": "data",
+     "title": "Data analysis and analytics",
+     "examples": [
+      "data analyst",
+      "BI analyst",
+      "analytics engineer"
+     ]
+    },
+    {
+     "slug": "data-engineering",
+     "title": "Data engineering",
+     "examples": [
+      "data engineer",
+      "ETL developer"
+     ]
+    },
+    {
+     "slug": "data-science",
+     "title": "Data science and statistics",
+     "examples": [
+      "data scientist",
+      "statistician",
+      "quantitative analyst"
+     ]
+    },
+    {
+     "slug": "ai_ml",
+     "title": "AI and machine learning engineering",
+     "examples": [
+      "ML engineer",
+      "AI engineer",
+      "research engineer"
+     ]
+    },
+    {
+     "slug": "qa",
+     "title": "Quality assurance and testing",
+     "examples": [
+      "QA engineer",
+      "SDET",
+      "test analyst"
+     ]
+    },
+    {
+     "slug": "it_devops",
+     "title": "DevOps, cloud and site reliability",
+     "examples": [
+      "DevOps engineer",
+      "SRE",
+      "cloud engineer"
+     ]
+    },
+    {
+     "slug": "it-support-sysadmin",
+     "title": "IT support and systems administration",
+     "examples": [
+      "help desk technician",
+      "systems administrator",
+      "desktop support"
+     ]
+    },
+    {
+     "slug": "network-engineering",
+     "title": "Network engineering",
+     "examples": [
+      "network engineer",
+      "network administrator"
+     ]
+    },
+    {
+     "slug": "cybersecurity",
+     "title": "Cybersecurity",
+     "examples": [
+      "security analyst",
+      "SOC analyst",
+      "penetration tester",
+      "security engineer"
+     ]
+    },
+    {
+     "slug": "database-administration",
+     "title": "Database administration",
+     "examples": [
+      "DBA",
+      "database engineer"
+     ]
+    },
+    {
+     "slug": "actuarial",
+     "title": "Actuarial science",
+     "examples": [
+      "actuarial analyst",
+      "actuary"
+     ]
+    },
+    {
+     "slug": "quantitative-finance",
+     "title": "Quantitative finance",
+     "examples": [
+      "quant researcher",
+      "quant trader",
+      "quant developer"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "17-0000",
+   "title": "Architecture and engineering",
+   "areas": [
+    {
+     "slug": "civil-engineering",
+     "title": "Civil and structural engineering",
+     "examples": [
+      "civil engineer",
+      "structural engineer",
+      "transportation engineer"
+     ]
+    },
+    {
+     "slug": "mechanical-engineering",
+     "title": "Mechanical engineering",
+     "examples": [
+      "mechanical engineer",
+      "design engineer"
+     ]
+    },
+    {
+     "slug": "electrical-engineering",
+     "title": "Electrical power and electronics engineering",
+     "examples": [
+      "electrical engineer",
+      "power systems engineer",
+      "controls engineer"
+     ]
+    },
+    {
+     "slug": "chemical-engineering",
+     "title": "Chemical and process engineering",
+     "examples": [
+      "chemical engineer",
+      "process engineer"
+     ]
+    },
+    {
+     "slug": "industrial-manufacturing-engineering",
+     "title": "Industrial and manufacturing engineering",
+     "examples": [
+      "industrial engineer",
+      "manufacturing engineer",
+      "quality engineer"
+     ]
+    },
+    {
+     "slug": "aerospace-engineering",
+     "title": "Aerospace engineering",
+     "examples": [
+      "aerospace engineer",
+      "propulsion engineer"
+     ]
+    },
+    {
+     "slug": "architecture",
+     "title": "Architecture",
+     "examples": [
+      "architect",
+      "architectural designer"
+     ]
+    },
+    {
+     "slug": "engineering-technicians-drafting",
+     "title": "Engineering technicians and drafting",
+     "examples": [
+      "CAD drafter",
+      "engineering technician"
+     ]
+    },
+    {
+     "slug": "hardware-design-verification",
+     "title": "Chip and hardware design",
+     "examples": [
+      "ASIC design engineer",
+      "FPGA engineer",
+      "design verification engineer"
+     ]
+    },
+    {
+     "slug": "embedded-firmware",
+     "title": "Embedded systems and firmware",
+     "examples": [
+      "embedded software engineer",
+      "firmware engineer",
+      "embedded systems engineer"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "19-0000",
+   "title": "Life, physical and social science",
+   "areas": [
+    {
+     "slug": "lab-research-science",
+     "title": "Laboratory research (biology and chemistry)",
+     "examples": [
+      "research associate",
+      "research lab technician",
+      "chemist",
+      "biologist"
+     ]
+    },
+    {
+     "slug": "environmental-science",
+     "title": "Environmental science",
+     "examples": [
+      "environmental scientist",
+      "environmental consultant"
+     ]
+    },
+    {
+     "slug": "clinical-research",
+     "title": "Clinical research",
+     "examples": [
+      "clinical research coordinator",
+      "clinical research associate"
+     ]
+    },
+    {
+     "slug": "social-science-research",
+     "title": "Economics and social science research",
+     "examples": [
+      "economist",
+      "research analyst",
+      "survey researcher"
+     ]
+    },
+    {
+     "slug": "psychology",
+     "title": "Psychology",
+     "examples": [
+      "clinical psychologist",
+      "school psychologist",
+      "research psychologist"
+     ]
+    },
+    {
+     "slug": "environmental-health-safety",
+     "title": "Environmental health and safety",
+     "examples": [
+      "EHS specialist",
+      "safety coordinator",
+      "industrial hygienist"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "21-0000",
+   "title": "Community and social service",
+   "areas": [
+    {
+     "slug": "social-work",
+     "title": "Social work and case management",
+     "examples": [
+      "social worker",
+      "case manager"
+     ]
+    },
+    {
+     "slug": "counseling",
+     "title": "Counseling",
+     "examples": [
+      "mental health counselor",
+      "school counselor",
+      "substance use counselor"
+     ]
+    },
+    {
+     "slug": "nonprofit-community-programs",
+     "title": "Nonprofit and community programs",
+     "examples": [
+      "program coordinator",
+      "community health worker",
+      "outreach worker"
+     ]
+    },
+    {
+     "slug": "religious-ministry",
+     "title": "Clergy and religious work",
+     "examples": [
+      "pastor",
+      "youth minister",
+      "director of religious education"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "23-0000",
+   "title": "Legal",
+   "areas": [
+    {
+     "slug": "law",
+     "title": "Law (attorneys)",
+     "examples": [
+      "associate attorney",
+      "in-house counsel",
+      "law clerk"
+     ]
+    },
+    {
+     "slug": "paralegal",
+     "title": "Paralegal and legal support",
+     "examples": [
+      "paralegal",
+      "legal assistant"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "25-0000",
+   "title": "Educational instruction and library",
+   "areas": [
+    {
+     "slug": "k12-teaching",
+     "title": "K-12 teaching",
+     "examples": [
+      "elementary teacher",
+      "high school math teacher",
+      "special education teacher"
+     ]
+    },
+    {
+     "slug": "higher-education",
+     "title": "Higher education teaching and teaching assistants",
+     "examples": [
+      "lecturer",
+      "graduate teaching assistant",
+      "adjunct professor"
+     ]
+    },
+    {
+     "slug": "early-childhood-education",
+     "title": "Early childhood education",
+     "examples": [
+      "preschool teacher",
+      "daycare teacher"
+     ]
+    },
+    {
+     "slug": "library-science",
+     "title": "Libraries and archives",
+     "examples": [
+      "librarian",
+      "archivist"
+     ]
+    },
+    {
+     "slug": "instructional-design-training",
+     "title": "Instructional design and corporate training",
+     "examples": [
+      "instructional designer",
+      "trainer",
+      "L&D specialist"
+     ]
+    },
+    {
+     "slug": "paraeducator-teaching-assistant",
+     "title": "K-12 teaching assistants and paraprofessionals",
+     "examples": [
+      "paraprofessional",
+      "instructional aide",
+      "special education aide",
+      "substitute teacher"
+     ]
+    },
+    {
+     "slug": "tutoring-enrichment-instruction",
+     "title": "Tutoring and enrichment instruction",
+     "examples": [
+      "tutor",
+      "test-prep instructor",
+      "music instructor"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "27-0000",
+   "title": "Arts, design, entertainment, sports and media",
+   "areas": [
+    {
+     "slug": "graphic-design",
+     "title": "Graphic and visual design",
+     "examples": [
+      "graphic designer",
+      "brand designer"
+     ]
+    },
+    {
+     "slug": "ux-ui-design",
+     "title": "UX, UI and product design",
+     "examples": [
+      "product designer",
+      "UX researcher",
+      "UI designer"
+     ]
+    },
+    {
+     "slug": "writing-editing-content",
+     "title": "Writing, editing and content",
+     "examples": [
+      "copywriter",
+      "technical writer",
+      "content strategist",
+      "editor"
+     ]
+    },
+    {
+     "slug": "journalism-communications-pr",
+     "title": "Journalism, communications and PR",
+     "examples": [
+      "reporter",
+      "communications specialist",
+      "PR coordinator"
+     ]
+    },
+    {
+     "slug": "media-production",
+     "title": "Video, photo and media production",
+     "examples": [
+      "video editor",
+      "producer",
+      "photographer"
+     ]
+    },
+    {
+     "slug": "sports-coaching-athletics",
+     "title": "Sports coaching and athletics operations",
+     "examples": [
+      "coach",
+      "assistant coach",
+      "scout",
+      "sports operations coordinator"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "29-0000",
+   "title": "Healthcare practitioners and technical",
+   "areas": [
+    {
+     "slug": "physicians-residency",
+     "title": "Physicians, residency and physician assistants",
+     "examples": [
+      "medical resident",
+      "physician",
+      "physician assistant"
+     ]
+    },
+    {
+     "slug": "nursing",
+     "title": "Nursing",
+     "examples": [
+      "registered nurse",
+      "nurse practitioner",
+      "new grad RN",
+      "LPN/LVN"
+     ]
+    },
+    {
+     "slug": "pharmacy",
+     "title": "Pharmacy",
+     "examples": [
+      "pharmacist",
+      "pharmacy technician"
+     ]
+    },
+    {
+     "slug": "physical-occupational-therapy",
+     "title": "Physical and occupational therapy",
+     "examples": [
+      "physical therapist",
+      "occupational therapist"
+     ]
+    },
+    {
+     "slug": "dental",
+     "title": "Dentistry and dental hygiene",
+     "examples": [
+      "dentist",
+      "dental hygienist",
+      "dental assistant"
+     ]
+    },
+    {
+     "slug": "clinical-lab-imaging",
+     "title": "Clinical laboratory and imaging",
+     "examples": [
+      "medical lab scientist",
+      "radiologic technologist",
+      "sonographer",
+      "phlebotomist"
+     ]
+    },
+    {
+     "slug": "emergency-medical-services",
+     "title": "Emergency medical services",
+     "examples": [
+      "EMT",
+      "paramedic"
+     ]
+    },
+    {
+     "slug": "dietetics-nutrition",
+     "title": "Dietetics and nutrition",
+     "examples": [
+      "registered dietitian",
+      "clinical nutritionist"
+     ]
+    },
+    {
+     "slug": "speech-language-pathology",
+     "title": "Speech-language pathology",
+     "examples": [
+      "speech-language pathologist",
+      "SLP clinical fellow",
+      "SLP assistant"
+     ]
+    },
+    {
+     "slug": "respiratory-therapy",
+     "title": "Respiratory therapy",
+     "examples": [
+      "respiratory therapist",
+      "RRT",
+      "pulmonary function technologist"
+     ]
+    },
+    {
+     "slug": "surgical-technology",
+     "title": "Surgical technology and sterile processing",
+     "examples": [
+      "surgical technologist",
+      "sterile processing technician",
+      "surgical first assistant"
+     ]
+    },
+    {
+     "slug": "athletic-training",
+     "title": "Athletic training",
+     "examples": [
+      "athletic trainer",
+      "sports medicine athletic trainer"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "31-0000",
+   "title": "Healthcare support",
+   "areas": [
+    {
+     "slug": "medical-assistant-cna",
+     "title": "Medical assistants and nursing assistants",
+     "examples": [
+      "medical assistant",
+      "CNA",
+      "patient care technician"
+     ]
+    },
+    {
+     "slug": "home-health-aide",
+     "title": "Home health, personal care and direct care aides",
+     "examples": [
+      "home health aide",
+      "caregiver",
+      "psychiatric technician",
+      "direct support professional"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "33-0000",
+   "title": "Protective service",
+   "areas": [
+    {
+     "slug": "law-enforcement",
+     "title": "Law enforcement",
+     "examples": [
+      "police officer",
+      "deputy sheriff"
+     ]
+    },
+    {
+     "slug": "firefighting",
+     "title": "Firefighting",
+     "examples": [
+      "firefighter",
+      "firefighter/EMT"
+     ]
+    },
+    {
+     "slug": "security-guard",
+     "title": "Security services",
+     "examples": [
+      "security officer",
+      "loss prevention"
+     ]
+    },
+    {
+     "slug": "corrections",
+     "title": "Corrections and probation",
+     "examples": [
+      "correctional officer",
+      "detention deputy",
+      "probation officer"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "35-0000",
+   "title": "Food preparation and serving",
+   "areas": [
+    {
+     "slug": "culinary",
+     "title": "Cooking and culinary",
+     "examples": [
+      "line cook",
+      "sous chef",
+      "chef"
+     ]
+    },
+    {
+     "slug": "food-service-hospitality",
+     "title": "Restaurant service, counter and bartending",
+     "examples": [
+      "server",
+      "bartender",
+      "barista",
+      "fast food crew member",
+      "host"
+     ]
+    },
+    {
+     "slug": "restaurant-management",
+     "title": "Restaurant and food service management",
+     "examples": [
+      "shift supervisor",
+      "assistant restaurant manager",
+      "kitchen manager"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "37-0000",
+   "title": "Building and grounds cleaning and maintenance",
+   "areas": [
+    {
+     "slug": "custodial-housekeeping",
+     "title": "Custodial and housekeeping",
+     "examples": [
+      "custodian",
+      "housekeeper"
+     ]
+    },
+    {
+     "slug": "landscaping-grounds",
+     "title": "Landscaping and grounds",
+     "examples": [
+      "landscaper",
+      "groundskeeper"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "39-0000",
+   "title": "Personal care and service",
+   "areas": [
+    {
+     "slug": "beauty-cosmetology",
+     "title": "Beauty, spa and massage",
+     "examples": [
+      "hairstylist",
+      "esthetician",
+      "nail technician",
+      "massage therapist"
+     ]
+    },
+    {
+     "slug": "fitness-training",
+     "title": "Fitness training",
+     "examples": [
+      "personal trainer",
+      "group fitness instructor"
+     ]
+    },
+    {
+     "slug": "childcare",
+     "title": "Childcare",
+     "examples": [
+      "nanny",
+      "childcare worker"
+     ]
+    },
+    {
+     "slug": "hotel-travel-hospitality",
+     "title": "Hotels, travel and hospitality",
+     "examples": [
+      "front desk agent",
+      "concierge",
+      "travel agent"
+     ]
+    },
+    {
+     "slug": "recreation-leisure",
+     "title": "Recreation, amusement and attractions",
+     "examples": [
+      "camp counselor",
+      "recreation leader",
+      "amusement park attendant",
+      "lifeguard"
+     ]
+    },
+    {
+     "slug": "animal-care-veterinary",
+     "title": "Animal care and veterinary",
+     "examples": [
+      "kennel attendant",
+      "veterinary technician",
+      "veterinarian"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "41-0000",
+   "title": "Sales and related",
+   "areas": [
+    {
+     "slug": "retail-sales",
+     "title": "Retail sales",
+     "examples": [
+      "sales associate",
+      "cashier",
+      "retail supervisor"
+     ]
+    },
+    {
+     "slug": "b2b-saas-sales",
+     "title": "B2B sales (software and services)",
+     "examples": [
+      "SDR",
+      "BDR",
+      "account executive",
+      "sales engineer",
+      "advertising sales rep"
+     ]
+    },
+    {
+     "slug": "real-estate",
+     "title": "Real estate",
+     "examples": [
+      "real estate agent",
+      "leasing consultant"
+     ]
+    },
+    {
+     "slug": "insurance-sales",
+     "title": "Insurance and financial services sales",
+     "examples": [
+      "insurance agent",
+      "financial advisor trainee"
+     ]
+    },
+    {
+     "slug": "wholesale-manufacturing-sales",
+     "title": "Wholesale, distribution and manufacturing sales",
+     "examples": [
+      "territory sales representative",
+      "industrial sales rep",
+      "medical device sales rep"
+     ]
+    },
+    {
+     "slug": "retail-store-management",
+     "title": "Retail store management",
+     "examples": [
+      "assistant store manager",
+      "department supervisor",
+      "store manager"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "43-0000",
+   "title": "Office and administrative support",
+   "areas": [
+    {
+     "slug": "administrative-assistant",
+     "title": "Administrative and executive assistance",
+     "examples": [
+      "administrative assistant",
+      "executive assistant",
+      "office manager"
+     ]
+    },
+    {
+     "slug": "customer-service",
+     "title": "Customer service and call centers",
+     "examples": [
+      "customer service representative",
+      "call center agent",
+      "support specialist"
+     ]
+    },
+    {
+     "slug": "bookkeeping-billing",
+     "title": "Bookkeeping, billing and payroll",
+     "examples": [
+      "bookkeeper",
+      "billing specialist",
+      "payroll clerk",
+      "medical biller"
+     ]
+    },
+    {
+     "slug": "receptionist-front-office",
+     "title": "Reception and front office",
+     "examples": [
+      "receptionist",
+      "front office coordinator",
+      "medical receptionist"
+     ]
+    },
+    {
+     "slug": "postal-service",
+     "title": "Postal service",
+     "examples": [
+      "city carrier assistant",
+      "rural carrier associate",
+      "mail processing clerk"
+     ]
+    },
+    {
+     "slug": "dispatch",
+     "title": "Dispatch and emergency communications",
+     "examples": [
+      "911 dispatcher",
+      "freight dispatcher",
+      "service dispatcher"
+     ]
+    },
+    {
+     "slug": "medical-billing-coding",
+     "title": "Medical billing, coding and health information",
+     "examples": [
+      "medical coder",
+      "health information technician",
+      "medical biller"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "45-0000",
+   "title": "Farming, fishing and forestry",
+   "areas": [
+    {
+     "slug": "agriculture",
+     "title": "Agriculture and farm work",
+     "examples": [
+      "farmworker",
+      "farm manager",
+      "agricultural technician"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "47-0000",
+   "title": "Construction and extraction",
+   "areas": [
+    {
+     "slug": "electrician",
+     "title": "Electricians",
+     "examples": [
+      "apprentice electrician",
+      "journeyman electrician"
+     ]
+    },
+    {
+     "slug": "plumbing-pipefitting",
+     "title": "Plumbing and pipefitting",
+     "examples": [
+      "plumber",
+      "pipefitter"
+     ]
+    },
+    {
+     "slug": "construction-trades",
+     "title": "Carpentry and general construction",
+     "examples": [
+      "carpenter",
+      "construction laborer",
+      "framer"
+     ]
+    },
+    {
+     "slug": "construction-management",
+     "title": "Construction management, estimating and inspection",
+     "examples": [
+      "construction superintendent",
+      "construction project manager",
+      "cost estimator",
+      "building inspector"
+     ]
+    },
+    {
+     "slug": "heavy-equipment-operation",
+     "title": "Heavy equipment and crane operation",
+     "examples": [
+      "equipment operator",
+      "crane operator",
+      "excavator operator"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "49-0000",
+   "title": "Installation, maintenance and repair",
+   "areas": [
+    {
+     "slug": "automotive-repair",
+     "title": "Automotive service and repair",
+     "examples": [
+      "automotive technician",
+      "diesel mechanic"
+     ]
+    },
+    {
+     "slug": "hvac",
+     "title": "Heating, air conditioning and refrigeration",
+     "examples": [
+      "HVAC technician"
+     ]
+    },
+    {
+     "slug": "industrial-maintenance",
+     "title": "Industrial and facilities maintenance",
+     "examples": [
+      "maintenance technician",
+      "facilities technician"
+     ]
+    },
+    {
+     "slug": "aircraft-maintenance",
+     "title": "Aircraft maintenance",
+     "examples": [
+      "A&P mechanic",
+      "avionics technician"
+     ]
+    },
+    {
+     "slug": "utility-line-telecom-installation",
+     "title": "Utility line and telecom installation",
+     "examples": [
+      "power lineworker",
+      "telecom installer",
+      "alarm systems installer"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "51-0000",
+   "title": "Production",
+   "areas": [
+    {
+     "slug": "manufacturing-production",
+     "title": "Manufacturing and production operations",
+     "examples": [
+      "production operator",
+      "assembler",
+      "machine operator"
+     ]
+    },
+    {
+     "slug": "welding-machining",
+     "title": "Welding and machining",
+     "examples": [
+      "welder",
+      "CNC machinist"
+     ]
+    },
+    {
+     "slug": "quality-inspection",
+     "title": "Quality control and inspection",
+     "examples": [
+      "quality inspector",
+      "QC technician"
+     ]
+    },
+    {
+     "slug": "plant-utility-operations",
+     "title": "Water, power and plant operations",
+     "examples": [
+      "water treatment operator",
+      "power plant operator",
+      "stationary engineer"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "53-0000",
+   "title": "Transportation and material moving",
+   "areas": [
+    {
+     "slug": "truck-delivery-driving",
+     "title": "Truck and delivery driving",
+     "examples": [
+      "CDL truck driver",
+      "delivery driver"
+     ]
+    },
+    {
+     "slug": "warehouse-logistics",
+     "title": "Warehouse and material handling",
+     "examples": [
+      "warehouse associate",
+      "forklift operator",
+      "inventory clerk"
+     ]
+    },
+    {
+     "slug": "aviation-pilot",
+     "title": "Pilots",
+     "examples": [
+      "airline first officer",
+      "commercial pilot"
+     ]
+    },
+    {
+     "slug": "flight-attendant",
+     "title": "Flight attendants",
+     "examples": [
+      "flight attendant"
+     ]
+    },
+    {
+     "slug": "passenger-driving",
+     "title": "Bus, shuttle and passenger driving",
+     "examples": [
+      "school bus driver",
+      "transit bus operator",
+      "shuttle driver",
+      "chauffeur"
+     ]
+    }
+   ]
+  },
+  {
+   "soc": "55-0000",
+   "title": "Military specific",
+   "areas": [
+    {
+     "slug": "military-transition",
+     "title": "Military and veterans moving to civilian jobs",
+     "examples": [
+      "officer",
+      "NCO",
+      "enlisted service member"
+     ]
+    },
+    {
+     "slug": "military-selection-boards",
+     "title": "Military selection and promotion boards",
+     "examples": [
+      "OCS applicant",
+      "warrant officer candidate",
+      "NCO promotion board"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+  "area": "religious-ministry",
+  "title": "Clergy and religious work",
+  "soc": "21-0000",
+  "sources": [
+    {"title": "Lutheran Church-Missouri Synod, Southeastern District: Pre-Call Interview Sample", "url": "https://se.lcms.org/wp-content/uploads/2026/01/Pre-Call-Interview-Sample.pdf"},
+    {"title": "Diocese of Erie, Religious Education: Interview help for parish religious education leaders", "url": "https://www.eriercd.org/images/sections/religiouseducation/pdf/re_201interviewhelp.pdf"},
+    {"title": "Rabbinical Assembly: The Interview (guidance for congregational rabbinic search committees)", "url": "https://www.rabbinicalassembly.org/node/1413"},
+    {"title": "ISPU: A Community-Led Imam Search Process (ISBCC case study)", "url": "https://ispu.org/reports-and-analysis/a-community-led-imam-search-process-isbcc-a-case-study/"},
+    {"title": "Unitarian Universalist Association (LeaderLab): Interviewing Tips for Congregational Leaders", "url": "https://www.uua.org/leaderlab/interview-tips"},
+    {"title": "Unitarian Universalist Association: Safety for Religious Education and Children", "url": "https://www.uua.org/safe/handbook/safety-for-re"},
+    {"title": "Child Welfare Information Gateway: Clergy as Mandatory Reporters of Child Abuse and Neglect (State Statutes Series, current through August 2015; copy hosted by the U.S. DEA)", "url": "https://www.dea.gov/sites/default/files/2018-07/Clergy%20as%20Mandated%20Reporters%20of%20Child%20Abuse%20and%20Neglect.pdf"},
+    {"title": "USCCB Committee on Evangelization and Catechesis: Christian Initiation of Adults (OCIA periods and rites)", "url": "https://www.usccb.org/committees/evangelization-catechesis/ocia"},
+    {"title": "Chicago Catholic (Feb 19, 2025): Church updates rites for welcoming new members at Easter (RCIA renamed OCIA, mandatory from Ash Wednesday 2025)", "url": "https://www.chicagocatholic.com/chicagoland/-/article/2025/02/19/church-updates-rites-for-welcoming-new-members-at-easter"},
+    {"title": "Encyclopedia.com (Encyclopedia of Islam and the Muslim World): Khutba", "url": "https://encyclopedia.com/philosophy-and-religion/islam/islam/khutba"},
+    {"title": "SeekersGuidance: A Practical Guide to Friday Sermons (khutbah requirements)", "url": "https://seekersguidance.org/uncategorized/practical-guide-friday-sermons/"},
+    {"title": "Wikipedia: Halaqa", "url": "https://en.wikipedia.org/wiki/Halaqa"}
+  ],
+  "topics": [
+    "preaching and leading worship (sermons, khutbahs, d'var torah)",
+    "pastoral care, crisis response and the limits of counseling",
+    "religious education and recruiting, forming and supporting volunteer teachers",
+    "youth ministry",
+    "congregational leadership, change and conflict",
+    "child safety policies and mandated reporting",
+    "theological training and fit with the tradition's teaching",
+    "representing the congregation in the wider community and media",
+    "evening, weekend and on-call schedule expectations"
+  ],
+  "notes": "Clergy hiring is run by a lay search committee or board, often with a sermon, d'var torah or khutbah and a weekend visit; because faith is a legitimate qualification for ministry, committees ask about belief and tradition, but they also test pastoral judgment through confidential, sensitive scenarios.",
+  "questions": {
+    "knowledge": [
+      "What is the difference between a Friday khutbah and a halaqa, and what does each ask of an imam?",
+      "What is a d'var torah, and what makes one work for a Shabbat morning congregation?",
+      "What is the Order of Christian Initiation of Adults, the process formerly called RCIA, and what are its periods for an adult preparing to be received into the Catholic Church?",
+      "How does preaching from a lectionary that follows the church year differ from preaching straight through one book of the Bible, and what are the trade-offs?",
+      "Are clergy mandatory reporters of child abuse in every state, and how does clergy-penitent privilege affect that duty?",
+      "What does a two-adult rule require in a children's religious education program, and why does it matter?",
+      "How would you design a training program for volunteer catechists or Sunday school teachers in a congregation of 300 families?",
+      "When should a minister refer a congregant to a licensed counselor instead of continuing pastoral counseling?"
+    ],
+    "hypothetical": [
+      "A teenager in the youth group confides that he thinks he's gay and is frightened of how his parents will react. How would you respond in that conversation, and how would you make sure he is safe and has support, including a referral if he needs one?",
+      "After services, a congregant tells you they have been hitting their spouse. How would you respond, what would you do about the spouse's safety, and where would you refer them?",
+      "A member reveals a serious personal matter about another member of the clergy. How do you respond, and with whom would you share it?",
+      "A family's child has weekend soccer games that conflict with religious education classes. What would you do?",
+      "If a local TV station asked you to comment that afternoon on a controversial film about our faith, how would you prepare?",
+      "Suppose the worship committee had already voted down a change you proposed to the service. How would you move forward?",
+      "How do you care for a family when one of them is in hospice care?",
+      "What would you focus on in your first six months with our congregation?"
+    ],
+    "views": [
+      "What drew you to ministry?",
+      "How important do you think preaching is to the life of a congregation?",
+      "What do you see as the most important issue facing your faith community today?",
+      "What's your view on including children with disabilities in regular religious education classes rather than separate ones?",
+      "This position includes most evenings and weekends, plus on-call hospital visits. Is that schedule workable for you?",
+      "How do you see the relationship between the clergy and the lay board in a congregation like ours?",
+      "Would you be willing to complete our safe-environment training and background check before you start?",
+      "What questions do you have for the search committee about our congregation?"
+    ],
+    "experience": [
+      "Tell us about your faith journey.",
+      "How have you introduced changes to worship practice in your current congregation?",
+      "Tell us about a time someone came to you in distress. How did you respond?",
+      "What theological training or degree do you hold, such as an MDiv, rabbinic ordination or a traditional Islamic degree?",
+      "Tell us about a time you were part of a conflict in a congregation and how you handled it.",
+      "How large was the youth group you led?",
+      "What did attendance look like after that adult study program started?",
+      "How would the lay leaders at your current congregation describe your leadership?"
+    ]
+  }
+}

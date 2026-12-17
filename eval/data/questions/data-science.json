@@ -1,0 +1,73 @@
+{
+  "area": "data-science",
+  "title": "Data science and statistics",
+  "soc": "15-0000",
+  "sources": [
+    {
+      "title": "Yale School of the Environment Career Development: Data Science Interview Prep (2025 Guide)",
+      "url": "https://careers.environment.yale.edu/blog/2025/04/28/data-science-interviews-2025-guide/"
+    },
+    {
+      "title": "Aced (formerly Exponent): Top Statistics Data Science Interview Questions",
+      "url": "https://www.aced.io/blog/top-statistics-data-science-interview-questions"
+    },
+    {
+      "title": "DataLemur (Nick Singh): Top 20 Statistics Questions Asked in the Data Science Interview",
+      "url": "https://datalemur.com/statistics-interview-questions"
+    }
+  ],
+  "topics": [
+    "hypothesis testing (p-values, t-tests, chi-square, Type I/II errors)",
+    "A/B test design, power and sample size",
+    "probability and Bayes' theorem",
+    "central limit theorem and sampling",
+    "regression assumptions and model fit (OLS, R-squared, RMSE)",
+    "missing data (MCAR, MAR, MNAR) and selection bias",
+    "ML concepts and trade-offs (random forests, variance, regularization)",
+    "product sense and metric definition",
+    "SQL and Python coding"
+  ],
+  "notes": "Data science loops lean on statistics and experimentation rounds with worked calculations, plus a product-sense case where the candidate has to define success metrics, so many questions read like word problems or business scenarios.",
+  "questions": {
+    "knowledge": [
+      "Explain the central limit theorem and why it matters for A/B testing.",
+      "What's the difference between a p-value and the probability that the null hypothesis is true?",
+      "How would you calculate the sample size needed to detect a 2% relative lift in conversion?",
+      "Machine A makes 60% of the bulbs with a 2% defect rate and machine B makes 40% with a 5% defect rate. Given a defective bulb, what's the probability it came from B?",
+      "What are MCAR, MAR and MNAR, and why does the distinction matter when you impute?",
+      "How does a random forest reduce variance compared with a single decision tree?",
+      "What assumptions does ordinary least squares make, and which violations bias the coefficients rather than just the standard errors?",
+      "How would you measure the success of a new 'save for later' feature in a shopping app?"
+    ],
+    "hypothetical": [
+      "If an experiment you launched showed a significant lift but the traffic split came out 52/48 instead of 50/50, what would you do?",
+      "Suppose a PM wants to stop a test on day three because it already looks like a winner. How would you respond?",
+      "How do you handle a stakeholder who wants a causal answer when all you have is observational data?",
+      "Imagine your churn model's top feature turns out to be something only recorded after the customer left. What next?",
+      "What would you do if two analyses of the same question reached opposite conclusions?",
+      "Say you're asked to forecast demand for a product that launched two weeks ago. How would you approach it?",
+      "If leadership asked you to report only the metrics that improved in a test, how would you handle that?",
+      "Your model beats the current rules-based system slightly but is much harder to explain to the operations team. Would you push to replace it?"
+    ],
+    "views": [
+      "What kinds of problems do you want to be working on as a data scientist?",
+      "Are you more of a frequentist or a Bayesian, and why?",
+      "Would you rather sit on a product analytics team or a modeling team?",
+      "Which statistical method do you think is most underused in industry, and why?",
+      "What do you think data scientists most often get wrong about experimentation?",
+      "Why are you interested in our data science group?",
+      "What compensation are you looking for?",
+      "Are you able to work from our New York office two days a week?"
+    ],
+    "experience": [
+      "Walk me through an experiment you designed, from hypothesis to decision.",
+      "What was the effect size, and was it practically meaningful?",
+      "Have you applied causal inference methods like difference-in-differences or propensity score matching to real data?",
+      "Tell me about a time a model you built never got used.",
+      "Which statistical software did you use in your thesis or your last role?",
+      "Tell me about yourself and how you got into statistics.",
+      "How large was the sample in that survey study?",
+      "Describe a time you had to present a null result to leadership."
+    ]
+  }
+}

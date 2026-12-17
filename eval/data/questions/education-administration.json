@@ -1,0 +1,67 @@
+{
+  "area": "education-administration",
+  "title": "School and academic administration",
+  "soc": "11-0000",
+  "sources": [
+    {"title": "Workable: Assistant Principal interview questions", "url": "https://resources.workable.com/assistant-principal-interview-questions"},
+    {"title": "William D. Parker, Principal Matters: 30 Questions From Principal Interviews (Plus More) (assistant principal and principal panels)", "url": "https://williamdparker.com/2015/30-questions-from-principal-interviews-plus-more/"},
+    {"title": "The Principal Center, hosted by the Association of Washington School Principals: 52 Practice Interview Questions for School Administrators", "url": "https://awsp.org/wp-content/uploads/practice-interview-questions.pdf"},
+    {"title": "Discovery Education (Michael Healey, former superintendent): Principal Interview Questions: How to Prepare and Succeed", "url": "https://www.discoveryeducation.com/blog/educational-leadership/principal-interview-questions/"},
+    {"title": "U.S. Department of Education, IDEA regulations: Sec. 300.530 Authority of school personnel (discipline and manifestation determination)", "url": "https://sites.ed.gov/idea/regs/b/e/300.530"},
+    {"title": "Teal: Childcare Director interview questions", "url": "https://www.tealhq.com/interview-questions/childcare-director"}
+  ],
+  "topics": [
+    "student discipline philosophy and alternatives to suspension",
+    "instructional leadership: classroom observation and feedback to teachers, including veterans",
+    "using data and PLCs to improve achievement",
+    "discipline of students receiving special education services, including IDEA rules",
+    "family and community engagement, including difficult parent conversations",
+    "school culture, climate, safety and behavior in hallways and other common areas",
+    "supporting the principal's vision and handling disagreement",
+    "time management, entry planning, budgets and cost decisions",
+    "child care licensing compliance, staff-to-child ratios and staffing (preschool directors)"
+  ],
+  "notes": "Administrator interviews are usually panel interviews with teachers, parents and district staff, built around scenarios (an angry parent, a discipline referral, a safety incident, a struggling veteran teacher) that test judgment, special education and discipline law, and how the candidate would work under and alongside a principal.",
+  "questions": {
+    "knowledge": [
+      "Under IDEA, when does a school have to hold a manifestation determination review, and what two questions does the team have to answer?",
+      "A student with an IEP brought a hunting knife with a six-inch blade to school. Under IDEA, how long can the student be placed in an interim alternative educational setting, and does the manifestation finding change that?",
+      "How would you design a master schedule for a middle school so every grade-level team gets common planning time?",
+      "How is a restorative conference different from a traditional suspension, and what has to happen for it to work?",
+      "How does the assistant principal's role differ from the principal's?",
+      "What does schoolwide PBIS look like in non-classroom settings like hallways, buses and the cafeteria?",
+      "What's the difference between an informal walkthrough and a formal evaluation observation, and what makes the feedback conversation afterward useful to the teacher?",
+      "In a licensed child care center, what are the options for staying in ratio when two teachers call out on the same morning?"
+    ],
+    "hypothetical": [
+      "A parent comes into the front office convinced a teacher is targeting their child, and nothing in the gradebook or referrals supports it. How would you run that meeting?",
+      "A fight breaks out in the cafeteria, the fire alarm goes off, and a substitute hasn't shown up for third period, all within ten minutes. What do you do first?",
+      "If you disagreed with a decision the principal had already announced to the staff, what would you do?",
+      "How would you give critical feedback to a 25-year veteran teacher whose walkthroughs show the same lecture-only lesson every time?",
+      "Suppose a student told you a teacher had made an inappropriate comment to them in class last week. What are your next steps?",
+      "What would you focus on in your first 90 days as our assistant principal?",
+      "How do you handle a staff member who keeps missing their morning duty post?",
+      "Imagine you're a preschool director and you learn at pickup that a toddler was left unsupervised on the playground for a few minutes. What do you do that evening and the next morning?"
+    ],
+    "views": [
+      "Why do you want to move from the classroom into administration?",
+      "What is your philosophy of student discipline, and where do you personally draw the line between discipline and punishment?",
+      "In your view, where should an assistant principal spend most of their time?",
+      "This role supervises evening games, dances and concerts several nights a month. Are you comfortable with that schedule?",
+      "What does a positive school climate look like to you, for students and for staff?",
+      "What benchmarks will you hold yourself to at the end of your first year?",
+      "Should out-of-school suspension ever be used in elementary school? Why or why not?",
+      "Is your long-term goal to become a principal or move into a district office role?"
+    ],
+    "experience": [
+      "Tell us about your professional experience in education.",
+      "Describe a time you disagreed with your principal's decision-making and what you did about it.",
+      "Have you ever led an IEP meeting or served as the district representative at one?",
+      "Which administrative credential or license do you hold, and in which state?",
+      "Tell me about a decision you made using student data and what changed because of it.",
+      "What happened to the suspension numbers after that restorative program launched?",
+      "How would students at your current school describe you?",
+      "Describe a time you suggested a way to cut costs so a program or activity could keep running."
+    ]
+  }
+}

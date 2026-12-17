@@ -1,0 +1,90 @@
+{
+  "area": "truck-delivery-driving",
+  "title": "Truck and delivery driving",
+  "soc": "53-0000",
+  "sources": [
+    {
+      "title": "FMCSA: Summary of Hours of Service Regulations",
+      "url": "https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations"
+    },
+    {
+      "title": "FMCSA: Cargo Securement Rules",
+      "url": "https://www.fmcsa.dot.gov/regulations/cargo-securement/cargo-securement-rules"
+    },
+    {
+      "title": "InterviewPrep: CDL-A Truck Driver interview questions",
+      "url": "https://interviewprep.org/cdl-a-truck-driver-interview-questions/"
+    },
+    {
+      "title": "FMCSA: Commercial Driver's License, drivers (CDL classes and endorsements)",
+      "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers"
+    },
+    {
+      "title": "Oregon DMV CDL Manual, Section 2: Driving safely (space cushion and following distance)",
+      "url": "https://www.oregon.gov/odot/DMV/Pages/Online_CDL_Manual_2/Section_2.aspx"
+    },
+    {
+      "title": "Oregon DMV CDL Manual, Section 5: Air brakes (final air brake check)",
+      "url": "https://www.oregon.gov/odot/dmv/pages/online_cdl_manual_2/section_5.aspx"
+    },
+    {
+      "title": "eCFR: 49 CFR 391.23, Investigation and inquiries (3-year driving record and safety history)",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-391/subpart-C/section-391.23"
+    }
+  ],
+  "topics": [
+    "hours of service and ELD logs",
+    "pre-trip and post-trip inspections, including air brakes",
+    "cargo securement and weight distribution",
+    "defensive driving and adverse weather",
+    "backing and tight maneuvering at docks",
+    "hazmat placards and endorsements",
+    "DOT and FMCSA compliance",
+    "route planning and on-time delivery",
+    "communication with dispatch and customers",
+    "breakdowns and roadside problems"
+  ],
+  "notes": "Interviews start with hard screening on the CDL, endorsements, driving record and years of verifiable experience, then test safety judgment against schedule pressure, especially whether the driver will refuse to run past legal hours or with a defect.",
+  "questions": {
+    "knowledge": [
+      "Under the federal hours-of-service rules, how long can a property-carrying driver drive after 10 hours off, and how does the 14-hour window work?",
+      "Walk me through the steps of an air brake check on a pre-trip inspection.",
+      "What's the difference between a Class A and a Class B CDL?",
+      "How does the split sleeper berth provision work under the hours-of-service rules?",
+      "For a 22-foot article on a flatbed that isn't blocked against forward movement, what's the minimum number of tiedowns the federal rules require?",
+      "How much following distance should a loaded tractor-trailer keep at highway speed, and how should that change on wet or icy roads?",
+      "If a bridge is posted at 13 feet 6 inches and your trailer is 13 feet 6 inches, is it safe to go under? Why or why not?",
+      "What do the placards on a trailer tell you, and when does a driver need a hazmat endorsement?"
+    ],
+    "hypothetical": [
+      "Dispatch asks you to push through to the receiver even though you'll run out of hours 40 miles short. What do you do?",
+      "If you found during your pre-trip that the night driver had written up a brake problem that never got fixed, would you take the truck out?",
+      "Imagine you're running behind on a multi-stop route and the next customer isn't answering the door or the phone. How would you handle it?",
+      "Suppose the weather turns to freezing rain while you're on an interstate with a full load. Talk me through your decisions.",
+      "If you clipped a parked car's mirror while backing into a customer's dock and nobody saw it, what would you do?",
+      "What would you do if the seal number on a loaded trailer doesn't match your bill of lading?",
+      "How do you handle a customer who's angry that their delivery showed up late?",
+      "How do you stay alert on a long overnight run?"
+    ],
+    "views": [
+      "Why do you want to drive for us rather than another carrier?",
+      "Are you looking for local, regional, or over-the-road work, and how often do you want to be home?",
+      "Are you open to team driving?",
+      "How do you feel about driver-facing cameras in the cab?",
+      "What matters more to you, cents per mile or guaranteed home time?",
+      "When can you start, and do you have any time off already scheduled?",
+      "Are you willing to do touch freight and hand-unload at some stops?",
+      "Where do you want to be in your driving career in five years: trainer, owner-operator, dispatch, or something else?"
+    ],
+    "experience": [
+      "How many years of verifiable Class A experience do you have, and what kind of freight?",
+      "Do you have any moving violations or preventable accidents in the last three years?",
+      "What endorsements are on your CDL right now?",
+      "Tell me about a time you broke down on the road. What did you do?",
+      "Have you hauled hazmat, tankers, or doubles?",
+      "Walk me through a typical day on your last route, from pre-trip to the last stop.",
+      "Tell me about a time a delivery went wrong and how you handled the customer.",
+      "What was your on-time delivery rate at your last job?"
+    ]
+  }
+}

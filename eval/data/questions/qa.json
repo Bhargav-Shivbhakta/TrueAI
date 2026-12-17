@@ -1,0 +1,69 @@
+{
+  "area": "qa",
+  "title": "Quality assurance and testing",
+  "soc": "15-0000",
+  "sources": [
+    {
+      "title": "TechTarget: Common QA Interview Questions and Answers",
+      "url": "https://www.techtarget.com/searchSoftwareQuality/tip/13-common-QA-interview-questions-and-answers"
+    },
+    {
+      "title": "OfferZen: Interview Guide for QA and Test Engineers",
+      "url": "https://docs.offerzen.com/en/articles/14133983-interview-guide-for-qa-and-test-engineers"
+    }
+  ],
+  "topics": [
+    "testing fundamentals (verification vs validation, test scenario vs test case)",
+    "test design techniques (boundary value analysis, equivalence partitioning, negative testing)",
+    "test strategy vs test plan and risk-based testing",
+    "manual vs automated testing and what to automate",
+    "UI and API automation tools (Selenium, Playwright, Cypress, Postman)",
+    "CI/CD integration and flaky tests",
+    "non-functional testing (load vs stress, security, accessibility)",
+    "contract testing in microservices",
+    "defect reporting and root cause analysis"
+  ],
+  "notes": "QA interviews revolve around 'what should I test, when, and why': candidates are asked to design tests on the spot and to defend quality trade-offs under release pressure, and SDET roles add real coding and automation-framework questions.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between verification and validation?",
+      "Using a quantity field that accepts 1 to 100, explain boundary value analysis and equivalence partitioning.",
+      "What's the difference between a test strategy and a test plan?",
+      "How would you test a REST endpoint that creates a user account?",
+      "What is contract testing, and when is it a better choice than end-to-end tests between microservices?",
+      "What's the difference between load testing and stress testing?",
+      "What usually makes UI automation tests flaky, and why do explicit waits help?",
+      "What status code should an API return for a malformed request body, and what about a request with no valid credentials?"
+    ],
+    "hypothetical": [
+      "If a bug you'd signed off on showed up in production, what would you do?",
+      "Suppose a developer closes your bug as 'works as designed' and you disagree. How would you handle it?",
+      "How do you decide what to test when there's only one day left before release?",
+      "Imagine 15% of the nightly regression suite fails at random. Where do you start?",
+      "What would you do if a feature you had to test had no written requirements?",
+      "Say you're the only tester on a team that wants to ship every day. How would you set up quality checks?",
+      "If the product manager wanted to release with a known medium-severity bug, how would you respond?",
+      "How would you get developers to write more of their own tests?"
+    ],
+    "views": [
+      "What drew you to quality engineering?",
+      "Which matters more to you, finding bugs or preventing them?",
+      "What's your opinion on aiming for 100% test automation?",
+      "What's your view on Playwright versus Cypress for a new web test suite?",
+      "What does a good working relationship between QA and developers look like to you?",
+      "What's your notice period at your current job?",
+      "Are you comfortable doing manual exploratory testing alongside automation?",
+      "Are you okay with occasional evening releases?"
+    ],
+    "experience": [
+      "Tell me about a bug that slipped past you into production.",
+      "Walk me through an automation framework you built or maintained.",
+      "Which tools did you use for API testing?",
+      "Have you set up tests to run in a CI pipeline like GitHub Actions or Jenkins?",
+      "How many test cases were in the regression suite, and how long did it take to run?",
+      "What root cause analysis technique have you used on a recurring defect?",
+      "What was the defect escape rate before and after your changes?",
+      "Describe a time you convinced a team to delay a release."
+    ]
+  }
+}

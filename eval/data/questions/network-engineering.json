@@ -1,0 +1,66 @@
+{
+  "area": "network-engineering",
+  "title": "Network engineering",
+  "soc": "15-0000",
+  "sources": [
+    {"title": "Dice: Network Engineer Interview Questions: How to Prepare", "url": "https://dice.com/career-advice/network-engineer-interview-questions-how-to-prepare"},
+    {"title": "Teal: Network Engineer Interview Questions", "url": "https://www.tealhq.com/interview-questions/network-engineer"},
+    {"title": "TechTarget: 15 server and networking interview questions and answers", "url": "https://www.techtarget.com/WhatIs/Prepare-Your-Answers-for-15-Server-and-Networking-Interview-Questions"},
+    {"title": "Indeed for Employers: Network Engineer Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/network-engineer"}
+  ],
+  "topics": [
+    "OSI and TCP/IP models applied to troubleshooting",
+    "IP addressing and subnetting",
+    "VLANs, trunking and Spanning Tree",
+    "routing protocols: OSPF, EIGRP and BGP",
+    "network security: ACLs, firewalls and VPNs",
+    "high availability: HSRP/VRRP, EtherChannel and failover",
+    "DNS, DHCP and NAT",
+    "network monitoring and packet analysis (SNMP, Wireshark)",
+    "network automation with Python and Ansible",
+    "cloud networking and change control during deployments"
+  ],
+  "notes": "Network engineering interviews lean on protocol depth and live fault isolation: candidates are often asked to subnet on the spot, explain why a routing adjacency won't come up, or troubleshoot layer by layer, and senior loops probe change control and how a past outage was prevented from recurring.",
+  "questions": {
+    "knowledge": [
+      "How many usable host addresses are in a /27 subnet?",
+      "What's the difference between an access port and a trunk port?",
+      "Explain what Spanning Tree Protocol prevents and how the root bridge gets elected.",
+      "Why would two OSPF neighbors get stuck in the EXSTART state?",
+      "What's the difference between iBGP and eBGP, and why does iBGP need a full mesh or route reflectors?",
+      "How would you design a redundant default gateway for a campus access layer?",
+      "What does PAT do, and how does it let hundreds of private hosts share one public IP address?",
+      "At which OSI layers do a switch, a router and a stateful firewall make their forwarding decisions?"
+    ],
+    "hypothetical": [
+      "Users in one VLAN can reach the internet but not a server in another VLAN. How would you troubleshoot it?",
+      "If a BGP session to one of your ISPs had been flapping all morning, what would you check first?",
+      "Suppose you have to push an ACL change to 200 switches tonight and a senior engineer wants to push it to all of them at once instead of in batches. How would you handle that?",
+      "What would you do if a change you made during a maintenance window took down a branch office's WAN link?",
+      "How do you decide when to escalate a circuit problem to the carrier?",
+      "Imagine an application team asks you to open an any-any firewall rule to fix their issue. How would you respond?",
+      "A branch office reports that video calls get choppy every afternoon. Where would you start?",
+      "What would you do if a senior engineer told you to skip the change approval process for an urgent fix?"
+    ],
+    "views": [
+      "What got you interested in networking as a career?",
+      "Do you think a network engineer today needs to know Python?",
+      "Do you think it's better to standardize on a single network vendor or run a mix of vendors?",
+      "How do you feel about SD-WAN replacing traditional MPLS circuits?",
+      "Are you comfortable doing after-hours maintenance windows a couple of times a month?",
+      "Is relocating to our Dallas data center site something you'd consider?",
+      "Where would you like your career to be in five years: architecture, security or cloud networking?",
+      "What questions do you have for us about the network team?"
+    ],
+    "experience": [
+      "Tell me about the toughest network outage you've troubleshot.",
+      "Have you configured BGP in production, or only in a lab?",
+      "How many sites were on the WAN you supported?",
+      "What monitoring tools did your NOC rely on?",
+      "Walk me through the campus network redesign listed on your resume.",
+      "Which certifications do you hold, like the CCNA or CCNP?",
+      "What turned out to be the root cause of that packet loss?",
+      "Describe a network task you automated with Python or Ansible."
+    ]
+  }
+}

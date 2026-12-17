@@ -1,0 +1,80 @@
+{
+  "area": "software",
+  "title": "Software engineering",
+  "soc": "15-0000",
+  "sources": [
+    {
+      "title": "Tech Interview Handbook: Introduction",
+      "url": "https://techinterviewhandbook.org/introduction/"
+    },
+    {
+      "title": "Hello Interview: The System Design Interview, What Is Expected at Each Level",
+      "url": "https://www.hellointerview.com/blog/the-system-design-interview-what-is-expected-at-each-level"
+    },
+    {
+      "title": "The Pragmatic Engineer: The Tech Interview Inside-Out",
+      "url": "https://blog.pragmaticengineer.com/the-tech-interview-inside-out"
+    },
+    {
+      "title": "Hello Interview: System Design in a Hurry, Core Concepts",
+      "url": "https://www.hellointerview.com/learn/system-design/in-a-hurry/core-concepts"
+    },
+    {
+      "title": "Programming Interviews Exposed (Wrox, via O'Reilly): Concurrency, Basic Thread Concepts",
+      "url": "https://www.oreilly.com/library/view/programming-interviews-exposed/9780470121672/9780470121672_basic_thread_concepts.html"
+    }
+  ],
+  "topics": [
+    "data structures and algorithms coding",
+    "time and space complexity",
+    "system design (load balancers, API gateways, caching, queues, CAP and consistency)",
+    "data modeling, schemas and database indexing",
+    "REST API design and HTTP semantics",
+    "concurrency (threads, processes, shared memory)",
+    "frontend rendering and web fundamentals",
+    "behavioral questions on past projects (STAR)"
+  ],
+  "notes": "Loops are split into live coding, system design (weighted more heavily for senior levels, where depth and trade-offs are expected) and behavioral rounds that dig into resume projects, so the same session swings between whiteboard knowledge and the candidate's real track record.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a process and a thread, and what do threads in the same process share?",
+      "How would you design a rate limiter for a public API that takes 50,000 requests per second?",
+      "Explain the CAP theorem. When a network partition happens, what are you actually choosing between?",
+      "Given an array of integers and a target, return the indices of the two numbers that add up to the target in better than O(n²) time.",
+      "When would you add an index to a table, and what does it cost you on writes?",
+      "Why should a PUT endpoint be idempotent, and why usually isn't POST?",
+      "How would you implement an LRU cache with O(1) get and put?",
+      "In React, what causes a component to re-render, and how do React.memo and useMemo help?"
+    ],
+    "hypothetical": [
+      "Suppose a migration you shipped last night left rows missing from the orders table this morning. What do you do first?",
+      "If a reviewer blocked your pull request over a style choice you disagree with, how would you respond?",
+      "Imagine p99 latency on the checkout service doubles after a deploy but nothing is erroring. How would you track it down?",
+      "How do you handle a ticket with vague requirements when the product manager is out for a week?",
+      "Your tech lead wants to break the monolith into microservices next quarter and you think it's premature. What do you say?",
+      "What would you do if you noticed the endpoint you're building returns other users' email addresses?",
+      "Say you inherit a service with no tests and need to change its billing logic. Where do you start?",
+      "How would you approach your first on-call shift for a system you didn't build?"
+    ],
+    "views": [
+      "Why do you want to join our backend team in particular?",
+      "What's your take on monorepos versus polyrepos?",
+      "Are you open to being part of an on-call rotation?",
+      "Would you rather go deep on one part of the stack or work across frontend and backend?",
+      "What base salary range are you expecting for this role?",
+      "Are you legally authorized to work in the United States?",
+      "What does a healthy code review culture look like to you?",
+      "What questions do you have for me about the team or how we ship?"
+    ],
+    "experience": [
+      "Tell me about yourself and what you've been building lately.",
+      "Walk me through the architecture of the payments service on your resume.",
+      "What was the outcome of that database migration?",
+      "How many requests per second did that API handle at peak?",
+      "Have you ever had to roll back a production deploy?",
+      "Tell me about a time you pushed back on a technical decision and turned out to be wrong.",
+      "Which languages have you written production code in?",
+      "How big was the engineering team on that project, and which part did you own?"
+    ]
+  }
+}

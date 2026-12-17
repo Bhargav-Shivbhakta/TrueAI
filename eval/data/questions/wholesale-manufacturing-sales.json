@@ -1,0 +1,89 @@
+{
+  "area": "wholesale-manufacturing-sales",
+  "title": "Wholesale, distribution and manufacturing sales",
+  "soc": "41-0000",
+  "sources": [
+    {
+      "title": "Outside Sales Representative Interview Questions (Teal)",
+      "url": "https://www.tealhq.com/interview-questions/outside-sales-representative"
+    },
+    {
+      "title": "Medical Sales Representative Interview Questions (Workable)",
+      "url": "https://resources.workable.com/medical-sales-representative-interview-questions"
+    },
+    {
+      "title": "AdvaMed U.S. Code of Ethics, revised and restated, effective June 1, 2023 (AdvaMed)",
+      "url": "https://www.advamed.org/wp-content/uploads/2025/09/AdvaMed-Code-of-Ethics-Englsih.pdf"
+    },
+    {
+      "title": "What's the Difference Between Markup and Profit? (Penn State Extension)",
+      "url": "https://extension.psu.edu/whats-the-difference-between-markup-and-profit"
+    },
+    {
+      "title": "Free on Board (FOB) Shipping Explained (SPS Commerce)",
+      "url": "https://www.spscommerce.com/community/articles/free-on-board-fob-shipping-explained"
+    },
+    {
+      "title": "Outside Sales Representative Interview Questions (Workable)",
+      "url": "https://resources.workable.com/outside-sales-representative-interview-questions"
+    },
+    {
+      "title": "SPIN Selling: situation, problem, implication and need-payoff questions (Salesforce)",
+      "url": "https://www.salesforce.com/blog/sales/spin-selling/"
+    }
+  ],
+  "topics": [
+    "territory planning and splitting time between existing accounts and new business",
+    "needs discovery on a first call with a buyer",
+    "growing share in accounts that buy from a competitor",
+    "objections and knowing when to stop pursuing an account",
+    "pricing, margin vs markup and discount authority",
+    "shipping terms, lead times and order problems",
+    "product knowledge and launching new products",
+    "medical device sales compliance (AdvaMed Code) and conduct in the operating room",
+    "self-management in the field: routing, cancellations, motivation and driving"
+  ],
+  "notes": "These roles are mostly outside, relationship-driven selling to purchasing agents, plant engineers, contractors or surgeons, so interviewers probe territory management, product and pricing knowledge and how candidates win business away from an entrenched competitor. Medical device interviews add case coverage in the OR and strict industry ethics rules.",
+  "questions": {
+    "knowledge": [
+      "A part costs us $5.00 and you price it with a 30 percent markup. What's the selling price, and what's the gross margin?",
+      "What's the difference between FOB shipping point and FOB destination, and why does it matter to a customer whose order arrives damaged?",
+      "How would you plan a weekly call schedule for a territory with 120 accounts spread across four counties?",
+      "Walk me through the four question types in SPIN Selling, with an example of each you could ask a plant maintenance manager.",
+      "Under the AdvaMed Code, can a device rep take a surgeon to a ballgame or give branded promotional items, and what kinds of meals are allowed?",
+      "What is a device rep allowed to do in the operating room, and what must they never do?",
+      "What's the difference between a feature and a benefit? Turn \"sealed, lubricated-for-life bearings\" on a new pump into a benefit for a plant maintenance manager.",
+      "A $40,000 machine saves a plant $6,000 a year in energy and maintenance compared with a $30,000 model. What's the simple payback on the extra cost, and why is total cost of ownership a better basis for the decision than purchase price?"
+    ],
+    "hypothetical": [
+      "Your largest distributor account tells you a competitor just offered them 8 percent lower pricing. What do you do?",
+      "A surgeon has used a competitor's knee system for 15 years. How would you get a trial case?",
+      "If a key customer's order shipped late because of a plant delay you hadn't told them about, how would you handle the call?",
+      "How do you decide when to stop calling on an account that keeps saying no?",
+      "Suppose a buyer asks for a discount below the floor you're authorized to give. What would you do?",
+      "A client cancels your 9 a.m. meeting with no notice and you're two hours from the office. How do you use the day?",
+      "If a surgeon asked you mid-case which setting to use for a patient, how would you respond?",
+      "You've been handed a territory where the last rep left and sales dropped 20 percent. What would you focus on in the first 60 days?"
+    ],
+    "views": [
+      "Why do you want to sell industrial products rather than consumer goods or software?",
+      "How do you feel about a role that's about 70 percent on the road?",
+      "Are you comfortable driving several hundred miles a week to cover the territory?",
+      "Are you comfortable being on call for weekend and early-morning surgical cases?",
+      "Would you rather spend your time growing existing accounts or hunting new ones?",
+      "What do you think is the most common reason a buyer says no?",
+      "What compensation are you looking for, and how do you feel about a 60/40 base-to-commission split?",
+      "What questions do you have about the territory and the product line?"
+    ],
+    "experience": [
+      "Tell me about a time you took business away from a competitor.",
+      "Have you sold medical products before? Do you have OR experience?",
+      "How many accounts were in your territory, and what was your growth over plan last year?",
+      "Give me an example of a time your personal opinion conflicted with a company sales goal.",
+      "Tell me about a time you missed quota and what you learned.",
+      "What CRM and ERP systems have you entered orders or tracked accounts in?",
+      "Tell me about your most difficult customer and how the relationship turned out.",
+      "What was your largest single order, and how long did it take to close?"
+    ]
+  }
+}

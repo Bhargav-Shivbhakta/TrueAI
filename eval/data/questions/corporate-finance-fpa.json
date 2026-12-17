@@ -1,0 +1,98 @@
+{
+  "area": "corporate-finance-fpa",
+  "title": "Corporate finance, FP&A and controllership",
+  "soc": "13-0000",
+  "sources": [
+    {
+      "title": "FP&A Interview Questions (HiBob)",
+      "url": "https://www.hibob.com/blog/fpa-interview-questions/"
+    },
+    {
+      "title": "Controller Interview Questions (Wise)",
+      "url": "https://wise.com/us/blog/controller-interview-questions"
+    },
+    {
+      "title": "10 In-Demand FP&A Skills to Develop (Association for Financial Professionals)",
+      "url": "https://www.financialprofessionals.org/training-resources/resources/articles/Details/10-in-demand-fp-a-skills-to-develop"
+    },
+    {
+      "title": "What Is Variance Analysis? (Association for Financial Professionals)",
+      "url": "https://www.financialprofessionals.org/training-resources/resources/articles/Details/what-is-variance-analysis"
+    },
+    {
+      "title": "Cash Conversion Cycle glossary entry (Association for Financial Professionals)",
+      "url": "https://www.financialprofessionals.org/glossary/cash-conversion-cycle"
+    },
+    {
+      "title": "What is ASC 606-10? An overview of the revenue recognition standard (Stripe)",
+      "url": "https://stripe.com/resources/more/what-is-asc-606-10-an-overview-of-this-revenue-recognition-standard"
+    },
+    {
+      "title": "Study of the Sarbanes-Oxley Act Section 404 Internal Control over Financial Reporting Requirements (SEC)",
+      "url": "https://www.sec.gov/files/404bfloat-study.pdf"
+    },
+    {
+      "title": "SEC Adopts Amendments to the Accelerated Filer Definition (SEC press release 2020-58)",
+      "url": "https://www.sec.gov/news/press-release/2020-58"
+    },
+    {
+      "title": "Roadmap: Revenue Recognition, Chapter 1 Overview of the five-step model (Deloitte DART)",
+      "url": "https://dart.deloitte.com/USDART/home/codification/revenue/asc606-10/roadmap-revenue-recognition/chapter-1-overview?combine"
+    }
+  ],
+  "topics": [
+    "driver-based forecasting and scenario and sensitivity analysis",
+    "variance analysis and finding root causes",
+    "KPIs and executive and board reporting",
+    "working capital and cash management (cash conversion cycle)",
+    "investment analysis (NPV, IRR) and business cases",
+    "month-end close, discrepancies and chart of accounts",
+    "GAAP revenue recognition (ASC 606)",
+    "internal controls, SOX 404 and audit readiness",
+    "business partnering and explaining numbers to non-finance leaders",
+    "leading a finance team through close and budget season"
+  ],
+  "notes": "FP&A interviews test forward-looking modeling and influencing department heads, while controller interviews test close discipline, GAAP and controls; both expect candidates to translate numbers into decisions for non-finance leaders. Situational questions often involve tight deadlines from the CEO or board.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a driver-based forecast and a line-item forecast, and when would you use each?",
+      "Revenue came in above budget but gross margin fell. How would you break the revenue variance into price, volume and mix?",
+      "How do you calculate the cash conversion cycle, and what three levers can a company pull to shorten it?",
+      "What are the five steps of revenue recognition under ASC 606?",
+      "What's the difference between SOX Section 404(a) and 404(b), and which companies are exempt from 404(b)?",
+      "How would you build a business case for a $2 million equipment purchase, and why would you look at NPV rather than payback alone?",
+      "What's the difference between a sensitivity analysis and a scenario analysis?",
+      "If you were designing a one-page monthly KPI pack for the CEO of a mid-size manufacturer, what would you put on it?"
+    ],
+    "hypothetical": [
+      "The CEO needs a revised full-year forecast in 24 hours because a major customer just cancelled. Walk me through what you'd do.",
+      "Suppose the company has a short-term cash crunch and can't pay every vendor this month. How would you decide who gets paid first?",
+      "If a department head had overspent their budget for three straight quarters, how would you raise it without damaging the relationship?",
+      "Imagine you discover a compliance problem in the revenue process three days before the external auditors arrive. What do you do?",
+      "If the CFO asked you to make next year's plan show 15 percent growth when your model supports 8 percent, how would you respond?",
+      "Suppose you inherited a forecast model with hard-coded numbers, no documentation and broken links. Where would you start?",
+      "How do you keep a small accounting team motivated through a year-end close and audit at the same time?",
+      "Your company just acquired a competitor that runs on a different ERP and chart of accounts. How would you approach the first consolidated close?"
+    ],
+    "views": [
+      "Why do you want to work in FP&A rather than stay on the accounting side?",
+      "What do you think is the hardest part of being a finance business partner to operations leaders?",
+      "What's your view on annual budgets versus moving entirely to rolling forecasts?",
+      "Do you plan to pursue a CMA, CPA or the AFP's FP&A certification?",
+      "What do you think finance teams should automate first, and what should stay manual?",
+      "Are you comfortable with long hours during the first week of each month's close?",
+      "Is this role's hybrid schedule, with three days in the office, workable for you?",
+      "What would you want to know about our finance team before accepting an offer?"
+    ],
+    "experience": [
+      "Tell me about a forecast model you built and how accurate it turned out to be.",
+      "Walk me through how you prepared materials for a board meeting.",
+      "How many days did it take your team to close the books, and did you shorten it?",
+      "Tell me about a time you had to deliver bad financial news to leadership.",
+      "Which planning and ERP systems have you used, such as Adaptive, Anaplan, NetSuite or SAP?",
+      "Have you led an ERP implementation or a chart of accounts cleanup? What was your role?",
+      "What was the outcome of that analysis? Did leadership change the decision?",
+      "Tell me about a time you found two teams reporting different numbers for the same metric. How was it resolved?"
+    ]
+  }
+}

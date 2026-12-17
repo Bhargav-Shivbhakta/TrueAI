@@ -1,0 +1,77 @@
+{
+  "area": "engineering-technicians-drafting",
+  "title": "Engineering technicians and drafting",
+  "soc": "17-0000",
+  "sources": [
+    {
+      "title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Drafters",
+      "url": "https://www.bls.gov/ooh/architecture-and-engineering/drafters.htm"
+    },
+    {
+      "title": "Teal: Drafter interview questions",
+      "url": "https://www.tealhq.com/interview-questions/drafter"
+    },
+    {
+      "title": "Teal: Engineering technician interview questions",
+      "url": "https://www.tealhq.com/interview-questions/engineering-technician"
+    },
+    {
+      "title": "Oklahoma CareerTech: Drafting occupational test study guide",
+      "url": "https://www.oklahoma.gov/content/dam/ok/en/careertech/testing-centers/testing/study-guides/drafting-sg.pdf"
+    }
+  ],
+  "topics": [
+    "CAD proficiency (AutoCAD, Revit, SolidWorks, MicroStation)",
+    "multiview projection, section and auxiliary views",
+    "dimensioning, annotation and GD&T",
+    "layer, line weight and drawing set organization",
+    "reading and preparing architectural and building drawings",
+    "accuracy, checking and handling redlines",
+    "drafting standards and codes",
+    "systematic troubleshooting and testing",
+    "shop and lab safety, including lockout/tagout"
+  ],
+  "notes": "Drafter and technician interviews are practical: expect drawing-convention and CAD questions, sometimes a short CAD test, plus questions on accuracy, turning engineers' markups into clean drawings, and safe hands-on troubleshooting.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between first-angle and third-angle projection, and which is standard in the US?",
+      "When do you use a section view instead of hidden lines, and how is a full section called out on the drawing?",
+      "What's the difference between model space and paper space in AutoCAD?",
+      "How would you set up layers and line weights for a drawing set so that every sheet plots consistently?",
+      "What does the datum reference frame in a GD&T feature control frame tell the machinist and the inspector?",
+      "What is lockout/tagout, and when is it required before working on equipment?",
+      "On a building section, what's the difference between a footing, a foundation wall and a slab on grade?",
+      "Suppose you need to locate a hole relative to two edges of a plate. How would you dimension it to avoid tolerance stack-up?"
+    ],
+    "hypothetical": [
+      "What would you do if an engineer's markup conflicted with a dimension shown on another view?",
+      "If you noticed after a drawing was issued that you had used an outdated title block and revision, what would you do?",
+      "How do you make sure your drawings are accurate before you send them for checking?",
+      "Imagine three engineers each hand you rush markups on the same afternoon. How would you prioritize?",
+      "Suppose a test fixture gives readings that don't match the expected values, and the engineer needs the test data by the end of the day. What would you do?",
+      "An engineer sends your drawing back covered in redlines with a terse note. How do you respond?",
+      "If you were asked to skip lockout/tagout to save time on a quick adjustment, what would you do?",
+      "What would you do if you weren't sure how a feature on an engineer's sketch was supposed to be toleranced?"
+    ],
+    "views": [
+      "What do you enjoy most about drafting work?",
+      "Are you interested in eventually moving into a designer or engineering role?",
+      "Would you be comfortable working in the lab or on the shop floor part of the time?",
+      "Are you able to work overtime when a project deadline requires it?",
+      "Which drafting discipline interests you most for the long term: architectural, civil or mechanical?",
+      "What attracted you to technician work?",
+      "What hourly rate or salary are you looking for?",
+      "What questions do you have for me about the team?"
+    ],
+    "experience": [
+      "Which CAD software are you most skilled in, and how have you used its advanced features?",
+      "How many years have you been using AutoCAD?",
+      "Have you earned an ADDA Certified Drafter credential or an Autodesk certification?",
+      "Tell me about a significant error you caught and how you handled it.",
+      "Tell me about a time you had to learn new software quickly for a project.",
+      "What types of drawings made up most of your work at your last job: details, assemblies or site plans?",
+      "Tell me about a piece of test equipment you calibrated or repaired and how you found the problem.",
+      "How large was the drawing set on the biggest project you supported?"
+    ]
+  }
+}

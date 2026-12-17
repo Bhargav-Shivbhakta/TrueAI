@@ -1,0 +1,75 @@
+{
+  "area": "dietetics-nutrition",
+  "title": "Dietetics and nutrition",
+  "soc": "29-0000",
+  "sources": [
+    {
+      "title": "Indeed for Employers: Dietitian Interview Questions",
+      "url": "https://www.indeed.com/hire/interview-questions/dietitian"
+    },
+    {
+      "title": "The Interview Guys: Top 10 Dietitian Interview Questions and Answers (Clinical, Renal, Oncology, Sports, Private Practice)",
+      "url": "https://blog.theinterviewguys.com/?p=16421"
+    },
+    {"title": "Today's Dietitian: Landing Your First Dietetics Job (interview tips)", "url": "https://www.todaysdietitian.com/landing-your-first-dietetics-job/"},
+    {
+      "title": "BLS Occupational Outlook Handbook: Dietitians and Nutritionists",
+      "url": "https://www.bls.gov/ooh/healthcare/dietitians-and-nutritionists.htm"
+    }
+  ],
+  "topics": [
+    "nutrition assessment and the Nutrition Care Process (ADIME, PES statements)",
+    "malnutrition screening and diagnosis",
+    "diabetes meal planning",
+    "enteral nutrition and tube feedings",
+    "renal and heart failure diets",
+    "drug-nutrient interactions",
+    "counseling patients who refuse advice and behavior change",
+    "culturally sensitive counseling",
+    "multidisciplinary teamwork",
+    "staying current with evidence and nutrition trends"
+  ],
+  "notes": "Dietitian interviews often include a case such as building a meal plan or a nutrition assessment, and test counseling and behavior-change skills; candidates may be asked to bring a work sample like a patient handout.",
+  "questions": {
+    "knowledge": [
+      "Walk me through how you write a PES statement.",
+      "Which characteristics do the Academy/ASPEN malnutrition criteria use, and how many must be present to diagnose malnutrition?",
+      "Why are albumin and prealbumin no longer considered reliable markers of nutrition status?",
+      "What is refeeding syndrome, which patients are at risk, and which electrolytes do you monitor?",
+      "How would you build a carbohydrate-consistent meal plan for a patient with type 2 diabetes?",
+      "How do protein recommendations differ for a patient with CKD who isn't on dialysis versus a patient on hemodialysis?",
+      "When is parenteral nutrition indicated instead of enteral feeding?",
+      "Which food-drug interactions should you counsel on for patients taking warfarin or an MAOI?"
+    ],
+    "hypothetical": [
+      "A patient refuses to follow the diet you've recommended. How would you manage it?",
+      "If you found that an ICU patient had been NPO for five days without a nutrition consult, what would you do?",
+      "A patient on hemodialysis tells you they've been drinking several liters of fluid a day. How would you counsel them?",
+      "Suppose a patient with type 2 diabetes plans to fast for Ramadan. How would you adjust their plan?",
+      "The physician disagrees with your tube feeding recommendation. How would you handle it?",
+      "A patient asks about a supplement you're not familiar with. What would you do?",
+      "You have 25 patients on your list and time to see 15 today. How would you prioritize?",
+      "How do you handle a patient who wants a strict elimination diet based on something they read online?"
+    ],
+    "views": [
+      "Why did you choose to become a dietitian?",
+      "What area of nutrition are you most passionate about?",
+      "Would you be willing to work toward a specialty credential such as the CDCES or board certification in renal nutrition?",
+      "Do you prefer working independently or as part of a team?",
+      "Are you comfortable covering weekends on a rotating basis?",
+      "What are your salary expectations?",
+      "Which trends in dietetics do you think will matter most over the next few years?",
+      "What questions do you have for us about the role?"
+    ],
+    "experience": [
+      "Tell me about yourself and your background in dietetics.",
+      "Describe a time you worked with a multidisciplinary team.",
+      "Have you completed your dietetic internship and passed the CDR registration exam?",
+      "Tell me about your most rewarding counseling experience.",
+      "Which languages besides English can you counsel patients in?",
+      "Have you given lectures or published any nutrition writing?",
+      "Describe a time you turned a workplace problem into an improvement. What was the result?",
+      "What was your caseload like during your clinical rotation?"
+    ]
+  }
+}

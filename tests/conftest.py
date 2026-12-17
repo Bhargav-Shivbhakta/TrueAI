@@ -52,7 +52,8 @@ class Env:
         assert r.status_code == 200, r.text
         cid = r.json()["checkout_id"]
         self.webhook({"id": f"evt_{cid}", "type": "checkout.session.completed",
-                      "data": {"object": {"id": cid, "payment_status": "paid", "payment_intent": f"pi_{cid}"}}})
+                      "data": {"object": {"id": cid, "payment_status": "paid", "payment_intent": f"pi_{cid}",
+                                          "amount_total": 25000, "currency": "usd"}}})
         return cid
 
     def webhook(self, event, secret=None):

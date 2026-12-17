@@ -3,18 +3,20 @@
 from dataclasses import dataclass
 from datetime import timedelta
 
-from sqlalchemy import select
+from sqlalchemy import select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from ..config import PASS_DAYS, PASS_HOURS_CAP, PASS_PRICE_CENTS, PASS_SECONDS_CAP, Settings
 from ..db import Clock
 from ..errors import ApiError
+from ..logging_setup import get_logger
 from ..models import Account, Pass, Payment, StripeEvent
 from ..security import new_id
 from ..stripe_gateway import Checkout, InvalidSignature, StripeFailure, StripeGateway
 
 TERMS_VERSION = "2026-12-17"
+PAID_EVENTS = ("checkout.session.completed", "checkout.session.async_payment_succeeded")
 
 
 def terms_text() -> str:
@@ -75,7 +77,7 @@ class Passes:
                                .order_by(Pass.activated_at.desc()).limit(1)).scalar_one_or_none()
 
     def handle_webhook(self, payload: bytes, signature: str) -> str:
-        """Returns "activated", "duplicate" or "ignored". Raises ApiError 400 for a bad signature."""
+        """Returns "activated", "duplicate", "rejected" (wrong amount) or "ignored". 400 for a bad signature."""
         try:
             ev = self.stripe.parse_webhook(payload, signature)
         except InvalidSignature as e:
@@ -88,7 +90,9 @@ class Passes:
             self.db.rollback()
             return "duplicate"
         result = "ignored"
-        if ev.type == "checkout.session.completed" and ev.data.get("payment_status", "paid") == "paid":
+        # Card payments arrive as completed+paid; delayed methods as completed+unpaid, then async_payment_succeeded.
+        # A missing payment_status is not "paid".
+        if ev.type in PAID_EVENTS and ev.data.get("payment_status") == "paid":
             result = self._activate(ev.data, now)
         self.db.commit()  # the event id and the activation commit together: a crash cannot lose one of them
         return result
@@ -97,8 +101,15 @@ class Passes:
         p = self.db.execute(select(Pass).where(Pass.checkout_session_id == obj.get("id"))).scalar_one_or_none()
         if p is None or p.status != "pending":
             return "ignored"
-        p.status, p.activated_at = "active", now
-        p.expires_at = now + timedelta(days=PASS_DAYS)
+        if obj.get("amount_total") != p.amount_cents or str(obj.get("currency", "")).lower() != "usd":
+            # Never activate (or later refund against) an amount we did not ask for. Left pending for a human.
+            get_logger().warning("stripe_amount_mismatch", extra={"event": "amount_mismatch"})
+            return "rejected"
+        # Conditional update: two different events for one checkout cannot both activate it.
+        won = self.db.execute(update(Pass).where(Pass.id == p.id, Pass.status == "pending").values(
+            status="active", activated_at=now, expires_at=now + timedelta(days=PASS_DAYS))).rowcount
+        if not won:
+            return "ignored"
         self.db.add(Payment(id=new_id(), account_id=p.account_id, pass_id=p.id,
                             checkout_session_id=p.checkout_session_id,
                             payment_intent_id=str(obj.get("payment_intent") or ""),

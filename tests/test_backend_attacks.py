@@ -115,3 +115,45 @@ def test_claim_finish_loop_gives_back_only_once(env):
         given.append(env.client.post("/v1/free-mock/finish", headers=h,
                                      json={"session_id": f"f{i}", "seconds_used": 10}).json().get("given_back"))
     assert given == [True, False, None, None, None]  # after the second loop there is no claim to finish
+
+
+def _checkout(env, h):
+    v = env.client.get("/v1/passes/terms").json()["version"]
+    return env.client.post("/v1/passes/checkout", headers=h, json={"accepted_terms_version": v}).json()["checkout_id"]
+
+
+def _paid(cid, eid, **extra):
+    obj = {"id": cid, "payment_status": "paid", "payment_intent": "pi_1", "amount_total": 25000, "currency": "usd"}
+    return {"id": eid, "type": "checkout.session.completed", "data": {"object": {**obj, **extra}}}
+
+
+def test_webhook_without_payment_status_does_not_activate(env):
+    h, _ = env.sign_in()
+    cid = _checkout(env, h)
+    ev = _paid(cid, "e1")
+    del ev["data"]["object"]["payment_status"]
+    assert env.webhook(ev).json()["result"] == "ignored"
+    assert env.client.get("/v1/hours", headers=h).json()["has_pass"] is False
+
+
+def test_webhook_with_wrong_amount_or_currency_does_not_activate(env):
+    h, _ = env.sign_in()
+    cid = _checkout(env, h)
+    assert env.webhook(_paid(cid, "e1", amount_total=100)).json()["result"] == "rejected"
+    assert env.webhook(_paid(cid, "e2", currency="eur")).json()["result"] == "rejected"
+    ev = _paid(cid, "e3")
+    del ev["data"]["object"]["amount_total"]
+    assert env.webhook(ev).json()["result"] == "rejected"
+    assert env.client.get("/v1/hours", headers=h).json()["has_pass"] is False
+    assert env.webhook(_paid(cid, "e4")).json()["result"] == "activated"
+
+
+def test_delayed_payment_activates_on_async_success(env):
+    """A delayed payment method (completed + unpaid, then async_payment_succeeded) was paid but never activated."""
+    h, _ = env.sign_in()
+    cid = _checkout(env, h)
+    assert env.webhook(_paid(cid, "e1", payment_status="unpaid")).json()["result"] == "ignored"
+    ev = _paid(cid, "e2")
+    ev["type"] = "checkout.session.async_payment_succeeded"
+    assert env.webhook(ev).json()["result"] == "activated"
+    assert env.client.get("/v1/hours", headers=h).json()["has_pass"] is True

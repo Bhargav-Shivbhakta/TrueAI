@@ -6,14 +6,26 @@ from ..emailer import EmailNotConfigured
 from ..errors import ApiError
 from ..models import Account
 from ..schemas import (
+    CheckoutBody,
     RequestCodeBody,
+    UsageBody,
     VerifyCodeBody,
 )
+from ..services.passes import terms_payload
+from ..services.usage import hours_left
 from .deps import Ctx, bearer, current_account, get_ctx
 
 router = APIRouter(prefix="/v1")
 LOGIN_RATE_PER_IP_PER_HOUR = 20
 
+
+def _hours_json(ctx: Ctx, account_id: str) -> dict:
+    p = ctx.passes.active_pass(account_id)
+    if p is None:
+        return {"has_pass": False, "hours_left_seconds": 0, "hours_cap_seconds": 0, "expires_at": None}
+    h = hours_left(ctx.db, p)
+    return {"has_pass": True, "hours_left_seconds": h.left_seconds, "hours_cap_seconds": h.cap_seconds,
+            "expires_at": p.expires_at.isoformat()}
 
 
 
@@ -50,3 +62,57 @@ def sign_out(request: Request, ctx: Ctx = Depends(get_ctx), _a: Account = Depend
 @router.delete("/account", status_code=204)
 def delete_account(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
     ctx.auth.delete_account(account)
+
+
+# ---- passes ---------------------------------------------------------------------------------------------
+
+@router.get("/passes/terms")
+def pass_terms():
+    return terms_payload()
+
+
+@router.post("/passes/checkout")
+def checkout(body: CheckoutBody, ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
+    co = ctx.passes.start_checkout(account, body.accepted_terms_version)
+    return {"checkout_url": co.url, "checkout_id": co.id}
+
+
+@router.post("/stripe/webhook")
+async def stripe_webhook(request: Request, ctx: Ctx = Depends(get_ctx)):
+    payload = await request.body()
+    result = ctx.passes.handle_webhook(payload, request.headers.get("stripe-signature", ""))
+    return {"result": result}
+
+
+@router.get("/passes/current")
+def current_pass(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
+    return _hours_json(ctx, account.id)
+
+
+@router.get("/hours")
+def hours(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
+    return _hours_json(ctx, account.id)
+
+
+# ---- usage ----------------------------------------------------------------------------------------------
+
+@router.post("/usage")
+def report_usage(body: UsageBody, ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
+    p = ctx.passes.latest_pass(account.id)
+    rec, is_new = ctx.usage.report(account.id, p, body.session_id, body.kind, body.seconds, body.ai_cost_usd)
+    return {"recorded": is_new, "session_id": rec.session_id, **_hours_json(ctx, account.id)}
+
+
+# ---- refunds --------------------------------------------------------------------------------------------
+
+@router.get("/refunds/quote")
+def refund_quote(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
+    p = ctx.passes.active_pass(account.id)
+    if p is None:
+        raise ApiError(404, "no_pass", "You don't have an open pass to refund.")
+    return ctx.refunds.quote(p)
+
+
+@router.post("/refunds")
+def request_refund(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
+    return ctx.refunds.request(account.id, ctx.passes.active_pass(account.id))

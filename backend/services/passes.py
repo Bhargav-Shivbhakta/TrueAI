@@ -1,0 +1,106 @@
+"""The $250 three-week pass: terms text, Stripe Checkout, webhook activation, and the active-pass lookup."""
+
+from dataclasses import dataclass
+from datetime import timedelta
+
+from sqlalchemy import select
+from sqlalchemy.exc import IntegrityError
+from sqlalchemy.orm import Session
+
+from ..config import PASS_DAYS, PASS_HOURS_CAP, PASS_PRICE_CENTS, PASS_SECONDS_CAP, Settings
+from ..db import Clock
+from ..errors import ApiError
+from ..models import Account, Pass, Payment, StripeEvent
+from ..security import new_id
+from ..stripe_gateway import Checkout, InvalidSignature, StripeFailure, StripeGateway
+
+TERMS_VERSION = "2026-12-17"
+
+
+def terms_text() -> str:
+    price = PASS_PRICE_CENTS / 100
+    return (
+        f"TrueAI pass: ${price:,.0f}, one time. It gives you up to {PASS_HOURS_CAP} hours of live and mock "
+        f"interview time for {PASS_DAYS} days (three weeks), counted from the moment your payment goes through.\n\n"
+        "Refunds: you can ask for a refund at any time during your three weeks. You get back what you paid minus the "
+        "AI cost of the hours you already used, measured by the usage meter in the app. If you haven't used "
+        "anything, you get everything back. If the AI cost is more than you paid, the refund is $0. You never get "
+        "back more than you paid. One refund per pass, and your pass ends when it's refunded.\n\n"
+        "Your free 15-minute mock interview doesn't count toward the AI cost. You can see your hours left and "
+        "this formula in the app at any time."
+    )
+
+
+def terms_payload() -> dict:
+    return {"version": TERMS_VERSION, "text": terms_text(), "price_cents": PASS_PRICE_CENTS,
+            "hours": PASS_HOURS_CAP, "days": PASS_DAYS,
+            "refund_formula": "refund = paid - AI cost of hours used (never below 0, never above paid)"}
+
+
+@dataclass
+class Passes:
+    db: Session
+    settings: Settings
+    clock: Clock
+    stripe: StripeGateway
+
+    def start_checkout(self, account: Account, accepted_terms_version: str) -> Checkout:
+        if accepted_terms_version != TERMS_VERSION:
+            raise ApiError(409, "terms_changed", "The pass terms have changed. Read them again before paying.")
+        if self.active_pass(account.id) is not None:
+            raise ApiError(409, "already_active", "You already have an active pass.")
+        pass_id = new_id()
+        try:
+            co = self.stripe.create_checkout(account_id=account.id, pass_id=pass_id, amount_cents=PASS_PRICE_CENTS,
+                                             success_url=self.settings.checkout_success_url,
+                                             cancel_url=self.settings.checkout_cancel_url)
+        except StripeFailure as e:
+            raise ApiError(502, "payment_unavailable", "Payments are unavailable right now. Try again soon. "
+                           "You haven't been charged.") from e
+        self.db.add(Pass(id=pass_id, account_id=account.id, status="pending", checkout_session_id=co.id,
+                         amount_cents=PASS_PRICE_CENTS, hours_cap_seconds=PASS_SECONDS_CAP,
+                         created_at=self.clock()))
+        self.db.commit()
+        return co
+
+    def active_pass(self, account_id: str) -> Pass | None:
+        now = self.clock()
+        return self.db.execute(select(Pass).where(
+            Pass.account_id == account_id, Pass.status == "active", Pass.expires_at > now)
+            .order_by(Pass.activated_at.desc()).limit(1)).scalar_one_or_none()
+
+    def latest_pass(self, account_id: str) -> Pass | None:
+        """The newest paid, not-refunded pass, even if it just ended: lets the last session report its time."""
+        return self.db.execute(select(Pass).where(Pass.account_id == account_id, Pass.status == "active")
+                               .order_by(Pass.activated_at.desc()).limit(1)).scalar_one_or_none()
+
+    def handle_webhook(self, payload: bytes, signature: str) -> str:
+        """Returns "activated", "duplicate" or "ignored". Raises ApiError 400 for a bad signature."""
+        try:
+            ev = self.stripe.parse_webhook(payload, signature)
+        except InvalidSignature as e:
+            raise ApiError(400, "bad_signature", "This request didn't come from Stripe.") from e
+        now = self.clock()
+        self.db.add(StripeEvent(event_id=ev.id, event_type=ev.type, received_at=now))
+        try:
+            self.db.flush()
+        except IntegrityError:
+            self.db.rollback()
+            return "duplicate"
+        result = "ignored"
+        if ev.type == "checkout.session.completed" and ev.data.get("payment_status", "paid") == "paid":
+            result = self._activate(ev.data, now)
+        self.db.commit()  # the event id and the activation commit together: a crash cannot lose one of them
+        return result
+
+    def _activate(self, obj: dict, now) -> str:
+        p = self.db.execute(select(Pass).where(Pass.checkout_session_id == obj.get("id"))).scalar_one_or_none()
+        if p is None or p.status != "pending":
+            return "ignored"
+        p.status, p.activated_at = "active", now
+        p.expires_at = now + timedelta(days=PASS_DAYS)
+        self.db.add(Payment(id=new_id(), account_id=p.account_id, pass_id=p.id,
+                            checkout_session_id=p.checkout_session_id,
+                            payment_intent_id=str(obj.get("payment_intent") or ""),
+                            amount_cents=p.amount_cents, currency="usd", paid_at=now))
+        return "activated"

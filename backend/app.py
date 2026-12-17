@@ -14,6 +14,7 @@ from .db import Base, Clock, make_engine, make_session_factory, utcnow
 from .emailer import EmailSender, UnconfiguredEmailSender
 from .errors import ApiError
 from .middleware import RequestGuard
+from .stripe_gateway import StripeGateway
 
 
 class IpLimiter:
@@ -40,13 +41,13 @@ def _error(status: int, code: str, message: str) -> JSONResponse:
     return JSONResponse({"error": {"code": code, "message": message}}, status_code=status)
 
 
-def create_app(settings: Settings, *, email: EmailSender | None = None, clock: Clock = utcnow,
-               create_tables: bool = False) -> FastAPI:
+def create_app(settings: Settings, *, stripe: StripeGateway, email: EmailSender | None = None,
+               clock: Clock = utcnow, create_tables: bool = False) -> FastAPI:
     app = FastAPI(title="TrueAI backend", docs_url=None, redoc_url=None, openapi_url=None)  # no public API docs
     engine = make_engine(settings.database_url)
     if create_tables:  # tests; production uses `alembic upgrade head`
         Base.metadata.create_all(engine)
-    app.state.settings, app.state.clock = settings, clock
+    app.state.settings, app.state.clock, app.state.stripe = settings, clock, stripe
     app.state.email = email or UnconfiguredEmailSender()
     app.state.engine = engine
     app.state.session_factory = make_session_factory(engine)
@@ -69,5 +70,9 @@ def create_app(settings: Settings, *, email: EmailSender | None = None, clock: C
 
 
 def app_from_env() -> FastAPI:  # pragma: no cover - run with: uvicorn backend.app:app_from_env --factory
+    from .config import ConfigError
+    from .stripe_gateway import StripeSdkGateway
     s = Settings.from_env()
-    return create_app(s)
+    if not s.stripe_secret_key:
+        raise ConfigError("Set STRIPE_SECRET_KEY (a test-mode key).")
+    return create_app(s, stripe=StripeSdkGateway(s.stripe_secret_key, s.stripe_webhook_secret))

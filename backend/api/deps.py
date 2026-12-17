@@ -8,6 +8,9 @@ from fastapi import Depends, Request
 from ..errors import ApiError
 from ..models import Account
 from ..services.auth import Auth
+from ..services.passes import Passes
+from ..services.refunds import Refunds
+from ..services.usage import Usage
 
 
 def get_db(request: Request) -> Iterator:
@@ -29,7 +32,19 @@ class Ctx:
         s = self.state
         return Auth(self.db, s.settings, s.clock, s.email)
 
+    @property
+    def passes(self) -> Passes:
+        s = self.state
+        return Passes(self.db, s.settings, s.clock, s.stripe)
 
+    @property
+    def usage(self) -> Usage:
+        return Usage(self.db, self.state.clock)
+
+
+    @property
+    def refunds(self) -> Refunds:
+        return Refunds(self.db, self.state.clock, self.state.stripe)
 
 
 

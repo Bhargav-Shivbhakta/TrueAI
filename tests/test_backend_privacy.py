@@ -34,7 +34,10 @@ FIELDS = ["audio", "transcript", "resume", "prompt", "answer", "question", "prof
 @pytest.mark.parametrize("field", FIELDS)
 def test_bodies_with_content_fields_are_rejected(env, field):
     h, _ = env.sign_in()
+    env.buy_pass(h)
     posts = [
+        ("/v1/usage", {"session_id": "s1", "kind": "live", "seconds": 5, "ai_cost_usd": 0.1}),
+        ("/v1/passes/checkout", {"accepted_terms_version": "x"}),
         ("/v1/auth/request-code", {"email": "q@example.com"}),
     ]
     for path, body in posts:
@@ -52,7 +55,7 @@ def test_bodies_with_content_fields_are_rejected(env, field):
 def test_oversized_bodies_are_refused(env):
     h, _ = env.sign_in()
     big = json.dumps({"session_id": "s", "kind": "live", "seconds": 1, "ai_cost_usd": 0, "x": "a" * 70_000})
-    r = env.client.post("/v1/auth/verify-code", headers={**h, "content-type": "application/json"}, content=big)
+    r = env.client.post("/v1/usage", headers={**h, "content-type": "application/json"}, content=big)
     assert r.status_code == 413 and "too big" in r.json()["error"]["message"]
 
 
@@ -65,7 +68,7 @@ def test_oversized_body_without_content_length(env):
 
 
 def test_cors_is_off(env):
-    r = env.client.options("/v1/account", headers={"Origin": "https://evil.example",
+    r = env.client.options("/v1/hours", headers={"Origin": "https://evil.example",
                                                  "Access-Control-Request-Method": "GET"})
     assert "access-control-allow-origin" not in r.headers
     r = env.client.get("/v1/health", headers={"Origin": "https://evil.example"})
@@ -81,7 +84,8 @@ def test_logs_never_contain_bodies_emails_or_tokens(env, caplog):
     caplog.set_level(logging.INFO, logger="trueai")
     logging.getLogger("trueai").propagate = True
     h, _ = env.sign_in("private.person@example.com")
-    env.client.post("/v1/auth/request-code", headers=h, json={"transcript": "hello there"})
+    env.usage(h, "s1", 5, 0.1)
+    env.client.post("/v1/usage", headers=h, json={"transcript": "hello there"})
     text = "\n".join(r.getMessage() + json.dumps({k: str(v) for k, v in r.__dict__.items()}) for r in caplog.records)
     assert caplog.records
     for secret in ("private.person", "hello there", h["Authorization"].split()[1], env.email.last_code(
@@ -99,6 +103,6 @@ def test_json_formatter_only_emits_safe_fields():
 
 
 def test_errors_are_plain_language(env):
-    r = env.client.delete("/v1/account")
+    r = env.client.get("/v1/hours")
     assert set(r.json()) == {"error"} and set(r.json()["error"]) == {"code", "message"}
     assert "Traceback" not in r.text

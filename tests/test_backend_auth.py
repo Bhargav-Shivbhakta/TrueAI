@@ -1,3 +1,4 @@
+import pytest
 from sqlalchemy import select
 
 from backend.models import AuthSession, LoginCode
@@ -6,8 +7,9 @@ from backend.security import hash_token
 
 def test_sign_in_flow_and_sign_out(env):
     h, _ = env.sign_in()
+    assert env.client.get("/v1/hours", headers=h).status_code == 200
     assert env.client.post("/v1/auth/sign-out", headers=h).status_code == 204
-    r = env.client.post("/v1/auth/sign-out", headers=h)
+    r = env.client.get("/v1/hours", headers=h)
     assert r.status_code == 401 and "signed out" in r.json()["error"]["message"].lower()
 
 
@@ -71,20 +73,20 @@ def test_bad_email_and_unconfigured_email(env, tmp_path):
     from fastapi.testclient import TestClient
 
     from backend.app import create_app
-    app = create_app(env.settings, clock=env.clock)
+    app = create_app(env.settings, stripe=env.stripe, clock=env.clock)
     r = TestClient(app).post("/v1/auth/request-code", json={"email": "a@example.com"})
     assert r.status_code == 503 and "later" in r.json()["error"]["message"]
 
 
 def test_missing_and_bad_token(env):
-    assert env.client.post("/v1/auth/sign-out").status_code == 401
-    assert env.client.post("/v1/auth/sign-out", headers={"Authorization": "Bearer " + "q" * 40}).status_code == 401
+    assert env.client.get("/v1/hours").status_code == 401
+    assert env.client.get("/v1/hours", headers={"Authorization": "Bearer " + "q" * 40}).status_code == 401
 
 
 def test_expired_session(env):
     h, _ = env.sign_in()
     env.clock.advance(days=31)
-    assert env.client.post("/v1/auth/sign-out", headers=h).status_code == 401
+    assert env.client.get("/v1/hours", headers=h).status_code == 401
 
 
 def test_email_is_case_insensitive_one_account(env):
@@ -95,13 +97,18 @@ def test_email_is_case_insensitive_one_account(env):
 
 def test_delete_account_removes_everything_but_payments(env):
     h, _ = env.sign_in()
+    env.buy_pass(h)
+    env.usage(h, "s1", 600, 0.5)
     assert env.client.delete("/v1/account", headers=h).status_code == 204
     from backend import models as m
     with env.app.state.session_factory() as db:
-        for table in (m.Account, m.AuthSession, m.LoginCode):
+        for table in (m.Account, m.AuthSession, m.Pass, m.UsageRecord, m.LoginCode):
             assert db.execute(select(table)).first() is None, table.__tablename__
-    assert env.client.post("/v1/auth/sign-out", headers=h).status_code == 401
+        pay = db.execute(select(m.Payment)).scalar_one()
+        assert pay.account_id is None and pay.amount_cents == 25000
+    assert env.client.get("/v1/hours", headers=h).status_code == 401
 
 
-def test_protected_routes_need_sign_in(env):
-    assert env.client.delete("/v1/account").status_code == 401
+@pytest.mark.parametrize("path", ["/v1/hours", "/v1/refunds/quote", "/v1/passes/current"])
+def test_protected_routes_need_sign_in(env, path):
+    assert env.client.get(path).status_code == 401

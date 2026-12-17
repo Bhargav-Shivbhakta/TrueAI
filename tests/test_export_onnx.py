@@ -21,8 +21,9 @@ def _load_tool():
 
 
 def test_export_matches_the_torch_model_and_gives_durations(tmp_path):
+    from test_voice_local import _tiny_model_dir
+
     from mock_interview.local_backends import OnnxBackend
-    from tests.test_voice_local import _tiny_model_dir
 
     (tmp_path / "src").mkdir()
     src = _tiny_model_dir(tmp_path / "src")

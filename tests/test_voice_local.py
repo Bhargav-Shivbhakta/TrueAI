@@ -9,13 +9,13 @@ from pathlib import Path
 
 import numpy as np
 import pytest
+from _voice_fakes import FakeBackend, FakeG2P
 
 from mock_interview import local_backends as lb
 from mock_interview import voice_local
 from mock_interview.local_g2p import Phonemizer, VoiceSetupError
 from mock_interview.voice import PERSONAS, get_persona
 from mock_interview.voice_local import LOCAL_VOICES, LocalVoice, local_voice_id, open_backend, pcm16, speed_for
-from tests._voice_fakes import FakeBackend, FakeG2P
 
 MAYA = get_persona("maya")
 

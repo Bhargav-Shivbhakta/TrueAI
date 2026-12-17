@@ -2,11 +2,11 @@ import importlib.util
 import sys
 
 import pytest
+from _voice_fakes import FakeG2P
 
 from mock_interview import local_g2p
 from mock_interview.local_g2p import Phonemizer, VoiceSetupError, apply_lexicon, chunk_phonemized
 from mock_interview.tech_lexicon import EXACT, LEXICON
-from tests._voice_fakes import FakeG2P
 
 # misaki's American-English phoneme set (misaki.en.US_VOCAB, 0.9.4); copied so this test needs no install
 US_VOCAB = set("AIOWYbdfhijklmnpstuvwzæðŋɑɔəɛɜɡɪɹɾʃʊʌʒʔʤʧˈˌθᵊᵻ")

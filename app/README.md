@@ -44,6 +44,19 @@ Notes: Tauri's own dependency tree includes four MPL-2.0 crates (`cssparser`, `s
 `option-ext`; file-level copyleft, unmodified, not a licence the gate blocks). Development only, not shipped:
 vite, vitest, typescript, jsdom (MIT/BSD/Apache), lightningcss (MPL-2.0), the Tauri CLI. No GPL, AGPL or SSPL anywhere.
 
+## Security settings
+
+- **CSP** (`src-tauri/tauri.conf.json`): everything from the app itself, no remote host. `'wasm-unsafe-eval'` is
+  there for one reason: the avatars are meshopt-compressed and three.js's `MeshoptDecoder` compiles a small
+  WebAssembly module to unpack them (it allows WebAssembly compilation, not JavaScript `eval`). `worker-src blob:`
+  is the same decoder's workers. `tests/shell-config.test.ts` fails if the avatars stop needing it.
+- **Capabilities** (`src-tauri/capabilities/default.json`): listed one by one, no `core:default`.
+- **The engine**: a release build only runs the engine bundled next to the app; `TRUEAI_ENGINE_CMD` and the
+  `python -m app_bridge` fallback exist in debug builds only, and the command is split on spaces, never run
+  through a shell. Closing the window or quitting stops the engine (5 seconds to save the session, then killed).
+- **The development WebSocket** is never in a production bundle (`src/lib/dev-transport.ts` is imported only
+  behind `import.meta.env.DEV`), the CSP would refuse it anyway, and a packaged engine refuses `--dev-ws`.
+
 ## Notes for contributors
 
 - The window is visible by design. `tests/shell-config.test.ts` and `tools/compliance_check.py` fail on any

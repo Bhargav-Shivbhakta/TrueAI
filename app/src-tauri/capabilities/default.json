@@ -1,18 +1,18 @@
 {
   "identifier": "default",
-  "description": "What the TrueAI window may ask the desktop shell to do.",
+  "description": "What the TrueAI window may ask the desktop shell to do: hear the engine's lines, size and pin the live panel, register the capture hotkey while a live session runs, and open the system's privacy settings. Nothing else (no core:default).",
   "windows": ["main"],
   "permissions": [
-    "core:default",
-    "core:window:allow-set-size",
-    "core:window:allow-set-min-size",
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
     "core:window:allow-inner-size",
     "core:window:allow-scale-factor",
+    "core:window:allow-set-size",
+    "core:window:allow-set-min-size",
     "core:window:allow-set-always-on-top",
     "core:window:allow-set-focus",
     "global-shortcut:allow-register",
     "global-shortcut:allow-unregister",
-    "global-shortcut:allow-is-registered",
     {
       "identifier": "opener:allow-open-url",
       "allow": [{ "url": "ms-settings:*" }, { "url": "x-apple.systempreferences:*" }]

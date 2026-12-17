@@ -46,8 +46,14 @@ describe("the shell never hides the window", () => {
     const cap = JSON.parse(read(join(ROOT, "src-tauri/capabilities/default.json")));
     const ids = cap.permissions.map((p: string | { identifier: string }) => (typeof p === "string" ? p : p.identifier));
     expect(ids.filter((i: string) => /protect|ignore-cursor|ignore-mouse|decorations|skip-taskbar|visible-on-all/.test(i))).toEqual([]);
-    expect(ids).toContain("global-shortcut:allow-register");
     expect(ids.some((i: string) => i.includes("shell") || i.includes("fs:") || i.includes("http:"))).toBe(false);
+    // least privilege: exactly what src/ uses, and no default bundles (core:default grants menus, tray, paths...)
+    expect([...ids].sort()).toEqual([
+      "core:event:allow-listen", "core:event:allow-unlisten", "core:window:allow-inner-size",
+      "core:window:allow-scale-factor", "core:window:allow-set-always-on-top", "core:window:allow-set-focus",
+      "core:window:allow-set-min-size", "core:window:allow-set-size", "global-shortcut:allow-register",
+      "global-shortcut:allow-unregister", "opener:allow-open-url",
+    ]);
   });
   it("opens only the system's privacy settings pages", () => {
     const cap = JSON.parse(read(join(ROOT, "src-tauri/capabilities/default.json")));

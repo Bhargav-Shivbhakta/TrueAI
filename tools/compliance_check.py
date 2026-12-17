@@ -6,6 +6,8 @@ Checks:
   2. Banned product claims - no "undetectable", "stealth", "cheat" ... in code, UI text or docs.
   3. Consent gate - any code that starts a live session must call require_consent().
   4. Dependency licenses - no GPL/AGPL/SSPL dependencies in the shipped app.
+  5. Capture flags - the app never hides its window from screen capture or sharing, and never ships a
+     transparent or click-through overlay.
 """
 
 import re
@@ -35,6 +37,19 @@ BANNED_CLAIMS = re.compile(
 )
 # Lines that discuss the rule itself are allowed
 CLAIM_ALLOW_MARKER = "compliance: allow-claim"
+
+# APIs and settings that exclude a window from screen capture/sharing, or make an invisible overlay.
+BANNED_CAPTURE_FLAGS = re.compile(
+    r"SetWindowDisplayAffinity|WDA_EXCLUDEFROMCAPTURE|WDA_MONITOR|NSWindowSharingNone|\bsharingType\b"
+    r"|set_?content_?protect(?:ed|ion)|content_?protect(?:ed|ion)|exclude[_-]?from[_-]?(?:screen[_-]?)?capture"
+    r"|exclude[_-]?from[_-]?(?:screen[_-]?)?shar(?:e|ing)|WS_EX_LAYERED|WS_EX_TRANSPARENT|WS_EX_NOACTIVATE"
+    r"|set_?ignore_?cursor_?events|[\"']transparent[\"']\s*[:=]\s*(?:true|True)|\btransparent\s*:\s*true"
+    r"|NSWindowCollectionBehaviorTransient|kCGWindowSharingNone",
+    re.IGNORECASE,
+)
+CAPTURE_FLAG_DIRS = SOURCE_DIRS + ["src-tauri", "src"]
+CAPTURE_FLAG_SUFFIXES = {".py", ".ts", ".tsx", ".js", ".rs", ".json", ".toml", ".swift", ".m", ".mm", ".cpp", ".h",
+                         ".cs", ".html"}
 
 LIVE_START_RE = re.compile(r"def\s+(start_live_session|start_live|begin_live_session)\s*\(")
 BLOCKED_LICENSES = re.compile(
@@ -89,6 +104,18 @@ def check_consent_gate():
             if "require_consent(" not in body:
                 line = text[: m.start()].count("\n") + 1
                 errors.append(f"{p.relative_to(ROOT)}:{line}: {m.group(1)}() must call require_consent()")
+    return errors
+
+
+def check_capture_flags():
+    errors = []
+    for p in iter_files(CAPTURE_FLAG_DIRS, CAPTURE_FLAG_SUFFIXES):
+        for n, line in enumerate(p.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+            if CLAIM_ALLOW_MARKER in line:
+                continue
+            m = BANNED_CAPTURE_FLAGS.search(line)
+            if m:
+                errors.append(f"{p.relative_to(ROOT)}:{n}: hides the window from capture or sharing: '{m.group(0)}'")
     return errors
 
 
@@ -155,7 +182,8 @@ def check_licenses(deps=None):
 
 def main():
     checks = {"network hosts": check_hosts, "product claims": check_claims,
-              "consent gate": check_consent_gate, "licenses": check_licenses}
+              "consent gate": check_consent_gate, "licenses": check_licenses,
+              "capture flags": check_capture_flags}
     failed = False
     for name, fn in checks.items():
         errs = fn()

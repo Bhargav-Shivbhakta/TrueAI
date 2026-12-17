@@ -126,6 +126,11 @@ def hours(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_accoun
 
 @router.post("/usage")
 def report_usage(body: UsageBody, ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
+    if body.kind == "free_mock" and ctx.state.quota_store.claim_session_id(account.id) != body.session_id:
+        # Only the session that holds the free-mock claim may be reported as free: otherwise a modified app
+        # could label paid sessions "free_mock" so they never count against the pass or the refund.
+        raise ApiError(409, "not_free_mock", "That session isn't your free mock interview, so it can't be "
+                       "recorded as free.")
     p = ctx.passes.latest_pass(account.id)
     rec, is_new = ctx.usage.report(account.id, p, body.session_id, body.kind, body.seconds, body.ai_cost_usd)
     return {"recorded": is_new, "session_id": rec.session_id, **_hours_json(ctx, account.id)}

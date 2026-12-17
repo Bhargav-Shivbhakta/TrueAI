@@ -52,6 +52,7 @@ class LiveSession:
     answers: list[AnswerRecord] = field(default_factory=list)
     started_at: float | None = None
     ended_at: float | None = None
+    stt_errors: list[str] = field(default_factory=list)  # shown to the user, never swallowed
 
     def recent_lines(self, n: int = 12) -> list[str]:
         return [f"{'Interviewer' if u.speaker == INTERVIEWER else 'Me'}: {u.text}" for u in self.transcript[-n:]]

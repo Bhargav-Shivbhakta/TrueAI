@@ -66,24 +66,23 @@ pub fn check_line(line: &str) -> Result<(), String> {
     Ok(())
 }
 
-/// Where the engine program is. Order: TRUEAI_ENGINE_CMD (development; split on spaces and run directly, never
-/// through a shell), the engine bundled next to the app, then `python -m app_bridge` from the repository.
+/// Where the engine program is. A release build runs only the engine bundled next to the app. Development builds
+/// also accept TRUEAI_ENGINE_CMD (split on spaces and run directly, never through a shell) and fall back to
+/// `python -m app_bridge` from the repository.
 fn engine_command() -> Result<Command, String> {
-    if let Ok(cmd) = std::env::var("TRUEAI_ENGINE_CMD") {
-        if !cmd.trim().is_empty() {
-            return Ok(dev_engine_command(Some(cmd)));
-        }
-    }
     if let Ok(exe) = std::env::current_exe() {
         if let Some(dir) = exe.parent() {
             let name = if cfg!(windows) { "trueai-engine.exe" } else { "trueai-engine" };
             let bundled: PathBuf = dir.join(name);
-            if bundled.exists() {
+            if bundled.exists() && !cfg!(debug_assertions) {
                 return Ok(Command::new(bundled));
             }
         }
     }
-    Ok(dev_engine_command(None))
+    if cfg!(debug_assertions) {
+        return Ok(dev_engine_command(std::env::var("TRUEAI_ENGINE_CMD").ok()));
+    }
+    Err("TrueAI's engine is missing. Reinstall TrueAI.".into())
 }
 
 fn dev_engine_command(env_cmd: Option<String>) -> Command {

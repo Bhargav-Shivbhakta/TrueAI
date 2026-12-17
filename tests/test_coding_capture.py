@@ -118,3 +118,47 @@ def test_capture_is_downscaled_and_capped(tmp_path):
 def test_fake_backend_defaults():
     be = FakeCaptureBackend()
     assert be.list_windows() == [] and be.capture_screen() == b""
+
+
+# ---------- review fixes ----------
+def test_window_titles_are_not_listed_before_consent(tmp_path):
+    be, cap = capturer(tmp_path, accepted=False)
+    for call in (cap.windows, cap.candidates, cap.auto_select):
+        with pytest.raises(ConsentRequired):
+            call()
+    assert be.list_calls == 0
+
+
+def test_auto_select_never_picks_a_plain_browser_tab(tmp_path):
+    from live.capture import WindowRef
+    gmail = WindowRef(9, "Inbox (3) - Gmail - Google Chrome", "chrome.exe", (0, 0, 900, 700))
+    be, cap = capturer(tmp_path, be=FakeCaptureBackend([WINDOWS[0], gmail]))
+    assert cap.auto_select() is None
+    with pytest.raises(NoCaptureTarget):
+        cap.trigger()
+    assert be.window_captures == [] and be.screen_captures == 0
+
+
+def test_auto_target_is_rechecked_at_trigger_when_the_tab_changes(tmp_path):
+    from live.capture import WindowRef
+    be, cap = capturer(tmp_path)
+    assert cap.auto_select().id == 2                       # LeetCode tab in Chrome
+    # same Chrome window (same id), but the user switched to their inbox
+    be.windows = [WindowRef(2, "Inbox - Gmail - Google Chrome", "chrome.exe", (0, 0, 1000, 700))]
+    with pytest.raises(NoCaptureTarget):
+        cap.trigger()
+    assert be.window_captures == []
+    be.windows = [WINDOWS[1], WINDOWS[2]]
+    cap.auto_select()
+    be.windows = [WINDOWS[2]]                              # LeetCode closed, Zoom still open
+    cap.trigger()
+    assert be.window_captures == [3]
+
+
+def test_a_window_the_user_chose_is_captured_as_chosen(tmp_path):
+    from live.capture import WindowRef
+    be, cap = capturer(tmp_path)
+    notes = WindowRef(1, "Inbox - Mail", "outlook.exe")
+    cap.choose_window(notes)                              # explicit choice: respected, not second-guessed
+    cap.trigger()
+    assert be.window_captures == [1]

@@ -5,7 +5,8 @@ Rules enforced here:
   There is no timer, thread or loop in this module. Listing windows reads titles only, never pixels.
 - Only the chosen window is captured. The whole screen is captured only after the user explicitly
   picks "whole screen" (choose_whole_screen); it is never a fallback.
-- The consent gate must have been accepted for the session before every capture.
+- The consent gate must have been accepted for the session before every capture, and before window
+  titles are listed (titles can show mail subjects, chat names and document names).
 - Our own window is never hidden from capture: nothing here (or anywhere) asks the OS to exclude it.
 """
 
@@ -14,7 +15,7 @@ from typing import Protocol
 
 from .consent import ConsentLog, require_consent
 from .imaging import ProcessedImage, process_image
-from .platforms import Candidate, rank_candidates, suggest_target
+from .platforms import BROWSER, Candidate, rank_candidates, suggest_target
 
 
 class CaptureError(RuntimeError):
@@ -85,6 +86,7 @@ class Capturer:
 
     # --- choosing what to capture (no pixels are read here) ---
     def windows(self) -> list[WindowRef]:
+        require_consent(self.session_id, self.consent_log)
         return self.backend.list_windows()
 
     def candidates(self) -> list[tuple[Candidate, WindowRef]]:
@@ -105,13 +107,14 @@ class Capturer:
         """Auto-track the platform: pick the best interview window unless the user already chose.
 
         Re-run it (e.g. when the window list changes) to follow the platform to a new window. It only
-        ever selects a window, never the whole screen, and never overrides a choice the user made.
+        ever selects a recognised meeting or coding platform window, never a plain browser tab and never
+        the whole screen, and never overrides a choice the user made.
         """
         if self.target_source == "user" and (self.whole_screen or self._still_open(self.target)):
             return self.target
         wins = self.windows()
         best = suggest_target([(w.title, w.process) for w in wins])
-        if best is None:
+        if best is None or best.kind == BROWSER:  # a plain tab (mail, chat, docs) is never picked for the user
             self.target, self.target_source = None, ""
             return None
         self.target, self.whole_screen, self.target_source = wins[best.index], False, "auto"
@@ -124,6 +127,10 @@ class Capturer:
     def trigger(self) -> ProcessedImage:
         """Capture now. Called by the capture button or hotkey, never by a timer."""
         require_consent(self.session_id, self.consent_log)
+        if self.target_source == "auto":
+            # Re-check now: a browser window keeps its id when the user switches tabs, so the window picked
+            # a minute ago may be showing their inbox. Only a window that is a platform *now* is captured.
+            self.auto_select()
         if self.whole_screen:
             raw = self.backend.capture_screen()
         elif self.target is not None:

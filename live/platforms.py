@@ -50,7 +50,8 @@ def _norm_process(process: str) -> str:
 
 
 def _is_browser(proc: str) -> bool:
-    return any(proc == b or proc.startswith(b) for b in BROWSER_PROCESSES)
+    # exact name, or a channel/edition of it ("google chrome canary", "brave browser"), but not "archive"
+    return any(proc == b or proc.startswith(b + " ") for b in BROWSER_PROCESSES)
 
 
 def classify(title: str, process: str) -> tuple[str, str, int] | None:

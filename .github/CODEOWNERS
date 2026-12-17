@@ -1,0 +1,7 @@
+# Owners are notified and listed as reviewers for changes in their area.
+# (Not enforced as required reviews yet: with one person, it would block auto-merge.)
+*                                 @Bhargav-Shivbhakta
+/copilot_core/                    @Bhargav-Shivbhakta
+/.github/                         @Bhargav-Shivbhakta
+/tools/compliance_check.py        @Bhargav-Shivbhakta
+/SECURITY.md                      @Bhargav-Shivbhakta

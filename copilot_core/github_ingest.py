@@ -150,7 +150,7 @@ class GitHubClient:
         r.raise_for_status()
         return r.json()
 
-    def fetch(self, url: str, github_user: str = "", budget: int = None) -> RepoBundle:
+    def fetch(self, url: str, github_user: str = "", budget: int | None = None) -> RepoBundle:
         owner, repo = parse_repo_url(url)
         meta = self._get(f"/repos/{owner}/{repo}")
         branch = meta.get("default_branch", "main")
@@ -194,7 +194,7 @@ class GitHubClient:
         )
 
 
-def fetch_local(folder: Path, name: str = "", budget: int = None) -> RepoBundle:
+def fetch_local(folder: Path, name: str = "", budget: int | None = None) -> RepoBundle:
     """Same bundle from project files the user uploads instead of a GitHub link."""
     folder = Path(folder)
     paths = []

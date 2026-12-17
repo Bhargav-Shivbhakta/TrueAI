@@ -15,5 +15,5 @@ GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")  # needed for private repos and higher 
 DATA_DIR = Path(os.getenv("COPILOT_DATA_DIR", Path.home() / ".interview_copilot"))
 
 # How much of a repo we read for one project card (characters, ~4 chars per token)
-REPO_CHAR_BUDGET = int(os.getenv("COPILOT_REPO_CHAR_BUDGET", 400_000))
+REPO_CHAR_BUDGET = int(os.getenv("COPILOT_REPO_CHAR_BUDGET", "400000"))
 MAX_FILE_CHARS = 40_000

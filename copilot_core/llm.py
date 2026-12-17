@@ -15,6 +15,13 @@ def cached_text(text: str) -> dict:
     return {"type": "text", "text": text, "cache_control": {"type": "ephemeral"}}
 
 
+def image_block(media_type: str, data: bytes) -> dict:
+    """An image content block for Claude vision. Bytes go straight to the Claude API, never to our servers."""
+    import base64
+    return {"type": "image",
+            "source": {"type": "base64", "media_type": media_type, "data": base64.b64encode(data).decode("ascii")}}
+
+
 def extract_json(text: str):
     """Pull the first JSON object out of a model reply (tolerates ```json fences)."""
     fenced = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, re.DOTALL)

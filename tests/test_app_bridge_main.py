@@ -28,8 +28,7 @@ def test_engine_process_speaks_only_json_on_stdout(tmp_path):
         assert by_id[1]["result"]["name"] == "Alex Rivera"
         assert by_id[2]["error"]["code"] == "unknown_method" and by_id[None]["error"]["code"] == "bad_request"
     finally:
-        p.stdin.close()
-        out, _err = p.communicate(timeout=10)
+        out, _err = p.communicate(timeout=10)   # closes stdin itself (closing it first fails on Python 3.11)
     assert out == "" and p.returncode == 0
 
 

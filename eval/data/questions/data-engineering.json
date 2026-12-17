@@ -3,14 +3,12 @@
   "title": "Data engineering",
   "soc": "15-0000",
   "sources": [
-    {
-      "title": "Duke Career Hub: Ace Your Data Engineering Interview (2025 Guide)",
-      "url": "https://careerhub.students.duke.edu/blog/2025/09/19/ace-your-data-engineering-interview-2025-guide/"
-    },
+    {"title": "University at Buffalo Career Design Studio: Ace Your Data Engineering Interview (2025 Guide)", "url": "https://careerdesignstudio.buffalo.edu/blog/2025/02/26/ace-your-data-engineering-interview-2025-guide/"},
     {
       "title": "DataCamp: Top 21 Data Engineering Interview Questions and Answers",
       "url": "https://www.datacamp.com/blog/top-21-data-engineering-interview-questions-and-answers"
-    }
+    },
+    {"title": "Amazon: Interview preparation for data roles (Data Engineer and Business Intelligence Engineer)", "url": "https://atoz.amazon/en-us/jobs/hiring-process/interview-prep/university/data"}
   ],
   "topics": [
     "SQL (window functions, CTEs, deduplication, query performance)",

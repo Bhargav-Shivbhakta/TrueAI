@@ -3,9 +3,11 @@
 import threading
 from datetime import timedelta
 
+import pytest
 from sqlalchemy import select
 
 from backend import models as m
+from backend.eligibility import normalize_for_eligibility
 
 
 def _lease(env, h, sid, kind="live"):
@@ -112,3 +114,27 @@ def test_retaking_a_given_back_free_mock_has_one_winner(env):
     [t.start() for t in ts]
     [t.join() for t in ts]
     assert sorted(results) == [False, False, True]
+
+
+# ---- eligibility normalisation: one inbox, one code -------------------------------------------------------
+
+@pytest.mark.parametrize("raw,expected", [
+    ("bob@ｇｍａｉｌ.com", "bob@gmail.com"),                 # full-width letters are delivered to gmail.com
+    ("ｂｏｂ@gmail.com", "bob@gmail.com"),
+    ("bob@gmail.com\u200b", "bob@gmail.com"),               # zero-width space: dropped by IDNA, so same inbox
+    ("b\u200bob@gmail.com", "bob@gmail.com"),
+    ("bob@BÜCHER.de", "bob@xn--bcher-kva.de"),              # a Unicode domain and its xn-- form are one domain
+    ("bob@xn--bcher-kva.de", "bob@xn--bcher-kva.de"),
+    ('"bob"@example.com', "bob@example.com"),               # quotes around a plain local part change nothing
+    ('"b.o.b+x"@gmail.com', "bob@gmail.com"),
+    ("bob@gmаil.com", "bob@xn--gmil-63d.com"),               # Cyrillic a: a different, real domain; kept apart
+])
+def test_normalisation_folds_what_reaches_the_same_inbox(raw, expected):
+    assert normalize_for_eligibility(raw) == expected
+
+
+def test_a_full_width_address_is_not_a_new_person(env):
+    h, _ = env.sign_in("wide@gmail.com")
+    assert env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": "a"}).status_code == 200
+    h2, _ = env.sign_in("wide@ｇｍａｉｌ.com")
+    assert env.client.post("/v1/free-mock/claim", headers=h2, json={"session_id": "b"}).status_code == 409

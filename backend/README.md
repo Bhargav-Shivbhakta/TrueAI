@@ -55,8 +55,9 @@ part hours. A session counts as mock only if every record of it (report and leas
 ### Free-mock eligibility
 
 `free_mock_eligibility(email_key PRIMARY KEY, created_at, in_use, give_backs)` holds HMAC-SHA256 under
-`TRUEAI_ELIGIBILITY_KEY` of the email (lowercase, trimmed, `+tag` removed; for gmail.com/googlemail.com also dots
-removed and googlemail mapped to gmail), the day it was made (midnight UTC, not the moment), whether it is in use
+`TRUEAI_ELIGIBILITY_KEY` of the email (NFKC, lowercase, trimmed, invisible format characters and quotes around the local part removed,
+`+tag` removed, the domain in its xn-- form; for gmail.com/googlemail.com also dots removed and googlemail mapped
+to gmail; lookalike letters from other scripts are not folded), the day it was made (midnight UTC, not the moment), whether it is in use
 and how often it was given back. No account link, no email. It is written in the same commit as the claim and
 kept when the account is deleted. A give-back (under 2 minutes) marks it free and counts on the row, so the one
 give-back per person survives account deletion. Accounts that claimed before migration 0005

@@ -1,0 +1,3202 @@
+[
+ {
+  "id": "55a7941cfe",
+  "area": "accounting-audit",
+  "question": "What's the difference between deferred revenue and an accrued expense? Give an example of each."
+ },
+ {
+  "id": "7ebb4e9157",
+  "area": "retail-sales",
+  "question": "If a customer asked about a product you knew nothing about, what would you do?"
+ },
+ {
+  "id": "d633b49fb9",
+  "area": "journalism-communications-pr",
+  "question": "What is the inverted pyramid, and why do news stories and press releases use it?"
+ },
+ {
+  "id": "da5d860009",
+  "area": "b2b-saas-sales",
+  "question": "What's the difference between a demo and a proof of concept, and why should a POC have agreed success criteria before it starts?"
+ },
+ {
+  "id": "acea599144",
+  "area": "compliance-risk",
+  "question": "Tell me about a SAR narrative you wrote. What made it strong?"
+ },
+ {
+  "id": "faf4156c4f",
+  "area": "writing-editing-content",
+  "question": "What's your view on a brand bending AP style rules to fit its own voice?"
+ },
+ {
+  "id": "92a7592fd1",
+  "area": "graphic-design",
+  "question": "What contrast ratio does WCAG AA require for normal body text on the web, and what does that mean for using light brand colors on white?"
+ },
+ {
+  "id": "8ed9a607f0",
+  "area": "management-consulting",
+  "question": "Describe a situation where you led a team toward a difficult goal. What did you personally do?"
+ },
+ {
+  "id": "a44c64cfae",
+  "area": "management-consulting",
+  "question": "Tell me about a time you took the initiative on something nobody asked you to do."
+ },
+ {
+  "id": "ad6ba5a158",
+  "area": "journalism-communications-pr",
+  "question": "Why do you want to work in a local newsroom?"
+ },
+ {
+  "id": "2d7318e343",
+  "area": "sports-coaching-athletics",
+  "question": "Give me an example of a teachable moment you used with your team."
+ },
+ {
+  "id": "fd3afa7000",
+  "area": "accounting-audit",
+  "question": "If your bank reconciliation showed the general ledger cash balance $3,200 higher than the bank statement and you couldn't find the reason, what would you do?"
+ },
+ {
+  "id": "69e209010a",
+  "area": "business-analysis",
+  "question": "Imagine an executive comes to you saying 'we need a new CRM' before anyone has defined the problem. How would you respond?"
+ },
+ {
+  "id": "33fe6543bd",
+  "area": "military-transition",
+  "question": "In civilian project management terms, what's the equivalent of a mission, and what's the equivalent of a debrief?"
+ },
+ {
+  "id": "a73fcb16f0",
+  "area": "customer-success-account-management",
+  "question": "What skills are you hoping to develop in this role?"
+ },
+ {
+  "id": "ee5d685a3b",
+  "area": "agriculture",
+  "question": "Do you hold a pesticide applicator license?"
+ },
+ {
+  "id": "ad0dfcb173",
+  "area": "insurance-sales",
+  "question": "How do you feel about making 60 cold calls a day?"
+ },
+ {
+  "id": "dd0a103aad",
+  "area": "sports-coaching-athletics",
+  "question": "Imagine you inherit a program with only 14 kids on the roster. How would you rebuild the numbers?"
+ },
+ {
+  "id": "8205486dd5",
+  "area": "b2b-saas-sales",
+  "question": "If a prospect's CTO doubted our platform could handle 10 million records, how would you prove it?"
+ },
+ {
+  "id": "9829f9e95c",
+  "area": "ux-ui-design",
+  "question": "What happened to the completion rate after the redesign shipped?"
+ },
+ {
+  "id": "79d6f6d089",
+  "area": "retail-sales",
+  "question": "What would you do if you saw a coworker slip merchandise into their bag?"
+ },
+ {
+  "id": "a638d65bdd",
+  "area": "writing-editing-content",
+  "question": "Are you comfortable with occasional evening work around product launches?"
+ },
+ {
+  "id": "81631cc95d",
+  "area": "real-estate",
+  "question": "Tell me about your experience in real estate so far."
+ },
+ {
+  "id": "cf8edf0476",
+  "area": "b2b-saas-sales",
+  "question": "Why our company and this product specifically?"
+ },
+ {
+  "id": "eee2bd7fd9",
+  "area": "sports-coaching-athletics",
+  "question": "How do you see the relationship between academics and athletics?"
+ },
+ {
+  "id": "e32957543e",
+  "area": "real-estate",
+  "question": "How do you handle a client who texts at 11 p.m. and expects an immediate answer?"
+ },
+ {
+  "id": "c62b693612",
+  "area": "human-resources-recruiting",
+  "question": "Which HRIS and applicant tracking systems have you used?"
+ },
+ {
+  "id": "ded6c6687a",
+  "area": "media-production",
+  "question": "Whose editing or cinematography do you admire, and why?"
+ },
+ {
+  "id": "35a6e5e2f4",
+  "area": "insurance-sales",
+  "question": "Are you willing to get your state license within your first 60 days?"
+ },
+ {
+  "id": "3bba88bbdb",
+  "area": "military-transition",
+  "question": "If a manager gave you vague direction with no clear standard, what would you do?"
+ },
+ {
+  "id": "94e2f022a6",
+  "area": "supply-chain-procurement",
+  "question": "Have you ever had to cancel a vendor contract? Walk me through what happened."
+ },
+ {
+  "id": "def61675ee",
+  "area": "sports-coaching-athletics",
+  "question": "How would you describe your coaching philosophy?"
+ },
+ {
+  "id": "3dc6d1fcdf",
+  "area": "supply-chain-procurement",
+  "question": "What is total cost of ownership, and why isn't the lowest unit price always the best buy?"
+ },
+ {
+  "id": "fd47643589",
+  "area": "customer-success-account-management",
+  "question": "How do you deliver bad news, like a delay on a feature the customer was counting on?"
+ },
+ {
+  "id": "4841c7ef54",
+  "area": "insurance-sales",
+  "question": "Suppose a client wants to surrender a whole life policy to buy a boat. How would you advise them?"
+ },
+ {
+  "id": "0eec29f893",
+  "area": "real-estate",
+  "question": "Tell me about your most challenging transaction."
+ },
+ {
+  "id": "9826ead7c6",
+  "area": "writing-editing-content",
+  "question": "Suppose you find a statistic in an article that's about to publish and you can't trace it to any source. What would you do?"
+ },
+ {
+  "id": "d3c8de1489",
+  "area": "retail-sales",
+  "question": "A customer is yelling at the register because a coupon won't scan and the line is ten deep. How do you handle it?"
+ },
+ {
+  "id": "70f4c30035",
+  "area": "business-analysis",
+  "question": "What does INVEST stand for when you're writing user stories?"
+ },
+ {
+  "id": "5ffb83baef",
+  "area": "b2b-saas-sales",
+  "question": "What is a SOC 2 Type II report, and why do security teams ask for it during a deal?"
+ },
+ {
+  "id": "11dba0cf8f",
+  "area": "retail-sales",
+  "question": "Why do you want to work at our store in particular?"
+ },
+ {
+  "id": "365ff10bf6",
+  "area": "insurance-sales",
+  "question": "Have you passed the SIE exam yet?"
+ },
+ {
+  "id": "9c7f41573c",
+  "area": "writing-editing-content",
+  "question": "What was the hardest piece of feedback you ever had to give a writer?"
+ },
+ {
+  "id": "7b78c8f4c6",
+  "area": "writing-editing-content",
+  "question": "What would you do if a writer you're editing pushed back hard on the cuts you made to their piece?"
+ },
+ {
+  "id": "1a6107328a",
+  "area": "journalism-communications-pr",
+  "question": "Why do most PR measurement standards reject advertising value equivalency, and what should be measured instead?"
+ },
+ {
+  "id": "83a338e051",
+  "area": "insurance-sales",
+  "question": "How many policies did you write last quarter?"
+ },
+ {
+  "id": "ff7ec935f1",
+  "area": "journalism-communications-pr",
+  "question": "Are you comfortable being on call for breaking news on weekends?"
+ },
+ {
+  "id": "a4e0833c0a",
+  "area": "real-estate",
+  "question": "Which CRM and MLS tools are you working in right now?"
+ },
+ {
+  "id": "fe82347c03",
+  "area": "supply-chain-procurement",
+  "question": "What's the difference between a purchase requisition and a purchase order?"
+ },
+ {
+  "id": "8983c7b74a",
+  "area": "sports-coaching-athletics",
+  "question": "How many teams' schedules and travel were you coordinating in your last operations role?"
+ },
+ {
+  "id": "20e7007ae5",
+  "area": "retail-sales",
+  "question": "How did your sales numbers compare to the store's goal?"
+ },
+ {
+  "id": "26e52fc38d",
+  "area": "accounting-audit",
+  "question": "Describe a time you had to explain an audit finding to a client who disagreed with it."
+ },
+ {
+  "id": "cb0716d921",
+  "area": "journalism-communications-pr",
+  "question": "Suppose an executive wants to say 'no comment' to a damaging story. How would you advise them?"
+ },
+ {
+  "id": "4655147daa",
+  "area": "human-resources-recruiting",
+  "question": "Are you comfortable conducting terminations and delivering difficult news?"
+ },
+ {
+  "id": "816772f4b0",
+  "area": "sports-coaching-athletics",
+  "question": "Tell us a little about yourself and your coaching background."
+ },
+ {
+  "id": "b13f4f4f5d",
+  "area": "sports-coaching-athletics",
+  "question": "If you found out a starter had broken a team rule the night before the championship, what would you do?"
+ },
+ {
+  "id": "a59fa28d1b",
+  "area": "business-analysis",
+  "question": "If user acceptance testing failed the day before release, what would you recommend?"
+ },
+ {
+  "id": "dd8a9c0c9a",
+  "area": "business-analysis",
+  "question": "How many stakeholders were involved in your largest project?"
+ },
+ {
+  "id": "9372e3224b",
+  "area": "compliance-risk",
+  "question": "Do you plan to pursue the CAMS certification or another credential?"
+ },
+ {
+  "id": "349886a6c6",
+  "area": "accounting-audit",
+  "question": "What interests you more about public accounting than working in industry?"
+ },
+ {
+  "id": "30482ae8e8",
+  "area": "business-analysis",
+  "question": "Walk me through a requirements document you wrote. Who used it?"
+ },
+ {
+  "id": "94747a71ca",
+  "area": "compliance-risk",
+  "question": "What was the finding, and how did the team remediate it?"
+ },
+ {
+  "id": "3a24bbf750",
+  "area": "accounting-audit",
+  "question": "Say it's busy season and two of your engagements have deliverables due the same Friday. How would you prioritize?"
+ },
+ {
+  "id": "3da1e0e882",
+  "area": "business-analysis",
+  "question": "If you found out after sign-off that a key user group had never been consulted, what would you do?"
+ },
+ {
+  "id": "843e09a8e0",
+  "area": "financial-analysis-banking",
+  "question": "Imagine a long-standing client asks for a $10 million loan, but their debt to EBITDA has climbed to 5x. How would you approach the credit decision?"
+ },
+ {
+  "id": "500453f997",
+  "area": "journalism-communications-pr",
+  "question": "Under the SPJ Code of Ethics, when is it acceptable to grant a source anonymity?"
+ },
+ {
+  "id": "0d787e71cb",
+  "area": "retail-sales",
+  "question": "Are you available to work nights, weekends and holidays, including Black Friday?"
+ },
+ {
+  "id": "80eacd169c",
+  "area": "retail-sales",
+  "question": "How long were you at your last job, and why did you leave?"
+ },
+ {
+  "id": "a19cd1d20a",
+  "area": "human-resources-recruiting",
+  "question": "If you had to roll out an unpopular policy, such as a return-to-office mandate, how would you communicate it?"
+ },
+ {
+  "id": "8fb6f97c7d",
+  "area": "agriculture",
+  "question": "How would you set up an irrigation schedule for a field during a long dry stretch?"
+ },
+ {
+  "id": "39c95499b1",
+  "area": "insurance-sales",
+  "question": "Imagine your manager pushes you to sell an annuity to a client you don't think it suits. What do you do?"
+ },
+ {
+  "id": "51e09a82a4",
+  "area": "media-production",
+  "question": "In five years, would you rather be editing, directing or producing?"
+ },
+ {
+  "id": "44520e795c",
+  "area": "real-estate",
+  "question": "Why real estate, and why our brokerage?"
+ },
+ {
+  "id": "0008336f97",
+  "area": "accounting-audit",
+  "question": "How would you design the controls over vendor payments so that one employee can't set up a fake vendor and pay it?"
+ },
+ {
+  "id": "715da10f91",
+  "area": "financial-analysis-banking",
+  "question": "Why would a software company usually trade at a higher P/E multiple than a grocery chain?"
+ },
+ {
+  "id": "fc278643ff",
+  "area": "compliance-risk",
+  "question": "If a customer deposits $9,500 in cash on three days in a row, what is that pattern called, and why is it a problem even if the money is legitimate?"
+ },
+ {
+  "id": "8fe00f57cf",
+  "area": "customer-success-account-management",
+  "question": "What's the difference between gross revenue retention and net revenue retention?"
+ },
+ {
+  "id": "56ffff4c10",
+  "area": "compliance-risk",
+  "question": "Which transaction monitoring systems have you used, such as Actimize or SAS AML?"
+ },
+ {
+  "id": "bc5eaaa3bf",
+  "area": "financial-analysis-banking",
+  "question": "Why investment banking rather than corporate finance or sales and trading?"
+ },
+ {
+  "id": "9344ce3a35",
+  "area": "ux-ui-design",
+  "question": "What's a product you think has excellent UX, and why?"
+ },
+ {
+  "id": "70ed50243c",
+  "area": "military-transition",
+  "question": "How would your former teammates describe your work style?"
+ },
+ {
+  "id": "86ab4f6594",
+  "area": "accounting-audit",
+  "question": "What are your salary expectations for this staff accountant role?"
+ },
+ {
+  "id": "971d9c85d6",
+  "area": "business-analysis",
+  "question": "What's your view on when waterfall still makes more sense than Agile?"
+ },
+ {
+  "id": "eb37123f80",
+  "area": "writing-editing-content",
+  "question": "How would you write a meta title and description for a product page without stuffing it with keywords?"
+ },
+ {
+  "id": "93f8b4e283",
+  "area": "agriculture",
+  "question": "What equipment have you operated: tractors, combines, balers, sprayers?"
+ },
+ {
+  "id": "191d87d37d",
+  "area": "military-transition",
+  "question": "How is an after-action review different from a postmortem, and what questions does it take the team through?"
+ },
+ {
+  "id": "5aae6a5715",
+  "area": "b2b-saas-sales",
+  "question": "What do you think about using AI tools for prospecting?"
+ },
+ {
+  "id": "a64c8b5a37",
+  "area": "writing-editing-content",
+  "question": "How many writers were you editing at your last job?"
+ },
+ {
+  "id": "65ddf9963b",
+  "area": "sports-coaching-athletics",
+  "question": "Which certifications do you currently hold, such as CPR, first aid or concussion training?"
+ },
+ {
+  "id": "dc0a94306b",
+  "area": "human-resources-recruiting",
+  "question": "What was your average time to fill last year, and how did it compare with the rest of the team?"
+ },
+ {
+  "id": "c4eda2c596",
+  "area": "supply-chain-procurement",
+  "question": "Annual demand is 12,000 units, each order costs $50 to place, and holding cost is $3 per unit per year. What's the economic order quantity?"
+ },
+ {
+  "id": "109ae0e206",
+  "area": "retail-sales",
+  "question": "What does great customer service mean to you?"
+ },
+ {
+  "id": "e8ae2664ed",
+  "area": "graphic-design",
+  "question": "Are you comfortable working on-site in our studio three days a week?"
+ },
+ {
+  "id": "47b8b219fd",
+  "area": "sports-coaching-athletics",
+  "question": "What has been your best find as a scout, and what did you see in that player that others missed?"
+ },
+ {
+  "id": "1776813802",
+  "area": "management-consulting",
+  "question": "Tell me about a time you worked closely with someone whose opinion was the opposite of yours."
+ },
+ {
+  "id": "5d265d6442",
+  "area": "accounting-audit",
+  "question": "Tell me about a time you found an error in financial data. What happened next?"
+ },
+ {
+  "id": "2db2ca2cae",
+  "area": "graphic-design",
+  "question": "Which do you enjoy more, print or digital work, and why?"
+ },
+ {
+  "id": "54ef2c2af0",
+  "area": "sports-coaching-athletics",
+  "question": "On a scale of one to ten, how important is winning to you?"
+ },
+ {
+  "id": "af35bb7f6e",
+  "area": "sports-coaching-athletics",
+  "question": "How would you structure a 90-minute practice for a high school team two days before a game?"
+ },
+ {
+  "id": "139ce8e72e",
+  "area": "agriculture",
+  "question": "How many acres or head of livestock were you responsible for at your last job?"
+ },
+ {
+  "id": "94a5381fc0",
+  "area": "sports-coaching-athletics",
+  "question": "If the bus company canceled on the morning of a playoff game three hours away, what would you do?"
+ },
+ {
+  "id": "ac661a0e83",
+  "area": "compliance-risk",
+  "question": "When does a bank have to file a SAR, and what's the filing deadline?"
+ },
+ {
+  "id": "3a2a543a9b",
+  "area": "media-production",
+  "question": "Do you have any questions for us about our post-production pipeline?"
+ },
+ {
+  "id": "fac7da6717",
+  "area": "ux-ui-design",
+  "question": "What's the difference between UX design and UI design?"
+ },
+ {
+  "id": "3d54976c4f",
+  "area": "insurance-sales",
+  "question": "How would you use the DIME method to estimate how much life insurance a family needs?"
+ },
+ {
+  "id": "fe2b5a9b8c",
+  "area": "real-estate",
+  "question": "Tell me about a time you negotiated with a difficult agent on the other side."
+ },
+ {
+  "id": "6c476db6d9",
+  "area": "financial-analysis-banking",
+  "question": "What questions do you have for me about the team?"
+ },
+ {
+  "id": "4e981e8097",
+  "area": "supply-chain-procurement",
+  "question": "What's the difference between an RFI, an RFQ and an RFP?"
+ },
+ {
+  "id": "1a4846efad",
+  "area": "ux-ui-design",
+  "question": "What are design tokens, and how do global, semantic and component tokens relate to each other?"
+ },
+ {
+  "id": "33e569c96e",
+  "area": "supply-chain-procurement",
+  "question": "What was your forecast accuracy last year, and how did you measure it?"
+ },
+ {
+  "id": "31c8983fdc",
+  "area": "writing-editing-content",
+  "question": "Tell me about a time you had to make a technical topic clear for a non-technical audience."
+ },
+ {
+  "id": "93c47cbc7f",
+  "area": "compliance-risk",
+  "question": "Are you comfortable in a role where you'll spend most of the day reviewing alerts?"
+ },
+ {
+  "id": "98f7e6f1f4",
+  "area": "business-analysis",
+  "question": "Would you be open to a contract-to-hire arrangement?"
+ },
+ {
+  "id": "83ae1512be",
+  "area": "retail-sales",
+  "question": "In a year, would you like to still be on the sales floor or moving toward a key holder role?"
+ },
+ {
+  "id": "28b68e221d",
+  "area": "graphic-design",
+  "question": "If you were asked to refresh our brand without losing the recognition our current logo has built, where would you start?"
+ },
+ {
+  "id": "6f82b41c63",
+  "area": "compliance-risk",
+  "question": "How many alerts were you clearing per day in your last role?"
+ },
+ {
+  "id": "4b3100d079",
+  "area": "b2b-saas-sales",
+  "question": "Sell me this pen."
+ },
+ {
+  "id": "e27fb46ed6",
+  "area": "retail-sales",
+  "question": "What pay are you expecting for this position?"
+ },
+ {
+  "id": "4d14e339d1",
+  "area": "compliance-risk",
+  "question": "What is Basel III trying to achieve, and what's the difference between Tier 1 and Tier 2 capital?"
+ },
+ {
+  "id": "06cf5bf335",
+  "area": "real-estate",
+  "question": "What's the difference between an inspection contingency and an appraisal contingency?"
+ },
+ {
+  "id": "d5cf085e26",
+  "area": "accounting-audit",
+  "question": "Walk me through the journal entry to record $12,000 of annual insurance paid upfront on January 1, and the adjusting entry at the end of January."
+ },
+ {
+  "id": "70424e54ef",
+  "area": "business-analysis",
+  "question": "What was the measurable outcome of the last process improvement you recommended?"
+ },
+ {
+  "id": "7b7dc490f1",
+  "area": "real-estate",
+  "question": "Tell me about a time you lost a deal."
+ },
+ {
+  "id": "231da305c7",
+  "area": "business-analysis",
+  "question": "Are you interested in earning the CBAP or another IIBA certification?"
+ },
+ {
+  "id": "a7286cb15b",
+  "area": "agriculture",
+  "question": "How do you calibrate a boom sprayer?"
+ },
+ {
+  "id": "968694606c",
+  "area": "graphic-design",
+  "question": "What are your salary expectations for this role?"
+ },
+ {
+  "id": "2fb2d77a02",
+  "area": "media-production",
+  "question": "Say the music you cut the whole piece to turned out not to be licensed for commercial use. What would you do?"
+ },
+ {
+  "id": "470467fe65",
+  "area": "financial-analysis-banking",
+  "question": "If an associate had given you instructions that contradicted what the VP asked for, how would you handle it?"
+ },
+ {
+  "id": "5c84287ebc",
+  "area": "military-transition",
+  "question": "Are you open to relocating for this position?"
+ },
+ {
+  "id": "6bd9a9a0da",
+  "area": "b2b-saas-sales",
+  "question": "Which CRM and sales engagement tools have you used?"
+ },
+ {
+  "id": "537679621f",
+  "area": "graphic-design",
+  "question": "If a client approved the final proof and then found a typo after 5,000 copies were printed, how would you handle it?"
+ },
+ {
+  "id": "073d08c524",
+  "area": "b2b-saas-sales",
+  "question": "Walk me through what each letter in MEDDIC stands for."
+ },
+ {
+  "id": "425ffbc072",
+  "area": "management-consulting",
+  "question": "If you were staffed on a project in an industry you knew nothing about, how would you get up to speed in the first 48 hours?"
+ },
+ {
+  "id": "ff88af7548",
+  "area": "graphic-design",
+  "question": "When would you specify a Pantone spot color instead of building the color in CMYK?"
+ },
+ {
+  "id": "700d4c97bd",
+  "area": "customer-success-account-management",
+  "question": "What was your gross retention rate last year?"
+ },
+ {
+  "id": "ece3475d0a",
+  "area": "supply-chain-procurement",
+  "question": "How do you calculate safety stock, and which inputs drive it up or down?"
+ },
+ {
+  "id": "2514bb1566",
+  "area": "accounting-audit",
+  "question": "What would you do if you realized a reconciliation you had already signed off on last month contained an error?"
+ },
+ {
+  "id": "e5077e18e2",
+  "area": "business-analysis",
+  "question": "What kinds of projects would you most like to work on here?"
+ },
+ {
+  "id": "89f33bef97",
+  "area": "compliance-risk",
+  "question": "Are you more interested in investigations work or in policy and program work?"
+ },
+ {
+  "id": "695bd9c634",
+  "area": "sports-coaching-athletics",
+  "question": "What are the common signs of a concussion, and what does a coach have to do when an athlete shows them during a game?"
+ },
+ {
+  "id": "40feb0dade",
+  "area": "customer-success-account-management",
+  "question": "How do you prioritize when you have 60 accounts and three of them escalate on the same day?"
+ },
+ {
+  "id": "f78960a052",
+  "area": "sports-coaching-athletics",
+  "question": "What would you want this program to look like three years from now?"
+ },
+ {
+  "id": "4b4bb3c034",
+  "area": "journalism-communications-pr",
+  "question": "What's the difference between 'off the record,' 'on background' and 'deep background,' and why do you settle the terms with a source before the conversation starts?"
+ },
+ {
+  "id": "e072a56649",
+  "area": "journalism-communications-pr",
+  "question": "If you discovered that a story you published yesterday had the wrong figure in the headline, what would you do?"
+ },
+ {
+  "id": "44355da37d",
+  "area": "business-analysis",
+  "question": "Have you used Jira or Azure DevOps to manage a backlog?"
+ },
+ {
+  "id": "aeed67b77e",
+  "area": "media-production",
+  "question": "What day rate are you expecting for this freelance project?"
+ },
+ {
+  "id": "648d14df79",
+  "area": "compliance-risk",
+  "question": "What's the threshold for a currency transaction report, and how long does a bank have to file one?"
+ },
+ {
+  "id": "9570bc158a",
+  "area": "compliance-risk",
+  "question": "Why can't a bank employee tell a customer that a SAR has been filed on them?"
+ },
+ {
+  "id": "09dae17ec3",
+  "area": "insurance-sales",
+  "question": "What do you think is the biggest misconception people have about life insurance?"
+ },
+ {
+  "id": "ad0916b52d",
+  "area": "retail-sales",
+  "question": "Can you give me an example of how you increased sales for a store?"
+ },
+ {
+  "id": "77175061ba",
+  "area": "customer-success-account-management",
+  "question": "What would you do if a customer threatened to cancel two months before renewal?"
+ },
+ {
+  "id": "ee7749345a",
+  "area": "compliance-risk",
+  "question": "What's the difference between customer due diligence and enhanced due diligence, and what triggers EDD?"
+ },
+ {
+  "id": "5a56f1e033",
+  "area": "accounting-audit",
+  "question": "Do you plan to become a licensed CPA, and on what timeline?"
+ },
+ {
+  "id": "d6b25ffbcf",
+  "area": "compliance-risk",
+  "question": "Have you been through a regulatory exam or an independent audit of your BSA program?"
+ },
+ {
+  "id": "7670ac2f2f",
+  "area": "military-transition",
+  "question": "Suppose a coworker is regularly late and your supervisor doesn't seem to care. How would you handle it?"
+ },
+ {
+  "id": "b0716ee517",
+  "area": "ux-ui-design",
+  "question": "What would you do if a PM wanted to skip research and ship your design next sprint?"
+ },
+ {
+  "id": "d389f936ed",
+  "area": "customer-success-account-management",
+  "question": "What's the difference between customer success, customer support and account management?"
+ },
+ {
+  "id": "472f094279",
+  "area": "journalism-communications-pr",
+  "question": "Which media databases and content management systems have you used?"
+ },
+ {
+  "id": "8aee566290",
+  "area": "management-consulting",
+  "question": "A manufacturer has $4 million in annual fixed costs and a $40 contribution margin per unit. How many units does it need to sell to break even?"
+ },
+ {
+  "id": "19f1ce9ff1",
+  "area": "graphic-design",
+  "question": "What were the results of that campaign once it launched?"
+ },
+ {
+  "id": "b0126204e1",
+  "area": "media-production",
+  "question": "What would you do if the client's only feedback was 'make it feel more premium'?"
+ },
+ {
+  "id": "e61223f2c1",
+  "area": "sports-coaching-athletics",
+  "question": "A parent confronts you in the parking lot about their kid's playing time right after a loss. How do you handle it?"
+ },
+ {
+  "id": "adf9719fbd",
+  "area": "writing-editing-content",
+  "question": "You have four deliverables due Friday and legal review just added two days to one of them. How would you reprioritize?"
+ },
+ {
+  "id": "07696f7d73",
+  "area": "real-estate",
+  "question": "Where do you see your career in five years?"
+ },
+ {
+  "id": "2768ccadb2",
+  "area": "accounting-audit",
+  "question": "What do you think is the biggest change automation and AI will bring to the accounting profession?"
+ },
+ {
+  "id": "e79ca71d68",
+  "area": "sports-coaching-athletics",
+  "question": "What should a venue-specific emergency action plan include?"
+ },
+ {
+  "id": "f964bbfff4",
+  "area": "retail-sales",
+  "question": "Which of our product lines would you most enjoy selling?"
+ },
+ {
+  "id": "943578c446",
+  "area": "business-analysis",
+  "question": "What do you think is the most important skill for a business analyst?"
+ },
+ {
+  "id": "da6702a880",
+  "area": "retail-sales",
+  "question": "How would you set up a front-of-store display for a seasonal promotion?"
+ },
+ {
+  "id": "c5c7731be1",
+  "area": "business-analysis",
+  "question": "Suppose the sponsor asks for a new reporting feature two weeks before go-live. How would you handle the scope change?"
+ },
+ {
+  "id": "cc43a37681",
+  "area": "insurance-sales",
+  "question": "Would you rather focus on life insurance or property and casualty?"
+ },
+ {
+  "id": "255cb78166",
+  "area": "compliance-risk",
+  "question": "Suppose a business unit wants to launch a product in a high-risk jurisdiction next month. How would you advise them?"
+ },
+ {
+  "id": "d6eb3836c6",
+  "area": "military-transition",
+  "question": "What's the difference between the CAPM and the PMP certifications, and who is each one meant for?"
+ },
+ {
+  "id": "0a552305d7",
+  "area": "supply-chain-procurement",
+  "question": "How do you handle a supplier who keeps missing on-time delivery targets?"
+ },
+ {
+  "id": "4a7f94dfe0",
+  "area": "ux-ui-design",
+  "question": "Are you open to a hybrid schedule with two days a week in the office?"
+ },
+ {
+  "id": "e0d746042b",
+  "area": "financial-analysis-banking",
+  "question": "Walk me through a DCF."
+ },
+ {
+  "id": "3dea99a92b",
+  "area": "journalism-communications-pr",
+  "question": "What was your specific role on this investigative piece?"
+ },
+ {
+  "id": "6de1bdfeca",
+  "area": "writing-editing-content",
+  "question": "What are your salary expectations?"
+ },
+ {
+  "id": "b31945740e",
+  "area": "ux-ui-design",
+  "question": "When is a moderated usability test a better choice than an unmoderated one?"
+ },
+ {
+  "id": "530ef6ce27",
+  "area": "management-consulting",
+  "question": "Our client, a US coffee chain, wants to enter the Mexican market. What factors would go into your framework?"
+ },
+ {
+  "id": "e7ff9df7d6",
+  "area": "graphic-design",
+  "question": "Why does a large area of 100% K print differently from a rich black, and why shouldn't you use rich black for small body text?"
+ },
+ {
+  "id": "852d4d1d0b",
+  "area": "sports-coaching-athletics",
+  "question": "How do you handle a player who's very talented but undermines the team culture?"
+ },
+ {
+  "id": "3387a3cc79",
+  "area": "real-estate",
+  "question": "Are you comfortable working most evenings and weekends for showings?"
+ },
+ {
+  "id": "080bf2e542",
+  "area": "financial-analysis-banking",
+  "question": "Have you ever written a credit memo or a stock pitch, whether for a job, a class or an investment club?"
+ },
+ {
+  "id": "8f9d473f37",
+  "area": "accounting-audit",
+  "question": "What was the most complex audit area on your last engagement?"
+ },
+ {
+  "id": "1c85a351e3",
+  "area": "accounting-audit",
+  "question": "Why did you choose accounting, and are you more drawn to audit or to tax?"
+ },
+ {
+  "id": "0b3e1c6ea5",
+  "area": "compliance-risk",
+  "question": "What drew you to financial crimes compliance?"
+ },
+ {
+  "id": "a6c8c869dd",
+  "area": "writing-editing-content",
+  "question": "Have you ever caught a factual error after something was already published? What happened?"
+ },
+ {
+  "id": "e11b042e18",
+  "area": "real-estate",
+  "question": "What was your average days on market compared with the area average?"
+ },
+ {
+  "id": "5c0512a0c3",
+  "area": "customer-success-account-management",
+  "question": "Tell me about a time you spotted a churn risk before the customer raised it."
+ },
+ {
+  "id": "595cfeebef",
+  "area": "retail-sales",
+  "question": "What is units per transaction, and how is it different from average transaction value?"
+ },
+ {
+  "id": "4d053fc18e",
+  "area": "human-resources-recruiting",
+  "question": "What steps should an employer follow when an employee asks for a reasonable accommodation under the ADA?"
+ },
+ {
+  "id": "112cf50090",
+  "area": "customer-success-account-management",
+  "question": "If a customer starts the year at $100,000 in ARR, expands by $20,000 and contracts by $10,000, what's the net revenue retention for that account?"
+ },
+ {
+  "id": "5312a1e43d",
+  "area": "real-estate",
+  "question": "What would you do if your buyer and the seller were $25,000 apart and both said it was their final number?"
+ },
+ {
+  "id": "e45df4d7f9",
+  "area": "ux-ui-design",
+  "question": "A director wants an upsell modal on the very first screen of onboarding. What would you say to them?"
+ },
+ {
+  "id": "8310185ab2",
+  "area": "human-resources-recruiting",
+  "question": "Are you open to a hybrid schedule with three days a week in the office?"
+ },
+ {
+  "id": "8c4467c2d3",
+  "area": "agriculture",
+  "question": "Imagine a storm is forecast for tomorrow and half the crop is still in the field. How would you prioritize?"
+ },
+ {
+  "id": "1accc09980",
+  "area": "compliance-risk",
+  "question": "If you noticed during a risk assessment that a control your team had relied on for years wasn't actually operating, what would you do?"
+ },
+ {
+  "id": "6736eaeebb",
+  "area": "accounting-audit",
+  "question": "In an audit, what's the difference between vouching and tracing, and which assertion does each one test?"
+ },
+ {
+  "id": "3aa42b2441",
+  "area": "agriculture",
+  "question": "What records did you keep at your last job, and how did you keep them?"
+ },
+ {
+  "id": "cf1388a9b0",
+  "area": "real-estate",
+  "question": "What goes into a comparative market analysis, and how is it different from an appraisal?"
+ },
+ {
+  "id": "7b6b139873",
+  "area": "retail-sales",
+  "question": "Tell me about a time a sale fell through."
+ },
+ {
+  "id": "43de38705b",
+  "area": "insurance-sales",
+  "question": "Tell me about a time you persuaded someone to buy after they first said no."
+ },
+ {
+  "id": "860e53d707",
+  "area": "graphic-design",
+  "question": "Walk me through a project in your portfolio from the brief to the final files."
+ },
+ {
+  "id": "86df3192cd",
+  "area": "media-production",
+  "question": "How would you light a two-camera sit-down interview in a small office with one window?"
+ },
+ {
+  "id": "db1a5c009f",
+  "area": "human-resources-recruiting",
+  "question": "How do you handle a candidate who accepts your offer and then tells you they've received a counteroffer?"
+ },
+ {
+  "id": "f1bc3faad5",
+  "area": "management-consulting",
+  "question": "Do you have a preference for which office you'd join?"
+ },
+ {
+  "id": "191c6120a3",
+  "area": "human-resources-recruiting",
+  "question": "What's the difference between a 360-degree review and a traditional manager review, and when is a 360 a good fit?"
+ },
+ {
+  "id": "df968ded79",
+  "area": "business-analysis",
+  "question": "Write acceptance criteria in Given/When/Then format for a password reset feature."
+ },
+ {
+  "id": "5c080a662b",
+  "area": "human-resources-recruiting",
+  "question": "An employee asks you what a coworker earns. How would you respond?"
+ },
+ {
+  "id": "181e8043c2",
+  "area": "retail-sales",
+  "question": "What's the difference between upselling and cross-selling? Give me an example in a shoe store."
+ },
+ {
+  "id": "49d255bcfb",
+  "area": "journalism-communications-pr",
+  "question": "Would you rather work in-house or at a PR agency?"
+ },
+ {
+  "id": "617303ec57",
+  "area": "financial-analysis-banking",
+  "question": "Tell me about a financial model you built from scratch. What was it used for?"
+ },
+ {
+  "id": "052c0ee913",
+  "area": "compliance-risk",
+  "question": "Are you open to working an early shift to cover the morning wire queue?"
+ },
+ {
+  "id": "e02fb8cee8",
+  "area": "graphic-design",
+  "question": "Would you rather work in-house on one brand or at an agency across many clients?"
+ },
+ {
+  "id": "2ed5f30e18",
+  "area": "ux-ui-design",
+  "question": "If you had two days and no budget to learn why users drop off on our signup page, what would you do?"
+ },
+ {
+  "id": "1e5d22a419",
+  "area": "human-resources-recruiting",
+  "question": "Have you ever had to terminate an employee? How did you prepare for it?"
+ },
+ {
+  "id": "771fdcc795",
+  "area": "human-resources-recruiting",
+  "question": "How would you design a structured interview process for a customer service role so that it reduces bias?"
+ },
+ {
+  "id": "e28351ed1d",
+  "area": "accounting-audit",
+  "question": "Walk me through your month-end close process at your current job."
+ },
+ {
+  "id": "5f6a0a3dab",
+  "area": "supply-chain-procurement",
+  "question": "Describe a time you used data analysis to cut costs or improve a process."
+ },
+ {
+  "id": "91f641e72f",
+  "area": "b2b-saas-sales",
+  "question": "Would you rather run SMB deals with fast cycles or enterprise deals that take nine months?"
+ },
+ {
+  "id": "ad5e9771bf",
+  "area": "retail-sales",
+  "question": "Say you noticed someone hiding items in a stroller near the exit. What would you do?"
+ },
+ {
+  "id": "50b8d95d50",
+  "area": "agriculture",
+  "question": "Are you looking for seasonal work or a year-round position?"
+ },
+ {
+  "id": "36e792b056",
+  "area": "sports-coaching-athletics",
+  "question": "Suppose an athlete says they're fine to go back in, but you saw them stumble after a hit. What would you do?"
+ },
+ {
+  "id": "5c1164c479",
+  "area": "journalism-communications-pr",
+  "question": "Tell me about a time you had to correct an error in your work."
+ },
+ {
+  "id": "2950096733",
+  "area": "media-production",
+  "question": "Which camera packages have you shot on?"
+ },
+ {
+  "id": "c2719a84e1",
+  "area": "supply-chain-procurement",
+  "question": "If a department asked you to buy equipment that was over their budget, how would you handle it?"
+ },
+ {
+  "id": "0675404a13",
+  "area": "supply-chain-procurement",
+  "question": "What is the bullwhip effect, and what causes it?"
+ },
+ {
+  "id": "f62bb90a5e",
+  "area": "supply-chain-procurement",
+  "question": "Why do you want to work in procurement for a manufacturer rather than a retailer?"
+ },
+ {
+  "id": "99f7728e12",
+  "area": "financial-analysis-banking",
+  "question": "Which is usually cheaper for a company, debt or equity, and why?"
+ },
+ {
+  "id": "9754d65822",
+  "area": "graphic-design",
+  "question": "Tell me about a time a client rejected your first concept."
+ },
+ {
+  "id": "fa46d3e3c6",
+  "area": "customer-success-account-management",
+  "question": "What are the main stages of an onboarding plan for a SaaS product, and what does 'time to value' mean?"
+ },
+ {
+  "id": "e82ab31f10",
+  "area": "ux-ui-design",
+  "question": "What are you looking for in your next design team?"
+ },
+ {
+  "id": "e51f00484b",
+  "area": "media-production",
+  "question": "Tell me about a time a shoot went wrong and how you recovered."
+ },
+ {
+  "id": "deb8caeb5e",
+  "area": "retail-sales",
+  "question": "Tell me a bit about yourself."
+ },
+ {
+  "id": "1ac5523fe7",
+  "area": "ux-ui-design",
+  "question": "Suppose engineering tells you the interaction you designed will take three sprints instead of one. How would you handle that?"
+ },
+ {
+  "id": "8f9513e9e7",
+  "area": "media-production",
+  "question": "What's the 180-degree shutter rule, and what shutter speed does it give you at 24 frames per second?"
+ },
+ {
+  "id": "400de6d442",
+  "area": "customer-success-account-management",
+  "question": "Tell me about a time you turned an unhappy customer into an advocate."
+ },
+ {
+  "id": "f64dacab18",
+  "area": "human-resources-recruiting",
+  "question": "Imagine turnover at one warehouse has doubled in six months. How would you figure out why?"
+ },
+ {
+  "id": "ae8248c59b",
+  "area": "b2b-saas-sales",
+  "question": "How do you handle a procurement team that asks for a 30 percent discount at the last minute?"
+ },
+ {
+  "id": "529fbbd35f",
+  "area": "supply-chain-procurement",
+  "question": "What would you do if a supplier offered you a gift during contract negotiations?"
+ },
+ {
+  "id": "dd8fb9e650",
+  "area": "accounting-audit",
+  "question": "Are you comfortable working 55 to 60 hours a week during busy season?"
+ },
+ {
+  "id": "756765dff3",
+  "area": "management-consulting",
+  "question": "Why do you want to go into consulting?"
+ },
+ {
+  "id": "1b1489bd66",
+  "area": "human-resources-recruiting",
+  "question": "Do you see yourself staying a generalist, or specializing in something like compensation, employee relations or talent acquisition?"
+ },
+ {
+  "id": "a7b29f6b89",
+  "area": "ux-ui-design",
+  "question": "If usability testing showed that five of eight participants missed the call to action you'd argued for, how would you respond?"
+ },
+ {
+  "id": "710d1bf970",
+  "area": "agriculture",
+  "question": "Do you have any questions for us about the operation?"
+ },
+ {
+  "id": "25eb17b85f",
+  "area": "media-production",
+  "question": "Tell me about yourself and how you got into video."
+ },
+ {
+  "id": "fefa51c18a",
+  "area": "financial-analysis-banking",
+  "question": "How do you get from enterprise value to equity value, and why are cash and debt treated the way they are?"
+ },
+ {
+  "id": "71306f8942",
+  "area": "writing-editing-content",
+  "question": "What makes a numbered procedure in a user guide easy to follow? Think about step length, where the warnings go and what each step should start with."
+ },
+ {
+  "id": "d485cfdff8",
+  "area": "military-transition",
+  "question": "On a civilian project, what does change control mean, and why does it matter once the plan has been approved?"
+ },
+ {
+  "id": "186dcc9a43",
+  "area": "media-production",
+  "question": "Why would you cut with proxies, and what do you have to watch for when you relink to the camera originals?"
+ },
+ {
+  "id": "a0f1b16a0e",
+  "area": "ux-ui-design",
+  "question": "Are you authorized to work in the United States?"
+ },
+ {
+  "id": "df063832a5",
+  "area": "ux-ui-design",
+  "question": "Do you prefer being a generalist product designer, or would you rather specialize in research or UI?"
+ },
+ {
+  "id": "4605e4db52",
+  "area": "ux-ui-design",
+  "question": "Walk me through a case study in your portfolio."
+ },
+ {
+  "id": "74dfd40ca5",
+  "area": "retail-sales",
+  "question": "What does a store's conversion rate measure, and how is it calculated?"
+ },
+ {
+  "id": "863a06ae99",
+  "area": "military-transition",
+  "question": "If priorities changed three times in one week, how would you keep your team focused?"
+ },
+ {
+  "id": "70cb47f8ca",
+  "area": "insurance-sales",
+  "question": "If a client told you they'd left their smoking off the application, what would you do?"
+ },
+ {
+  "id": "e45b732039",
+  "area": "graphic-design",
+  "question": "What was your role on this packaging project, and who else worked on it?"
+ },
+ {
+  "id": "a7927216c4",
+  "area": "agriculture",
+  "question": "Suppose the farm had a poor crop yield this year. What would your plan be for next season?"
+ },
+ {
+  "id": "acb985b370",
+  "area": "media-production",
+  "question": "How long was the turnaround on that commercial?"
+ },
+ {
+  "id": "fbabc3660c",
+  "area": "sports-coaching-athletics",
+  "question": "What goes into an advance scouting report on an upcoming opponent?"
+ },
+ {
+  "id": "b58fb7cda1",
+  "area": "agriculture",
+  "question": "What's the difference between a pre-emergent and a post-emergent herbicide?"
+ },
+ {
+  "id": "6ed4d00575",
+  "area": "graphic-design",
+  "question": "How do you handle a client who keeps asking for 'just one more round' of revisions beyond what the scope covers?"
+ },
+ {
+  "id": "de6194ea0c",
+  "area": "insurance-sales",
+  "question": "What's the difference between term and whole life insurance?"
+ },
+ {
+  "id": "c2d87aefaf",
+  "area": "financial-analysis-banking",
+  "question": "Walk me through the three financial statements and how they link together."
+ },
+ {
+  "id": "74ce565ca8",
+  "area": "military-transition",
+  "question": "What salary range are you targeting?"
+ },
+ {
+  "id": "9f35fb4193",
+  "area": "customer-success-account-management",
+  "question": "What's the difference between logo churn and revenue churn, and why can they tell different stories?"
+ },
+ {
+  "id": "1bf553e7e2",
+  "area": "agriculture",
+  "question": "What should a pre-operation check on a tractor include before you take it out for the day?"
+ },
+ {
+  "id": "1ceb001e1a",
+  "area": "insurance-sales",
+  "question": "What's the difference between a revocable and an irrevocable beneficiary?"
+ },
+ {
+  "id": "32f444b592",
+  "area": "accounting-audit",
+  "question": "Are you open to traveling to client sites up to about 30 percent of the time?"
+ },
+ {
+  "id": "a5f4d18d84",
+  "area": "business-analysis",
+  "question": "If the developers told you a requirement you had written was technically infeasible, how would you proceed?"
+ },
+ {
+  "id": "bb85112e3a",
+  "area": "real-estate",
+  "question": "What's the difference between a gross lease and a triple-net lease?"
+ },
+ {
+  "id": "a7413ed1f2",
+  "area": "human-resources-recruiting",
+  "question": "Describe a hard-to-fill role you sourced and how you eventually found the hire."
+ },
+ {
+  "id": "839f8f0aa9",
+  "area": "accounting-audit",
+  "question": "Have you passed any sections of the CPA exam yet?"
+ },
+ {
+  "id": "a98bfa9edb",
+  "area": "financial-analysis-banking",
+  "question": "When could you start, and are you open to relocating to New York?"
+ },
+ {
+  "id": "ac046efe01",
+  "area": "b2b-saas-sales",
+  "question": "What would you do if your AE wanted to promise a prospect a feature that isn't on the roadmap?"
+ },
+ {
+  "id": "5b205391ad",
+  "area": "agriculture",
+  "question": "If input costs like fertilizer rose 25% just before planting, how would you adjust the budget?"
+ },
+ {
+  "id": "e8b815b721",
+  "area": "ux-ui-design",
+  "question": "Tell me about a time you disagreed with an engineer on a design decision."
+ },
+ {
+  "id": "474be5312d",
+  "area": "military-transition",
+  "question": "Why are you leaving the military, and why this role?"
+ },
+ {
+  "id": "3b3c3d5551",
+  "area": "military-transition",
+  "question": "If you realized a decision you had made as a team lead was causing problems for another department, what would you do?"
+ },
+ {
+  "id": "8af8ac6d64",
+  "area": "real-estate",
+  "question": "What is dual agency, and what has to happen before an agent can act as a dual agent?"
+ },
+ {
+  "id": "84d135277d",
+  "area": "graphic-design",
+  "question": "What kind of design project would you most like to own here in your first year?"
+ },
+ {
+  "id": "370f3ece8d",
+  "area": "management-consulting",
+  "question": "Imagine the client's CEO openly disagrees with your team's recommendation in a steering committee meeting. How would you respond?"
+ },
+ {
+  "id": "9210603856",
+  "area": "insurance-sales",
+  "question": "Are you comfortable with a commission-heavy compensation plan?"
+ },
+ {
+  "id": "b3202d1844",
+  "area": "journalism-communications-pr",
+  "question": "Tell me about a time you managed communications during a crisis."
+ },
+ {
+  "id": "e6255f9712",
+  "area": "insurance-sales",
+  "question": "What does the NAIC best-interest standard for annuity sales require of an agent?"
+ },
+ {
+  "id": "605ae377e8",
+  "area": "sports-coaching-athletics",
+  "question": "What questions do you have about our program or the athletic department?"
+ },
+ {
+  "id": "01ddda1b7e",
+  "area": "media-production",
+  "question": "Imagine the drive holding the only copy of day two's footage won't mount. What are your next steps?"
+ },
+ {
+  "id": "0d00f1fa47",
+  "area": "accounting-audit",
+  "question": "Suppose the controller asked you to record revenue in December for a shipment that left the dock on January 2. How would you respond?"
+ },
+ {
+  "id": "a53336b7f2",
+  "area": "agriculture",
+  "question": "What are the signs that a dairy cow may be developing mastitis?"
+ },
+ {
+  "id": "955593295e",
+  "area": "agriculture",
+  "question": "If you noticed a calf had stopped eating and seemed lethargic, what would you do?"
+ },
+ {
+  "id": "4574396e5e",
+  "area": "insurance-sales",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "deaeb05767",
+  "area": "writing-editing-content",
+  "question": "Imagine you're handed a brand with no style guide at all. How would you work out its voice?"
+ },
+ {
+  "id": "f625450ec3",
+  "area": "b2b-saas-sales",
+  "question": "Write me a three-sentence cold email to a VP of Operations at a 500-person logistics company."
+ },
+ {
+  "id": "4fd384733c",
+  "area": "media-production",
+  "question": "A storm rolls in an hour before an outdoor shoot with the client's CEO. What do you do?"
+ },
+ {
+  "id": "5e7a120617",
+  "area": "compliance-risk",
+  "question": "When would you be available to start?"
+ },
+ {
+  "id": "16999fd228",
+  "area": "journalism-communications-pr",
+  "question": "What is a holding statement, and what should it say in the first hour of a crisis?"
+ },
+ {
+  "id": "5c1bfd2bf3",
+  "area": "customer-success-account-management",
+  "question": "If a customer was using more seats than they pay for, how would you bring it up?"
+ },
+ {
+  "id": "e928d1215b",
+  "area": "supply-chain-procurement",
+  "question": "What do you think is the biggest risk to global supply chains right now?"
+ },
+ {
+  "id": "be407a690a",
+  "area": "media-production",
+  "question": "What kinds of projects excite you most: commercials, documentary or social content?"
+ },
+ {
+  "id": "b0fb66298b",
+  "area": "graphic-design",
+  "question": "What's the difference between kerning, tracking and leading?"
+ },
+ {
+  "id": "31493112ef",
+  "area": "sports-coaching-athletics",
+  "question": "Why do you want to coach at this school?"
+ },
+ {
+  "id": "9a4f057ab9",
+  "area": "retail-sales",
+  "question": "Suppose your drawer was $20 short at the end of a shift. What would you do?"
+ },
+ {
+  "id": "c175d18abd",
+  "area": "journalism-communications-pr",
+  "question": "What does it mean to send a press release under embargo, and what can go wrong?"
+ },
+ {
+  "id": "7dbc984811",
+  "area": "supply-chain-procurement",
+  "question": "How would you design a supplier scorecard for a contract manufacturer?"
+ },
+ {
+  "id": "45014e4649",
+  "area": "military-transition",
+  "question": "How do you handle feedback from a supervisor who has less leadership experience than you do?"
+ },
+ {
+  "id": "9a9635dcdb",
+  "area": "human-resources-recruiting",
+  "question": "Walk me through the last employee relations investigation you conducted, without naming anyone."
+ },
+ {
+  "id": "de305db851",
+  "area": "agriculture",
+  "question": "What is a restricted-entry interval, and where do you find the REI for a particular pesticide?"
+ },
+ {
+  "id": "e6b850dafa",
+  "area": "business-analysis",
+  "question": "How do you think AI will change the business analyst role over the next few years?"
+ },
+ {
+  "id": "037b51f817",
+  "area": "insurance-sales",
+  "question": "Tell me about a time you helped a client fix a problem with their policy."
+ },
+ {
+  "id": "6c118f7869",
+  "area": "business-analysis",
+  "question": "What's the difference between a functional and a non-functional requirement? Give an example of each."
+ },
+ {
+  "id": "250aa1c44c",
+  "area": "graphic-design",
+  "question": "What would you do if a stakeholder asked you to use a font the company doesn't have a license for?"
+ },
+ {
+  "id": "72b2cca204",
+  "area": "human-resources-recruiting",
+  "question": "If you found out a supervisor had been offering overtime to some employees and not others, what would you do?"
+ },
+ {
+  "id": "af283eaebe",
+  "area": "ux-ui-design",
+  "question": "What would you most want to get better at as a designer over the next year?"
+ },
+ {
+  "id": "1547e5f9e7",
+  "area": "graphic-design",
+  "question": "What questions do you have for us about the team or the work?"
+ },
+ {
+  "id": "c7948708fc",
+  "area": "insurance-sales",
+  "question": "Say you noticed after the policy was issued that you'd entered the wrong beneficiary name. What would you do?"
+ },
+ {
+  "id": "cd59cf4806",
+  "area": "agriculture",
+  "question": "How do you handle two crew members who aren't getting along during a busy harvest week?"
+ },
+ {
+  "id": "6d75226f36",
+  "area": "ux-ui-design",
+  "question": "Imagine you join and find there's no design system and three different button styles in production. Where would you start?"
+ },
+ {
+  "id": "fbc90c08e4",
+  "area": "accounting-audit",
+  "question": "How is overall materiality typically set for a financial statement audit, and why is performance materiality (tolerable misstatement under PCAOB standards) set lower?"
+ },
+ {
+  "id": "6358f0d80f",
+  "area": "accounting-audit",
+  "question": "Imagine it's day three of close and the AP subledger doesn't tie to the general ledger. How would you work through it?"
+ },
+ {
+  "id": "08ea6ea8ff",
+  "area": "management-consulting",
+  "question": "What does MECE mean, and why does it matter when you build an issue tree?"
+ },
+ {
+  "id": "5aa05f7294",
+  "area": "graphic-design",
+  "question": "Walk me through how you'd set up the print file for a tri-fold brochure: bleed, safe zone, color mode and image resolution."
+ },
+ {
+  "id": "d05fbdf829",
+  "area": "agriculture",
+  "question": "Tell me about yourself and how you got into farming."
+ },
+ {
+  "id": "a3b76d13a7",
+  "area": "b2b-saas-sales",
+  "question": "Imagine you're handed a territory with no pipeline and a quota due in 90 days. What's your plan?"
+ },
+ {
+  "id": "0caad03d08",
+  "area": "supply-chain-procurement",
+  "question": "Are you willing to be on call for urgent shipment problems outside normal hours?"
+ },
+ {
+  "id": "882ad8cc76",
+  "area": "journalism-communications-pr",
+  "question": "What beat would you most like to cover, and why?"
+ },
+ {
+  "id": "5a9dd8e06e",
+  "area": "military-transition",
+  "question": "What are your long-term career goals?"
+ },
+ {
+  "id": "ff2c1cceca",
+  "area": "writing-editing-content",
+  "question": "Walk me through the steps of fact-checking a feature article before it publishes."
+ },
+ {
+  "id": "c2a2dd7fa7",
+  "area": "sports-coaching-athletics",
+  "question": "Are you able to run early-morning weight room sessions and travel to weekend tournaments?"
+ },
+ {
+  "id": "8ca4517c86",
+  "area": "journalism-communications-pr",
+  "question": "Which news outlet do you think covers our industry best, and why?"
+ },
+ {
+  "id": "155d94929f",
+  "area": "military-transition",
+  "question": "What would you do if a client asked for something that went against company policy?"
+ },
+ {
+  "id": "472c25588d",
+  "area": "media-production",
+  "question": "When is ProRes a better editing codec than H.264, and why?"
+ },
+ {
+  "id": "d5294089bd",
+  "area": "ux-ui-design",
+  "question": "Which research methods have you run yourself, rather than just observed?"
+ },
+ {
+  "id": "a7d3fd7f67",
+  "area": "management-consulting",
+  "question": "Our client is a regional grocery chain whose profits fell 15% over two years while revenue stayed flat. How would you structure the problem?"
+ },
+ {
+  "id": "e6905bde54",
+  "area": "management-consulting",
+  "question": "What would you want to get out of your first engagement?"
+ },
+ {
+  "id": "04d61c20eb",
+  "area": "management-consulting",
+  "question": "Why our firm rather than another strategy firm?"
+ },
+ {
+  "id": "0a8be4639e",
+  "area": "b2b-saas-sales",
+  "question": "What kind of sales manager do you work best for?"
+ },
+ {
+  "id": "7dd6eadd2a",
+  "area": "writing-editing-content",
+  "question": "What is topic-based authoring, and what are concept, task and reference topics?"
+ },
+ {
+  "id": "017f0f1d5d",
+  "area": "customer-success-account-management",
+  "question": "Imagine a major outage hits during your customer's busiest week. How would you communicate with them?"
+ },
+ {
+  "id": "611c7ea626",
+  "area": "compliance-risk",
+  "question": "Suppose a customer asks you directly whether their account is under investigation. What would you say?"
+ },
+ {
+  "id": "aa99315386",
+  "area": "financial-analysis-banking",
+  "question": "Imagine a trade you pitched to the desk moves against you and hits the stop loss you set. What would you do?"
+ },
+ {
+  "id": "dfbce78b19",
+  "area": "retail-sales",
+  "question": "Imagine you're the only one on the floor, the phone is ringing and two customers need help. What do you do first?"
+ },
+ {
+  "id": "6467b29133",
+  "area": "writing-editing-content",
+  "question": "If a subject matter expert rejected your draft because it 'oversimplified' the feature, how would you handle it?"
+ },
+ {
+  "id": "21b57329b7",
+  "area": "compliance-risk",
+  "question": "Walk me through an EDD review you completed on a high-risk customer."
+ },
+ {
+  "id": "9161d7dcc2",
+  "area": "management-consulting",
+  "question": "What was the hardest analytical problem in your last role?"
+ },
+ {
+  "id": "3074464ae3",
+  "area": "customer-success-account-management",
+  "question": "Based on what you've seen of our product, how could it improve?"
+ },
+ {
+  "id": "72408c74bf",
+  "area": "retail-sales",
+  "question": "What do you think of the way our store is laid out?"
+ },
+ {
+  "id": "412013c3b0",
+  "area": "compliance-risk",
+  "question": "How would you design a monitoring rule to catch rapid movement of funds through newly opened accounts without flooding the team with false positives?"
+ },
+ {
+  "id": "b7da97683f",
+  "area": "real-estate",
+  "question": "Suppose a client wants to list at a price your CMA says is 15 percent too high. How would you handle it?"
+ },
+ {
+  "id": "027906112c",
+  "area": "graphic-design",
+  "question": "What did you think of the rebrand we launched last spring?"
+ },
+ {
+  "id": "038e51dc09",
+  "area": "insurance-sales",
+  "question": "How do you handle a client who's angry that their claim was denied?"
+ },
+ {
+  "id": "fcfc1c3146",
+  "area": "insurance-sales",
+  "question": "Sell me a term life policy as if I were a new homeowner with a 30-year mortgage."
+ },
+ {
+  "id": "f7d699110e",
+  "area": "insurance-sales",
+  "question": "A prospect says, 'Let me think about it and I'll call you back.' What do you say?"
+ },
+ {
+  "id": "3747812954",
+  "area": "graphic-design",
+  "question": "A client looks at your concept and says it 'just doesn't pop.' How would you figure out what they actually mean?"
+ },
+ {
+  "id": "680c5d0e9b",
+  "area": "journalism-communications-pr",
+  "question": "Write a lede for this: the city council voted 5 to 2 last night to raise parking fines by $20, starting March 1."
+ },
+ {
+  "id": "e2a59cc7c5",
+  "area": "media-production",
+  "question": "Why does 8-bit footage band more than 10-bit footage when you push the grade hard?"
+ },
+ {
+  "id": "f0e995fa61",
+  "area": "sports-coaching-athletics",
+  "question": "Say you learned that upperclassmen had hazed freshmen at a team sleepover. What would you do?"
+ },
+ {
+  "id": "4912cd0ebe",
+  "area": "military-transition",
+  "question": "Do you currently hold a security clearance, and at what level?"
+ },
+ {
+  "id": "47edb84580",
+  "area": "journalism-communications-pr",
+  "question": "If our next product launch had nothing truly new in it, how would you get it coverage?"
+ },
+ {
+  "id": "37e0247913",
+  "area": "human-resources-recruiting",
+  "question": "What would you do if an employee reported harassment by their manager but asked you to keep it completely confidential?"
+ },
+ {
+  "id": "4db94987c1",
+  "area": "b2b-saas-sales",
+  "question": "Tell me about a deal you lost and what you learned from it."
+ },
+ {
+  "id": "b9e6c2d3e1",
+  "area": "human-resources-recruiting",
+  "question": "How do you calculate time to fill, and how is it different from time to hire?"
+ },
+ {
+  "id": "a54d168524",
+  "area": "customer-success-account-management",
+  "question": "What does customer success mean to you?"
+ },
+ {
+  "id": "1b612b8f0e",
+  "area": "writing-editing-content",
+  "question": "What's the difference between a developmental edit, a copyedit and a proofread?"
+ },
+ {
+  "id": "f24fb67929",
+  "area": "journalism-communications-pr",
+  "question": "What would you do if your editor wanted to run a story based on a single anonymous source?"
+ },
+ {
+  "id": "21ea23da6b",
+  "area": "human-resources-recruiting",
+  "question": "Why did you choose a career in HR?"
+ },
+ {
+  "id": "720d6de19b",
+  "area": "financial-analysis-banking",
+  "question": "If you discovered at 1 a.m. that a formula error in the model you sent the MD had overstated EBITDA, what would you do?"
+ },
+ {
+  "id": "313f0be672",
+  "area": "real-estate",
+  "question": "Walk me through the cash-on-cash return on a rental bought with $100,000 of total cash invested that clears $8,000 a year after the mortgage and all expenses."
+ },
+ {
+  "id": "f23c84f918",
+  "area": "supply-chain-procurement",
+  "question": "Are you comfortable spending time on the warehouse floor and visiting supplier sites?"
+ },
+ {
+  "id": "7b40610ddf",
+  "area": "insurance-sales",
+  "question": "What is the free look period on a new life insurance policy?"
+ },
+ {
+  "id": "e3368b1cdf",
+  "area": "supply-chain-procurement",
+  "question": "What interests you about supply chain work?"
+ },
+ {
+  "id": "93007be3f4",
+  "area": "military-transition",
+  "question": "When would you be available to start?"
+ },
+ {
+  "id": "d6952258be",
+  "area": "journalism-communications-pr",
+  "question": "How would you build a media list for a B2B fintech product launch?"
+ },
+ {
+  "id": "985757ae61",
+  "area": "retail-sales",
+  "question": "What are the steps of a good sales interaction, from the greeting to the close?"
+ },
+ {
+  "id": "ca553dd25e",
+  "area": "retail-sales",
+  "question": "How many hours a week are you looking for?"
+ },
+ {
+  "id": "5b45c3f19a",
+  "area": "customer-success-account-management",
+  "question": "What motivates you about a career in customer success?"
+ },
+ {
+  "id": "67a46d529e",
+  "area": "business-analysis",
+  "question": "What would you do if the product owner kept changing priorities in the middle of a sprint?"
+ },
+ {
+  "id": "db93627c97",
+  "area": "writing-editing-content",
+  "question": "AP style and Chicago style treat the serial comma differently. Which one uses it by default?"
+ },
+ {
+  "id": "c696d57830",
+  "area": "accounting-audit",
+  "question": "If the client told you the inventory count sheets had been lost after the year-end observation, how would you proceed?"
+ },
+ {
+  "id": "21e707be49",
+  "area": "insurance-sales",
+  "question": "Are you currently licensed for life and health in this state?"
+ },
+ {
+  "id": "8c94a6da72",
+  "area": "media-production",
+  "question": "Have you worked with a colorist or a sound mixer on a project?"
+ },
+ {
+  "id": "76e4a3227a",
+  "area": "customer-success-account-management",
+  "question": "Which CS platforms or CRMs have you used, such as Gainsight or Salesforce?"
+ },
+ {
+  "id": "d57887c76c",
+  "area": "writing-editing-content",
+  "question": "What did you think of the copy on our homepage?"
+ },
+ {
+  "id": "1bb99c1cea",
+  "area": "human-resources-recruiting",
+  "question": "What are the key steps in a workplace harassment investigation, from intake to closing the case?"
+ },
+ {
+  "id": "55d6bc8526",
+  "area": "human-resources-recruiting",
+  "question": "Are you more interested in agency recruiting or in-house recruiting, and why?"
+ },
+ {
+  "id": "69ff321c04",
+  "area": "sports-coaching-athletics",
+  "question": "What's the difference between a macrocycle, a mesocycle and a microcycle in periodization?"
+ },
+ {
+  "id": "ee897ee29b",
+  "area": "media-production",
+  "question": "What did you think of the brand film we released this year?"
+ },
+ {
+  "id": "e4e5dfb215",
+  "area": "human-resources-recruiting",
+  "question": "How many open requisitions were you carrying at once in your last recruiting role?"
+ },
+ {
+  "id": "59519481b8",
+  "area": "real-estate",
+  "question": "Say you realized you'd sent a buyer the wrong disclosure form and they had already signed it. What would you do?"
+ },
+ {
+  "id": "09fd83d7a6",
+  "area": "writing-editing-content",
+  "question": "Which content management systems and documentation tools have you worked in?"
+ },
+ {
+  "id": "c3cb26b023",
+  "area": "military-transition",
+  "question": "What is your most significant career accomplishment so far?"
+ },
+ {
+  "id": "f8124f86b3",
+  "area": "writing-editing-content",
+  "question": "If a client asked you to write a headline promising results the product can't guarantee, what would you say?"
+ },
+ {
+  "id": "75cd25cd20",
+  "area": "graphic-design",
+  "question": "What does a preflight check catch before a file goes to the printer?"
+ },
+ {
+  "id": "83ae2678a2",
+  "area": "b2b-saas-sales",
+  "question": "What are your OTE expectations, and how do you feel about a 50/50 split between base and variable?"
+ },
+ {
+  "id": "b871b7955f",
+  "area": "agriculture",
+  "question": "Why do farmers rotate crops, and what's a common rotation in this area?"
+ },
+ {
+  "id": "025457a34c",
+  "area": "agriculture",
+  "question": "What's your opinion on adopting precision agriculture technology on an operation our size?"
+ },
+ {
+  "id": "39f3c36310",
+  "area": "agriculture",
+  "question": "Why do you want to work in agriculture?"
+ },
+ {
+  "id": "a8e96134ab",
+  "area": "human-resources-recruiting",
+  "question": "What do you think makes a great candidate experience?"
+ },
+ {
+  "id": "4f2a539e83",
+  "area": "retail-sales",
+  "question": "Tell me about a time you had to juggle several tasks during a rush."
+ },
+ {
+  "id": "2b42e314b5",
+  "area": "supply-chain-procurement",
+  "question": "What salary are you looking for?"
+ },
+ {
+  "id": "af160b857b",
+  "area": "management-consulting",
+  "question": "Where do you see yourself after two or three years in consulting?"
+ },
+ {
+  "id": "d341612337",
+  "area": "supply-chain-procurement",
+  "question": "How much annual spend were you managing in your last role?"
+ },
+ {
+  "id": "f2c6eef1b7",
+  "area": "agriculture",
+  "question": "If a tractor broke down in the middle of harvest, how would you keep the work moving?"
+ },
+ {
+  "id": "c571a44946",
+  "area": "business-analysis",
+  "question": "How would you model the AS-IS and TO-BE process for a loan approval workflow?"
+ },
+ {
+  "id": "a88142b615",
+  "area": "ux-ui-design",
+  "question": "What does WCAG 2.1 AA require for text contrast and for keyboard access?"
+ },
+ {
+  "id": "070e1ef34d",
+  "area": "financial-analysis-banking",
+  "question": "Suppose a borrower's largest customer, about 30% of its revenue, just filed for bankruptcy. How would you reassess the credit?"
+ },
+ {
+  "id": "895eb2fd1f",
+  "area": "graphic-design",
+  "question": "Suppose the marketing director and the CEO give you opposite feedback on the same layout. What would you do?"
+ },
+ {
+  "id": "22bceff722",
+  "area": "business-analysis",
+  "question": "Tell me about yourself and how you got into business analysis."
+ },
+ {
+  "id": "8f2be4850a",
+  "area": "writing-editing-content",
+  "question": "Tell me about yourself and the kinds of content you've written."
+ },
+ {
+  "id": "9255a78185",
+  "area": "writing-editing-content",
+  "question": "Rewrite this in active voice: 'The report was reviewed by the committee and changes were requested.'"
+ },
+ {
+  "id": "294708bbf7",
+  "area": "media-production",
+  "question": "How was the footage organized and backed up on your last production?"
+ },
+ {
+  "id": "bbe6d69698",
+  "area": "agriculture",
+  "question": "What hourly pay are you expecting?"
+ },
+ {
+  "id": "1cb872cf86",
+  "area": "sports-coaching-athletics",
+  "question": "What would you do if a teacher told you a player was failing a class and had missed several days?"
+ },
+ {
+  "id": "f4595de3ac",
+  "area": "management-consulting",
+  "question": "What would you do if a client employee wouldn't share information because they feared the project would lead to layoffs?"
+ },
+ {
+  "id": "bcaa81aa57",
+  "area": "insurance-sales",
+  "question": "What's the difference between the Series 7 and the Series 66?"
+ },
+ {
+  "id": "5a928b0b09",
+  "area": "agriculture",
+  "question": "What would you do if someone walked into the application exclusion zone while you were spraying?"
+ },
+ {
+  "id": "e21dc42a5f",
+  "area": "real-estate",
+  "question": "Are you OK with a commission-only model for your first year?"
+ },
+ {
+  "id": "48704102aa",
+  "area": "accounting-audit",
+  "question": "If a client's CFO wouldn't give you the support for a large manual journal entry posted on the last day of the year, what would you do?"
+ },
+ {
+  "id": "7d0d947512",
+  "area": "agriculture",
+  "question": "What would you do if you saw a coworker walk into a field that was still under a restricted-entry interval?"
+ },
+ {
+  "id": "539a2a7fe2",
+  "area": "retail-sales",
+  "question": "If a customer wanted to return an item that was obviously worn and outside the return policy, how would you handle it?"
+ },
+ {
+  "id": "eaa7439310",
+  "area": "ux-ui-design",
+  "question": "Name a few of Nielsen's ten usability heuristics and give an example of a screen that violates one."
+ },
+ {
+  "id": "ce1846668c",
+  "area": "b2b-saas-sales",
+  "question": "Say you realized after a demo that you'd given the prospect wrong information about an integration. What would you do?"
+ },
+ {
+  "id": "19fc15f986",
+  "area": "business-analysis",
+  "question": "How do you prioritize a backlog using MoSCoW?"
+ },
+ {
+  "id": "603f66555b",
+  "area": "ux-ui-design",
+  "question": "How many participants were in that study, and how were they recruited?"
+ },
+ {
+  "id": "7005e4823e",
+  "area": "supply-chain-procurement",
+  "question": "If the forecast you were handed had been built from last year's sales without accounting for a big promotion, what would you do?"
+ },
+ {
+  "id": "fe27e5e07c",
+  "area": "ux-ui-design",
+  "question": "Give me a quick overview of your background in design."
+ },
+ {
+  "id": "b5cf4380ac",
+  "area": "media-production",
+  "question": "Why do you record room tone on set, and how is it used in the edit?"
+ },
+ {
+  "id": "574271ace2",
+  "area": "management-consulting",
+  "question": "If you learned that the data the client team had given you was two years out of date, what would you do?"
+ },
+ {
+  "id": "0d78123456",
+  "area": "financial-analysis-banking",
+  "question": "What would you do if your DCF and your trading comps gave valuation ranges that didn't overlap?"
+ },
+ {
+  "id": "8b3ed7447a",
+  "area": "business-analysis",
+  "question": "Describe a time a project's scope crept. What did you do about it?"
+ },
+ {
+  "id": "bb7b38c226",
+  "area": "customer-success-account-management",
+  "question": "What are your expectations for base salary and variable compensation?"
+ },
+ {
+  "id": "5faf53c816",
+  "area": "customer-success-account-management",
+  "question": "Are you open to traveling to customer sites a few times a quarter?"
+ },
+ {
+  "id": "3641ba860d",
+  "area": "customer-success-account-management",
+  "question": "Your champion at a key account just left the company. What would you do in the next two weeks?"
+ },
+ {
+  "id": "0fa6efc35b",
+  "area": "b2b-saas-sales",
+  "question": "Can you describe your current role, your responsibilities and how your success is measured?"
+ },
+ {
+  "id": "88ca397333",
+  "area": "insurance-sales",
+  "question": "Do you want to own your own agency someday?"
+ },
+ {
+  "id": "962f8fa6b8",
+  "area": "b2b-saas-sales",
+  "question": "What's the difference between ARR, ACV and TCV?"
+ },
+ {
+  "id": "eb754ba534",
+  "area": "customer-success-account-management",
+  "question": "Are you comfortable carrying a renewal or expansion quota?"
+ },
+ {
+  "id": "810b273eed",
+  "area": "media-production",
+  "question": "Explain the exposure triangle: what aperture, shutter speed and ISO each control, and what each one costs you."
+ },
+ {
+  "id": "f814e6eca1",
+  "area": "military-transition",
+  "question": "Which parts of the job description interest you most?"
+ },
+ {
+  "id": "40dd5374fb",
+  "area": "supply-chain-procurement",
+  "question": "Are you more interested in strategic sourcing or in planning and analytics, and why?"
+ },
+ {
+  "id": "00c26982d6",
+  "area": "business-analysis",
+  "question": "What's the difference between a use case and a user story?"
+ },
+ {
+  "id": "24440eb268",
+  "area": "b2b-saas-sales",
+  "question": "A prospect says, 'We already use a competitor and we're happy with it.' What do you say?"
+ },
+ {
+  "id": "1fb31b1f00",
+  "area": "management-consulting",
+  "question": "How do you handle a teammate who keeps missing internal deadlines?"
+ },
+ {
+  "id": "fcc628c6b8",
+  "area": "real-estate",
+  "question": "What are you looking for in a brokerage: a higher split, more support or mentorship?"
+ },
+ {
+  "id": "3fea867658",
+  "area": "media-production",
+  "question": "What's the difference between color correction and color grading, and which scopes do you rely on for each?"
+ },
+ {
+  "id": "2db42c1074",
+  "area": "media-production",
+  "question": "If you had to turn a 30-minute webinar into three 60-second social clips by tomorrow morning, how would you approach it?"
+ },
+ {
+  "id": "6cd76ef87c",
+  "area": "financial-analysis-banking",
+  "question": "A bond has a modified duration of 6. If yields rise 50 basis points, roughly what happens to its price?"
+ },
+ {
+  "id": "33975a992e",
+  "area": "accounting-audit",
+  "question": "How do you handle it when a senior sends your workpapers back with a long list of review notes?"
+ },
+ {
+  "id": "f00a4fe61c",
+  "area": "military-transition",
+  "question": "Tell me about a time you led a team under pressure."
+ },
+ {
+  "id": "3001be0d8e",
+  "area": "supply-chain-procurement",
+  "question": "Describe a negotiation where you got a discount. How much did it save?"
+ },
+ {
+  "id": "464722520e",
+  "area": "financial-analysis-banking",
+  "question": "Are you comfortable with analyst hours, including weekends when a deal is live?"
+ },
+ {
+  "id": "bcbf70d497",
+  "area": "agriculture",
+  "question": "Are you available for early mornings, weekends and longer hours during planting and harvest?"
+ },
+ {
+  "id": "00aebb8df6",
+  "area": "management-consulting",
+  "question": "Two weeks into an engagement, your analysis shows the client's starting hypothesis was wrong. How would you bring that to the client?"
+ },
+ {
+  "id": "6d2c0d96f1",
+  "area": "military-transition",
+  "question": "On a probability-and-severity risk matrix, why can a hazard that's unlikely but catastrophic still come out as moderate risk instead of low?"
+ },
+ {
+  "id": "8268d6232b",
+  "area": "accounting-audit",
+  "question": "What's the difference between accrual and cash basis accounting, and why does GAAP require the accrual method?"
+ },
+ {
+  "id": "79d4490fd3",
+  "area": "financial-analysis-banking",
+  "question": "Where do you see yourself in five years: still on the sell side, or at a buy-side fund?"
+ },
+ {
+  "id": "1bb4794571",
+  "area": "accounting-audit",
+  "question": "Which ERP systems have you posted journal entries in?"
+ },
+ {
+  "id": "3ebe99ec48",
+  "area": "real-estate",
+  "question": "Where do you think our local market is heading over the next year?"
+ },
+ {
+  "id": "60f768c295",
+  "area": "supply-chain-procurement",
+  "question": "Imagine your only supplier for a critical part is in a region just hit by a natural disaster. How would you reduce that risk going forward?"
+ },
+ {
+  "id": "5b0f5a21c2",
+  "area": "financial-analysis-banking",
+  "question": "Walk me through your resume."
+ },
+ {
+  "id": "59648017bc",
+  "area": "b2b-saas-sales",
+  "question": "Tell me about a time you built trust with a difficult prospect."
+ },
+ {
+  "id": "b31ea8a1db",
+  "area": "customer-success-account-management",
+  "question": "What signals would you put into a customer health score?"
+ },
+ {
+  "id": "28637de2cf",
+  "area": "human-resources-recruiting",
+  "question": "Suppose a manager wants to fire an employee the day after that employee requested FMLA leave. What would you advise?"
+ },
+ {
+  "id": "18c5f6e227",
+  "area": "financial-analysis-banking",
+  "question": "Depreciation goes up by $10. Walk me through the impact on all three statements, assuming a 40% tax rate."
+ },
+ {
+  "id": "7ff77f9698",
+  "area": "human-resources-recruiting",
+  "question": "Under the FMLA, which employees are eligible and how much leave are they entitled to?"
+ },
+ {
+  "id": "409542d8dc",
+  "area": "accounting-audit",
+  "question": "What internal controls have you tested or worked with?"
+ },
+ {
+  "id": "a0d5198e38",
+  "area": "compliance-risk",
+  "question": "Imagine a new customer's name partially matches an entry on the OFAC SDN list. How would you work the alert?"
+ },
+ {
+  "id": "fee28b1509",
+  "area": "graphic-design",
+  "question": "Explain how you'd build a visual hierarchy on an event poster that has a headline, a date, three sponsor logos and a block of body copy."
+ },
+ {
+  "id": "f0a99398ce",
+  "area": "insurance-sales",
+  "question": "If a client pushed for terms that wouldn't be profitable for the company, what would you do?"
+ },
+ {
+  "id": "e48af2e6fd",
+  "area": "financial-analysis-banking",
+  "question": "What do you think is the biggest risk for banks if interest rates stay elevated?"
+ },
+ {
+  "id": "b292142f14",
+  "area": "compliance-risk",
+  "question": "If a relationship manager pressured you to close an alert quickly because the client is important, how would you respond?"
+ },
+ {
+  "id": "6f10aa3d32",
+  "area": "compliance-risk",
+  "question": "How do you handle a backlog of 300 alerts when the team is short-staffed?"
+ },
+ {
+  "id": "c706c16653",
+  "area": "compliance-risk",
+  "question": "If you realized an alert you had closed last month as a false positive was actually suspicious, what would you do?"
+ },
+ {
+  "id": "244e8e0955",
+  "area": "compliance-risk",
+  "question": "What would you do if a long-standing, high-revenue client's transactions started to match a known laundering typology?"
+ },
+ {
+  "id": "fa869afdcd",
+  "area": "agriculture",
+  "question": "Describe a time you improved efficiency or productivity on an operation."
+ },
+ {
+  "id": "39bde292fc",
+  "area": "writing-editing-content",
+  "question": "Tell me about the brief behind the writing sample you sent us."
+ },
+ {
+  "id": "992570c3b4",
+  "area": "b2b-saas-sales",
+  "question": "If an advertiser's campaign underdelivered on the impressions in their insertion order, how would you handle the renewal conversation?"
+ },
+ {
+  "id": "4305d9b6c5",
+  "area": "journalism-communications-pr",
+  "question": "Tell me about yourself and how you got into communications."
+ },
+ {
+  "id": "6636d605d3",
+  "area": "writing-editing-content",
+  "question": "Say engineering changed a feature after your docs were published and nobody told you. What would you do once you noticed?"
+ },
+ {
+  "id": "8c0b799912",
+  "area": "journalism-communications-pr",
+  "question": "Which reporters and outlets on our beat do you already follow?"
+ },
+ {
+  "id": "6be95b29a1",
+  "area": "media-production",
+  "question": "How do you handle a client who sends new changes after picture lock?"
+ },
+ {
+  "id": "b8731fa550",
+  "area": "customer-success-account-management",
+  "question": "Suppose usage data shows a customer barely logs in, but your champion says everything is fine. How would you handle it?"
+ },
+ {
+  "id": "41bf94da74",
+  "area": "accounting-audit",
+  "question": "How many balance sheet accounts were you responsible for reconciling each month?"
+ },
+ {
+  "id": "d363afa30d",
+  "area": "ux-ui-design",
+  "question": "Tell me about a time research changed the direction of a design."
+ },
+ {
+  "id": "8d57a424e3",
+  "area": "graphic-design",
+  "question": "How much time did you have to produce this piece?"
+ },
+ {
+  "id": "44caec2e90",
+  "area": "graphic-design",
+  "question": "Say you noticed a teammate had used a stock photo outside its license terms in a campaign that already went live. What would you do?"
+ },
+ {
+  "id": "4ea0c84555",
+  "area": "military-transition",
+  "question": "Did you manage people or supplies day to day? How many people, and how much equipment?"
+ },
+ {
+  "id": "d904e3a1ea",
+  "area": "sports-coaching-athletics",
+  "question": "Walk me through what has to be booked and confirmed for a team's overnight road trip to an away tournament."
+ },
+ {
+  "id": "3603674d1c",
+  "area": "agriculture",
+  "question": "What is integrated pest management, and how is it different from spraying on a fixed calendar?"
+ },
+ {
+  "id": "d723313159",
+  "area": "journalism-communications-pr",
+  "question": "What questions do you have for me about the newsroom?"
+ },
+ {
+  "id": "bf5f24a67e",
+  "area": "ux-ui-design",
+  "question": "What's the difference between card sorting and tree testing, and when would you use each?"
+ },
+ {
+  "id": "40ec7b8a0a",
+  "area": "real-estate",
+  "question": "Imagine the appraisal comes in $20,000 below the contract price three weeks before closing. What do you do?"
+ },
+ {
+  "id": "4484b03b04",
+  "area": "sports-coaching-athletics",
+  "question": "Who sets academic eligibility rules for high school athletes, and what is the coach's part in checking them?"
+ },
+ {
+  "id": "4c79510750",
+  "area": "supply-chain-procurement",
+  "question": "What is ABC analysis, and how would you use it to set cycle-count frequency?"
+ },
+ {
+  "id": "2d18234818",
+  "area": "military-transition",
+  "question": "How would the five-step risk management process, from identifying hazards through supervising and evaluating, apply to a warehouse safety program?"
+ },
+ {
+  "id": "a1b447d1d6",
+  "area": "military-transition",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "a4f997ca5e",
+  "area": "supply-chain-procurement",
+  "question": "Tell me about a bottleneck you found in a supply chain and how you fixed it."
+ },
+ {
+  "id": "0024c0162a",
+  "area": "agriculture",
+  "question": "Are you comfortable working outdoors in heat, cold and rain for long shifts?"
+ },
+ {
+  "id": "69dae9df93",
+  "area": "compliance-risk",
+  "question": "How do you see the balance between compliance and supporting business growth?"
+ },
+ {
+  "id": "8e3f751d56",
+  "area": "b2b-saas-sales",
+  "question": "What questions do you have about the team, the territory or the comp plan?"
+ },
+ {
+  "id": "e6c19bd1e3",
+  "area": "accounting-audit",
+  "question": "If depreciation expense goes up by $10 and the tax rate is 25%, how does that flow through the income statement, cash flow statement and balance sheet?"
+ },
+ {
+  "id": "43b708141a",
+  "area": "business-analysis",
+  "question": "What drew you to business analysis rather than project management or software development?"
+ },
+ {
+  "id": "554fc9f2e9",
+  "area": "business-analysis",
+  "question": "Write a SQL query that returns the top three customers by total order value in each region."
+ },
+ {
+  "id": "6556cd5d41",
+  "area": "management-consulting",
+  "question": "How large was the team you led, and what was your role on it?"
+ },
+ {
+  "id": "cbf54adf99",
+  "area": "military-transition",
+  "question": "Imagine your team is behind on a deadline and morale is low. What would you do?"
+ },
+ {
+  "id": "820e996228",
+  "area": "retail-sales",
+  "question": "What is shrink, and what are its main causes?"
+ },
+ {
+  "id": "1e382632be",
+  "area": "customer-success-account-management",
+  "question": "Tell me about the most challenging customer you've handled."
+ },
+ {
+  "id": "2d1339e417",
+  "area": "accounting-audit",
+  "question": "What causes a deferred tax liability? Give me an example of a temporary difference between book and tax."
+ },
+ {
+  "id": "300ed99e6b",
+  "area": "retail-sales",
+  "question": "Tell me about a time you dealt with an angry customer."
+ },
+ {
+  "id": "2f99c35492",
+  "area": "graphic-design",
+  "question": "Whose work do you admire most as a designer, and what do you take from it?"
+ },
+ {
+  "id": "8bb91aa1b9",
+  "area": "human-resources-recruiting",
+  "question": "What's your view on using AI tools to screen resumes?"
+ },
+ {
+  "id": "2635d4b18c",
+  "area": "retail-sales",
+  "question": "A customer pays with a $50 bill for a $32.47 purchase. How much change is due, and how do you count it back?"
+ },
+ {
+  "id": "dc92a19b94",
+  "area": "supply-chain-procurement",
+  "question": "Do you plan to pursue a certification such as APICS CPIM, CSCP or ISM's CPSM?"
+ },
+ {
+  "id": "d6d14e091f",
+  "area": "management-consulting",
+  "question": "What do you think is the biggest challenge facing consulting firms as clients adopt AI tools?"
+ },
+ {
+  "id": "2433627e71",
+  "area": "insurance-sales",
+  "question": "What was the retention rate on your book at your last agency?"
+ },
+ {
+  "id": "067bf665e0",
+  "area": "customer-success-account-management",
+  "question": "If you found out a sales rep had promised a customer a feature that doesn't exist, what would you do?"
+ },
+ {
+  "id": "2e79090929",
+  "area": "writing-editing-content",
+  "question": "What's the difference between voice and tone in a brand style guide?"
+ },
+ {
+  "id": "590528c077",
+  "area": "ux-ui-design",
+  "question": "Say a developer shipped your design with the wrong spacing and missing states, and it's already live. How would you raise it?"
+ },
+ {
+  "id": "6b1b3d97d1",
+  "area": "journalism-communications-pr",
+  "question": "A reporter calls at 6 p.m. asking for comment on a leaked layoff memo and needs an answer within the hour. What do you do?"
+ },
+ {
+  "id": "6add0a85d4",
+  "area": "agriculture",
+  "question": "Have you used GPS guidance, auto-steer or yield monitors?"
+ },
+ {
+  "id": "baafcccdd8",
+  "area": "journalism-communications-pr",
+  "question": "Tell me about a story you found and pitched yourself."
+ },
+ {
+  "id": "4186f9ae6f",
+  "area": "business-analysis",
+  "question": "How do you handle a subject matter expert who never has time to meet with you?"
+ },
+ {
+  "id": "8aa4bbb2a8",
+  "area": "agriculture",
+  "question": "Tell me about a difficult decision you made on a farm. What was the outcome?"
+ },
+ {
+  "id": "8cc974c434",
+  "area": "writing-editing-content",
+  "question": "How much did the email's click-through rate change after the rewrite?"
+ },
+ {
+  "id": "f7cc95ece5",
+  "area": "b2b-saas-sales",
+  "question": "Walk me through your prospecting process in your current role."
+ },
+ {
+  "id": "4b2daee27a",
+  "area": "supply-chain-procurement",
+  "question": "Suppose demand for one product jumps 40% above forecast with no warning. How would you respond?"
+ },
+ {
+  "id": "8653c3738b",
+  "area": "management-consulting",
+  "question": "Which industries or functional practices interest you most?"
+ },
+ {
+  "id": "e2718ff238",
+  "area": "real-estate",
+  "question": "How many transactions did you close last year?"
+ },
+ {
+  "id": "f3c524ca3d",
+  "area": "writing-editing-content",
+  "question": "What kind of writing do you enjoy most?"
+ },
+ {
+  "id": "c9862fa937",
+  "area": "writing-editing-content",
+  "question": "What questions do you have about how our content team works?"
+ },
+ {
+  "id": "57e56dd8ba",
+  "area": "customer-success-account-management",
+  "question": "Describe a time you advocated internally to get a fix prioritized for a customer."
+ },
+ {
+  "id": "0de0a0abff",
+  "area": "business-analysis",
+  "question": "What is a requirements traceability matrix, and why does it matter?"
+ },
+ {
+  "id": "8938d2b430",
+  "area": "b2b-saas-sales",
+  "question": "What was your quota attainment last year?"
+ },
+ {
+  "id": "884bc9f3b9",
+  "area": "compliance-risk",
+  "question": "Tell me about a time you found a control gap during a risk assessment."
+ },
+ {
+  "id": "6057305c48",
+  "area": "insurance-sales",
+  "question": "What would you do if the coverage a client needs is out of their budget?"
+ },
+ {
+  "id": "2f1682b9ac",
+  "area": "sports-coaching-athletics",
+  "question": "What steps did you take the last time a player showed poor sportsmanship?"
+ },
+ {
+  "id": "29632a484f",
+  "area": "human-resources-recruiting",
+  "question": "What salary range are you targeting for this role?"
+ },
+ {
+  "id": "30a9ce2267",
+  "area": "supply-chain-procurement",
+  "question": "If you discovered that a shipment you had already approved contained defective parts, what would your next steps be?"
+ },
+ {
+  "id": "98e5497a7e",
+  "area": "ux-ui-design",
+  "question": "How do you handle a stakeholder who looks at your design and says, 'I just don't like it'?"
+ },
+ {
+  "id": "61d5ab0bdf",
+  "area": "media-production",
+  "question": "Walk me through your reel. What did you do on each piece?"
+ },
+ {
+  "id": "11967dddaf",
+  "area": "accounting-audit",
+  "question": "Are you authorized to work in the United States, and will you now or in the future need visa sponsorship?"
+ },
+ {
+  "id": "0152a70055",
+  "area": "ux-ui-design",
+  "question": "How would you design a checkout flow for a grocery delivery app whose users reorder mostly the same items every week?"
+ },
+ {
+  "id": "3af5366764",
+  "area": "writing-editing-content",
+  "question": "How do you handle feedback from three stakeholders who contradict each other?"
+ },
+ {
+  "id": "ab9437eb3e",
+  "area": "military-transition",
+  "question": "What's the difference between an active security clearance and a current one, and when does a clearance expire?"
+ },
+ {
+  "id": "39b4c7e68b",
+  "area": "media-production",
+  "question": "If you discovered during the edit that the lav audio on the main interview was clipped, what would you do?"
+ },
+ {
+  "id": "77833cfd44",
+  "area": "military-transition",
+  "question": "Tell me about an accomplishment you weren't sure you could achieve, but did."
+ },
+ {
+  "id": "886285e15c",
+  "area": "financial-analysis-banking",
+  "question": "Tell me about a time you recommended against a loan or an investment."
+ },
+ {
+  "id": "6d1374e4f1",
+  "area": "management-consulting",
+  "question": "A private equity firm is considering buying a chain of dental clinics. What would you want to know before recommending the deal?"
+ },
+ {
+  "id": "1ef3882afe",
+  "area": "sports-coaching-athletics",
+  "question": "On the 20-80 scouting scale, what does a 50 mean, and why do scouts grade present and future tools separately?"
+ },
+ {
+  "id": "d43bd97d1a",
+  "area": "agriculture",
+  "question": "How do you think a farm should balance productivity with long-term soil health?"
+ },
+ {
+  "id": "2a5eb64baa",
+  "area": "management-consulting",
+  "question": "Have you done a consulting internship or a client-facing project before?"
+ },
+ {
+  "id": "6748f5dde1",
+  "area": "management-consulting",
+  "question": "If revenue is $200 million and EBITDA margin moves from 12% to 15%, how much does EBITDA increase?"
+ },
+ {
+  "id": "c5a2906a67",
+  "area": "media-production",
+  "question": "Are you comfortable with early call times and occasional travel for shoots?"
+ },
+ {
+  "id": "fdebf6622b",
+  "area": "real-estate",
+  "question": "A buyer asks you which neighborhoods have 'the right kind of people.' How do you respond?"
+ },
+ {
+  "id": "f6d80b5624",
+  "area": "ux-ui-design",
+  "question": "An A/B test shows a 3 percent lift in conversion with a p-value of 0.2. What can you conclude from that?"
+ },
+ {
+  "id": "aaa90dd0db",
+  "area": "graphic-design",
+  "question": "Which Adobe apps do you use every day, and how comfortable are you in Figma?"
+ },
+ {
+  "id": "48d84761cf",
+  "area": "real-estate",
+  "question": "How would you build a pricing recommendation for a three-bedroom in a neighborhood with only two sales in the last six months?"
+ },
+ {
+  "id": "2e45a82a2e",
+  "area": "management-consulting",
+  "question": "Suppose two partners each need your time on the same day before a client deadline. How would you handle it?"
+ },
+ {
+  "id": "5f8b14aa87",
+  "area": "financial-analysis-banking",
+  "question": "Suppose a company you cover with a Buy rating misses earnings and the stock drops 15% in a day. What would you tell clients the next morning?"
+ },
+ {
+  "id": "29fa56c79b",
+  "area": "journalism-communications-pr",
+  "question": "Say a journalist got a key fact about our company wrong in a story that already ran. What would you do?"
+ },
+ {
+  "id": "c0ed8d9a35",
+  "area": "sports-coaching-athletics",
+  "question": "What's your view on early sport specialization for young athletes?"
+ },
+ {
+  "id": "b6fe15c5d5",
+  "area": "business-analysis",
+  "question": "Tell me about a time you had to manage a difficult stakeholder."
+ },
+ {
+  "id": "17444b9b98",
+  "area": "graphic-design",
+  "question": "How big was the in-house design team at your last job?"
+ },
+ {
+  "id": "8ad9a4fe55",
+  "area": "supply-chain-procurement",
+  "question": "A key supplier just announced a three-week shipping delay on a component you need for production. What would you do?"
+ },
+ {
+  "id": "880b587826",
+  "area": "insurance-sales",
+  "question": "Why do you want to work in insurance?"
+ },
+ {
+  "id": "b7be96d31b",
+  "area": "retail-sales",
+  "question": "How do you handle a customer who's just browsing and clearly doesn't want help?"
+ },
+ {
+  "id": "d35019280f",
+  "area": "real-estate",
+  "question": "Do you hold an active real estate license in this state?"
+ },
+ {
+  "id": "4d075b2316",
+  "area": "insurance-sales",
+  "question": "What's the most successful sale you've made?"
+ },
+ {
+  "id": "ad0d3a8683",
+  "area": "military-transition",
+  "question": "A resume says 'NCOIC of a 12-person maintenance section.' How would you translate that line for a civilian hiring manager?"
+ },
+ {
+  "id": "e1a730321a",
+  "area": "media-production",
+  "question": "Suppose the director wants to keep a shot you think breaks the pacing. How would you handle it?"
+ },
+ {
+  "id": "a9793febc5",
+  "area": "graphic-design",
+  "question": "Tell me about yourself and how you got into design."
+ },
+ {
+  "id": "a72a9a1392",
+  "area": "sports-coaching-athletics",
+  "question": "What was your team's record in your last season as head coach?"
+ },
+ {
+  "id": "24ce1f25ec",
+  "area": "retail-sales",
+  "question": "Have you handled cash or run a POS system before?"
+ },
+ {
+  "id": "5f5c2e1f02",
+  "area": "military-transition",
+  "question": "How do you feel about working somewhere less structured than the military?"
+ },
+ {
+  "id": "ac720aa3f3",
+  "area": "management-consulting",
+  "question": "Are you comfortable traveling to client sites Monday through Thursday most weeks?"
+ },
+ {
+  "id": "4231feb79c",
+  "area": "customer-success-account-management",
+  "question": "How is success measured in your current role?"
+ },
+ {
+  "id": "760ebd6636",
+  "area": "supply-chain-procurement",
+  "question": "Tell me about a time you had to find a new supplier quickly."
+ },
+ {
+  "id": "4f806b4174",
+  "area": "customer-success-account-management",
+  "question": "How many accounts were in your book, and what was the total ARR?"
+ },
+ {
+  "id": "cf66ddb64f",
+  "area": "military-transition",
+  "question": "Describe your ideal work environment."
+ },
+ {
+  "id": "3caccbee8a",
+  "area": "ux-ui-design",
+  "question": "What did you think of the onboarding in our app when you tried it?"
+ },
+ {
+  "id": "2bfe8063e7",
+  "area": "media-production",
+  "question": "What's your view on Premiere Pro versus DaVinci Resolve for a small in-house video team?"
+ },
+ {
+  "id": "49dba451a9",
+  "area": "media-production",
+  "question": "Tell me about a time feedback made you recut a project."
+ },
+ {
+  "id": "a54c648d4e",
+  "area": "graphic-design",
+  "question": "Why would a logo be built in Illustrator rather than Photoshop?"
+ },
+ {
+  "id": "9ad76e54d0",
+  "area": "journalism-communications-pr",
+  "question": "What are your salary expectations?"
+ },
+ {
+  "id": "56380afbef",
+  "area": "b2b-saas-sales",
+  "question": "How is CPM calculated, and when would an advertiser care more about cost per click or cost per acquisition?"
+ },
+ {
+  "id": "94ee63e6cc",
+  "area": "sports-coaching-athletics",
+  "question": "Tell me about a difficult conversation you had with a parent."
+ },
+ {
+  "id": "0009e058e9",
+  "area": "compliance-risk",
+  "question": "What do you think is the biggest emerging money laundering risk right now?"
+ },
+ {
+  "id": "fb2423290b",
+  "area": "financial-analysis-banking",
+  "question": "Which tools have you used besides Excel, for example Capital IQ, FactSet or Bloomberg?"
+ },
+ {
+  "id": "642faa1cc4",
+  "area": "real-estate",
+  "question": "How do you calculate a property's cap rate?"
+ },
+ {
+  "id": "5e47a9731f",
+  "area": "management-consulting",
+  "question": "Estimate the annual revenue of the electric scooter rental market in a mid-sized US city."
+ },
+ {
+  "id": "6c83aaa1d6",
+  "area": "b2b-saas-sales",
+  "question": "Why do you want to sell software rather than some other product?"
+ },
+ {
+  "id": "a5fbf5f807",
+  "area": "human-resources-recruiting",
+  "question": "Write a Boolean search string to find senior Java developers in Austin while excluding staffing agency recruiters."
+ },
+ {
+  "id": "98816f8d04",
+  "area": "ux-ui-design",
+  "question": "Have you worked in a Figma design system, and did you contribute components to it?"
+ },
+ {
+  "id": "fc3f7764af",
+  "area": "compliance-risk",
+  "question": "What are the required components of a BSA/AML compliance program?"
+ },
+ {
+  "id": "db325c4e02",
+  "area": "insurance-sales",
+  "question": "What is twisting in insurance sales, and why is it prohibited?"
+ },
+ {
+  "id": "ec0868a76d",
+  "area": "human-resources-recruiting",
+  "question": "If a hiring manager had rejected every candidate you sent for a role that's been open 90 days, how would you handle it?"
+ },
+ {
+  "id": "d776ca10bc",
+  "area": "supply-chain-procurement",
+  "question": "Which ERP or supply chain planning systems have you used, such as SAP or Oracle?"
+ },
+ {
+  "id": "e5f989601b",
+  "area": "b2b-saas-sales",
+  "question": "How big was your average deal, and how long was the sales cycle?"
+ },
+ {
+  "id": "815331a8ec",
+  "area": "military-transition",
+  "question": "What training and education did you receive in the military?"
+ },
+ {
+  "id": "b6fac2e8d3",
+  "area": "real-estate",
+  "question": "If a seller told you about a foundation crack but asked you not to mention it to buyers, what would you do?"
+ },
+ {
+  "id": "403a48cfd9",
+  "area": "human-resources-recruiting",
+  "question": "Tell me about a time you mediated a conflict between two employees."
+ },
+ {
+  "id": "e4bdb8f2cc",
+  "area": "b2b-saas-sales",
+  "question": "If a deal you'd forecast for this quarter suddenly went dark two weeks before the end, what would you do?"
+ },
+ {
+  "id": "458037da2e",
+  "area": "business-analysis",
+  "question": "Are you comfortable working directly with both executives and front-line users?"
+ },
+ {
+  "id": "c2ac1c19d2",
+  "area": "journalism-communications-pr",
+  "question": "Imagine a source offers you documents but only if you let them review the story before it runs. How would you respond?"
+ },
+ {
+  "id": "57ffa9dd87",
+  "area": "military-transition",
+  "question": "In a civilian job you won't have rank behind your decisions. How would you get a team of peers to follow your plan?"
+ },
+ {
+  "id": "40f5e90ab5",
+  "area": "business-analysis",
+  "question": "What would you do if two stakeholders gave you conflicting requirements for the same feature?"
+ },
+ {
+  "id": "62782a2a5c",
+  "area": "b2b-saas-sales",
+  "question": "Describe the clients you sell to now. Are they B2B or B2C, and are you selling software, services or advertising?"
+ },
+ {
+  "id": "90259c7621",
+  "area": "financial-analysis-banking",
+  "question": "Suppose a borrower trips its leverage covenant by a small margin. What would you recommend to the credit committee?"
+ },
+ {
+  "id": "39d819e490",
+  "area": "customer-success-account-management",
+  "question": "How do you calculate customer lifetime value?"
+ },
+ {
+  "id": "a990727e36",
+  "area": "financial-analysis-banking",
+  "question": "Pitch me a stock you think is undervalued right now."
+ },
+ {
+  "id": "0b47b9e3e8",
+  "area": "writing-editing-content",
+  "question": "Where do you want your writing career to be in five years?"
+ },
+ {
+  "id": "9d614962a4",
+  "area": "real-estate",
+  "question": "What questions do you have about our commission splits or training?"
+ },
+ {
+  "id": "528231309a",
+  "area": "real-estate",
+  "question": "If a prospective tenant asked you whether a building was a good fit for their family, how would you answer without steering them?"
+ },
+ {
+  "id": "eb522dcbc3",
+  "area": "financial-analysis-banking",
+  "question": "Describe a time you caught a mistake in someone else's numbers before it went out."
+ },
+ {
+  "id": "1782a30717",
+  "area": "insurance-sales",
+  "question": "What questions do you have about our training program?"
+ },
+ {
+  "id": "2de5423d97",
+  "area": "customer-success-account-management",
+  "question": "How would you structure a quarterly business review for an enterprise customer?"
+ },
+ {
+  "id": "9cdcdf4603",
+  "area": "human-resources-recruiting",
+  "question": "Tell me about a time you used HR data to change a management decision."
+ },
+ {
+  "id": "ff119e6886",
+  "area": "real-estate",
+  "question": "Which classes does the federal Fair Housing Act protect, and what is steering?"
+ },
+ {
+  "id": "34711f91b5",
+  "area": "financial-analysis-banking",
+  "question": "What was the outcome of that deal, and did it close?"
+ },
+ {
+  "id": "51ee489f54",
+  "area": "journalism-communications-pr",
+  "question": "What did you think of the way our company's recall was covered in the press?"
+ },
+ {
+  "id": "ee45852029",
+  "area": "b2b-saas-sales",
+  "question": "Are you comfortable with a quota that's measured monthly?"
+ },
+ {
+  "id": "b4250a4d01",
+  "area": "management-consulting",
+  "question": "Walk me through your resume and how you ended up interested in consulting."
+ },
+ {
+  "id": "16594615c2",
+  "area": "customer-success-account-management",
+  "question": "Would you rather manage a small book of enterprise accounts or a large book of SMB accounts?"
+ },
+ {
+  "id": "9e502d993d",
+  "area": "management-consulting",
+  "question": "This chart shows customer churn by segment over the last four quarters. What are the two or three most important takeaways?"
+ },
+ {
+  "id": "e2d77c8ce2",
+  "area": "journalism-communications-pr",
+  "question": "How do you handle a negative post about the company that's starting to go viral?"
+ },
+ {
+  "id": "f4fec1474d",
+  "area": "journalism-communications-pr",
+  "question": "How much coverage did that launch end up getting?"
+ },
+ {
+  "id": "d21509b634",
+  "area": "management-consulting",
+  "question": "Tell me about a time you persuaded someone more senior than you to change their mind."
+ },
+ {
+  "id": "51ff0707e6",
+  "area": "financial-analysis-banking",
+  "question": "What are the 5 Cs of credit, and which ratios would you look at to judge a borrower's capacity to repay?"
+ },
+ {
+  "id": "1f06dd927a",
+  "area": "compliance-risk",
+  "question": "Describe a time you escalated something to management that others thought was fine."
+ },
+ {
+  "id": "198a0ceff4",
+  "area": "retail-sales",
+  "question": "Why do stores rotate stock first in, first out, and what does it protect against?"
+ },
+ {
+  "id": "1114cd4d78",
+  "area": "financial-analysis-banking",
+  "question": "What was the size of the largest deal you worked on during your internship?"
+ },
+ {
+  "id": "b8cd4f4b41",
+  "area": "real-estate",
+  "question": "Would you rather work with buyers, sellers or investors?"
+ },
+ {
+  "id": "48ace6ea9c",
+  "area": "ux-ui-design",
+  "question": "When could you start if we made you an offer?"
+ },
+ {
+  "id": "2379847ae2",
+  "area": "human-resources-recruiting",
+  "question": "What's the difference between exempt and non-exempt employees under the FLSA?"
+ },
+ {
+  "id": "318e2a2eec",
+  "area": "b2b-saas-sales",
+  "question": "How would you structure a 30-minute discovery call?"
+ },
+ {
+  "id": "a51cb2284a",
+  "area": "management-consulting",
+  "question": "Suppose your engagement manager asks you to drop a key finding from the deck because the client won't like it. What would you do?"
+ },
+ {
+  "id": "a362051ace",
+  "area": "financial-analysis-banking",
+  "question": "Which industry or product group are you most interested in, and why?"
+ },
+ {
+  "id": "86029246d0",
+  "area": "writing-editing-content",
+  "question": "Would you be open to a role that's split between writing your own pieces and editing other writers?"
+ },
+ {
+  "id": "fa48b165a4",
+  "area": "business-analysis",
+  "question": "Which elicitation techniques have you used most, and on what projects?"
+ },
+ {
+  "id": "b1d0a4dc6f",
+  "area": "graphic-design",
+  "question": "Imagine you're two hours from a deadline and the copy you were sent is 40 percent longer than the space allows. What do you do?"
+ }
+]

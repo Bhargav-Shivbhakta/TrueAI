@@ -1,0 +1,2882 @@
+[
+ {
+  "id": "3a766cacdd",
+  "area": "environmental-science",
+  "question": "Do you hold a current 40-hour HAZWOPER certification?"
+ },
+ {
+  "id": "c0da7adbe5",
+  "area": "architecture",
+  "question": "What running slope, cross slope and clear width does the ADA require for an accessible route, and when does a route become a ramp?"
+ },
+ {
+  "id": "b716a611c4",
+  "area": "lab-research-science",
+  "question": "Suppose your western blot shows no bands at all, not even the loading control. How would you troubleshoot it?"
+ },
+ {
+  "id": "ea2a11d922",
+  "area": "electrical-engineering",
+  "question": "If a technician told you that a control panel you had designed was intermittently tripping its breaker, what steps would you take?"
+ },
+ {
+  "id": "d7cc5be241",
+  "area": "k12-teaching",
+  "question": "Which area of your teaching would you most like to grow in?"
+ },
+ {
+  "id": "7b640637d2",
+  "area": "environmental-science",
+  "question": "If you were doing a site reconnaissance and found drums that weren't in any of the historical records, what would you do?"
+ },
+ {
+  "id": "9e3ece8e1f",
+  "area": "k12-teaching",
+  "question": "How do you keep students engaged during independent work time?"
+ },
+ {
+  "id": "56411e73d4",
+  "area": "higher-education",
+  "question": "Which courses in our catalog would you most like to teach, and is there a new one you'd propose?"
+ },
+ {
+  "id": "a08b3ddd5b",
+  "area": "instructional-design-training",
+  "question": "Describe a time a stakeholder was unhappy with a course you delivered."
+ },
+ {
+  "id": "5849e8d422",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Have you earned a Green Belt or Black Belt certification?"
+ },
+ {
+  "id": "6660cd9005",
+  "area": "clinical-research",
+  "question": "What would you do if a patient who reads only Spanish wanted to enroll and your site had only an English consent form approved?"
+ },
+ {
+  "id": "de45405c96",
+  "area": "instructional-design-training",
+  "question": "How many learners did your largest rollout reach?"
+ },
+ {
+  "id": "226f999a72",
+  "area": "civil-engineering",
+  "question": "Are you authorized to work in the United States?"
+ },
+ {
+  "id": "39142a5eef",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Do you have any questions about how our plant is organized?"
+ },
+ {
+  "id": "45ab4018f7",
+  "area": "early-childhood-education",
+  "question": "What was your role during your last program's licensing or accreditation visit?"
+ },
+ {
+  "id": "92b754de81",
+  "area": "industrial-manufacturing-engineering",
+  "question": "What attracted you to a role in medical device manufacturing?"
+ },
+ {
+  "id": "d0715d4766",
+  "area": "electrical-engineering",
+  "question": "Describe a time you disagreed with a design decision and how you made your case."
+ },
+ {
+  "id": "8b4ad7a997",
+  "area": "psychology",
+  "question": "Suppose a teacher refers a student for acting out, and you learn the student's parents recently separated. How would you approach the consultation?"
+ },
+ {
+  "id": "099ef30000",
+  "area": "higher-education",
+  "question": "If a student emailed you the night before the final saying they'd been sick all week, how would you respond?"
+ },
+ {
+  "id": "a7c973972b",
+  "area": "early-childhood-education",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "f9eb972151",
+  "area": "electrical-engineering",
+  "question": "Walk me through a test plan you wrote for validating a power supply design."
+ },
+ {
+  "id": "28b9d3c3d2",
+  "area": "chemical-engineering",
+  "question": "Tell me about a mistake you made in an analysis and how you handled it."
+ },
+ {
+  "id": "5155fc52d7",
+  "area": "industrial-manufacturing-engineering",
+  "question": "If you found that an inspector had been signing off parts without actually measuring them, how would you handle it?"
+ },
+ {
+  "id": "8a65cfb92a",
+  "area": "mechanical-engineering",
+  "question": "Is there anything about the role or our design process you'd like to ask me?"
+ },
+ {
+  "id": "4f6c4ad4f4",
+  "area": "engineering-technicians-drafting",
+  "question": "Imagine three engineers each hand you rush markups on the same afternoon. How would you prioritize?"
+ },
+ {
+  "id": "5b5467eb01",
+  "area": "clinical-research",
+  "question": "Do you plan to pursue ACRP or SOCRA certification, and on what timeline?"
+ },
+ {
+  "id": "90e8b4b4b2",
+  "area": "architecture",
+  "question": "How much of your work has been in Revit versus Rhino or SketchUp?"
+ },
+ {
+  "id": "e205e4e736",
+  "area": "instructional-design-training",
+  "question": "Are you willing to travel to regional offices a few times a quarter to deliver training?"
+ },
+ {
+  "id": "0d86eaac0d",
+  "area": "electrical-engineering",
+  "question": "Suppose a conveyor motor trips its overload every afternoon but runs fine in the mornings. How would you track down the cause?"
+ },
+ {
+  "id": "96756475b8",
+  "area": "social-science-research",
+  "question": "How did the audience react when you presented findings that contradicted their expectations?"
+ },
+ {
+  "id": "70bbb21509",
+  "area": "early-childhood-education",
+  "question": "How do you handle a child with strong separation anxiety at drop-off?"
+ },
+ {
+  "id": "6f01d310b6",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Walk me through a production process you set up for a new product launch."
+ },
+ {
+  "id": "7c660fd97d",
+  "area": "lab-research-science",
+  "question": "Have you worked in a BSL-2 lab, and what training did you complete for it?"
+ },
+ {
+  "id": "eedaa6f3bf",
+  "area": "k12-teaching",
+  "question": "If a parent emailed you angry that their child had failed a test, how would you respond?"
+ },
+ {
+  "id": "1d4744e059",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Which do you find more rewarding: designing a new process or improving an existing one?"
+ },
+ {
+  "id": "0c5347133e",
+  "area": "social-science-research",
+  "question": "What economic issue or research question are you most excited about right now?"
+ },
+ {
+  "id": "77022291a5",
+  "area": "higher-education",
+  "question": "In your view, what makes a good teacher?"
+ },
+ {
+  "id": "8dfb7e1809",
+  "area": "higher-education",
+  "question": "Which courses have you taught or TA'd, and in what formats?"
+ },
+ {
+  "id": "ec849a97b1",
+  "area": "instructional-design-training",
+  "question": "Imagine the business sponsor overrules one of your design decisions. What would you do?"
+ },
+ {
+  "id": "597f94c7ae",
+  "area": "instructional-design-training",
+  "question": "What would you do if post-training surveys were great but managers said behavior on the job hadn't changed?"
+ },
+ {
+  "id": "944d9b1222",
+  "area": "early-childhood-education",
+  "question": "What does the zone of proximal development mean, and what does scaffolding look like with a three-year-old?"
+ },
+ {
+  "id": "90d1667b47",
+  "area": "mechanical-engineering",
+  "question": "A customer reports a noisy gearbox in the field and you have one returned unit on your bench. What's your plan?"
+ },
+ {
+  "id": "05ede9fd5d",
+  "area": "higher-education",
+  "question": "Describe an assignment you created and how students performed on it."
+ },
+ {
+  "id": "cc3dbb6d06",
+  "area": "clinical-research",
+  "question": "How do you handle a participant who keeps missing study visits?"
+ },
+ {
+  "id": "f368cba1f0",
+  "area": "electrical-engineering",
+  "question": "Walk me through the trade-offs between a linear regulator and a buck converter for stepping 12 V down to 3.3 V at 500 mA."
+ },
+ {
+  "id": "7027963345",
+  "area": "k12-teaching",
+  "question": "What's the difference between formative and summative assessment? Give an example of each."
+ },
+ {
+  "id": "fc65fae028",
+  "area": "civil-engineering",
+  "question": "Where do you see your career in five years: technical specialist, project manager, or something else?"
+ },
+ {
+  "id": "d19110ea2c",
+  "area": "civil-engineering",
+  "question": "Do you plan to pursue your PE license, and on what timeline?"
+ },
+ {
+  "id": "b20bcc7752",
+  "area": "aerospace-engineering",
+  "question": "What are the main differences between a jet engine and a rocket engine in where the oxidizer comes from and how thrust is produced?"
+ },
+ {
+  "id": "a5b231f171",
+  "area": "psychology",
+  "question": "What are the core components of cognitive behavioral therapy for panic disorder?"
+ },
+ {
+  "id": "b9d6d03097",
+  "area": "mechanical-engineering",
+  "question": "What does the first law of thermodynamics say, and how would you apply it to a steady-flow device like a compressor?"
+ },
+ {
+  "id": "07a2281b14",
+  "area": "chemical-engineering",
+  "question": "Tell me about a time you had to convince operators to adopt a process change."
+ },
+ {
+  "id": "c1ccdb5c3f",
+  "area": "library-science",
+  "question": "Walk me through the steps of a good reference interview."
+ },
+ {
+  "id": "ea1ca4c9c8",
+  "area": "aerospace-engineering",
+  "question": "Are you more excited by aircraft or spacecraft work, and why?"
+ },
+ {
+  "id": "14c461a649",
+  "area": "psychology",
+  "question": "What would you do if a parent demanded to know what their teenager said in session?"
+ },
+ {
+  "id": "eed84baaab",
+  "area": "engineering-technicians-drafting",
+  "question": "What types of drawings made up most of your work at your last job: details, assemblies or site plans?"
+ },
+ {
+  "id": "01b903850c",
+  "area": "higher-education",
+  "question": "Would you be open to teaching online or hybrid sections?"
+ },
+ {
+  "id": "ee5c39371d",
+  "area": "mechanical-engineering",
+  "question": "What would you do if a prototype part failed early in fatigue testing two weeks before design freeze?"
+ },
+ {
+  "id": "ce653a0255",
+  "area": "library-science",
+  "question": "What is More Product, Less Process, and what are its trade-offs for a processing archivist?"
+ },
+ {
+  "id": "8639ef4553",
+  "area": "social-science-research",
+  "question": "Suppose your survey's response rate came in at 8 percent. How would you judge whether nonresponse bias is a problem?"
+ },
+ {
+  "id": "6951df9187",
+  "area": "civil-engineering",
+  "question": "Suppose a resident at a public meeting asks you to guarantee that a proposed roundabout will eliminate all crashes at the intersection. What would you say?"
+ },
+ {
+  "id": "94a9093a76",
+  "area": "aerospace-engineering",
+  "question": "Have you worked to standards like AS9100, DO-178C or MIL-STD-810?"
+ },
+ {
+  "id": "cb087b6e5e",
+  "area": "civil-engineering",
+  "question": "How would you design the lateral load path for wind on a two-story wood-framed building, from the cladding down to the foundation?"
+ },
+ {
+  "id": "e51e63f0ea",
+  "area": "aerospace-engineering",
+  "question": "How would you design a composite skin panel to resist buckling under compressive load?"
+ },
+ {
+  "id": "684103af2e",
+  "area": "early-childhood-education",
+  "question": "Tell me about an activity that didn't go as planned and how you adapted."
+ },
+ {
+  "id": "9769170982",
+  "area": "library-science",
+  "question": "How would you design an information literacy session for first-year students using the ACRL Framework?"
+ },
+ {
+  "id": "9fad5f7df4",
+  "area": "engineering-technicians-drafting",
+  "question": "Tell me about a significant error you caught and how you handled it."
+ },
+ {
+  "id": "954668a90b",
+  "area": "lab-research-science",
+  "question": "If a cell line you'd been culturing for weeks tested positive for mycoplasma, what would your next steps be?"
+ },
+ {
+  "id": "dfd2511639",
+  "area": "library-science",
+  "question": "How would you handle a patron who demands that a book be removed from the children's section?"
+ },
+ {
+  "id": "da71623a41",
+  "area": "clinical-research",
+  "question": "What's the difference between a minor protocol deviation and an important deviation, and which kinds typically must be reported promptly to the IRB?"
+ },
+ {
+  "id": "1580d61b25",
+  "area": "industrial-manufacturing-engineering",
+  "question": "What would you focus on in your first 30 days in this role?"
+ },
+ {
+  "id": "4a2664f377",
+  "area": "psychology",
+  "question": "How would you respond if you disagreed with your supervisor about a child's diagnosis?"
+ },
+ {
+  "id": "aa340c2375",
+  "area": "higher-education",
+  "question": "Why do you want to teach at a teaching-focused institution like ours?"
+ },
+ {
+  "id": "6b061989f7",
+  "area": "lab-research-science",
+  "question": "Tell me about yourself and your research background."
+ },
+ {
+  "id": "f6fee45401",
+  "area": "clinical-research",
+  "question": "Describe a mistake you made in study documentation and how you corrected it."
+ },
+ {
+  "id": "afbce16fdc",
+  "area": "mechanical-engineering",
+  "question": "Which CAD packages have you used, such as SolidWorks, Creo or NX, and for how long?"
+ },
+ {
+  "id": "964ad1e726",
+  "area": "lab-research-science",
+  "question": "Tell me about a time an experiment gave results that contradicted your hypothesis."
+ },
+ {
+  "id": "0bbce56c02",
+  "area": "psychology",
+  "question": "What is your theoretical orientation, and why does it fit you?"
+ },
+ {
+  "id": "131cf54ad3",
+  "area": "architecture",
+  "question": "Walk me through your portfolio, starting with the project you're proudest of."
+ },
+ {
+  "id": "f1aee8c791",
+  "area": "civil-engineering",
+  "question": "How big was the construction budget on the largest project on your resume?"
+ },
+ {
+  "id": "5433b7f9ce",
+  "area": "architecture",
+  "question": "Do you have questions about our studio culture or how projects are staffed?"
+ },
+ {
+  "id": "7d23cc7089",
+  "area": "early-childhood-education",
+  "question": "Describe a positive guidance strategy you've used successfully."
+ },
+ {
+  "id": "375fd359e4",
+  "area": "psychology",
+  "question": "Tell me about a time you disagreed with a supervisor."
+ },
+ {
+  "id": "4fe16796e8",
+  "area": "engineering-technicians-drafting",
+  "question": "On a building section, what's the difference between a footing, a foundation wall and a slab on grade?"
+ },
+ {
+  "id": "2c46ea883c",
+  "area": "library-science",
+  "question": "Why are you interested in this position at our library?"
+ },
+ {
+  "id": "a11b70c76e",
+  "area": "k12-teaching",
+  "question": "Tell me about a time you handled difficult student behavior."
+ },
+ {
+  "id": "c666bb8501",
+  "area": "lab-research-science",
+  "question": "How would you design an experiment to show that the phenotype comes from knocking out your gene and not from an off-target effect of the CRISPR guide?"
+ },
+ {
+  "id": "2fd1d1b611",
+  "area": "civil-engineering",
+  "question": "If you found out that a calculation package you had already submitted for permit used the wrong wind exposure category, how would you handle it?"
+ },
+ {
+  "id": "0a204c9c6f",
+  "area": "clinical-research",
+  "question": "Which EDC systems have you used, for example REDCap, Medidata Rave or Oracle InForm?"
+ },
+ {
+  "id": "c81e514e1a",
+  "area": "aerospace-engineering",
+  "question": "In aerospace stress analysis, what is a margin of safety and how is it calculated?"
+ },
+ {
+  "id": "88d7c096da",
+  "area": "instructional-design-training",
+  "question": "What's your opinion of designing around learning styles?"
+ },
+ {
+  "id": "41983c0df2",
+  "area": "aerospace-engineering",
+  "question": "Walk me through how you integrated two subsystems on a past project and the main challenges you hit."
+ },
+ {
+  "id": "71d76c0f63",
+  "area": "clinical-research",
+  "question": "Which therapeutic areas would you most like to work in?"
+ },
+ {
+  "id": "9fc41d204f",
+  "area": "instructional-design-training",
+  "question": "What would you do if a subject matter expert kept missing review deadlines?"
+ },
+ {
+  "id": "5e08f40a47",
+  "area": "higher-education",
+  "question": "What did your student evaluations say, and what did you change because of them?"
+ },
+ {
+  "id": "cf709d7d79",
+  "area": "electrical-engineering",
+  "question": "Which design and analysis tools have you used, such as Altium, OrCAD, ETAP or SKM PowerTools?"
+ },
+ {
+  "id": "834d3fd093",
+  "area": "library-science",
+  "question": "If a homeschooling parent asked you to label books that contained 'inappropriate' content, how would you respond?"
+ },
+ {
+  "id": "9d9c77aa3c",
+  "area": "psychology",
+  "question": "How many integrated assessment reports have you written?"
+ },
+ {
+  "id": "53dbd3aed1",
+  "area": "k12-teaching",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "df29cc256c",
+  "area": "electrical-engineering",
+  "question": "What does each term of a PID controller do, and what is integral windup?"
+ },
+ {
+  "id": "22ec6634ed",
+  "area": "civil-engineering",
+  "question": "Would you rather work on public infrastructure or private development, and why?"
+ },
+ {
+  "id": "ec92a60693",
+  "area": "aerospace-engineering",
+  "question": "Imagine a hot-fire test shows combustion instability at one throttle setting. How would you approach the investigation?"
+ },
+ {
+  "id": "6dbebe4fe7",
+  "area": "aerospace-engineering",
+  "question": "What are some common failure modes of composite honeycomb sandwich structures?"
+ },
+ {
+  "id": "19f61ee428",
+  "area": "environmental-science",
+  "question": "What questions do you have about our firm or this team?"
+ },
+ {
+  "id": "e1efb949e0",
+  "area": "early-childhood-education",
+  "question": "Which age group do you most enjoy working with, toddlers or pre-K?"
+ },
+ {
+  "id": "282fcfa0dc",
+  "area": "environmental-science",
+  "question": "Suppose the project manager wants to cut two monitoring wells from the plan to stay under budget. How would you respond?"
+ },
+ {
+  "id": "1f05376319",
+  "area": "aerospace-engineering",
+  "question": "Tell me about a time you had to think on your feet to solve an immediate problem."
+ },
+ {
+  "id": "539b29f368",
+  "area": "instructional-design-training",
+  "question": "Tell me about a time you completed a needs analysis and how you used the findings."
+ },
+ {
+  "id": "7291c76753",
+  "area": "k12-teaching",
+  "question": "What is MTSS, and how do Tier 1, Tier 2 and Tier 3 supports differ?"
+ },
+ {
+  "id": "50b6014159",
+  "area": "architecture",
+  "question": "If a client asked you to drop the accessible entrance to save money, what would you tell them?"
+ },
+ {
+  "id": "119a349be9",
+  "area": "psychology",
+  "question": "Which assessment instruments have you administered and scored, for example the WISC-V or the MMPI-3?"
+ },
+ {
+  "id": "ed2e05ee8b",
+  "area": "civil-engineering",
+  "question": "Walk me through why lateral-torsional buckling can govern the flexural strength of a long unbraced steel beam, and what you can do to increase its capacity."
+ },
+ {
+  "id": "e33df776d0",
+  "area": "psychology",
+  "question": "How would you design a functional behavior assessment for a student who becomes aggressive during transitions?"
+ },
+ {
+  "id": "0242e434d3",
+  "area": "psychology",
+  "question": "Where do you see yourself in five years?"
+ },
+ {
+  "id": "16a4d2b980",
+  "area": "architecture",
+  "question": "Walk me through the phases of architectural services from schematic design through construction administration."
+ },
+ {
+  "id": "2019636776",
+  "area": "early-childhood-education",
+  "question": "What is phonological awareness, and what activities build it in four-year-olds?"
+ },
+ {
+  "id": "3daff87eca",
+  "area": "lab-research-science",
+  "question": "How would you prioritize if three researchers each needed samples run on the only HPLC this week?"
+ },
+ {
+  "id": "fb326616d4",
+  "area": "civil-engineering",
+  "question": "What was the outcome of the value-engineering redesign you mentioned earlier?"
+ },
+ {
+  "id": "0bf0d8e7c0",
+  "area": "engineering-technicians-drafting",
+  "question": "How large was the drawing set on the biggest project you supported?"
+ },
+ {
+  "id": "d9cbf4591d",
+  "area": "architecture",
+  "question": "How would you present a design to a skeptical neighborhood planning board?"
+ },
+ {
+  "id": "e9b48a7fc1",
+  "area": "k12-teaching",
+  "question": "Describe a lesson you taught that went well and why."
+ },
+ {
+  "id": "220da987f4",
+  "area": "civil-engineering",
+  "question": "What would you do if the contractor called from site saying the rebar placed in a footing doesn't match your drawings and they want to pour this afternoon?"
+ },
+ {
+  "id": "61426e370e",
+  "area": "library-science",
+  "question": "How large was the collection you were responsible for in your last role?"
+ },
+ {
+  "id": "3ce4f7ad30",
+  "area": "clinical-research",
+  "question": "What would you do if you realized a participant had been consented on an outdated version of the consent form?"
+ },
+ {
+  "id": "03e4d8b6b6",
+  "area": "mechanical-engineering",
+  "question": "Walk me through when you'd pick a deep-groove ball bearing versus a tapered roller bearing."
+ },
+ {
+  "id": "048a8a807d",
+  "area": "clinical-research",
+  "question": "This CRA role involves 60 to 70 percent travel. Are you comfortable with that?"
+ },
+ {
+  "id": "34c407c2be",
+  "area": "aerospace-engineering",
+  "question": "How do you handle a requirement that conflicts with another subsystem's requirement?"
+ },
+ {
+  "id": "4046bd5160",
+  "area": "electrical-engineering",
+  "question": "What draws you to power and controls work at a manufacturer rather than at a utility or a consulting firm?"
+ },
+ {
+  "id": "151d85b308",
+  "area": "chemical-engineering",
+  "question": "Explain what a McCabe-Thiele diagram shows and what happens to the number of stages as the reflux ratio approaches the minimum."
+ },
+ {
+  "id": "2b2d414640",
+  "area": "architecture",
+  "question": "Which buildings or architects have influenced how you think about design?"
+ },
+ {
+  "id": "e0124d6121",
+  "area": "instructional-design-training",
+  "question": "What is SCORM, and how is xAPI different from it?"
+ },
+ {
+  "id": "4a15e85ac5",
+  "area": "environmental-science",
+  "question": "What's the difference between a Phase I and a Phase II Environmental Site Assessment, and what usually triggers a Phase II?"
+ },
+ {
+  "id": "e0f8260306",
+  "area": "industrial-manufacturing-engineering",
+  "question": "How do you handle production supervisors who resist a new standard work procedure?"
+ },
+ {
+  "id": "9d0d41b866",
+  "area": "social-science-research",
+  "question": "What identification strategy does your writing sample use?"
+ },
+ {
+  "id": "eefa49429a",
+  "area": "k12-teaching",
+  "question": "What does least restrictive environment mean under IDEA?"
+ },
+ {
+  "id": "15c9c6ffe6",
+  "area": "civil-engineering",
+  "question": "What questions do you have for us about the firm or the team?"
+ },
+ {
+  "id": "f3e57a14e2",
+  "area": "lab-research-science",
+  "question": "Do you have any questions for us about the lab or the team?"
+ },
+ {
+  "id": "39d4016f95",
+  "area": "lab-research-science",
+  "question": "Walk me through a protocol you optimized and how you measured the improvement."
+ },
+ {
+  "id": "9171c8052e",
+  "area": "instructional-design-training",
+  "question": "Which WCAG accessibility considerations matter most when building an eLearning module?"
+ },
+ {
+  "id": "6745bf0863",
+  "area": "social-science-research",
+  "question": "Which statistical packages are you most proficient in: Stata, R, SAS or Python?"
+ },
+ {
+  "id": "abe3d2c2b2",
+  "area": "library-science",
+  "question": "What's your philosophy on collection development, ownership versus access?"
+ },
+ {
+  "id": "5a4840a40b",
+  "area": "chemical-engineering",
+  "question": "What's the difference between feedback and feedforward control, and when would you add a cascade loop to a reactor temperature controller?"
+ },
+ {
+  "id": "64a5fecf50",
+  "area": "library-science",
+  "question": "Imagine the library aide position is cut from next year's budget. How would you keep services running?"
+ },
+ {
+  "id": "462e763389",
+  "area": "chemical-engineering",
+  "question": "If your economic analysis showed a project wasn't worth funding but your manager wanted it approved anyway, what would you do?"
+ },
+ {
+  "id": "5b0c7d2827",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Would you be available to cover second shift during the launch of a new line?"
+ },
+ {
+  "id": "4ba2f5d169",
+  "area": "mechanical-engineering",
+  "question": "Tell me about a design flaw that showed up in testing and how it got fixed."
+ },
+ {
+  "id": "8baf4ad7ed",
+  "area": "early-childhood-education",
+  "question": "Why do you want to be a preschool teacher?"
+ },
+ {
+  "id": "717f744361",
+  "area": "chemical-engineering",
+  "question": "Have you participated in a HAZOP or other process hazard analysis?"
+ },
+ {
+  "id": "6b23a6ad06",
+  "area": "chemical-engineering",
+  "question": "Walk me through how a HAZOP study is run and what the guide words are for."
+ },
+ {
+  "id": "63a6dd0f90",
+  "area": "civil-engineering",
+  "question": "Tell me about yourself and how you got into civil engineering."
+ },
+ {
+  "id": "2a240679ec",
+  "area": "psychology",
+  "question": "Under IDEA, how often must a student with an IEP be re-evaluated?"
+ },
+ {
+  "id": "9958b1ec77",
+  "area": "k12-teaching",
+  "question": "Suppose half of your class failed the unit assessment. What would you do next?"
+ },
+ {
+  "id": "a15079a9c5",
+  "area": "engineering-technicians-drafting",
+  "question": "Are you able to work overtime when a project deadline requires it?"
+ },
+ {
+  "id": "8fac75d0e1",
+  "area": "psychology",
+  "question": "Tell me about a case that went well and one that didn't."
+ },
+ {
+  "id": "2eaa2e7a69",
+  "area": "architecture",
+  "question": "What was your specific role on that project, as opposed to the rest of the team?"
+ },
+ {
+  "id": "c2356f3abe",
+  "area": "k12-teaching",
+  "question": "What's a common misconception students have about slope, and how does it show up in their work?"
+ },
+ {
+  "id": "8bc40728f5",
+  "area": "early-childhood-education",
+  "question": "Do you have current pediatric CPR and first aid certification?"
+ },
+ {
+  "id": "f0fa368c3d",
+  "area": "aerospace-engineering",
+  "question": "Suppose a satellite in a circular low Earth orbit needs to raise its altitude. What's the most fuel-efficient maneuver, and how many burns does it take?"
+ },
+ {
+  "id": "d86b1f22ff",
+  "area": "lab-research-science",
+  "question": "Some experiments need weekend timepoints for cell culture. Would that work for your schedule?"
+ },
+ {
+  "id": "6220de5d9a",
+  "area": "mechanical-engineering",
+  "question": "What are your compensation expectations?"
+ },
+ {
+  "id": "757978072e",
+  "area": "psychology",
+  "question": "Describe an ethical dilemma you faced during training and how you resolved it."
+ },
+ {
+  "id": "1a53bb48ab",
+  "area": "chemical-engineering",
+  "question": "A relief valve on a reactor has lifted twice this week. What's your next step?"
+ },
+ {
+  "id": "384404d264",
+  "area": "environmental-science",
+  "question": "How would you design a groundwater monitoring network for a suspected solvent plume at a former dry cleaner?"
+ },
+ {
+  "id": "2ac70d1491",
+  "area": "civil-engineering",
+  "question": "Are you comfortable spending part of the week on active construction sites, including in bad weather?"
+ },
+ {
+  "id": "2998f89b9f",
+  "area": "electrical-engineering",
+  "question": "Are you more interested in power systems, power electronics or controls work, and why?"
+ },
+ {
+  "id": "a18c29cc73",
+  "area": "early-childhood-education",
+  "question": "What would you do if your co-teacher stepped out and you were suddenly over ratio?"
+ },
+ {
+  "id": "782aedde80",
+  "area": "environmental-science",
+  "question": "Imagine a resident at a public meeting demands to know whether the brownfield next to the local elementary school is safe. How would you answer?"
+ },
+ {
+  "id": "7ff430ec41",
+  "area": "library-science",
+  "question": "Suppose a teacher wants to photocopy an entire out-of-print book for their class. What would you advise?"
+ },
+ {
+  "id": "54fecf82b9",
+  "area": "social-science-research",
+  "question": "Why do you want to work at a nonpartisan research organization like ours?"
+ },
+ {
+  "id": "347ab0f649",
+  "area": "early-childhood-education",
+  "question": "Suppose two children are fighting over a toy and one bites the other. What steps would you take?"
+ },
+ {
+  "id": "fdd5203137",
+  "area": "social-science-research",
+  "question": "Suppose your forecast missed badly last quarter. How would you explain it to the leadership team?"
+ },
+ {
+  "id": "e0ad9d60be",
+  "area": "k12-teaching",
+  "question": "Would you be willing to coach or sponsor an extracurricular activity?"
+ },
+ {
+  "id": "6e158715d1",
+  "area": "social-science-research",
+  "question": "Which economist or research tradition has most shaped how you think?"
+ },
+ {
+  "id": "85e086e175",
+  "area": "higher-education",
+  "question": "What's the difference between norm-referenced and criterion-referenced grading?"
+ },
+ {
+  "id": "2bd15c1e3a",
+  "area": "psychology",
+  "question": "What questions do you have about our training program?"
+ },
+ {
+  "id": "f9d0bbf365",
+  "area": "architecture",
+  "question": "What's the role of the project manual, and how are specifications organized under CSI MasterFormat?"
+ },
+ {
+  "id": "150e9b4fd5",
+  "area": "environmental-science",
+  "question": "Which area of environmental work interests you most: remediation, permitting, ecology or compliance?"
+ },
+ {
+  "id": "28f9772a1a",
+  "area": "library-science",
+  "question": "How do you feel about a schedule that includes evenings and weekends?"
+ },
+ {
+  "id": "982c3550bc",
+  "area": "k12-teaching",
+  "question": "How would you handle a student who refuses to follow directions and keeps disrupting the class?"
+ },
+ {
+  "id": "e68d72fa0b",
+  "area": "instructional-design-training",
+  "question": "What are your personal and professional goals for the next few years?"
+ },
+ {
+  "id": "8bcba3917b",
+  "area": "architecture",
+  "question": "How do occupancy classification and construction type together determine allowable building height and area?"
+ },
+ {
+  "id": "c29e60bfc7",
+  "area": "higher-education",
+  "question": "Do you have any questions for the search committee?"
+ },
+ {
+  "id": "a97b7fb30a",
+  "area": "social-science-research",
+  "question": "If cognitive interviews showed respondents were reading a key question three different ways, what would you change?"
+ },
+ {
+  "id": "a5da087303",
+  "area": "social-science-research",
+  "question": "Tell me about yourself and your research background."
+ },
+ {
+  "id": "9c0965dfe8",
+  "area": "industrial-manufacturing-engineering",
+  "question": "What does a Gage R&R study tell you, and what percent of study variation is generally considered acceptable?"
+ },
+ {
+  "id": "c658157aaa",
+  "area": "engineering-technicians-drafting",
+  "question": "How would you set up layers and line weights for a drawing set so that every sheet plots consistently?"
+ },
+ {
+  "id": "3ff26a74d1",
+  "area": "instructional-design-training",
+  "question": "If you were given two weeks to build compliance training that normally takes two months, how would you prioritize?"
+ },
+ {
+  "id": "a35447fda9",
+  "area": "industrial-manufacturing-engineering",
+  "question": "How much did scrap drop after the changes went in?"
+ },
+ {
+  "id": "a13397a04f",
+  "area": "library-science",
+  "question": "Do you have any questions for the committee?"
+ },
+ {
+  "id": "cb22392c69",
+  "area": "chemical-engineering",
+  "question": "Are you comfortable working rotating shifts or being on call during turnarounds?"
+ },
+ {
+  "id": "1f16ca3f92",
+  "area": "civil-engineering",
+  "question": "What drew you to structural engineering rather than geotechnical or water resources?"
+ },
+ {
+  "id": "f19e1fcdf4",
+  "area": "lab-research-science",
+  "question": "How do you handle a spill of a chemical you don't recognize at your bench?"
+ },
+ {
+  "id": "7c61d766af",
+  "area": "psychology",
+  "question": "Imagine a client from a cultural background you're less familiar with seems disengaged after two sessions. What would you do?"
+ },
+ {
+  "id": "61bbb0fabd",
+  "area": "chemical-engineering",
+  "question": "Which industries interest you most: petrochemicals, pharmaceuticals, specialty chemicals or energy?"
+ },
+ {
+  "id": "9c7c5e0d10",
+  "area": "higher-education",
+  "question": "Tell me about yourself and your teaching background."
+ },
+ {
+  "id": "546507dd4e",
+  "area": "civil-engineering",
+  "question": "Tell me about a time you caught an error in someone else's design before it went out the door."
+ },
+ {
+  "id": "2a3a4f9963",
+  "area": "lab-research-science",
+  "question": "Imagine the PI asks you to drop two outlier data points before a figure goes into a grant. What would you do?"
+ },
+ {
+  "id": "2b22151803",
+  "area": "k12-teaching",
+  "question": "What experience do you have writing or implementing IEPs?"
+ },
+ {
+  "id": "38df85a1ce",
+  "area": "mechanical-engineering",
+  "question": "Why are you interested in designing consumer products rather than heavy equipment?"
+ },
+ {
+  "id": "16c5eede0e",
+  "area": "instructional-design-training",
+  "question": "If a stakeholder had already promised leadership a one-hour course and you thought a job aid would work better, how would you handle it?"
+ },
+ {
+  "id": "a912ff6a3f",
+  "area": "lab-research-science",
+  "question": "What's the difference between a biosafety cabinet and a chemical fume hood, and which one do you use for volatile solvents?"
+ },
+ {
+  "id": "7dfb1523dc",
+  "area": "psychology",
+  "question": "What stage is your dissertation at?"
+ },
+ {
+  "id": "3819244951",
+  "area": "early-childhood-education",
+  "question": "What would you like to ask us about the classroom or the team?"
+ },
+ {
+  "id": "6fbdb57773",
+  "area": "architecture",
+  "question": "Have you done construction administration work, such as reviewing submittals or writing field reports?"
+ },
+ {
+  "id": "0205f79f7a",
+  "area": "psychology",
+  "question": "Which populations are you most interested in working with?"
+ },
+ {
+  "id": "0ce30144ea",
+  "area": "clinical-research",
+  "question": "What is risk-based monitoring, and how has ICH E6(R3) changed the expectations for sponsors and monitors?"
+ },
+ {
+  "id": "594f209a74",
+  "area": "library-science",
+  "question": "Which area do you enjoy most: reference, cataloging, youth services or archives?"
+ },
+ {
+  "id": "842122dee8",
+  "area": "library-science",
+  "question": "What is a MARC record, and how does RDA relate to it?"
+ },
+ {
+  "id": "eb6d96e802",
+  "area": "engineering-technicians-drafting",
+  "question": "What would you do if you weren't sure how a feature on an engineer's sketch was supposed to be toleranced?"
+ },
+ {
+  "id": "2f25aff129",
+  "area": "psychology",
+  "question": "What's the difference between a 504 plan and an IEP?"
+ },
+ {
+  "id": "be099fc16c",
+  "area": "psychology",
+  "question": "What's the difference between reliability and validity, and can a test be reliable but not valid?"
+ },
+ {
+  "id": "1e4ddfa6eb",
+  "area": "early-childhood-education",
+  "question": "What does developmentally appropriate practice mean?"
+ },
+ {
+  "id": "d18b84886a",
+  "area": "k12-teaching",
+  "question": "What questions do you have for us about our school?"
+ },
+ {
+  "id": "4f8866f72b",
+  "area": "higher-education",
+  "question": "Imagine the professor you TA for grades much more harshly than the other sections. How would you raise it?"
+ },
+ {
+  "id": "6a0c6353cf",
+  "area": "clinical-research",
+  "question": "What would you like to ask us about our study portfolio or team?"
+ },
+ {
+  "id": "6084c23aa6",
+  "area": "higher-education",
+  "question": "What's your dissertation topic, and how far along is it?"
+ },
+ {
+  "id": "e776011f99",
+  "area": "chemical-engineering",
+  "question": "Have you built a process simulation in Aspen Plus or HYSYS?"
+ },
+ {
+  "id": "881a46f6ea",
+  "area": "social-science-research",
+  "question": "Are you open to occasional travel to oversee field data collection?"
+ },
+ {
+  "id": "29fa224400",
+  "area": "lab-research-science",
+  "question": "Which instruments were part of your day-to-day work in your last position?"
+ },
+ {
+  "id": "29dc9e4576",
+  "area": "environmental-science",
+  "question": "A client wants to develop a parcel that you suspect contains a jurisdictional wetland. How would you advise them?"
+ },
+ {
+  "id": "8f37488fcc",
+  "area": "psychology",
+  "question": "How do you handle strong countertransference toward a client?"
+ },
+ {
+  "id": "26ecb04e3f",
+  "area": "psychology",
+  "question": "Explain the limits of confidentiality that should be covered with a new therapy client."
+ },
+ {
+  "id": "f857af0e62",
+  "area": "civil-engineering",
+  "question": "For a simply supported beam with a uniformly distributed load, what's the maximum bending moment and where does it occur?"
+ },
+ {
+  "id": "beafabb164",
+  "area": "library-science",
+  "question": "What's the difference between Library of Congress Classification and Dewey Decimal, and why do most academic libraries use LC?"
+ },
+ {
+  "id": "62b6a56ef0",
+  "area": "clinical-research",
+  "question": "Why does a career in clinical research interest you?"
+ },
+ {
+  "id": "a4e55509a7",
+  "area": "social-science-research",
+  "question": "Describe a time you had to work with incomplete or messy data. What did you do?"
+ },
+ {
+  "id": "afdb20120f",
+  "area": "environmental-science",
+  "question": "What would you do if field conditions turned out to be worse than the scope assumed, say free product showing up in a well?"
+ },
+ {
+  "id": "933ba51bdc",
+  "area": "architecture",
+  "question": "Tell me about a time you worked through a coordination conflict with the MEP consultants."
+ },
+ {
+  "id": "88cd8c5420",
+  "area": "civil-engineering",
+  "question": "Explain the difference between a shallow and a deep foundation, and what soil conditions would push you toward driven piles or drilled shafts."
+ },
+ {
+  "id": "1ce0b1432b",
+  "area": "industrial-manufacturing-engineering",
+  "question": "How would you design a sampling plan for incoming inspection of a high-volume fastener?"
+ },
+ {
+  "id": "5dcc4561fd",
+  "area": "k12-teaching",
+  "question": "What's the difference between an accommodation and a modification for a student with an IEP?"
+ },
+ {
+  "id": "ca9b25af88",
+  "area": "instructional-design-training",
+  "question": "This role is hybrid, with three days a week in the office. Does that work for you?"
+ },
+ {
+  "id": "91e60f4731",
+  "area": "instructional-design-training",
+  "question": "Walk me through a recent project of yours from idea to implementation."
+ },
+ {
+  "id": "64b548b038",
+  "area": "engineering-technicians-drafting",
+  "question": "Have you earned an ADDA Certified Drafter credential or an Autodesk certification?"
+ },
+ {
+  "id": "b70d04985f",
+  "area": "lab-research-science",
+  "question": "Walk me through the principle of reversed-phase HPLC. What determines the elution order?"
+ },
+ {
+  "id": "399ed8893c",
+  "area": "engineering-technicians-drafting",
+  "question": "What's the difference between first-angle and third-angle projection, and which is standard in the US?"
+ },
+ {
+  "id": "05b7ede220",
+  "area": "engineering-technicians-drafting",
+  "question": "How do you make sure your drawings are accurate before you send them for checking?"
+ },
+ {
+  "id": "9d9857caee",
+  "area": "architecture",
+  "question": "Are you planning to complete the ARE and become licensed, and on what timeline?"
+ },
+ {
+  "id": "291161abfc",
+  "area": "early-childhood-education",
+  "question": "Imagine a family disagrees with you about whether their child should be evaluated for a speech delay. How would you approach it?"
+ },
+ {
+  "id": "679f7d3f64",
+  "area": "environmental-science",
+  "question": "Long term, would you rather move into project management or stay on the technical side?"
+ },
+ {
+  "id": "7a924b5f5a",
+  "area": "engineering-technicians-drafting",
+  "question": "Suppose you need to locate a hole relative to two edges of a plate. How would you dimension it to avoid tolerance stack-up?"
+ },
+ {
+  "id": "f583851a58",
+  "area": "architecture",
+  "question": "What inspired you to become an architect?"
+ },
+ {
+  "id": "be964cb5de",
+  "area": "lab-research-science",
+  "question": "What is a buffer, and how does it resist changes in pH?"
+ },
+ {
+  "id": "107d26face",
+  "area": "aerospace-engineering",
+  "question": "If you discovered that a part you had released had been analyzed with the wrong material allowables, how would you handle it?"
+ },
+ {
+  "id": "ed5cfb0ac9",
+  "area": "chemical-engineering",
+  "question": "Where would you like your career to be in five years?"
+ },
+ {
+  "id": "3c4429d0ff",
+  "area": "k12-teaching",
+  "question": "Describe how you handled a stressful IEP meeting."
+ },
+ {
+  "id": "7aa0601de0",
+  "area": "early-childhood-education",
+  "question": "If you noticed a bruise on a child and the parent's explanation didn't add up, what would you do?"
+ },
+ {
+  "id": "37c78bae40",
+  "area": "psychology",
+  "question": "What was the client population at your last practicum site?"
+ },
+ {
+  "id": "e55978326b",
+  "area": "engineering-technicians-drafting",
+  "question": "What would you do if an engineer's markup conflicted with a dimension shown on another view?"
+ },
+ {
+  "id": "8729132ee8",
+  "area": "civil-engineering",
+  "question": "How would you prioritize if three projects all had submittal reviews due in the same week?"
+ },
+ {
+  "id": "a50e557024",
+  "area": "early-childhood-education",
+  "question": "What would you do if a child kept disrupting circle time?"
+ },
+ {
+  "id": "8d99cb8111",
+  "area": "architecture",
+  "question": "Are you comfortable with regular site visits and occasional evening client meetings?"
+ },
+ {
+  "id": "d7fef1e55c",
+  "area": "chemical-engineering",
+  "question": "How do you handle it when an experienced operator disagrees with your recommended setpoint change?"
+ },
+ {
+  "id": "78f33da726",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Imagine leadership wants to automate a manual assembly station, but the payback looks marginal and the operators are worried about their jobs. How would you approach it?"
+ },
+ {
+  "id": "352fa3564d",
+  "area": "higher-education",
+  "question": "What would you do if you suspected a student had used AI to write an essay but couldn't prove it?"
+ },
+ {
+  "id": "c77ae2ddf0",
+  "area": "aerospace-engineering",
+  "question": "Walk me through the difference between static and dynamic stability for an aircraft in pitch."
+ },
+ {
+  "id": "175f970614",
+  "area": "chemical-engineering",
+  "question": "What was the yield improvement at the end of that project?"
+ },
+ {
+  "id": "f787abc1d6",
+  "area": "lab-research-science",
+  "question": "What's the difference between a biological replicate and a technical replicate, and why does it matter for your statistics?"
+ },
+ {
+  "id": "324969fccc",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Would you be open to traveling to supplier sites for audits and first-article inspections?"
+ },
+ {
+  "id": "96d61e250c",
+  "area": "lab-research-science",
+  "question": "If you're testing 20,000 genes for differential expression, why would you use Benjamini-Hochberg rather than Bonferroni correction?"
+ },
+ {
+  "id": "44ba841cbb",
+  "area": "industrial-manufacturing-engineering",
+  "question": "What's the difference between Cpk and Ppk?"
+ },
+ {
+  "id": "58904511d0",
+  "area": "lab-research-science",
+  "question": "Where do you see your career going: a PhD, industry, or staying a research associate long term?"
+ },
+ {
+  "id": "9a4a160fbd",
+  "area": "chemical-engineering",
+  "question": "Suppose a result from the pilot plant doesn't reproduce at full scale. How would you approach it?"
+ },
+ {
+  "id": "eb5f427def",
+  "area": "environmental-science",
+  "question": "What are your salary expectations?"
+ },
+ {
+  "id": "90aee22c8c",
+  "area": "psychology",
+  "question": "Why do you want this internship specifically?"
+ },
+ {
+  "id": "3f3f05b3fa",
+  "area": "instructional-design-training",
+  "question": "Why instructional design, and what draws you to corporate learning?"
+ },
+ {
+  "id": "8fb45ac8c7",
+  "area": "environmental-science",
+  "question": "If a colleague had already submitted a report to the state agency and you then discovered a data error in it, what would you do?"
+ },
+ {
+  "id": "4f526ee95e",
+  "area": "civil-engineering",
+  "question": "What factors control the capacity of a gravity storm sewer flowing full, and how does Manning's equation account for them?"
+ },
+ {
+  "id": "42c8881b35",
+  "area": "civil-engineering",
+  "question": "Imagine the client wants to cut the geotechnical investigation to save money. How would you respond?"
+ },
+ {
+  "id": "e194ab512c",
+  "area": "electrical-engineering",
+  "question": "How would you coordinate a main breaker with the downstream feeder breakers so that a fault on one feeder doesn't trip the whole switchboard?"
+ },
+ {
+  "id": "ba5cb6490a",
+  "area": "electrical-engineering",
+  "question": "What would you do if a customer pressed you to sign off on a panel that didn't meet the NEC working-clearance requirements?"
+ },
+ {
+  "id": "8cfb062f6a",
+  "area": "early-childhood-education",
+  "question": "How would you describe your teaching philosophy for young children?"
+ },
+ {
+  "id": "c859af64d3",
+  "area": "social-science-research",
+  "question": "If you discovered that a dataset you'd already used in a published brief had a coding error, how would you handle it?"
+ },
+ {
+  "id": "0a20569388",
+  "area": "early-childhood-education",
+  "question": "Are you willing to complete the state's required annual training hours?"
+ },
+ {
+  "id": "fe29ae326c",
+  "area": "social-science-research",
+  "question": "Why is 'How satisfied are you with your pay and benefits?' a weak survey item, and how would you rewrite it?"
+ },
+ {
+  "id": "2de15eeb04",
+  "area": "psychology",
+  "question": "This position has evening clinic hours twice a week. Will that work for your schedule?"
+ },
+ {
+  "id": "04e017d93f",
+  "area": "clinical-research",
+  "question": "Walk me through the basic elements of informed consent required under 21 CFR 50.25."
+ },
+ {
+  "id": "fca00236b4",
+  "area": "electrical-engineering",
+  "question": "Suppose you're feeding a 480 V three-phase motor 300 feet from the panel. How do you calculate the voltage drop on the feeder, and when would you upsize the conductors?"
+ },
+ {
+  "id": "b2ee04aa04",
+  "area": "electrical-engineering",
+  "question": "What do you most want to learn in your first year here?"
+ },
+ {
+  "id": "b05cd0a1d7",
+  "area": "electrical-engineering",
+  "question": "Would you prefer to stay hands-on in the lab or move toward systems architecture over time?"
+ },
+ {
+  "id": "7dd7c23e7c",
+  "area": "environmental-science",
+  "question": "What are trip blanks, field duplicates and equipment rinsate blanks, and what does each one tell you?"
+ },
+ {
+  "id": "5dd0783aa2",
+  "area": "clinical-research",
+  "question": "What is an FDA Form 1572, and who signs it?"
+ },
+ {
+  "id": "61e9b5304c",
+  "area": "engineering-technicians-drafting",
+  "question": "An engineer sends your drawing back covered in redlines with a terse note. How do you respond?"
+ },
+ {
+  "id": "ad46949b9a",
+  "area": "architecture",
+  "question": "How do you balance aesthetics against a tight construction budget?"
+ },
+ {
+  "id": "de8fb3b7de",
+  "area": "mechanical-engineering",
+  "question": "Suppose your FEA results and your hand calculations disagree by 40 percent. What would you check first?"
+ },
+ {
+  "id": "9f57830436",
+  "area": "aerospace-engineering",
+  "question": "How would you handle a disagreement with a customer over a safety issue on a project?"
+ },
+ {
+  "id": "5a67001095",
+  "area": "architecture",
+  "question": "What were the square footage and construction budget of the largest project on your resume?"
+ },
+ {
+  "id": "ba077c0795",
+  "area": "electrical-engineering",
+  "question": "Have you done a short-circuit or arc-flash study for a facility?"
+ },
+ {
+  "id": "6bbbcf2f1c",
+  "area": "engineering-technicians-drafting",
+  "question": "Which drafting discipline interests you most for the long term: architectural, civil or mechanical?"
+ },
+ {
+  "id": "e5a3d47619",
+  "area": "environmental-science",
+  "question": "What was the outcome of the remediation project listed on your resume?"
+ },
+ {
+  "id": "8d850491ea",
+  "area": "architecture",
+  "question": "Suppose you're siting a building in a hot, dry climate. How should shading strategies differ on the east and west facades compared with the south?"
+ },
+ {
+  "id": "a2f52093bf",
+  "area": "library-science",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "8e5f5a6807",
+  "area": "social-science-research",
+  "question": "What's the difference between leading, lagging and coincident indicators? Give an example of each."
+ },
+ {
+  "id": "335b752e77",
+  "area": "social-science-research",
+  "question": "Suppose a client is excited about a coefficient that's statistically significant but economically tiny and wants it in the headline. How would you handle that conversation?"
+ },
+ {
+  "id": "dd589cdff8",
+  "area": "k12-teaching",
+  "question": "Which grade levels or subjects would you most like to teach?"
+ },
+ {
+  "id": "54753a4c32",
+  "area": "social-science-research",
+  "question": "What were the sample size and response rate on the survey you ran for your thesis?"
+ },
+ {
+  "id": "b02470fbba",
+  "area": "early-childhood-education",
+  "question": "How would you design a block center so that it supports early math learning?"
+ },
+ {
+  "id": "e678199cc2",
+  "area": "chemical-engineering",
+  "question": "What would you do if a distillation column started flooding in the middle of the night shift and the operators called you?"
+ },
+ {
+  "id": "d3c8f80819",
+  "area": "aerospace-engineering",
+  "question": "Suppose the program is behind schedule and your manager asks you to skip a design review. What would you do?"
+ },
+ {
+  "id": "9aea89a366",
+  "area": "chemical-engineering",
+  "question": "What is NPSH, and why does a pump cavitate when NPSH available drops below NPSH required?"
+ },
+ {
+  "id": "079b5d8a0f",
+  "area": "engineering-technicians-drafting",
+  "question": "What do you enjoy most about drafting work?"
+ },
+ {
+  "id": "d1bb2bbd2b",
+  "area": "environmental-science",
+  "question": "What groundwater sampling method did your last field team use, low-flow or traditional purging?"
+ },
+ {
+  "id": "85c6e5c63f",
+  "area": "social-science-research",
+  "question": "What is omitted variable bias, and how can it make an OLS coefficient misleading?"
+ },
+ {
+  "id": "4d76ddb231",
+  "area": "chemical-engineering",
+  "question": "Why are you interested in a plant-based process engineering role instead of design or R&D?"
+ },
+ {
+  "id": "7444ccea79",
+  "area": "higher-education",
+  "question": "Under FERPA, can you discuss a college student's grades with a parent who calls you? Why or why not?"
+ },
+ {
+  "id": "7e39943aab",
+  "area": "social-science-research",
+  "question": "Imagine a policymaker asks you for one number for next year's job growth. How would you present the uncertainty?"
+ },
+ {
+  "id": "8a37b89297",
+  "area": "aerospace-engineering",
+  "question": "This position requires a security clearance. Are you willing to go through the clearance process?"
+ },
+ {
+  "id": "81bd008055",
+  "area": "higher-education",
+  "question": "Tell me about the most difficult situation you've had in a classroom and how you handled it."
+ },
+ {
+  "id": "93f91c1ff5",
+  "area": "aerospace-engineering",
+  "question": "Do you want to specialize in R&D, testing, or production and sustainment?"
+ },
+ {
+  "id": "7fda401607",
+  "area": "clinical-research",
+  "question": "What's the difference between an adverse event and a serious adverse event? What makes an event serious under ICH guidelines?"
+ },
+ {
+  "id": "866eea92ea",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Walk me through the steps of a PFMEA and how severity, occurrence and detection drive which actions get taken."
+ },
+ {
+  "id": "1678da2220",
+  "area": "engineering-technicians-drafting",
+  "question": "Are you interested in eventually moving into a designer or engineering role?"
+ },
+ {
+  "id": "4a526fc854",
+  "area": "industrial-manufacturing-engineering",
+  "question": "If shipping a lot on time meant releasing parts with an open nonconformance, what would you do?"
+ },
+ {
+  "id": "617adafe0f",
+  "area": "library-science",
+  "question": "What do you think the role of a public library is in a community today?"
+ },
+ {
+  "id": "8f8d3abada",
+  "area": "civil-engineering",
+  "question": "What would you do if your load rating showed that an existing bridge girder was overstressed under current legal truck loads?"
+ },
+ {
+  "id": "7198deabc1",
+  "area": "higher-education",
+  "question": "Have you involved undergraduates in your research?"
+ },
+ {
+  "id": "2225d2df17",
+  "area": "higher-education",
+  "question": "What would you do if a student in office hours told you they were in crisis?"
+ },
+ {
+  "id": "659d3ca9c1",
+  "area": "clinical-research",
+  "question": "If you had an IRB renewal, a sponsor query and a screening visit all due on the same day, how would you prioritize?"
+ },
+ {
+  "id": "d739244ba2",
+  "area": "chemical-engineering",
+  "question": "Suppose a reaction is exothermic and reversible. How does raising the temperature affect the equilibrium conversion and the reaction rate?"
+ },
+ {
+  "id": "8231b9d5b4",
+  "area": "chemical-engineering",
+  "question": "What do you think makes a strong process safety culture?"
+ },
+ {
+  "id": "bab060811a",
+  "area": "psychology",
+  "question": "What would you do if a client disclosed a specific plan to harm an identifiable person?"
+ },
+ {
+  "id": "06c9ab967a",
+  "area": "chemical-engineering",
+  "question": "Tell me about your internship or co-op and the most important thing you learned there."
+ },
+ {
+  "id": "c774f862cf",
+  "area": "library-science",
+  "question": "Describe a program you ran that reached an underserved community."
+ },
+ {
+  "id": "80d3225949",
+  "area": "environmental-science",
+  "question": "How many Phase I ESAs have you written or contributed to?"
+ },
+ {
+  "id": "a2893908bf",
+  "area": "clinical-research",
+  "question": "If the PI asked you to enroll a patient who misses one inclusion criterion by a small margin, how would you respond?"
+ },
+ {
+  "id": "9199af2346",
+  "area": "clinical-research",
+  "question": "How would you set up a delegation of authority log for a new study, and what has to be on it?"
+ },
+ {
+  "id": "a563cf383c",
+  "area": "library-science",
+  "question": "What does respect des fonds mean, and how is it different from original order?"
+ },
+ {
+  "id": "fdd097e042",
+  "area": "lab-research-science",
+  "question": "In qPCR, what does the Ct value represent, and why do you need a reference gene?"
+ },
+ {
+  "id": "1e70eaacf0",
+  "area": "lab-research-science",
+  "question": "What are your salary expectations for this position?"
+ },
+ {
+  "id": "f73b098027",
+  "area": "lab-research-science",
+  "question": "What drew you to this lab's research, and which project here interests you most?"
+ },
+ {
+  "id": "8718c86518",
+  "area": "chemical-engineering",
+  "question": "This site is about an hour from the nearest city. Would you be willing to relocate?"
+ },
+ {
+  "id": "456b0a1367",
+  "area": "aerospace-engineering",
+  "question": "What qualifications do you hope to have earned five years from now?"
+ },
+ {
+  "id": "a5e05e3452",
+  "area": "early-childhood-education",
+  "question": "What do you think is most important for families to know about their child's day?"
+ },
+ {
+  "id": "f7ac83ec24",
+  "area": "aerospace-engineering",
+  "question": "Tell me about your least successful project, what went wrong, and what you learned."
+ },
+ {
+  "id": "1ce07afde3",
+  "area": "lab-research-science",
+  "question": "If you found out that a labmate had used a reagent lot that expired last month on the samples you're about to analyze, how would you handle it?"
+ },
+ {
+  "id": "ca04b02a30",
+  "area": "industrial-manufacturing-engineering",
+  "question": "What are the Western Electric rules for spotting an out-of-control process on a control chart?"
+ },
+ {
+  "id": "83b9fff7f5",
+  "area": "mechanical-engineering",
+  "question": "How would you explain a design trade-off to a program manager with no engineering background?"
+ },
+ {
+  "id": "a41f7c7277",
+  "area": "clinical-research",
+  "question": "Suppose a participant tells you at a follow-up visit that they were hospitalized two weeks ago, but begs you not to tell the PI because they're afraid of being dropped from the study. How would you handle it?"
+ },
+ {
+  "id": "645b74bf69",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Tell me about a Lean or Six Sigma project you led and what it saved."
+ },
+ {
+  "id": "23eabfefca",
+  "area": "clinical-research",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "b8b2944d40",
+  "area": "social-science-research",
+  "question": "What's your ideal balance between independent analysis and team projects?"
+ },
+ {
+  "id": "b002c12388",
+  "area": "lab-research-science",
+  "question": "What do you look for in a PI or lab manager?"
+ },
+ {
+  "id": "e8bad3286b",
+  "area": "electrical-engineering",
+  "question": "How do you decide when a schematic is ready to go to layout?"
+ },
+ {
+  "id": "d1bf337471",
+  "area": "library-science",
+  "question": "Have you taught a library instruction session, and how did you assess what students learned?"
+ },
+ {
+  "id": "0352873776",
+  "area": "lab-research-science",
+  "question": "What would you do if you noticed an error in a report you had already submitted to QA?"
+ },
+ {
+  "id": "4feb716646",
+  "area": "library-science",
+  "question": "Describe a time you worked with a donor on transferring a collection."
+ },
+ {
+  "id": "50b4600790",
+  "area": "higher-education",
+  "question": "How do you see the balance between teaching, research and service?"
+ },
+ {
+  "id": "97f3759b16",
+  "area": "lab-research-science",
+  "question": "What would you do if your no-template control in a PCR came up positive the night before a deadline?"
+ },
+ {
+  "id": "39f65f237f",
+  "area": "electrical-engineering",
+  "question": "Are you comfortable being on call occasionally to support plant outages and commissioning?"
+ },
+ {
+  "id": "45766d9453",
+  "area": "social-science-research",
+  "question": "What are the main components of total survey error?"
+ },
+ {
+  "id": "1bf90a3fd6",
+  "area": "industrial-manufacturing-engineering",
+  "question": "What's the difference between a corrective action and a preventive action in a CAPA system?"
+ },
+ {
+  "id": "fe0fbf19ea",
+  "area": "aerospace-engineering",
+  "question": "If a mechanic on the flight line asked you to approve a repair that isn't covered by the structural repair manual, what would you do?"
+ },
+ {
+  "id": "c0bfb6418d",
+  "area": "library-science",
+  "question": "Tell me about a significant processing project. Did it finish on schedule?"
+ },
+ {
+  "id": "871c8a55fc",
+  "area": "electrical-engineering",
+  "question": "If you discovered after release that a component you had selected was going end-of-life, how would you handle it?"
+ },
+ {
+  "id": "965bcda3bc",
+  "area": "mechanical-engineering",
+  "question": "How do you handle a request to cut 20 percent of the weight from an assembly with no increase in budget?"
+ },
+ {
+  "id": "fc60075226",
+  "area": "industrial-manufacturing-engineering",
+  "question": "How many technicians and operators were on the line you supported?"
+ },
+ {
+  "id": "0f7b08ce10",
+  "area": "engineering-technicians-drafting",
+  "question": "What questions do you have for me about the team?"
+ },
+ {
+  "id": "aa1dbb90d8",
+  "area": "engineering-technicians-drafting",
+  "question": "What attracted you to technician work?"
+ },
+ {
+  "id": "2a9b84adae",
+  "area": "engineering-technicians-drafting",
+  "question": "If you were asked to skip lockout/tagout to save time on a quick adjustment, what would you do?"
+ },
+ {
+  "id": "c0ab9eba1a",
+  "area": "library-science",
+  "question": "If a police officer came to the desk asking which books a patron had checked out, what would you do?"
+ },
+ {
+  "id": "8982be1551",
+  "area": "higher-education",
+  "question": "If you were asked to teach a course outside your specialty with three weeks' notice, how would you prepare?"
+ },
+ {
+  "id": "436f1a1950",
+  "area": "mechanical-engineering",
+  "question": "Tell me about a time a peer criticized your work in a design review."
+ },
+ {
+  "id": "059b40f43d",
+  "area": "early-childhood-education",
+  "question": "What's the difference between a logical consequence and a punishment in positive guidance?"
+ },
+ {
+  "id": "f5e09faf46",
+  "area": "social-science-research",
+  "question": "Is there anything you'd like to ask us about the team's research agenda?"
+ },
+ {
+  "id": "e125d65abd",
+  "area": "environmental-science",
+  "question": "What do you think will be the biggest environmental issue for our clients over the next five years?"
+ },
+ {
+  "id": "4b850d2ba5",
+  "area": "higher-education",
+  "question": "Are you comfortable teaching evening or weekend sections?"
+ },
+ {
+  "id": "92af6f33c5",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Explain takt time and how it differs from cycle time."
+ },
+ {
+  "id": "6718a16b1f",
+  "area": "higher-education",
+  "question": "Suppose your midterm evaluations said your lectures move too fast. What would you change?"
+ },
+ {
+  "id": "ce3e5b07ca",
+  "area": "electrical-engineering",
+  "question": "The process team blames your new PID tuning for an oscillating tank level, but you suspect a sticking control valve. How would you settle it?"
+ },
+ {
+  "id": "07696e93c7",
+  "area": "library-science",
+  "question": "Which integrated library systems have you worked in?"
+ },
+ {
+  "id": "272423d138",
+  "area": "early-childhood-education",
+  "question": "Why is play considered essential to learning in early childhood?"
+ },
+ {
+  "id": "91fd68a18d",
+  "area": "psychology",
+  "question": "Compare the RTI model with the ability-achievement discrepancy model for identifying a specific learning disability."
+ },
+ {
+  "id": "0d1b76ff3e",
+  "area": "mechanical-engineering",
+  "question": "How would you design a shaft that carries a gear and a pulley? What loads and failure modes do you size it for?"
+ },
+ {
+  "id": "e68ab3b2de",
+  "area": "civil-engineering",
+  "question": "Your senior engineer is out of the office and the special inspector has just flagged a crack in a freshly stripped elevated slab. What's your first step?"
+ },
+ {
+  "id": "c2cd8409bd",
+  "area": "environmental-science",
+  "question": "Tell me about a time field results contradicted your conceptual site model."
+ },
+ {
+  "id": "72471b2c47",
+  "area": "aerospace-engineering",
+  "question": "Were you on a Design/Build/Fly, rocketry or CubeSat team in school?"
+ },
+ {
+  "id": "6fc24a05a3",
+  "area": "mechanical-engineering",
+  "question": "What kinds of engineering problems do you find most satisfying to work on?"
+ },
+ {
+  "id": "76dc483334",
+  "area": "lab-research-science",
+  "question": "Are you comfortable working with animal models and human-derived samples?"
+ },
+ {
+  "id": "e94005f370",
+  "area": "instructional-design-training",
+  "question": "Explain Kirkpatrick's four levels of evaluation."
+ },
+ {
+  "id": "34a96c8ec8",
+  "area": "environmental-science",
+  "question": "Explain how a DNAPL like TCE behaves differently from an LNAPL like gasoline in the subsurface."
+ },
+ {
+  "id": "c45e46b676",
+  "area": "civil-engineering",
+  "question": "What's the difference between dead load and live load, and why does ASCE 7 give them different load factors in the LRFD combinations?"
+ },
+ {
+  "id": "66b5a10b17",
+  "area": "mechanical-engineering",
+  "question": "When would you be able to start if we made you an offer?"
+ },
+ {
+  "id": "ad1518d1c1",
+  "area": "civil-engineering",
+  "question": "Which analysis and design software have you used, for example RISA, SAP2000, ETABS or Civil 3D?"
+ },
+ {
+  "id": "88d8a27883",
+  "area": "library-science",
+  "question": "A donor offers a collection that includes records with Social Security numbers and medical information. What would you do?"
+ },
+ {
+  "id": "45237f3a09",
+  "area": "early-childhood-education",
+  "question": "What drew you to our program's play-based curriculum?"
+ },
+ {
+  "id": "f7f8730ba3",
+  "area": "mechanical-engineering",
+  "question": "Talk about what you accomplished on a past engineering project and what your specific role was."
+ },
+ {
+  "id": "fc0cf020f1",
+  "area": "library-science",
+  "question": "How do you handle an upset patron at the reference desk?"
+ },
+ {
+  "id": "38614cd523",
+  "area": "engineering-technicians-drafting",
+  "question": "When do you use a section view instead of hidden lines, and how is a full section called out on the drawing?"
+ },
+ {
+  "id": "3468bea568",
+  "area": "chemical-engineering",
+  "question": "Imagine production wants to push throughput 10 percent above nameplate capacity. How would you evaluate whether that's safe?"
+ },
+ {
+  "id": "cad372a605",
+  "area": "mechanical-engineering",
+  "question": "Explain what a fatigue endurance limit is. Do aluminum alloys have one?"
+ },
+ {
+  "id": "bda4b4eed8",
+  "area": "chemical-engineering",
+  "question": "What's the difference between a CSTR and a plug flow reactor, and which gives higher conversion for a positive-order reaction at the same volume?"
+ },
+ {
+  "id": "f8451a85e0",
+  "area": "early-childhood-education",
+  "question": "If you were documenting a four-year-old's development for their portfolio, which developmental domains would you make sure to observe?"
+ },
+ {
+  "id": "7731a50262",
+  "area": "higher-education",
+  "question": "How would you design a rubric for a semester research paper in an introductory course?"
+ },
+ {
+  "id": "5eb3108bf8",
+  "area": "clinical-research",
+  "question": "What's the difference between source data verification and source data review?"
+ },
+ {
+  "id": "70072e28e6",
+  "area": "instructional-design-training",
+  "question": "How would you handle a participant who openly challenges the content in front of the group?"
+ },
+ {
+  "id": "70d0e1024a",
+  "area": "mechanical-engineering",
+  "question": "How do you work best: independently, with frequent in-person check-ins, or with a remote team?"
+ },
+ {
+  "id": "ab65c1e56b",
+  "area": "architecture",
+  "question": "If you realized that a detail you had issued in the CD set conflicted with the structural drawings, how would you handle it?"
+ },
+ {
+  "id": "8bb28a735f",
+  "area": "architecture",
+  "question": "Suppose the building official rejects your egress layout at plan review a week before the permit deadline. What would you do?"
+ },
+ {
+  "id": "3bb8018e99",
+  "area": "higher-education",
+  "question": "What is Universal Design for Learning, and how does it apply to a college course?"
+ },
+ {
+  "id": "663e73342c",
+  "area": "higher-education",
+  "question": "What active learning techniques work in a 200-person lecture hall?"
+ },
+ {
+  "id": "f22ccb017a",
+  "area": "lab-research-science",
+  "question": "How many samples per week was your last lab processing?"
+ },
+ {
+  "id": "856e18118d",
+  "area": "library-science",
+  "question": "What do you see as the biggest challenge facing libraries over the next five years?"
+ },
+ {
+  "id": "e18220d8ba",
+  "area": "psychology",
+  "question": "If a research participant became distressed halfway through a study session, what would you do?"
+ },
+ {
+  "id": "d902abb578",
+  "area": "early-childhood-education",
+  "question": "Which assessment tools have you used, such as Teaching Strategies GOLD or the DRDP?"
+ },
+ {
+  "id": "40db1942a7",
+  "area": "civil-engineering",
+  "question": "Have you passed the FE exam?"
+ },
+ {
+  "id": "5a77d68e60",
+  "area": "higher-education",
+  "question": "What does the research on retrieval practice and spacing suggest about how to structure quizzes and exams?"
+ },
+ {
+  "id": "3445ca1aea",
+  "area": "clinical-research",
+  "question": "Tell me about a time you caught a protocol deviation and what corrective action followed."
+ },
+ {
+  "id": "2c1713df17",
+  "area": "clinical-research",
+  "question": "The sponsor's CRA and your PI give you conflicting instructions on how to record a lab value. What would you do?"
+ },
+ {
+  "id": "af97eafb69",
+  "area": "environmental-science",
+  "question": "Describe a time you had to explain technical findings to a non-technical client or community group."
+ },
+ {
+  "id": "d7633b25c0",
+  "area": "lab-research-science",
+  "question": "What are the core principles of Good Laboratory Practice, and what does an auditor expect to see in a lab notebook?"
+ },
+ {
+  "id": "7d05a81476",
+  "area": "social-science-research",
+  "question": "Explain the parallel trends assumption in a difference-in-differences design and how you'd check it."
+ },
+ {
+  "id": "03d42dc17d",
+  "area": "library-science",
+  "question": "What's your experience with OCLC, WebDewey and LCSH?"
+ },
+ {
+  "id": "a9cc7342c0",
+  "area": "aerospace-engineering",
+  "question": "Write out the Tsiolkovsky rocket equation and explain what specific impulse means."
+ },
+ {
+  "id": "644b1556a2",
+  "area": "environmental-science",
+  "question": "What is a recognized environmental condition under ASTM E1527-21?"
+ },
+ {
+  "id": "3915e6a586",
+  "area": "higher-education",
+  "question": "How would you adapt this course if half your students were non-majors with weak math preparation?"
+ },
+ {
+  "id": "74840c882d",
+  "area": "aerospace-engineering",
+  "question": "What thrust level did that engine reach in the hot-fire tests?"
+ },
+ {
+  "id": "2b0ff8f508",
+  "area": "lab-research-science",
+  "question": "Do you prefer bench work, or are you hoping to move toward data analysis over time?"
+ },
+ {
+  "id": "9b81b82d33",
+  "area": "architecture",
+  "question": "Which project types would you most like to work on: healthcare, housing, education or something else?"
+ },
+ {
+  "id": "c67ce78e49",
+  "area": "library-science",
+  "question": "What does Section 108 of U.S. copyright law allow libraries and archives to do?"
+ },
+ {
+  "id": "9c50b99fa0",
+  "area": "civil-engineering",
+  "question": "Suppose you have a cantilever retaining wall holding back 12 feet of granular backfill. What failure modes do you check, and how does active earth pressure enter the design?"
+ },
+ {
+  "id": "98239d7e64",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Long term, do you see yourself more on the quality side or the production engineering side?"
+ },
+ {
+  "id": "0736d9c525",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Suppose a line has four stations with task times of 40, 55, 35 and 50 seconds. Which station is the bottleneck, and what's the balance efficiency based on the bottleneck cycle time?"
+ },
+ {
+  "id": "bd3e20fd41",
+  "area": "electrical-engineering",
+  "question": "What turned out to be the root cause of that nuisance tripping you mentioned?"
+ },
+ {
+  "id": "19badb5c28",
+  "area": "environmental-science",
+  "question": "How do you handle a client who asks you to leave a finding out of a report?"
+ },
+ {
+  "id": "795cde3adb",
+  "area": "engineering-technicians-drafting",
+  "question": "Which CAD software are you most skilled in, and how have you used its advanced features?"
+ },
+ {
+  "id": "199de9b04c",
+  "area": "civil-engineering",
+  "question": "Under ACI 318, what does it mean for a reinforced concrete section to be tension-controlled, and why does the code allow a higher strength reduction factor for it?"
+ },
+ {
+  "id": "80cc33dabb",
+  "area": "chemical-engineering",
+  "question": "What would you like to ask us about the site or the team?"
+ },
+ {
+  "id": "a906e2898a",
+  "area": "clinical-research",
+  "question": "Why do you want to work at a site rather than for a sponsor or CRO?"
+ },
+ {
+  "id": "16286a603a",
+  "area": "k12-teaching",
+  "question": "What role should diversity, equity and inclusion play in your classroom?"
+ },
+ {
+  "id": "ecfec47a6f",
+  "area": "k12-teaching",
+  "question": "Why did you decide to become a teacher?"
+ },
+ {
+  "id": "5b63da18ea",
+  "area": "electrical-engineering",
+  "question": "Which PLC platforms have you programmed, such as Allen-Bradley ControlLogix or Siemens S7?"
+ },
+ {
+  "id": "3faa0aad0e",
+  "area": "mechanical-engineering",
+  "question": "Imagine manufacturing tells you the tolerance you specified can't be held on their equipment. How would you respond?"
+ },
+ {
+  "id": "f6adb99619",
+  "area": "electrical-engineering",
+  "question": "Imagine you're asked to cut the BOM cost by 15 percent without losing any features. Where would you start?"
+ },
+ {
+  "id": "69b36a09fa",
+  "area": "chemical-engineering",
+  "question": "What salary range are you targeting?"
+ },
+ {
+  "id": "e20b1b933f",
+  "area": "architecture",
+  "question": "How would you design a building envelope to reduce thermal bridging at slab edges and balconies?"
+ },
+ {
+  "id": "836f838573",
+  "area": "clinical-research",
+  "question": "What phase were the trials you supported?"
+ },
+ {
+  "id": "9f4a1c59eb",
+  "area": "aerospace-engineering",
+  "question": "What are your salary expectations for this position?"
+ },
+ {
+  "id": "67c927c770",
+  "area": "architecture",
+  "question": "Would you rather focus on design or move toward project management over time?"
+ },
+ {
+  "id": "a463274ce1",
+  "area": "social-science-research",
+  "question": "What would you do if a client wanted you to report only the model specifications that supported their preferred policy?"
+ },
+ {
+  "id": "ad46555a27",
+  "area": "instructional-design-training",
+  "question": "Do you prefer facilitating live sessions or building self-paced content?"
+ },
+ {
+  "id": "6f63a22602",
+  "area": "k12-teaching",
+  "question": "How did your students do on the state assessment the year you taught eighth grade?"
+ },
+ {
+  "id": "087d39bac6",
+  "area": "architecture",
+  "question": "Tell me about a time you had to modify a design in the middle of a project."
+ },
+ {
+  "id": "b1f8c6b0ce",
+  "area": "k12-teaching",
+  "question": "Walk me through the gradual release of responsibility model, from 'I do' to 'you do.'"
+ },
+ {
+  "id": "7d892b1d07",
+  "area": "electrical-engineering",
+  "question": "In a balanced wye-connected three-phase system, how are line and phase voltage related, and how do you calculate real power?"
+ },
+ {
+  "id": "4a1060971b",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Suppose a supplier's parts are all in spec but your assembly still fails. What would you look at?"
+ },
+ {
+  "id": "c95bf4ed73",
+  "area": "lab-research-science",
+  "question": "Which molecular biology techniques have you performed independently, without supervision?"
+ },
+ {
+  "id": "cf606c3719",
+  "area": "architecture",
+  "question": "During a site observation you notice window flashing installed in a way that will trap water. What's your next step?"
+ },
+ {
+  "id": "1690741e2c",
+  "area": "engineering-technicians-drafting",
+  "question": "What is lockout/tagout, and when is it required before working on equipment?"
+ },
+ {
+  "id": "c2a494f28c",
+  "area": "electrical-engineering",
+  "question": "Are you open to relocating to our manufacturing site?"
+ },
+ {
+  "id": "6716346127",
+  "area": "mechanical-engineering",
+  "question": "If you learned that a supplier had substituted a different material grade without telling anyone, how would you handle it?"
+ },
+ {
+  "id": "533aa772be",
+  "area": "early-childhood-education",
+  "question": "If a child in your room is just learning English and seems withdrawn, how would you support them?"
+ },
+ {
+  "id": "70c5a0d5ab",
+  "area": "k12-teaching",
+  "question": "What classroom data did you collect during student teaching, and how did you use it?"
+ },
+ {
+  "id": "9230a4b3c3",
+  "area": "architecture",
+  "question": "What would you do if a client wanted to add a floor late in design development but keep the budget the same?"
+ },
+ {
+  "id": "c0285f14fa",
+  "area": "architecture",
+  "question": "Imagine the contractor proposes a substitution for the specified curtain wall system. How would you evaluate it?"
+ },
+ {
+  "id": "6c3e1dbe41",
+  "area": "instructional-design-training",
+  "question": "How do you keep participants engaged in a three-hour virtual training?"
+ },
+ {
+  "id": "3a7623987d",
+  "area": "social-science-research",
+  "question": "Tell me about a time your analysis changed a decision."
+ },
+ {
+  "id": "6996fc298f",
+  "area": "electrical-engineering",
+  "question": "How would you design an anti-aliasing filter for a signal going into an ADC sampled at 1 kHz?"
+ },
+ {
+  "id": "34f78cdbd8",
+  "area": "instructional-design-training",
+  "question": "What's the difference between ADDIE and SAM, and when is SAM the better fit?"
+ },
+ {
+  "id": "dcb7a01e91",
+  "area": "psychology",
+  "question": "If you found out that a former client had started going to your gym, how would you handle the boundary issues?"
+ },
+ {
+  "id": "fbde9c0db2",
+  "area": "chemical-engineering",
+  "question": "What would you do if continuous emissions monitoring showed a stack was about to exceed its permit limit?"
+ },
+ {
+  "id": "92f50c92e3",
+  "area": "civil-engineering",
+  "question": "Walk me through a set of calculations you prepared and how you checked them against the governing code."
+ },
+ {
+  "id": "3524d9b421",
+  "area": "engineering-technicians-drafting",
+  "question": "Tell me about a time you had to learn new software quickly for a project."
+ },
+ {
+  "id": "59a63edd8d",
+  "area": "instructional-design-training",
+  "question": "What questions do you have about our L&D team?"
+ },
+ {
+  "id": "1ea5c9e18d",
+  "area": "environmental-science",
+  "question": "Tell me about yourself and your background in environmental science."
+ },
+ {
+  "id": "849bdb4f91",
+  "area": "electrical-engineering",
+  "question": "Are you authorized to work in the US, and will you now or in the future require visa sponsorship?"
+ },
+ {
+  "id": "c5c39457b4",
+  "area": "aerospace-engineering",
+  "question": "What do you think is the most important trend in aerospace right now: sustainable aviation, advanced air mobility, or something else?"
+ },
+ {
+  "id": "b093be92d0",
+  "area": "engineering-technicians-drafting",
+  "question": "Suppose a test fixture gives readings that don't match the expected values. How would you troubleshoot it?"
+ },
+ {
+  "id": "fdf0a64b2f",
+  "area": "civil-engineering",
+  "question": "How do you handle it when the architect's floor plan leaves no room for the shear walls the building needs?"
+ },
+ {
+  "id": "8e007f1559",
+  "area": "aerospace-engineering",
+  "question": "What first got you interested in aerospace?"
+ },
+ {
+  "id": "69f568aa00",
+  "area": "library-science",
+  "question": "What first sparked your interest in library and archives work?"
+ },
+ {
+  "id": "d2d86b14c7",
+  "area": "higher-education",
+  "question": "Explain Bloom's revised taxonomy and how it's used to write measurable learning outcomes."
+ },
+ {
+  "id": "68bf5ed709",
+  "area": "architecture",
+  "question": "What's the difference between a submittal, a shop drawing and an RFI during construction?"
+ },
+ {
+  "id": "d72dea3f14",
+  "area": "social-science-research",
+  "question": "What would you do if a senior colleague challenged your methodology the day before the report was due?"
+ },
+ {
+  "id": "2a651b52cc",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Are you comfortable spending most of your day on the shop floor rather than at a desk?"
+ },
+ {
+  "id": "df7ef81a5b",
+  "area": "instructional-design-training",
+  "question": "Suppose completion rates for a required module dropped to 40 percent. How would you investigate?"
+ },
+ {
+  "id": "504dddc7e5",
+  "area": "k12-teaching",
+  "question": "What are some evidence-based scaffolds for English learners at an emerging proficiency level?"
+ },
+ {
+  "id": "1aa4b5ef28",
+  "area": "clinical-research",
+  "question": "How many studies were you coordinating at once in your last role?"
+ },
+ {
+  "id": "a2c7b33b76",
+  "area": "environmental-science",
+  "question": "What are the three parameters used to delineate a wetland under the Army Corps of Engineers manual?"
+ },
+ {
+  "id": "163f365115",
+  "area": "instructional-design-training",
+  "question": "Which piece in your portfolio best shows your design process?"
+ },
+ {
+  "id": "e6765dd0a8",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Tell me about a time you persuaded people to adopt an idea you believed in."
+ },
+ {
+  "id": "e6f573dbae",
+  "area": "social-science-research",
+  "question": "How do you account for seasonality when comparing monthly retail sales figures?"
+ },
+ {
+  "id": "7c4318a276",
+  "area": "instructional-design-training",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "34fc0dedd7",
+  "area": "civil-engineering",
+  "question": "Describe a situation where you had to explain a design decision to a client or a member of the public who disagreed with it."
+ },
+ {
+  "id": "2c5e330713",
+  "area": "mechanical-engineering",
+  "question": "What's the difference between yield strength and ultimate tensile strength, and which one do you normally design a static part to?"
+ },
+ {
+  "id": "954a901bac",
+  "area": "clinical-research",
+  "question": "Are you able to come in early for fasting pharmacokinetic draws that start at 6 a.m.?"
+ },
+ {
+  "id": "c8ca7d551b",
+  "area": "social-science-research",
+  "question": "How would you design a sampling plan for a statewide survey of small business owners when no complete list of them exists?"
+ },
+ {
+  "id": "71d39c2ab0",
+  "area": "engineering-technicians-drafting",
+  "question": "Would you be comfortable working in the lab or on the shop floor part of the time?"
+ },
+ {
+  "id": "4692e105f4",
+  "area": "industrial-manufacturing-engineering",
+  "question": "A customer complains about dimensional variation on a part that passed final inspection. How would you investigate?"
+ },
+ {
+  "id": "c3fb5a0321",
+  "area": "early-childhood-education",
+  "question": "What's the difference between an anecdotal record and a running record?"
+ },
+ {
+  "id": "23d0415c7b",
+  "area": "instructional-design-training",
+  "question": "What questions does a performance analysis ask to determine whether training is the right solution?"
+ },
+ {
+  "id": "2df11c55fc",
+  "area": "k12-teaching",
+  "question": "If a paraprofessional with fifteen years of experience disagreed with how you run your room, how would you handle it?"
+ },
+ {
+  "id": "bbb06596bd",
+  "area": "mechanical-engineering",
+  "question": "In GD&T, what does maximum material condition mean, and where does bonus tolerance come from?"
+ },
+ {
+  "id": "da1d0ad6b4",
+  "area": "engineering-technicians-drafting",
+  "question": "If you noticed after a drawing was issued that you had used an outdated title block and revision, what would you do?"
+ },
+ {
+  "id": "862629abbf",
+  "area": "psychology",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "20d2d503e1",
+  "area": "instructional-design-training",
+  "question": "How would you write a measurable learning objective for a customer service course?"
+ },
+ {
+  "id": "d714a5eb71",
+  "area": "library-science",
+  "question": "What would you do if a story time book fell flat halfway through?"
+ },
+ {
+  "id": "1035a65a8a",
+  "area": "environmental-science",
+  "question": "Why environmental consulting rather than working for a regulatory agency?"
+ },
+ {
+  "id": "25e4356974",
+  "area": "aerospace-engineering",
+  "question": "Would you be open to spending several weeks at a remote test site during test campaigns?"
+ },
+ {
+  "id": "1713330a20",
+  "area": "social-science-research",
+  "question": "What makes a good instrumental variable?"
+ },
+ {
+  "id": "22f1adc240",
+  "area": "aerospace-engineering",
+  "question": "A supplier says they can't hold the drawing tolerance on a turbine blade root. What's your next move?"
+ },
+ {
+  "id": "62d4c3dca2",
+  "area": "aerospace-engineering",
+  "question": "What's the difference between subsonic and supersonic flow, and why does the diverging section of a converging-diverging nozzle accelerate supersonic flow?"
+ },
+ {
+  "id": "b72ea3a5fc",
+  "area": "k12-teaching",
+  "question": "How would you design a unit using backward design?"
+ },
+ {
+  "id": "b619a4c2c7",
+  "area": "higher-education",
+  "question": "What is constructive alignment in course design?"
+ },
+ {
+  "id": "f2b7be459b",
+  "area": "instructional-design-training",
+  "question": "What results did your last training program show at Kirkpatrick Level 3 or 4?"
+ },
+ {
+  "id": "8d98ecf385",
+  "area": "environmental-science",
+  "question": "If a risk assessment gives you a hazard quotient of 3 for one contaminant, what does that tell you, and what doesn't it tell you?"
+ },
+ {
+  "id": "f4a782847e",
+  "area": "lab-research-science",
+  "question": "What came of your thesis project? Did it lead to a publication or a poster?"
+ },
+ {
+  "id": "0a130d385b",
+  "area": "psychology",
+  "question": "If a student earns a standard score of 70 on a test with a mean of 100 and a standard deviation of 15, roughly what percentile is that?"
+ },
+ {
+  "id": "4a0b9e24f3",
+  "area": "mechanical-engineering",
+  "question": "What's the Biot number, and how does it tell you whether a lumped-capacitance model is valid for a transient heat transfer problem?"
+ },
+ {
+  "id": "597e65f5ef",
+  "area": "clinical-research",
+  "question": "What are your short-term and long-term goals in clinical research?"
+ },
+ {
+  "id": "539921c276",
+  "area": "early-childhood-education",
+  "question": "If a parent told you their child said a classmate hit them yesterday, how would you respond?"
+ },
+ {
+  "id": "85f34ffbdb",
+  "area": "civil-engineering",
+  "question": "What are your salary expectations for this role?"
+ },
+ {
+  "id": "a24d75febf",
+  "area": "k12-teaching",
+  "question": "A student tells you something that makes you suspect abuse at home. What do you do?"
+ },
+ {
+  "id": "fab1883764",
+  "area": "early-childhood-education",
+  "question": "Are you available for the early shift that opens at 6:30 a.m.?"
+ },
+ {
+  "id": "d46a657c76",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Which ERP or MES systems have you worked in?"
+ },
+ {
+  "id": "8b4ca23d18",
+  "area": "clinical-research",
+  "question": "Have you consented participants yourself? Walk me through how that went."
+ },
+ {
+  "id": "d179b474c7",
+  "area": "aerospace-engineering",
+  "question": "What would you do if a test article cracked at 80 percent of limit load during a static test?"
+ },
+ {
+  "id": "15199edbd6",
+  "area": "instructional-design-training",
+  "question": "Which learning theories or design philosophies guide your work?"
+ },
+ {
+  "id": "16fd4e973a",
+  "area": "instructional-design-training",
+  "question": "Walk me through the phases of the ADDIE model."
+ },
+ {
+  "id": "f75ff9473f",
+  "area": "instructional-design-training",
+  "question": "Which authoring tools have you used, such as Storyline, Rise or Captivate, and how proficient are you in each?"
+ },
+ {
+  "id": "4a88501d3a",
+  "area": "environmental-science",
+  "question": "Under NEPA, when does a project need an Environmental Impact Statement rather than an Environmental Assessment?"
+ },
+ {
+  "id": "93d8816719",
+  "area": "higher-education",
+  "question": "How do you handle a student who dominates discussion section?"
+ },
+ {
+  "id": "cc9c8ac516",
+  "area": "clinical-research",
+  "question": "Did the site meet its enrollment target on the last study you worked on?"
+ },
+ {
+  "id": "cbe6bf1e3d",
+  "area": "early-childhood-education",
+  "question": "Tell me about a time you worked with a family to address a child's challenging behavior."
+ },
+ {
+  "id": "6cfcd25fbf",
+  "area": "environmental-science",
+  "question": "This position involves about 40 percent travel. Does that work for you?"
+ },
+ {
+  "id": "910849a612",
+  "area": "electrical-engineering",
+  "question": "Do you plan to pursue a PE license, or is that not important for the path you want?"
+ },
+ {
+  "id": "961c9375bb",
+  "area": "engineering-technicians-drafting",
+  "question": "How many years have you been using AutoCAD?"
+ },
+ {
+  "id": "6896d1b453",
+  "area": "aerospace-engineering",
+  "question": "Tell me about your experience designing and testing an aerospace system or component."
+ },
+ {
+  "id": "595d06c6ea",
+  "area": "engineering-technicians-drafting",
+  "question": "Tell me about a piece of test equipment you calibrated or repaired and how you found the problem."
+ },
+ {
+  "id": "76265fbc08",
+  "area": "environmental-science",
+  "question": "Are you comfortable doing field work in all weather, including long days at remote sites?"
+ },
+ {
+  "id": "45a0c57bb6",
+  "area": "social-science-research",
+  "question": "Do you prefer applied policy work or more methods-driven academic research?"
+ },
+ {
+  "id": "1fa0b2e5b6",
+  "area": "higher-education",
+  "question": "What is your teaching philosophy?"
+ },
+ {
+  "id": "7b5a95ce76",
+  "area": "higher-education",
+  "question": "How big were the sections you led?"
+ },
+ {
+  "id": "0ef4da890f",
+  "area": "clinical-research",
+  "question": "What does ALCOA stand for, and why does it matter for source documents?"
+ },
+ {
+  "id": "928b18d46d",
+  "area": "k12-teaching",
+  "question": "Are you available to start in early August for new-teacher orientation?"
+ },
+ {
+  "id": "eaa39b8245",
+  "area": "early-childhood-education",
+  "question": "How many children were in your last classroom, and what was the staff-to-child ratio?"
+ },
+ {
+  "id": "926f17e5c8",
+  "area": "architecture",
+  "question": "What role do you think sustainability should play in every project, regardless of the client's goals?"
+ },
+ {
+  "id": "7eb9b47056",
+  "area": "mechanical-engineering",
+  "question": "What was the final cost reduction on that bracket redesign?"
+ },
+ {
+  "id": "e7e3850276",
+  "area": "electrical-engineering",
+  "question": "State Thevenin's theorem and explain how you'd find the Thevenin equivalent of a circuit that contains a dependent source."
+ },
+ {
+  "id": "22a2483637",
+  "area": "chemical-engineering",
+  "question": "How would you size a shell-and-tube heat exchanger given the duty and the inlet and outlet temperatures of both streams?"
+ },
+ {
+  "id": "93c555f7e6",
+  "area": "social-science-research",
+  "question": "Have you ever designed a questionnaire from scratch?"
+ },
+ {
+  "id": "dbf7eae8b9",
+  "area": "architecture",
+  "question": "Under the IBC, what's the difference between a fire wall, a fire barrier and a fire partition?"
+ },
+ {
+  "id": "422e981750",
+  "area": "chemical-engineering",
+  "question": "If you found that a management-of-change review had been skipped on a piping modification, how would you handle it?"
+ },
+ {
+  "id": "86881ab8a2",
+  "area": "aerospace-engineering",
+  "question": "Which simulation and modeling tools have you used, such as ANSYS, NASTRAN, Fluent or MATLAB/Simulink?"
+ },
+ {
+  "id": "9a1fab76c1",
+  "area": "environmental-science",
+  "question": "Which GIS or environmental data management tools have you used on real projects?"
+ },
+ {
+  "id": "3d07151f3e",
+  "area": "chemical-engineering",
+  "question": "Tell me about a process you optimized and how you measured the improvement."
+ },
+ {
+  "id": "24883b7d2d",
+  "area": "industrial-manufacturing-engineering",
+  "question": "In your opinion, are Six Sigma belt certifications worth the time they take?"
+ },
+ {
+  "id": "afd46e2edc",
+  "area": "k12-teaching",
+  "question": "Imagine you learn that a student's IEP accommodations aren't being provided in another teacher's class. What would you do?"
+ },
+ {
+  "id": "af8a18d00d",
+  "area": "environmental-science",
+  "question": "What would you do if a soil sample came back above the cleanup standard but its field duplicate was non-detect?"
+ },
+ {
+  "id": "e2e69fd798",
+  "area": "industrial-manufacturing-engineering",
+  "question": "What would you do if scrap on a CNC cell suddenly jumped from 2 percent to 9 percent?"
+ },
+ {
+  "id": "cb44f2f984",
+  "area": "mechanical-engineering",
+  "question": "If a senior engineer approved a design you believed was unsafe, what would you do?"
+ },
+ {
+  "id": "ceeb520ca5",
+  "area": "engineering-technicians-drafting",
+  "question": "What's the difference between model space and paper space in AutoCAD?"
+ },
+ {
+  "id": "7a78c091c8",
+  "area": "mechanical-engineering",
+  "question": "Would you be willing to travel to supplier and customer sites up to 25 percent of the time?"
+ },
+ {
+  "id": "c745795a29",
+  "area": "psychology",
+  "question": "Do you plan to pursue licensure in this state, and when do you expect to sit for the EPPP?"
+ },
+ {
+  "id": "e7f6d75a37",
+  "area": "mechanical-engineering",
+  "question": "Walk me through a tolerance stack-up you did on a recent project."
+ },
+ {
+  "id": "7907046adb",
+  "area": "engineering-technicians-drafting",
+  "question": "What does the datum reference frame in a GD&T feature control frame tell the machinist and the inspector?"
+ },
+ {
+  "id": "c61b0ff225",
+  "area": "chemical-engineering",
+  "question": "How long was the turnaround you supported, and what was your part in it?"
+ },
+ {
+  "id": "961aac533b",
+  "area": "mechanical-engineering",
+  "question": "How many parts have you taken from concept through production release?"
+ },
+ {
+  "id": "5ce32a9eec",
+  "area": "k12-teaching",
+  "question": "Should students with disabilities spend as much time as possible in general education classrooms?"
+ },
+ {
+  "id": "7ae8145e34",
+  "area": "electrical-engineering",
+  "question": "How many layers was the most complex PCB on your resume?"
+ },
+ {
+  "id": "6c366b1b8f",
+  "area": "engineering-technicians-drafting",
+  "question": "What hourly rate or salary are you looking for?"
+ },
+ {
+  "id": "5bb8ada343",
+  "area": "electrical-engineering",
+  "question": "What does phase margin tell you about a feedback loop, and how do you read it off a Bode plot?"
+ },
+ {
+  "id": "235eb53e86",
+  "area": "k12-teaching",
+  "question": "What would you do if you suspected a student was being bullied online?"
+ },
+ {
+  "id": "f0471429f0",
+  "area": "k12-teaching",
+  "question": "Do you hold a current teaching credential in this state, and in which subject areas?"
+ },
+ {
+  "id": "a0d25f2f94",
+  "area": "electrical-engineering",
+  "question": "Tell me about a board you designed from schematic through bring-up."
+ },
+ {
+  "id": "6e99e40c92",
+  "area": "mechanical-engineering",
+  "question": "Suppose a bolted joint keeps loosening under vibration. What's physically happening, and which design changes address it?"
+ },
+ {
+  "id": "b86b20c24e",
+  "area": "architecture",
+  "question": "How many ARE divisions have you passed so far?"
+ },
+ {
+  "id": "a51ef3fd08",
+  "area": "library-science",
+  "question": "What is a finding aid, and what roles do DACS and EAD play in creating one?"
+ },
+ {
+  "id": "fa6770c0ef",
+  "area": "mechanical-engineering",
+  "question": "What new engineering skill have you developed or sharpened over the past year?"
+ },
+ {
+  "id": "96316257c4",
+  "area": "social-science-research",
+  "question": "When could you start, and how much notice do you need to give?"
+ },
+ {
+  "id": "6f807cf1d0",
+  "area": "chemical-engineering",
+  "question": "Write a mass balance for a steady-state mixer with two inlet streams and one outlet. What are the unknowns, and how many independent equations do you have?"
+ },
+ {
+  "id": "d002681f03",
+  "area": "instructional-design-training",
+  "question": "What are the core principles of adult learning, or andragogy?"
+ },
+ {
+  "id": "f1f2526212",
+  "area": "electrical-engineering",
+  "question": "Suppose your design fails radiated emissions testing at 150 MHz a week before certification. How would you approach it?"
+ },
+ {
+  "id": "6efdff048f",
+  "area": "mechanical-engineering",
+  "question": "Do you prefer working mostly in CAD, or splitting your time between the desk and the lab or shop floor?"
+ },
+ {
+  "id": "c59f4ceb48",
+  "area": "psychology",
+  "question": "What supervision style works best for you?"
+ },
+ {
+  "id": "74b0a990bb",
+  "area": "industrial-manufacturing-engineering",
+  "question": "Tell me about a time you solved a manufacturing problem using root cause analysis."
+ },
+ {
+  "id": "741dd6b7a4",
+  "area": "clinical-research",
+  "question": "Imagine you're on a monitoring visit and the coordinator can't produce source documents for three visits. How would you handle it?"
+ }
+]

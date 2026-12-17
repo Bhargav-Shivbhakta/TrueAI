@@ -54,11 +54,114 @@ unresponsive…", quality-inspection "Suppose you find a critical defect… Walk
 The knowledge questions ask questions; they don't give answers. So for each one I checked that the premise the
 question relies on is true (numbers, rules, thresholds).
 
-FACTS_TABLE
+**Fact errors found: 0.** Every premise checked is correct. 70 checks in all, at least 4 per file.
+
+| File | Question premise | Source | Result |
+|---|---|---|---|
+| physicians-residency | Current sepsis guidelines advise against qSOFA alone as a screen | SSC 2021 guideline (PMC8486643), Rec. 2: "recommend against using qSOFA compared to SIRS, NEWS, or MEWS as a single screening tool" | Correct |
+| physicians-residency | Capacity has four elements | AMA Journal of Ethics 2008: choice, understanding, appreciation, reasoning | Correct |
+| physicians-residency | I-PASS structure | AHRQ TeamSTEPPS I-PASS tool: Illness severity, Patient summary, Action list, Situation awareness, Synthesis | Correct |
+| physicians-residency | NNT is calculated from ARR, and RRR differs from ARR | UCI library EBM sheet: NNT = 1/ARR; RRR = ARR/CER | Correct |
+| nursing | Five rights of delegation; some tasks can't be delegated | mass.gov Five Rights (task, circumstances, person, direction/communication, supervision/evaluation); assessment and nursing judgment stay with the licensed nurse | Correct |
+| nursing | C. diff needs contact precautions, and alcohol rub isn't enough | CDC C. diff clinical overview: gloves and gown; "hand sanitizer doesn't kill C. diff" | Correct |
+| nursing | Mobitz II is more concerning than Mobitz I | MSD Manual: Mobitz II has a constant PR, is infranodal, and can progress suddenly to complete block | Correct |
+| nursing | VT with a pulse and pulseless VT are treated differently | AHA 2025 tachycardia-with-pulse algorithm (unstable → synchronized cardioversion); pulseless VT goes to the arrest algorithm (defibrillation) | Correct |
+| nursing | LPN IV scope depends on the state | BLS OOH LPN: "in some states, LPNs with proper training may… start IV drips" | Correct |
+| pharmacy | Common antibiotics raise INR on warfarin | UCSD anticoagulation guide: SMX-TMP, metronidazole, fluoroquinolones, doxycycline | Correct |
+| pharmacy | IV-to-oral conversion and de-escalation after cultures are stewardship interventions | CDC Hospital Core Elements PDF: IV-to-PO, antibiotic time-outs, de-escalation | Correct |
+| pharmacy | Sig codes prn, bid, ac (NR = no refills) | Minnesota Board of Pharmacy abbreviation list: ac = before meals, bid = twice daily, prn = as needed | Correct |
+| pharmacy | CHA2DS2-VASc guides the anticoagulation decision | 2023 ACC/AHA/ACCP/HRS AF guideline (PMC11104284) defines and uses the score | Correct |
+| physical-occupational-therapy | Posterior THA precautions | Mass Eye and Ear / Harvard hip precautions page: no flexion past 90°, no adduction past midline, no internal rotation | Correct |
+| physical-occupational-therapy | Medicare covers skilled maintenance therapy | CMS Jimmo settlement page: covered when a therapist's skills are needed to maintain or slow decline | Correct |
+| physical-occupational-therapy | Assistants can't do the initial evaluation or change the plan of care | WebPT summary of Medicare rules | Correct |
+| physical-occupational-therapy | Standardized fall-risk tests exist (STEADI) | CDC STEADI 4-Stage Balance Test PDF | Correct |
+| dental | Spore testing frequency | CDC dental sterilization monitoring: at least weekly, plus every implant load | Correct |
+| dental | Current AHA prophylaxis list | ADA antibiotic prophylaxis page (AHA 2021 kept the 2007 categories) | Correct |
+| dental | A single most common chairside emergency | Dimensions of Dental Hygiene: syncope, more than 50% of emergencies | Correct |
+| dental | 2017 AAP/EFP uses stages and grades | AAP press release: Stages I–IV, Grades A–C | Correct |
+| clinical-lab-imaging | CLSI order of draw exists, and it matters because of additive carryover | CLSI blog | Correct |
+| clinical-lab-imaging | Some Westgard rules are warnings and others reject | westgard.com: 1-2s warning; 1-3s, 2-2s, R-4s, 4-1s, 10x reject | Correct |
+| clinical-lab-imaging | Hemolysis falsely raises K, so recollect | AHRQ PSNet "Hemolysis Holdup" | Correct |
+| clinical-lab-imaging | Doppler angle should be ≤60° | Radiopaedia: above 60°, velocity error of 20–30% | Correct |
+| clinical-lab-imaging | ACR defines four MR zones with screening before entry | mriquestions.com summary of the ACR zones (the ACR PDF itself failed to load) | Correct |
+| emergency-medical-services | START tags walkers Minor and RR >30 Immediate (so the 34/min patient is red) | CHEMM START text (walking = Minor/Green; RR 30 is the cutoff) and WikEM (RR >30 → Immediate) | Correct |
+| emergency-medical-services | High-quality CPR components | AHA "What is CPR": 100–120/min, 2–2.4 in, minimize interruptions, avoid excessive ventilation | Correct |
+| emergency-medical-services | Rough handling of a severely hypothermic patient is dangerous | MSD Manual: "gentle handling also reduces the risk of precipitating ventricular fibrillation" | Correct |
+| emergency-medical-services | Cushing's triad signals raised ICP | StatPearls: widened pulse pressure, bradycardia, irregular respirations; herniation | Correct |
+| dietetics-nutrition | Academy/ASPEN malnutrition criteria: how many characteristics are required | White 2012 consensus table (andeal.org): 6 characteristics, ≥2 required | Correct |
+| dietetics-nutrition | Protein differs between non-dialysis CKD and HD | KDOQI 2020 (PMC8045140): 0.55–0.6 vs 1.0–1.2 g/kg/day | Correct |
+| dietetics-nutrition | Albumin and prealbumin are no longer reliable nutrition markers | ASPEN 2021 position paper (open.bu.edu): they reflect inflammation | Correct |
+| dietetics-nutrition | Refeeding: electrolytes and at-risk patients | ASPEN 2020 consensus (PMC7843537): phosphate, potassium, magnesium | Correct |
+| medical-assistant-cna | A small cuff distorts BP | AHA news 2022: falsely high | Correct |
+| medical-assistant-cna | HIPAA minimum necessary | HHS guidance page | Correct |
+| medical-assistant-cna | A correct order for donning and doffing PPE exists | CDC PPE sequence PDF | Correct |
+| medical-assistant-cna | Normal adult HR and RR ranges exist (the question doesn't state the numbers) | Johns Hopkins vital signs: HR 60–100, RR 12–16 (sources vary up to 20) | Correct, no number in the question |
+| home-health-aide | Stroke warning signs; call 911 first | CDC stroke signs (BE FAST; call 9-1-1, note the time) | Correct |
+| home-health-aide | Restraint only after less restrictive measures fail | 42 CFR 482.13(e)(2)–(3) | Correct |
+| home-health-aide | Aides may remind or assist with self-administration but not administer medication | Fla. Admin. Code 59A-18.0081 (example state rule); BLS HHA: depends on state and nurse direction | Correct ("why does it matter" fits) |
+| home-health-aide | Person-centered support is a DSP competency | NADSP competency Area 14 | Correct |
+| manufacturing-production | 5S terms | lean.org lexicon | Correct |
+| manufacturing-production | LOTO steps; clearing jams is covered | OSHA 1910.147(d) six steps; (a)(2)(ii) covers putting a body part in the danger zone | Correct |
+| manufacturing-production | Micro-stoppages hit Performance in OEE | oee.com: small stops count under Performance | Correct |
+| manufacturing-production | Cycle time over takt means demand won't be met | iSixSigma takt time | Correct |
+| welding-machining | Fillet symbol below the reference line means the arrow side | Miller weld-symbol article | Correct |
+| welding-machining | 6G = 45° fixed pipe, hardest because it covers all positions | LWTech pipe welding text: 45° ±5°, "most challenging" | Correct |
+| welding-machining | G90 absolute, G91 incremental, G54 work offset | Mach3 mill G-code manual | Correct |
+| welding-machining | Doubling RPM at the same chip load doubles IPM | Autodesk: feed = RPM × chip load × flutes | Correct |
+| quality-inspection | Z1.4 normal → tightened trigger | sqconline switching rules: 2 of 5 consecutive lots rejected | Correct |
+| quality-inspection | GR&R %StudyVar acceptance | Minitab (AIAG): <10% acceptable, 10–30% conditional, >30% unacceptable | Correct |
+| quality-inspection | Cp vs Cpk; Cpk 1.33 has meaning | NIST e-Handbook 6.1.6: Cpk = min distance/3σ, so 1.33 means the nearest limit is 4σ away | Correct |
+| quality-inspection | 10:1 rule | Mahr gaging tip: resolve to 1/10 of the tolerance | Correct |
+| quality-inspection | In control ≠ in spec | NIST capability section: capability compares an in-control process to the spec | Correct |
+| truck-delivery-driving | 11 hours after 10 off; 14-hour window | FMCSA HOS summary | Correct |
+| truck-delivery-driving | Split sleeper | FMCSA HOS summary: 7/3 or 8/2, totaling ≥10 | Correct |
+| truck-delivery-driving | Tiedown count for a 22-ft unblocked article (answer 4) | 49 CFR 393.110(b) | Correct |
+| truck-delivery-driving | Class A vs Class B | FMCSA CDL drivers page: 26,001 lb GCWR with a towed unit >10,000 lb | Correct |
+| truck-delivery-driving | Following distance and adjusting for wet or ice | Oregon CDL manual §2: 1 s per 10 ft, +1 s over 40 mph; slow and add space when slippery | Correct |
+| truck-delivery-driving | Posted heights aren't reliable (bridge question) | Oregon CDL manual §2: repaving or snow can reduce clearance | Correct |
+| warehouse-logistics | OSHA training and evaluation before solo operation | 29 CFR 1910.178(l): instruction, practical training, evaluation; re-evaluation every 3 years | Correct |
+| warehouse-logistics | Pre-use inspection each shift | 1910.178(q)(7): at least daily, after each shift if run around the clock | Correct |
+| warehouse-logistics | A longer load center lowers capacity (24 in → 36 in means no) | OSHA eTool, Load Composition: capacity × rated LC / actual LC | Correct |
+| warehouse-logistics | FEFO is used instead of FIFO for dated stock | WHO emanual 9.3.4 | Correct |
+| aviation-pilot | IFR fuel with an alternate | 14 CFR 91.167(a): destination + alternate + 45 min | Correct |
+| aviation-pilot | Lost-comm route and altitude | 14 CFR 91.185(c): AVEF route; highest of assigned, MEA, expected | Correct |
+| aviation-pilot | RVSM limits and equipment | 14 CFR 91 App. G: FL290–FL410; 2 altimeters, altitude alert, autopilot | Correct |
+| aviation-pilot | Minimum fuel isn't an emergency | AIM 5-5-15 | Correct |
+| flight-attendant | 150 seats → FA count (answer 3) | 14 CFR 121.391(a): 2 + 1 per 50 seats or part above 100 | Correct |
+| flight-attendant | Sterile flight deck limits cabin calls | 14 CFR 121.542: critical phases below 10,000 ft and taxi | Correct |
+| flight-attendant | Exit-row criteria | 14 CFR 121.585(b) | Correct |
+| flight-attendant | 90-second evacuation standard | 14 CFR 25.803(c) | Correct |
+| flight-attendant | Short TUC at cruise altitude | FAA AC 61-107B: 30 s–1 min at FL350, halved after rapid decompression | Correct |
+
+Not independently verified (no fetch): pharmacy "common claim rejection reasons", dental "four-handed seating
+positions" and clinical-lab "basilic vein last choice". Each file already had 4 or more checked facts.
 
 ## 4. Source URLs opened
 
-SOURCES_TABLE
+At least 2 of each file's own listed sources were opened. All of them loaded and fit the file's topics:
+
+| File | Sources opened (all loaded and relevant) |
+|---|---|
+| physicians-residency | AAMC frequently-asked questions; AAPA interviewing basics |
+| nursing | Rutgers nursing interview questions; BLS OOH LPN |
+| pharmacy | UWorld residency interview questions; Workable pharmacy technician questions |
+| physical-occupational-therapy | AOTA mock interview questions; WVU OT/PT practice questions PDF |
+| dental | DANB dental assistant questions; BLS OOH dental hygienists |
+| clinical-lab-imaging | CLSI order-of-draw blog; BLS OOH phlebotomists |
+| emergency-medical-services | Workable paramedic questions; BLS OOH EMTs and paramedics |
+| dietetics-nutrition | Indeed dietitian questions; BLS OOH dietitians |
+| medical-assistant-cna | BLS OOH medical assistants; Monster CNA questions |
+| home-health-aide | NADSP competency areas; BLS OOH home health aides |
+| manufacturing-production | OSHA control of hazardous energy; oee.com calculating OEE |
+| welding-machining | Miller weld symbols; AWS professional certification; CNCCookbook machinist interview questions |
+| quality-inspection | ASQ CQI Body of Knowledge PDF; Minitab GR&R acceptability; sqconline switching rules |
+| truck-delivery-driving | FMCSA HOS summary; FMCSA CDL drivers; Oregon CDL manual §2 |
+| warehouse-logistics | OSHA powered industrial trucks; 29 CFR 1910.178; Workable warehouse associate questions |
+| aviation-pilot | eCFR 91.167; eCFR 91.185; Cornell 14 CFR 91 App. G; FAA AIM ch. 5 §5 |
+| flight-attendant | eCFR 121.391, 121.542, 121.585, 25.803; FAA AC 61-107B |
+
+Note: the CNCCookbook page (welding) is a machinist interview-question list. It supports the file's topics but does
+not cover G-code specifics, which I verified from a separate source. No source URL was broken or made up.
 
 ## 5. Edits made
 

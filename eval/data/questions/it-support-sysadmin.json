@@ -5,10 +5,11 @@
   "sources": [
     {"title": "Coursera: 8 IT Support Interview Questions and How to Answer Them", "url": "https://www.coursera.org/articles/it-support-interview-questions"},
     {"title": "TechTarget: 15 server and networking interview questions and answers", "url": "https://www.techtarget.com/WhatIs/Prepare-Your-Answers-for-15-Server-and-Networking-Interview-Questions"},
-    {"title": "CompTIA: A Day in the Life of an IT Pro, Tier 1 Help Desk Specialist", "url": "https://www.comptia.org/en-us/blog/a-day-in-the-life-of-an-it-pro-tier-1-help-desk-specialist/"}
+    {"title": "CompTIA: A Day in the Life of an IT Pro, Tier 1 Help Desk Specialist", "url": "https://www.comptia.org/en-us/blog/a-day-in-the-life-of-an-it-pro-tier-1-help-desk-specialist/"},
+    {"title": "CompTIA: Use a Troubleshooting Methodology for More Efficient IT Support", "url": "https://www.comptia.org/en-us/blog/use-a-troubleshooting-methodology-for-more-efficient-it-support/"}
   ],
   "topics": [
-    "structured troubleshooting methodology (CompTIA six-step)",
+    "structured troubleshooting methodology (CompTIA method)",
     "customer service and calming frustrated users",
     "ticket prioritization and escalation",
     "Active Directory accounts, password resets and domain controllers",
@@ -26,7 +27,7 @@
       "A Windows PC is showing a 169.254.x.x address. What does that tell you?",
       "Explain what Group Policy is and the order in which GPOs are applied.",
       "What's the difference between DNS and DHCP, and what breaks for users when each one fails?",
-      "What are the six steps of the CompTIA troubleshooting methodology?",
+      "What are the steps of the CompTIA troubleshooting methodology, from identifying the problem through documenting the fix?",
       "How would you set up backups for a file server so you can restore any day's version from the last month?",
       "What are the FSMO roles, and which one is involved in password changes and account lockouts?",
       "What PowerShell cmdlet would you use to find a user's last logon in Active Directory, and why can the LastLogon value differ between domain controllers?"

@@ -310,3 +310,8 @@ def test_deepgram_keepalive_during_silence():
     texts = [json.loads(x)["type"] for x in ws.sent if isinstance(x, str)]
     assert "KeepAlive" in texts
     assert texts[-1] == "CloseStream"
+
+
+def test_filler_words_flag_reaches_the_stt_url_only_when_asked():
+    assert "filler_words" not in deepgram_url()
+    assert "filler_words=true" in deepgram_url(filler_words=True)

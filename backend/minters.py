@@ -128,11 +128,12 @@ class FakeStsClient:
         return {"access_key_id": "ASIAFAKE", "secret_access_key": "fake-secret", "session_token": "fake-session"}
 
 
-def bedrock_policy(model_ids=BEDROCK_MODEL_IDS) -> str:
+def bedrock_policy(model_ids=BEDROCK_MODEL_IDS, account_id: str = "*") -> str:
     """Inline session policy: streaming invoke on the two models and nothing else (AWS caps it at 2,048 chars).
-    Resources are foundation models in any region plus the inference profiles that front them."""
+    Resources are foundation models in any region plus the inference profiles that front them, in our own
+    account only (the account of the role being assumed)."""
     resources = [f"arn:aws:bedrock:*::foundation-model/{m}" for m in model_ids]
-    resources += [f"arn:aws:bedrock:*:*:inference-profile/*{m}" for m in model_ids]
+    resources += [f"arn:aws:bedrock:*:{account_id}:inference-profile/*{m}" for m in model_ids]
     return json.dumps({"Version": "2012-10-17", "Statement": [{
         "Effect": "Allow", "Action": ["bedrock:InvokeModelWithResponseStream"], "Resource": resources}]},
         separators=(",", ":"))
@@ -146,9 +147,12 @@ class BedrockMinter:
     shards: int = 1
 
     def mint(self, req: LeaseRequest) -> list[ProviderCredentials]:
+        # SourceIdentity and RoleSessionName allow only [\w+=,.@-]: "user:<id>" would be refused by STS.
+        account = self.role_arn.split(":")[4] if self.role_arn.count(":") >= 5 else "*"
         c = self.sts.assume_role(role_arn=self.role_arn, session_name=f"u-{req.account_id}"[:64],
-                                 policy=bedrock_policy(), duration_seconds=BEDROCK_SESSION_SECONDS,
-                                 tags={"user_id": req.account_id}, source_identity=f"user:{req.account_id}")
+                                 policy=bedrock_policy(account_id=account or "*"),
+                                 duration_seconds=BEDROCK_SESSION_SECONDS,
+                                 tags={"user_id": req.account_id}, source_identity=f"user-{req.account_id}")
         bedrock = ProviderCredentials("bedrock", c["session_token"], BEDROCK_SESSION_SECONDS, {
             "mechanism": "aws_sts", "access_key_id": c["access_key_id"], "secret_access_key": c["secret_access_key"],
             "models": list(BEDROCK_MODEL_IDS)})

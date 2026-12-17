@@ -158,7 +158,12 @@ def test_bedrock_minter_policy_and_session():
     out = BedrockMinter(sts, dg, "arn:aws:iam::123456789012:role/trueai-bedrock").mint(req())
     call = sts.calls[0]
     assert call["duration_seconds"] == 900 and call["tags"] == {"user_id": "acct1"}
-    assert call["source_identity"] == "user:acct1"
+    import re
+    assert call["source_identity"] == "user-acct1"
+    assert re.fullmatch(r"[\w+=,.@-]{2,256}", call["source_identity"])  # the STS pattern
+    assert re.fullmatch(r"[\w+=,.@-]{2,64}", call["session_name"])
+    assert all(":123456789012:" in r for r in json.loads(call["policy"])["Statement"][0]["Resource"]
+               if "inference-profile" in r)
     pol = json.loads(call["policy"])
     assert pol["Statement"][0]["Action"] == ["bedrock:InvokeModelWithResponseStream"]
     assert len(call["policy"]) <= 2048

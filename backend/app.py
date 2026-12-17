@@ -1,0 +1,73 @@
+"""App factory. Everything outside the database comes in as an argument, so tests use fakes."""
+
+import threading
+import time
+from collections import defaultdict, deque
+
+from fastapi import FastAPI, Request
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import JSONResponse
+
+from .api.routes import router
+from .config import Settings
+from .db import Base, Clock, make_engine, make_session_factory, utcnow
+from .emailer import EmailSender, UnconfiguredEmailSender
+from .errors import ApiError
+from .middleware import RequestGuard
+
+
+class IpLimiter:
+    """In-memory sliding window per client address. One server process only: use a shared store (Redis)
+    if the backend ever runs as several instances."""
+
+    def __init__(self):
+        self._hits: dict[str, deque] = defaultdict(deque)
+        self._lock = threading.Lock()
+
+    def allow(self, key: str, limit: int, window_s: int) -> bool:
+        now = time.monotonic()
+        with self._lock:
+            q = self._hits[key]
+            while q and q[0] < now - window_s:
+                q.popleft()
+            if len(q) >= limit:
+                return False
+            q.append(now)
+            return True
+
+
+def _error(status: int, code: str, message: str) -> JSONResponse:
+    return JSONResponse({"error": {"code": code, "message": message}}, status_code=status)
+
+
+def create_app(settings: Settings, *, email: EmailSender | None = None, clock: Clock = utcnow,
+               create_tables: bool = False) -> FastAPI:
+    app = FastAPI(title="TrueAI backend", docs_url=None, redoc_url=None, openapi_url=None)  # no public API docs
+    engine = make_engine(settings.database_url)
+    if create_tables:  # tests; production uses `alembic upgrade head`
+        Base.metadata.create_all(engine)
+    app.state.settings, app.state.clock = settings, clock
+    app.state.email = email or UnconfiguredEmailSender()
+    app.state.engine = engine
+    app.state.session_factory = make_session_factory(engine)
+    app.state.ip_limiter = IpLimiter()
+    app.include_router(router)
+    app.add_middleware(RequestGuard, max_body_bytes=settings.max_body_bytes)  # no CORS middleware: desktop client only
+
+    @app.exception_handler(ApiError)
+    async def _api_error(_: Request, e: ApiError):
+        return _error(e.status, e.code, e.message)
+
+    @app.exception_handler(RequestValidationError)
+    async def _invalid(_: Request, e: RequestValidationError):
+        # Name the fields only. Never echo values: they could be anything the sender typed.
+        fields = sorted({".".join(str(x) for x in err["loc"][1:]) or "body" for err in e.errors()})
+        return _error(422, "invalid_request", "Some fields are missing or not allowed: " + ", ".join(fields)
+                      + ". TrueAI only accepts account, payment and hours information.")
+
+    return app
+
+
+def app_from_env() -> FastAPI:  # pragma: no cover - run with: uvicorn backend.app:app_from_env --factory
+    s = Settings.from_env()
+    return create_app(s)

@@ -60,12 +60,15 @@ BANNED_CAPTURE_FLAGS = re.compile(
 CAPTURE_FLAG_DIRS = SOURCE_DIRS + ["src-tauri", "src"]
 CAPTURE_FLAG_SUFFIXES = {".py", ".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs", ".rs", ".json", ".toml", ".swift",
                          ".m", ".mm", ".c", ".cc", ".cpp", ".h", ".hpp", ".cs", ".html", ".plist"}
-# Build output, installed packages and generated Tauri schemas (which list every permission, including
-# set-content-protected) are not our code. Capability files in src-tauri/capabilities are still checked.
-CAPTURE_FLAG_SKIP = (("src-tauri", "target"), ("src-tauri", "gen"))
 # A capture flag may only be *mentioned* in a comment line that carries this marker; code never passes.
 CAPTURE_ALLOW_MARKER = "compliance: allow-capture-flag-mention"
 COMMENT_LINE = re.compile(r"^\s*(?:#|//|/\*|\*|<!--)")
+
+# Build output, installed packages and generated Tauri schemas (which list every permission, including
+# set-content-protected) are not our code. Skipped by every check, at any depth. Capability files in
+# src-tauri/capabilities are still checked.
+SKIP_DIR_NAMES = {"node_modules", "dist", "__pycache__", ".venv"}
+SKIP_DIR_PATHS = (("src-tauri", "target"), ("src-tauri", "gen"))
 
 LIVE_START_RE = re.compile(r"def\s+(start_live_session|start_live|begin_live_session)\s*\(")
 BLOCKED_LICENSES = re.compile(
@@ -74,13 +77,20 @@ BLOCKED_LICENSES = re.compile(
 LICENSE_EXCEPTIONS = {"LGPL"}  # LGPL is fine for dynamic linking; reviewed case by case
 
 
+def _is_skipped(parts) -> bool:
+    """True when a path (relative parts) is inside build output or a vendored dependency folder."""
+    if SKIP_DIR_NAMES.intersection(parts[:-1]):
+        return True
+    return any(parts[i:i + len(sk)] == sk for sk in SKIP_DIR_PATHS for i in range(len(parts) - len(sk)))
+
+
 def iter_files(dirs, suffixes):
     for d in dirs:
         base = ROOT / d
         if not base.exists():
             continue
         for p in base.rglob("*"):
-            if p.is_file() and p.suffix in suffixes and "__pycache__" not in p.parts:
+            if p.is_file() and p.suffix in suffixes and not _is_skipped(p.relative_to(ROOT).parts):
                 yield p
 
 
@@ -126,9 +136,6 @@ def check_consent_gate():
 def check_capture_flags():
     errors = []
     for p in iter_files(CAPTURE_FLAG_DIRS, CAPTURE_FLAG_SUFFIXES):
-        parts = p.relative_to(ROOT).parts
-        if "node_modules" in parts or parts[:2] in CAPTURE_FLAG_SKIP:
-            continue
         for n, line in enumerate(p.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
             if CAPTURE_ALLOW_MARKER in line and COMMENT_LINE.match(line):
                 continue

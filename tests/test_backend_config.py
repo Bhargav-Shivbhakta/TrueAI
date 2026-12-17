@@ -9,7 +9,8 @@ from backend.config import (
 )
 from mock_interview.light_hour import LIVE_HOUR_AI_COST_TARGET_USD, light_live_hour_usd, light_mock_hour_usd
 
-GOOD = {"TRUEAI_SECRET_KEY": "k" * 32, "TRUEAI_ELIGIBILITY_KEY": "e" * 32, "TRUEAI_PUBLIC_BASE_URL": "https://api.trueai.example"}
+GOOD = {"TRUEAI_SECRET_KEY": "k" * 32, "TRUEAI_ELIGIBILITY_KEY": "e" * 32,
+        "TRUEAI_PUBLIC_BASE_URL": "https://api.trueai.example"}
 
 
 def test_approved_defaults():
@@ -30,7 +31,7 @@ def test_production_refuses_a_missing_or_short_eligibility_key(bad):
     env = {k: v for k, v in GOOD.items() if k != "TRUEAI_ELIGIBILITY_KEY"}
     if bad is not None:
         env["TRUEAI_ELIGIBILITY_KEY"] = bad
-    with pytest.raises(ConfigError, match="TRUEAI_ELIGIBILITY_KEY.*32"):
+    with pytest.raises(ConfigError, match=r"TRUEAI_ELIGIBILITY_KEY.*32"):
         Settings.from_env(env)
 
 
@@ -83,7 +84,7 @@ def test_policy_values_can_be_overridden_and_are_checked():
 
 def test_a_live_floor_over_the_cost_target_is_refused():
     assert LIVE_HOUR_AI_COST_TARGET_USD == 3.11
-    with pytest.raises(ConfigError, match="3.11"):
+    with pytest.raises(ConfigError, match=r"3\.11"):
         Settings.from_env({**GOOD, "TRUEAI_MIN_AI_COST_PER_HOUR_USD": "3.12"})
-    with pytest.raises(ConfigError, match="3.11"):
+    with pytest.raises(ConfigError, match=r"3\.11"):
         Settings.from_env({**GOOD, "TRUEAI_MIN_AI_COST_PER_HOUR_MOCK_USD": "3.12"})

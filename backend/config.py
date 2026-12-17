@@ -32,7 +32,7 @@ class Settings:
     database_url: str = "sqlite:///./trueai.db"   # TRUEAI_DATABASE_URL: use a postgresql+pg8000:// URL in production
     stripe_secret_key: str = ""           # STRIPE_SECRET_KEY: must be a test-mode key (sk_test_...)
     stripe_webhook_secret: str = ""       # STRIPE_WEBHOOK_SECRET
-    public_base_url: str = "http://localhost:8000"   # TRUEAI_PUBLIC_BASE_URL: where this backend is reached; builds the Stripe return URLs
+    public_base_url: str = "http://localhost:8000"   # TRUEAI_PUBLIC_BASE_URL: builds the Stripe return URLs
     production: bool = False              # TRUEAI_ENV=production (the default when reading the environment)
     eligibility_key: str = ""             # TRUEAI_ELIGIBILITY_KEY: 32+ bytes, separate from the secret key (production)
     refund_grace_days: int = REFUND_GRACE_DAYS                        # TRUEAI_REFUND_GRACE_DAYS
@@ -142,5 +142,5 @@ def _check_production(kw: dict, secret: str) -> None:
         raise ConfigError("TRUEAI_ELIGIBILITY_KEY must be different from TRUEAI_SECRET_KEY.")
     url = kw.get("public_base_url", "")
     if not url.startswith("https://") or "?" in url or "#" in url or len(url.rstrip("/")) <= len("https://"):
-        raise ConfigError("Set TRUEAI_PUBLIC_BASE_URL to the public https address of this backend, "
-                          "for example https://api.example.com. Stripe sends people back there after paying.")
+        raise ConfigError("Set TRUEAI_PUBLIC_BASE_URL to the public https address of this backend. "
+                          "Stripe sends people back there after paying.")

@@ -142,7 +142,7 @@ jobs:
         working-directory: app
 
   app-native:
-    name: app / cargo check (${{ matrix.os }})
+    name: app / cargo check + test (${{ matrix.os }})
     needs: detect-app
     if: needs.detect-app.outputs.present == 'true'
     runs-on: ${{ matrix.os }}
@@ -169,6 +169,8 @@ jobs:
       - run: npm run build
         working-directory: app
       - run: cargo check --locked
+        working-directory: app/src-tauri
+      - run: cargo test --locked
         working-directory: app/src-tauri
 
   # ---------------- AI reviewers (Claude Opus 5.5) ----------------

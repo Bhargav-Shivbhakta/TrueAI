@@ -43,7 +43,7 @@ def test_app_jobs_skip_when_app_is_missing():
 def test_app_jobs_cover_node_and_cargo_on_every_os():
     app, native = _job("app"), _job("app-native")
     assert 'node-version: "22"' in app and "npm ci" in app and "npm test" in app and "npm run build" in app
-    assert "cargo check" in native and "working-directory: app/src-tauri" in native
+    assert "cargo check" in native and "cargo test" in native and "working-directory: app/src-tauri" in native
     for os_name in ("ubuntu-latest", "windows-latest", "macos-latest"):
         assert os_name in native
     assert "libwebkit2gtk-4.1-dev" in native

@@ -3,11 +3,30 @@
   "title": "Quantitative finance",
   "soc": "15-0000",
   "sources": [
-    {"title": "Jane Street: Interviewing at Jane Street", "url": "https://www.janestreet.com/join-jane-street/interviewing/"},
-    {"title": "Jane Street: Trading interviews", "url": "https://www.janestreet.com/trading-interviews/"},
-    {"title": "Exponent (aced.io): Quant researcher interview guide", "url": "https://www.aced.io/blog/quant-researcher-interview-guide"},
-    {"title": "Street of Walls: Quant job interview questions and answers", "url": "https://streetofwalls.com/finance-training-courses/quantitative-hedge-fund-training/quant-interview-questions-answers/"},
-    {"title": "techinterview.org: Options pricing for quant interviews (Black-Scholes, Greeks, put-call parity)", "url": "https://www.techinterview.org/post/3233474555/options-pricing-quant-interviews/"}
+    {
+      "title": "Jane Street: Interviewing at Jane Street",
+      "url": "https://www.janestreet.com/join-jane-street/interviewing/"
+    },
+    {
+      "title": "Jane Street: Trading interviews",
+      "url": "https://www.janestreet.com/trading-interviews/"
+    },
+    {
+      "title": "Exponent (aced.io): Quant researcher interview guide",
+      "url": "https://www.aced.io/blog/quant-researcher-interview-guide"
+    },
+    {
+      "title": "Street of Walls: Quant job interview questions and answers",
+      "url": "https://streetofwalls.com/finance-training-courses/quantitative-hedge-fund-training/quant-interview-questions-answers/"
+    },
+    {
+      "title": "techinterview.org: Options pricing for quant interviews (Black-Scholes, Greeks, put-call parity)",
+      "url": "https://www.techinterview.org/post/3233474555/options-pricing-quant-interviews/"
+    },
+    {
+      "title": "University of Oxford Careers Service: Quantitative finance (roles, skills and interviews)",
+      "url": "https://www.ox.ac.uk/careers/careers-guidance/explore-careers/sectors-and-occupations/quantitative-finance"
+    }
   ],
   "topics": [
     "probability, expected value and brainteasers",
@@ -25,7 +44,7 @@
     "knowledge": [
       "You flip a fair coin until you get two heads in a row. What's the expected number of flips?",
       "State put-call parity for a European option on a non-dividend-paying stock, and explain how you'd trade it if it were violated.",
-      "Without a calculator, roughly what's a one-year at-the-money call worth on a $100 stock with 20 percent vol and zero rates?",
+      "Without a calculator, roughly what's a one-year at-the-money European call worth on a $100 stock that pays no dividends, with 20 percent implied vol and zero interest rates?",
       "Two return series each have a correlation of 0.8 with a third series. What's the lowest possible correlation between the two?",
       "How would you design a backtest that avoids lookahead bias and survivorship bias?",
       "How do you annualize a Sharpe ratio computed from daily returns, and what assumption does that rely on?",

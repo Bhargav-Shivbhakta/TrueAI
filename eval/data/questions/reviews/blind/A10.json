@@ -1,0 +1,1442 @@
+[
+ {
+  "id": "7e6ea56a12",
+  "area": "plant-utility-operations",
+  "question": "Are you okay being called back in during a main break or a plant upset?"
+ },
+ {
+  "id": "fb3ba7b5c7",
+  "area": "recreation-leisure",
+  "question": "What would you do if the ride you were operating made an unusual noise in the middle of a cycle?"
+ },
+ {
+  "id": "96f7d836ac",
+  "area": "passenger-driving",
+  "question": "A passenger refuses to pay the fare and starts arguing with you. How would you handle it?"
+ },
+ {
+  "id": "d60a062449",
+  "area": "heavy-equipment-operation",
+  "question": "Which machines have you run, and about how many hours on each?"
+ },
+ {
+  "id": "32d947a358",
+  "area": "passenger-driving",
+  "question": "Suppose a rider tells you another passenger is harassing them. What would you do?"
+ },
+ {
+  "id": "47e40b5e86",
+  "area": "utility-line-telecom-installation",
+  "question": "Tell me about a time you brought a safety concern to your foreman."
+ },
+ {
+  "id": "a734e8ed47",
+  "area": "construction-management",
+  "question": "Explain the difference between an RFI, a submittal and a change order."
+ },
+ {
+  "id": "5d786ec1ce",
+  "area": "passenger-driving",
+  "question": "What does a CDL passenger endorsement cover, and when do you also need the school bus endorsement?"
+ },
+ {
+  "id": "6ae409559c",
+  "area": "embedded-firmware",
+  "question": "Suppose you're out of flash with two features still to add. What would you do?"
+ },
+ {
+  "id": "4735c512b8",
+  "area": "passenger-driving",
+  "question": "What class of CDL do you hold, and with which endorsements?"
+ },
+ {
+  "id": "116d148ca0",
+  "area": "embedded-firmware",
+  "question": "Have you built an embedded Linux image with the Yocto Project or Buildroot?"
+ },
+ {
+  "id": "efd5c2fd28",
+  "area": "hardware-design-verification",
+  "question": "A manager asks you to waive a group of CDC violations to hold the schedule. How would you respond?"
+ },
+ {
+  "id": "da64ea893c",
+  "area": "quantitative-finance",
+  "question": "A PM wants your model in production by Friday, but you think the out-of-sample period is too short. How would you handle it?"
+ },
+ {
+  "id": "923293642e",
+  "area": "construction-management",
+  "question": "How would you build a bid on a commercial job from the drawings, from quantity takeoff through overhead, profit and contingency?"
+ },
+ {
+  "id": "ce2dab496c",
+  "area": "heavy-equipment-operation",
+  "question": "How far back from the edge do spoils have to be kept, and in a trench 4 feet or deeper, what's the farthest a worker should have to travel to reach a ladder or other way out?"
+ },
+ {
+  "id": "a364957b69",
+  "area": "plant-utility-operations",
+  "question": "How many pounds per day of chlorine do you need to dose 3 MGD at 2.5 mg/L?"
+ },
+ {
+  "id": "a441946f34",
+  "area": "recreation-leisure",
+  "question": "Is your Red Cross lifeguarding certification current, and when does it expire?"
+ },
+ {
+  "id": "ac48ed8dba",
+  "area": "recreation-leisure",
+  "question": "If a camper told you something and asked you to promise not to tell anyone, what would you do?"
+ },
+ {
+  "id": "236144728c",
+  "area": "construction-management",
+  "question": "If a contractor insisted the engineer had approved a framing change that isn't on the stamped plans, how would you handle the inspection?"
+ },
+ {
+  "id": "35ac222ef6",
+  "area": "quantitative-finance",
+  "question": "What's your view on whether machine learning really beats linear models on low signal-to-noise return data?"
+ },
+ {
+  "id": "ff007b7c7d",
+  "area": "plant-utility-operations",
+  "question": "Which SCADA or HMI systems have you worked on?"
+ },
+ {
+  "id": "94ec3b94c0",
+  "area": "recreation-leisure",
+  "question": "What drew you to working at a summer camp?"
+ },
+ {
+  "id": "46f756695e",
+  "area": "construction-management",
+  "question": "Which estimating or scheduling software have you used, such as Primavera P6, Procore, Bluebeam or PlanSwift?"
+ },
+ {
+  "id": "71999d2d5a",
+  "area": "plant-utility-operations",
+  "question": "Should plants push toward remote monitoring and automation, or keep operators on site around the clock?"
+ },
+ {
+  "id": "7bab062482",
+  "area": "hardware-design-verification",
+  "question": "A regression that had been passing for weeks fails on one seed the night before an RTL release, and the designer wants to merge anyway. What would you do?"
+ },
+ {
+  "id": "575611530e",
+  "area": "construction-management",
+  "question": "Tell me about a project that went over budget and what you did to bring it back."
+ },
+ {
+  "id": "5300053ba8",
+  "area": "recreation-leisure",
+  "question": "Why did you leave your last job?"
+ },
+ {
+  "id": "9a720af237",
+  "area": "quantitative-finance",
+  "question": "How would you design a backtest that avoids lookahead bias and survivorship bias?"
+ },
+ {
+  "id": "15f9e277c5",
+  "area": "recreation-leisure",
+  "question": "When would you suspect a head, neck or spinal injury in the water, and how does it change the rescue?"
+ },
+ {
+  "id": "8fe965ab56",
+  "area": "embedded-firmware",
+  "question": "Why do embedded coding standards such as MISRA C forbid or tightly restrict dynamic memory allocation with malloc?"
+ },
+ {
+  "id": "de295db4f8",
+  "area": "hardware-design-verification",
+  "question": "What was the final functional coverage number when you signed off?"
+ },
+ {
+  "id": "1819f226d8",
+  "area": "embedded-firmware",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "64613c7979",
+  "area": "recreation-leisure",
+  "question": "How many campers were in your cabin last summer?"
+ },
+ {
+  "id": "f4776c6d75",
+  "area": "utility-line-telecom-installation",
+  "question": "If a homeowner asked you to skip the central-station test signal because they were in a hurry, how would you handle it?"
+ },
+ {
+  "id": "8aaa8d677f",
+  "area": "recreation-leisure",
+  "question": "What's in the Red Cross lifeguarding timed event, and what's the time limit?"
+ },
+ {
+  "id": "0257df1581",
+  "area": "utility-line-telecom-installation",
+  "question": "Why should you inspect and clean a fiber connector before testing, even if it had a dust cap on?"
+ },
+ {
+  "id": "1034f3f83c",
+  "area": "construction-management",
+  "question": "What salary range are you looking for, and do you expect a truck or vehicle allowance?"
+ },
+ {
+  "id": "53c4d7c213",
+  "area": "heavy-equipment-operation",
+  "question": "What hourly rate are you looking for as an operator, and does per diem on travel jobs matter to you?"
+ },
+ {
+  "id": "513be1eb55",
+  "area": "heavy-equipment-operation",
+  "question": "Which kind of work would you rather be assigned to here: finish grading or utility trenching?"
+ },
+ {
+  "id": "8f0e3d2dcb",
+  "area": "utility-line-telecom-installation",
+  "question": "Would you rather work overhead distribution, underground or transmission?"
+ },
+ {
+  "id": "6268034b44",
+  "area": "plant-utility-operations",
+  "question": "What would you do if you were told to enter a wet well and the gas monitor was past its calibration date?"
+ },
+ {
+  "id": "7113a72319",
+  "area": "recreation-leisure",
+  "question": "Suppose you saw another counselor alone in a cabin with a single camper. What would you do?"
+ },
+ {
+  "id": "45c2bcea1c",
+  "area": "heavy-equipment-operation",
+  "question": "Suppose the load moment indicator starts warning halfway through a lift the plan said was at 70 percent of capacity. What would you do?"
+ },
+ {
+  "id": "c1b40c8a79",
+  "area": "recreation-leisure",
+  "question": "At an outdoor pool, how long after the last thunder or lightning do you wait before letting swimmers back in, and what restarts the wait?"
+ },
+ {
+  "id": "09daebab6d",
+  "area": "plant-utility-operations",
+  "question": "In a steam power plant, what do the condenser and the deaerator each do?"
+ },
+ {
+  "id": "82d835fe69",
+  "area": "hardware-design-verification",
+  "question": "If a bug showed up in first silicon that verification had missed, how would you run the post-mortem?"
+ },
+ {
+  "id": "fabce6673d",
+  "area": "heavy-equipment-operation",
+  "question": "What is two-blocking, and what device is supposed to prevent it?"
+ },
+ {
+  "id": "286dd311c9",
+  "area": "recreation-leisure",
+  "question": "How do you scan a zone of surveillance, and why do lifeguards rotate stations?"
+ },
+ {
+  "id": "7af2df287a",
+  "area": "quantitative-finance",
+  "question": "Which markets interest you most: equities, futures, options or something else?"
+ },
+ {
+  "id": "f4fee5991c",
+  "area": "recreation-leisure",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "2c3317fca9",
+  "area": "embedded-firmware",
+  "question": "What does a watchdog timer do, and where in your code should you kick it?"
+ },
+ {
+  "id": "ac71ff7902",
+  "area": "hardware-design-verification",
+  "question": "In a UVM environment, what do the sequencer, driver and monitor each do, and why does the scoreboard get its data from the monitor rather than the driver?"
+ },
+ {
+  "id": "fbda42f1c6",
+  "area": "passenger-driving",
+  "question": "Under federal rules, how far from the tracks does a bus carrying passengers have to stop at a railroad crossing?"
+ },
+ {
+  "id": "739c5be251",
+  "area": "passenger-driving",
+  "question": "Tell me about a time you went beyond what the job required to help a rider."
+ },
+ {
+  "id": "5813ae6003",
+  "area": "utility-line-telecom-installation",
+  "question": "What is an equipotential zone, and why do you set grounds to create one?"
+ },
+ {
+  "id": "5b509f73df",
+  "area": "utility-line-telecom-installation",
+  "question": "A customer comes out during a big outage and yells at you for not restoring their street first. How would you respond?"
+ },
+ {
+  "id": "5fefaf61d2",
+  "area": "heavy-equipment-operation",
+  "question": "What do you think is the biggest hazard on a site with a lot of equipment moving at once?"
+ },
+ {
+  "id": "f58a9443ac",
+  "area": "hardware-design-verification",
+  "question": "How big was the verification team on that project?"
+ },
+ {
+  "id": "f8f2d4dcbb",
+  "area": "plant-utility-operations",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "b284c2095d",
+  "area": "utility-line-telecom-installation",
+  "question": "What does minimum approach distance mean under OSHA 1910.269, and what does it depend on?"
+ },
+ {
+  "id": "8a6880a484",
+  "area": "passenger-driving",
+  "question": "What would you do if a car blew past your stop arm while kids were crossing?"
+ },
+ {
+  "id": "56806fef46",
+  "area": "quantitative-finance",
+  "question": "If you found out a strategy you'd put into production had been using data that arrived after its timestamp, what would you do?"
+ },
+ {
+  "id": "bc09f9a1ac",
+  "area": "recreation-leisure",
+  "question": "Tell me about an activity you planned and led for a group."
+ },
+ {
+  "id": "f1b5b61377",
+  "area": "quantitative-finance",
+  "question": "Would you rather be a quant researcher or a quant trader, and why?"
+ },
+ {
+  "id": "692591fdf1",
+  "area": "quantitative-finance",
+  "question": "Have you traded options or futures, whether in a job, a competition or your own account?"
+ },
+ {
+  "id": "bcb1186f3f",
+  "area": "heavy-equipment-operation",
+  "question": "How would you check whether the ground can hold your outrigger loads before setting up a crane?"
+ },
+ {
+  "id": "9e4d5d2bee",
+  "area": "quantitative-finance",
+  "question": "Suppose a trader asks you to change a risk limit directly in the code without going through review. How would you respond?"
+ },
+ {
+  "id": "4ed5a9ba8a",
+  "area": "hardware-design-verification",
+  "question": "Have you written SystemVerilog assertions or run formal tools on a real project?"
+ },
+ {
+  "id": "dd5b6fe9f8",
+  "area": "passenger-driving",
+  "question": "Which situations call for evacuating a school bus right away rather than keeping students on board?"
+ },
+ {
+  "id": "58ee3637bb",
+  "area": "quantitative-finance",
+  "question": "Tell me about a research decision you got wrong."
+ },
+ {
+  "id": "6480f1a672",
+  "area": "hardware-design-verification",
+  "question": "Why can't you send a multi-bit counter across clock domains by putting a two-flop synchronizer on each bit, and what do asynchronous FIFOs use instead?"
+ },
+ {
+  "id": "5d9e817110",
+  "area": "recreation-leisure",
+  "question": "What's the difference between a distressed swimmer and an active drowning victim, and how do you tell them apart?"
+ },
+ {
+  "id": "b253344165",
+  "area": "embedded-firmware",
+  "question": "What does the volatile keyword do in C, and give two cases in firmware where you need it."
+ },
+ {
+  "id": "4d39040e6d",
+  "area": "utility-line-telecom-installation",
+  "question": "Are you comfortable working at heights in rain, wind and cold?"
+ },
+ {
+  "id": "8d3096d74a",
+  "area": "embedded-firmware",
+  "question": "Would you rather write bare-metal code or work on top of an RTOS or embedded Linux?"
+ },
+ {
+  "id": "bb3d35ccf9",
+  "area": "heavy-equipment-operation",
+  "question": "On a mobile crane load chart, what's the difference between structural capacity and stability-limited capacity?"
+ },
+ {
+  "id": "9c7a272f0a",
+  "area": "utility-line-telecom-installation",
+  "question": "What's your view on running fiber aerially on existing poles versus burying it?"
+ },
+ {
+  "id": "4e3a61f1c7",
+  "area": "hardware-design-verification",
+  "question": "What base salary and equity range are you targeting?"
+ },
+ {
+  "id": "095e89e879",
+  "area": "hardware-design-verification",
+  "question": "Are you open to relocating to our Austin design center?"
+ },
+ {
+  "id": "e685b063c2",
+  "area": "construction-management",
+  "question": "The owner asks your superintendent for a change on site and wants it done by Friday, with nothing in writing. How would you handle it?"
+ },
+ {
+  "id": "0ff90cfbf9",
+  "area": "quantitative-finance",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "da5eee08ee",
+  "area": "passenger-driving",
+  "question": "Under the hours-of-service rules for passenger carriers, how many hours can you drive after eight consecutive hours off duty?"
+ },
+ {
+  "id": "527fc7522a",
+  "area": "passenger-driving",
+  "question": "How would you do a pre-trip inspection on a transit bus, step by step?"
+ },
+ {
+  "id": "1d5a4c3da6",
+  "area": "construction-management",
+  "question": "What would you do if a contractor offered you tickets to a game the week before their final inspection?"
+ },
+ {
+  "id": "59643a8970",
+  "area": "hardware-design-verification",
+  "question": "Are you authorized to work in the US, and will you need visa sponsorship now or in the future?"
+ },
+ {
+  "id": "92e60154c7",
+  "area": "quantitative-finance",
+  "question": "How do you annualize a Sharpe ratio computed from daily returns, and what assumption does that rely on?"
+ },
+ {
+  "id": "ad923a437e",
+  "area": "embedded-firmware",
+  "question": "If a task's stack high-water mark showed it within 32 bytes of overflowing the day before release, with no spare RAM left to give it, what would you do?"
+ },
+ {
+  "id": "0182b0b70a",
+  "area": "construction-management",
+  "question": "On a CPM schedule, what's the difference between a finish-to-start and a start-to-start relationship, and what does adding a lag to one do?"
+ },
+ {
+  "id": "450a8f50eb",
+  "area": "plant-utility-operations",
+  "question": "A SCADA alarm says a high-service pump tripped during peak demand. How would you respond in the first ten minutes?"
+ },
+ {
+  "id": "cbc0d901a8",
+  "area": "plant-utility-operations",
+  "question": "What drew you to water treatment?"
+ },
+ {
+  "id": "6844d29f65",
+  "area": "embedded-firmware",
+  "question": "What would you do if you were asked to add a feature two days before a production firmware release?"
+ },
+ {
+  "id": "589551c786",
+  "area": "recreation-leisure",
+  "question": "Before you put AED pads on a swimmer you've just pulled out of the pool, what do you have to do first, and why?"
+ },
+ {
+  "id": "9a01a2342c",
+  "area": "construction-management",
+  "question": "Imagine you found a math error in your bid an hour after it was submitted. What would you do?"
+ },
+ {
+  "id": "fa65e5955d",
+  "area": "passenger-driving",
+  "question": "What would your motor vehicle record show for the past three years: any tickets, at-fault crashes or suspensions?"
+ },
+ {
+  "id": "af5a920634",
+  "area": "heavy-equipment-operation",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "0a9abf9407",
+  "area": "hardware-design-verification",
+  "question": "Which simulators and tools have you used, such as VCS, Xcelium, Questa or Vivado?"
+ },
+ {
+  "id": "ddd61b119a",
+  "area": "construction-management",
+  "question": "If a sub told you they had already installed ductwork that doesn't match the approved submittal, what would you do?"
+ },
+ {
+  "id": "6165391e87",
+  "area": "hardware-design-verification",
+  "question": "Are you okay with long hours during the crunch before tape-out?"
+ },
+ {
+  "id": "c387c9c100",
+  "area": "construction-management",
+  "question": "What's the difference between fireblocking and draftstopping, and where would you expect to see each on a framing inspection?"
+ },
+ {
+  "id": "e8d1f6a7d6",
+  "area": "plant-utility-operations",
+  "question": "If the chlorine residual leaving the clearwell dropped below the minimum overnight, what would you do?"
+ },
+ {
+  "id": "8c85209dce",
+  "area": "utility-line-telecom-installation",
+  "question": "Are you willing to be on call for storm restoration, including mutual-aid trips out of state?"
+ },
+ {
+  "id": "da6fff7ddd",
+  "area": "heavy-equipment-operation",
+  "question": "Do you have a Class A CDL to haul your machine on a lowboy?"
+ },
+ {
+  "id": "af9593a18e",
+  "area": "construction-management",
+  "question": "How do you handle a superintendent and a subcontractor's foreman who are arguing in front of the crew?"
+ },
+ {
+  "id": "5cb08e8d02",
+  "area": "plant-utility-operations",
+  "question": "Suppose you smell chlorine walking past the ton-container room. What do you do?"
+ },
+ {
+  "id": "381d88cdbc",
+  "area": "heavy-equipment-operation",
+  "question": "Are you okay with long days in the seat during the busy season and fewer hours in winter?"
+ },
+ {
+  "id": "d1ec5a1d02",
+  "area": "hardware-design-verification",
+  "question": "What drew you to hardware rather than software?"
+ },
+ {
+  "id": "7e46b9ea47",
+  "area": "heavy-equipment-operation",
+  "question": "Are you willing to earn an NCCCO certification for another crane type?"
+ },
+ {
+  "id": "8ebff5b66f",
+  "area": "passenger-driving",
+  "question": "Are you okay with a split shift with a few hours off in the middle of the day?"
+ },
+ {
+  "id": "a98d3c38ee",
+  "area": "passenger-driving",
+  "question": "Are you authorized to work in the US?"
+ },
+ {
+  "id": "51287c556b",
+  "area": "quantitative-finance",
+  "question": "You flip a fair coin until you get two heads in a row. What's the expected number of flips?"
+ },
+ {
+  "id": "b2f4814f43",
+  "area": "plant-utility-operations",
+  "question": "What's the difference between free and combined chlorine, and what is breakpoint chlorination?"
+ },
+ {
+  "id": "741c4cd8e2",
+  "area": "heavy-equipment-operation",
+  "question": "Do you hold an NCCCO certification, and for which crane types?"
+ },
+ {
+  "id": "7f79e039f1",
+  "area": "construction-management",
+  "question": "Under the IRC, what does an emergency escape and rescue opening in a sleeping room have to provide?"
+ },
+ {
+  "id": "e797531510",
+  "area": "utility-line-telecom-installation",
+  "question": "How many alarm systems were you installing a week in your last job?"
+ },
+ {
+  "id": "8167d80378",
+  "area": "utility-line-telecom-installation",
+  "question": "How long do you expect it to take you to top out as a journeyman, and what's your plan to get there?"
+ },
+ {
+  "id": "d2ebc08739",
+  "area": "utility-line-telecom-installation",
+  "question": "Are you willing to get your Class A CDL within your first six months?"
+ },
+ {
+  "id": "b9dcda04c3",
+  "area": "recreation-leisure",
+  "question": "What would your last supervisor say about how you handle a rowdy group?"
+ },
+ {
+  "id": "07fec61775",
+  "area": "utility-line-telecom-installation",
+  "question": "After testing a line dead, in what order do you install and remove protective grounds, and why?"
+ },
+ {
+  "id": "a32a5e3e06",
+  "area": "hardware-design-verification",
+  "question": "Suppose you're at 98 percent functional coverage a week before tape-out and the last bins are hard to hit. What would you do?"
+ },
+ {
+  "id": "ce864d21db",
+  "area": "recreation-leisure",
+  "question": "What do you think makes a great camp counselor?"
+ },
+ {
+  "id": "14c0f44480",
+  "area": "recreation-leisure",
+  "question": "Which age group of campers would you most like to have in your cabin, and why?"
+ },
+ {
+  "id": "3a55e79a2f",
+  "area": "hardware-design-verification",
+  "question": "What's your view on formal verification versus constrained-random simulation for control logic?"
+ },
+ {
+  "id": "f5544abc95",
+  "area": "heavy-equipment-operation",
+  "question": "If the signal person gave you a signal you weren't sure about, what would you do?"
+ },
+ {
+  "id": "1d6c842431",
+  "area": "passenger-driving",
+  "question": "What is the danger zone around a school bus, and how do you use your mirrors to check it?"
+ },
+ {
+  "id": "0a59ea6015",
+  "area": "utility-line-telecom-installation",
+  "question": "If your groundman sent up the wrong tool twice in a row, how would you handle it?"
+ },
+ {
+  "id": "7d5b19e2ad",
+  "area": "heavy-equipment-operation",
+  "question": "If the trench you dug yesterday showed cracks along the edge after an overnight rain, what would you do before anyone went back in?"
+ },
+ {
+  "id": "ff47af8c78",
+  "area": "embedded-firmware",
+  "question": "Write a C function that reverses the byte order of a 32-bit value without calling a library function."
+ },
+ {
+  "id": "7cc3ba2e40",
+  "area": "quantitative-finance",
+  "question": "Suppose a junior researcher shows you a momentum backtest with a Sharpe of 4 and wants to present it to the PM tomorrow. What would you tell them?"
+ },
+ {
+  "id": "6bb9284a79",
+  "area": "embedded-firmware",
+  "question": "Have you written a device driver from scratch using only the datasheet?"
+ },
+ {
+  "id": "0a312339a0",
+  "area": "construction-management",
+  "question": "What's the difference between a lump-sum contract, cost-plus with a guaranteed maximum price, and a unit-price contract, and who carries the cost risk in each?"
+ },
+ {
+  "id": "1d5fa2a14f",
+  "area": "recreation-leisure",
+  "question": "Imagine a swimmer goes under in your zone while your backup guard is on break. What do you do?"
+ },
+ {
+  "id": "f579856f51",
+  "area": "utility-line-telecom-installation",
+  "question": "What maximum use voltage is a Class 2 rubber glove rated for, and why do you air-test gloves before each use?"
+ },
+ {
+  "id": "def806a3dd",
+  "area": "quantitative-finance",
+  "question": "Have you competed in math olympiads, the Putnam or Kaggle competitions?"
+ },
+ {
+  "id": "76e9583fea",
+  "area": "plant-utility-operations",
+  "question": "Tell me about a process upset you handled on your shift."
+ },
+ {
+  "id": "123c35d107",
+  "area": "construction-management",
+  "question": "How many cubic yards of concrete does a 100-by-50-foot slab at 6 inches thick need, before waste?"
+ },
+ {
+  "id": "d4a0e7547c",
+  "area": "hardware-design-verification",
+  "question": "The designer says your checker is wrong and the RTL is right. How would you settle it?"
+ },
+ {
+  "id": "294bacd40d",
+  "area": "passenger-driving",
+  "question": "Imagine your air pressure starts dropping on the highway with a full bus. What would you do?"
+ },
+ {
+  "id": "12b96f011a",
+  "area": "quantitative-finance",
+  "question": "Without a calculator, roughly what's a one-year at-the-money European call worth on a $100 stock that pays no dividends, with 20 percent implied vol and zero interest rates?"
+ },
+ {
+  "id": "b7e8bcd23c",
+  "area": "heavy-equipment-operation",
+  "question": "Imagine the wind picks up past the manufacturer's limit with a load in the air. What do you do?"
+ },
+ {
+  "id": "6c8ee5ebed",
+  "area": "construction-management",
+  "question": "Are you available for 6 a.m. site meetings and the occasional weekend pour?"
+ },
+ {
+  "id": "7179942a0a",
+  "area": "embedded-firmware",
+  "question": "What tools did you use to debug that crash: a JTAG probe, a logic analyzer, core dumps?"
+ },
+ {
+  "id": "01a5bf887b",
+  "area": "heavy-equipment-operation",
+  "question": "Tell me about the heaviest or most complicated lift you've made."
+ },
+ {
+  "id": "0bb8d3634b",
+  "area": "plant-utility-operations",
+  "question": "What is CT in disinfection, and what conditions change the CT you need to reach?"
+ },
+ {
+  "id": "0c009847d6",
+  "area": "utility-line-telecom-installation",
+  "question": "Which step of the apprenticeship are you at right now?"
+ },
+ {
+  "id": "38bc2c6782",
+  "area": "plant-utility-operations",
+  "question": "If you found out the last shift had logged a turbidity reading they never actually took, how would you handle it?"
+ },
+ {
+  "id": "2ce540f4ac",
+  "area": "hardware-design-verification",
+  "question": "What's the difference between code coverage and functional coverage, and why isn't 100 percent code coverage enough to sign off?"
+ },
+ {
+  "id": "513c32af15",
+  "area": "passenger-driving",
+  "question": "What hourly wage are you looking for?"
+ },
+ {
+  "id": "d1e8aadf02",
+  "area": "plant-utility-operations",
+  "question": "If a supervisor asked you to hold off reporting a permit exceedance until Monday, what would you do?"
+ },
+ {
+  "id": "edf5c65b43",
+  "area": "embedded-firmware",
+  "question": "What drew you to embedded work rather than application software?"
+ },
+ {
+  "id": "5b9c680e8e",
+  "area": "utility-line-telecom-installation",
+  "question": "How would you wire an end-of-line resistor on a supervised alarm zone, and what does the panel detect with it?"
+ },
+ {
+  "id": "e5184285f0",
+  "area": "hardware-design-verification",
+  "question": "Do you think high-level synthesis will replace hand-written RTL for most blocks?"
+ },
+ {
+  "id": "f351ab1441",
+  "area": "plant-utility-operations",
+  "question": "Why do you blow down a boiler, and what's the difference between surface and bottom blowdown?"
+ },
+ {
+  "id": "e58b3963d5",
+  "area": "recreation-leisure",
+  "question": "How do you get a group of kids who are bouncing off the walls to listen to you?"
+ },
+ {
+  "id": "995b49af24",
+  "area": "quantitative-finance",
+  "question": "If the execution system you support started sending duplicate orders at the open, what would you do first?"
+ },
+ {
+  "id": "21dff7f0b3",
+  "area": "quantitative-finance",
+  "question": "What's the largest C++ or Python codebase you've worked in, and which part of it did you own?"
+ },
+ {
+  "id": "b82ea01040",
+  "area": "recreation-leisure",
+  "question": "What kind of pool or waterfront did you guard at, and how many guards were on each shift?"
+ },
+ {
+  "id": "ee31dce88d",
+  "area": "plant-utility-operations",
+  "question": "Why does filter effluent turbidity matter so much, and what does rising headloss tell you about a filter?"
+ },
+ {
+  "id": "c178076805",
+  "area": "plant-utility-operations",
+  "question": "What does a low-water cutoff do on a steam boiler, and how is it tested?"
+ },
+ {
+  "id": "21fe548e82",
+  "area": "hardware-design-verification",
+  "question": "Design a divide-by-3 clock divider with a 50 percent duty cycle."
+ },
+ {
+  "id": "9bc006fc2d",
+  "area": "heavy-equipment-operation",
+  "question": "The chart says 18,000 pounds at your radius. What do you have to subtract to get your net capacity?"
+ },
+ {
+  "id": "7593042f89",
+  "area": "quantitative-finance",
+  "question": "Are you comfortable with a pay structure where much of your compensation is a performance bonus?"
+ },
+ {
+  "id": "4b6b06cc91",
+  "area": "heavy-equipment-operation",
+  "question": "What's your long-term goal: lead operator, crane operator or running your own crew?"
+ },
+ {
+  "id": "91f12621bc",
+  "area": "recreation-leisure",
+  "question": "Are you available to work weekends and holidays through Labor Day?"
+ },
+ {
+  "id": "9078237849",
+  "area": "quantitative-finance",
+  "question": "What questions do you have for us about how research ideas make it into production here?"
+ },
+ {
+  "id": "bc47768656",
+  "area": "embedded-firmware",
+  "question": "What base salary range are you looking for in a firmware role?"
+ },
+ {
+  "id": "bf2a7b528b",
+  "area": "passenger-driving",
+  "question": "How many students were on your route, and how many stops did it have?"
+ },
+ {
+  "id": "e1e87d5b45",
+  "area": "heavy-equipment-operation",
+  "question": "What would you do if your bucket snagged a line that wasn't marked?"
+ },
+ {
+  "id": "3f96f92dda",
+  "area": "utility-line-telecom-installation",
+  "question": "Do you hold a CDL, and what class?"
+ },
+ {
+  "id": "4e4a8ce058",
+  "area": "plant-utility-operations",
+  "question": "Where do you want to be in five years: chief operator, maintenance or something else?"
+ },
+ {
+  "id": "b8a41f491b",
+  "area": "construction-management",
+  "question": "A sub on a $400,000 subcontract bills 60 percent complete, the contract holds 10 percent retainage, and they've already been paid $180,000. How much is due on this pay application?"
+ },
+ {
+  "id": "4dbd8572c0",
+  "area": "utility-line-telecom-installation",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "d052ac09ff",
+  "area": "plant-utility-operations",
+  "question": "What does a jar test tell you, and how would you run one to set your coagulant dose?"
+ },
+ {
+  "id": "383947fc1b",
+  "area": "utility-line-telecom-installation",
+  "question": "If you climbed a pole and found the butt was more rotted than the sounding test showed, what would you do?"
+ },
+ {
+  "id": "0885c8a067",
+  "area": "quantitative-finance",
+  "question": "Are you willing to sign a non-compete with a garden-leave period?"
+ },
+ {
+  "id": "bc0d9bd2a2",
+  "area": "hardware-design-verification",
+  "question": "Imagine your FPGA build misses timing by 200 picoseconds, and the only quick fix is a pipeline stage that adds a cycle of latency another team depends on. How would you handle it?"
+ },
+ {
+  "id": "cc24fd82e2",
+  "area": "quantitative-finance",
+  "question": "What was the out-of-sample Sharpe on that strategy?"
+ },
+ {
+  "id": "cab190e8ad",
+  "area": "embedded-firmware",
+  "question": "How many units of that product shipped?"
+ },
+ {
+  "id": "98c346d769",
+  "area": "utility-line-telecom-installation",
+  "question": "What would you do if a customer wanted a security camera aimed straight into the neighbor's backyard?"
+ },
+ {
+  "id": "90be9ea0fa",
+  "area": "hardware-design-verification",
+  "question": "Suppose a customer demo is tomorrow and the design still fails intermittently on the FPGA board while passing in simulation. What would you tell your manager tonight?"
+ },
+ {
+  "id": "c93cdeef01",
+  "area": "hardware-design-verification",
+  "question": "Would you rather do RTL design or verification, and why?"
+ },
+ {
+  "id": "83f11f349e",
+  "area": "recreation-leisure",
+  "question": "A parent keeps letting a weak swimmer go into the deep end. How would you handle it?"
+ },
+ {
+  "id": "9fed8516cb",
+  "area": "embedded-firmware",
+  "question": "Which RTOSes have you worked with, such as FreeRTOS, Zephyr or VxWorks?"
+ },
+ {
+  "id": "877a0f6367",
+  "area": "plant-utility-operations",
+  "question": "What grade of operator certification do you hold, and in which state?"
+ },
+ {
+  "id": "07351e4cf6",
+  "area": "utility-line-telecom-installation",
+  "question": "What's the difference between testing a fiber link with an optical loss test set and with an OTDR, and why doesn't the OTDR replace the loss test?"
+ },
+ {
+  "id": "4be5f3c393",
+  "area": "embedded-firmware",
+  "question": "How would you design a firmware update scheme that can't brick the device if power is lost partway through?"
+ },
+ {
+  "id": "faf800896d",
+  "area": "construction-management",
+  "question": "What's your view on design-build versus design-bid-build for public projects?"
+ },
+ {
+  "id": "bcd3f1b207",
+  "area": "hardware-design-verification",
+  "question": "Can a shift register built from back-to-back flip-flops have a hold violation, and what would cause it?"
+ },
+ {
+  "id": "151d57a720",
+  "area": "hardware-design-verification",
+  "question": "Walk me through a block you verified, from test plan to coverage sign-off."
+ },
+ {
+  "id": "37bbcb404e",
+  "area": "hardware-design-verification",
+  "question": "How do you handle it when the architects keep changing the spec after your verification plan has been reviewed?"
+ },
+ {
+  "id": "4ca3118046",
+  "area": "passenger-driving",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "811e92465c",
+  "area": "utility-line-telecom-installation",
+  "question": "Have you completed a lineworker pre-apprenticeship or climbing school?"
+ },
+ {
+  "id": "a587a661cd",
+  "area": "recreation-leisure",
+  "question": "Are you comfortable living on site all summer with one day off a week?"
+ },
+ {
+  "id": "2c5408d6c0",
+  "area": "hardware-design-verification",
+  "question": "What's the difference between blocking and non-blocking assignments in Verilog, and why do you use non-blocking in clocked always blocks?"
+ },
+ {
+  "id": "3048215183",
+  "area": "hardware-design-verification",
+  "question": "How would you write a SystemVerilog constraint so a randomized 32-bit address is word-aligned and stays inside a given memory window?"
+ },
+ {
+  "id": "05914cbb42",
+  "area": "hardware-design-verification",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "9f48e7e766",
+  "area": "passenger-driving",
+  "question": "If a chauffeur client told you to speed so they could make a flight, how would you respond?"
+ },
+ {
+  "id": "37253e1715",
+  "area": "quantitative-finance",
+  "question": "Two return series each have a correlation of 0.8 with a third series. What's the lowest possible correlation between the two?"
+ },
+ {
+  "id": "705fd0f154",
+  "area": "embedded-firmware",
+  "question": "Are you comfortable spending part of your week in the lab with hardware rather than just at a desk?"
+ },
+ {
+  "id": "7f394ce2f0",
+  "area": "recreation-leisure",
+  "question": "A guest who is clearly under the height requirement insists on riding the coaster. How would you respond?"
+ },
+ {
+  "id": "76856cb2f1",
+  "area": "construction-management",
+  "question": "If the city inspector red-tagged the framing the day before drywall was scheduled to start, what would you do to keep the job moving?"
+ },
+ {
+  "id": "dff9505dad",
+  "area": "quantitative-finance",
+  "question": "What would you do if a model's live performance drifted well below its backtest over three months and the PM wanted to keep running it at full size?"
+ },
+ {
+  "id": "ce674cf109",
+  "area": "plant-utility-operations",
+  "question": "Do you hold a boiler operator or stationary engineer license?"
+ },
+ {
+  "id": "b01a41631d",
+  "area": "heavy-equipment-operation",
+  "question": "Before you dig, what do the red, yellow, orange and blue utility locate marks stand for?"
+ },
+ {
+  "id": "efd74bcb57",
+  "area": "embedded-firmware",
+  "question": "Why should an ISR be short, and what's the usual pattern for handing the work off to a task or the main loop?"
+ },
+ {
+  "id": "d539bda5a0",
+  "area": "quantitative-finance",
+  "question": "State put-call parity for a European option on a non-dividend-paying stock, and explain how you'd trade it if it were violated."
+ },
+ {
+  "id": "ea41bae007",
+  "area": "heavy-equipment-operation",
+  "question": "If you noticed a laborer had walked into your swing radius while you were loading trucks, what would you do?"
+ },
+ {
+  "id": "de5d62ff90",
+  "area": "plant-utility-operations",
+  "question": "Imagine the gauge glass shows no water and the low-water cutoff hasn't tripped. What would you do?"
+ },
+ {
+  "id": "7ce5f08a8c",
+  "area": "passenger-driving",
+  "question": "Using the CDL manual rule, how many seconds of following distance should a 40-foot bus keep at 50 miles per hour?"
+ },
+ {
+  "id": "ee86a4d991",
+  "area": "embedded-firmware",
+  "question": "If a code reviewer pushed back on a global flag you'd shared between an ISR and the main loop, how would you respond?"
+ },
+ {
+  "id": "15ae944c78",
+  "area": "construction-management",
+  "question": "Are you comfortable running two or three jobsites at the same time?"
+ },
+ {
+  "id": "3438ba1a73",
+  "area": "passenger-driving",
+  "question": "Tell me about a time you dealt with an angry passenger."
+ },
+ {
+  "id": "6787f98c61",
+  "area": "embedded-firmware",
+  "question": "What is priority inversion, and how does priority inheritance fix it?"
+ },
+ {
+  "id": "bb10425b60",
+  "area": "embedded-firmware",
+  "question": "A product manager wants to ship with the JTAG port unlocked to make returns easier. How would you respond?"
+ },
+ {
+  "id": "dfa54c9b93",
+  "area": "recreation-leisure",
+  "question": "Describe a time you had to set a limit with a child."
+ },
+ {
+  "id": "6562b3baa6",
+  "area": "utility-line-telecom-installation",
+  "question": "What starting wage are you expecting?"
+ },
+ {
+  "id": "31ae5ab9bb",
+  "area": "plant-utility-operations",
+  "question": "Which chemicals were you responsible for feeding at your last plant?"
+ },
+ {
+  "id": "fbc98af798",
+  "area": "passenger-driving",
+  "question": "What are the steps for securing a wheelchair on a lift-equipped bus?"
+ },
+ {
+  "id": "e6f08f8fe5",
+  "area": "hardware-design-verification",
+  "question": "How many bits do you need to hold A times B plus C when all three are 8-bit unsigned values?"
+ },
+ {
+  "id": "42287e79df",
+  "area": "passenger-driving",
+  "question": "Are you willing to get your commercial learner's permit with the passenger endorsement before training starts?"
+ },
+ {
+  "id": "fd2c0b95ca",
+  "area": "construction-management",
+  "question": "Would you rather work for a general contractor, an owner's rep firm or a city building department?"
+ },
+ {
+  "id": "16db3b21f4",
+  "area": "heavy-equipment-operation",
+  "question": "How big was the equipment fleet on your last job?"
+ },
+ {
+  "id": "6d29c298f1",
+  "area": "quantitative-finance",
+  "question": "Write a function that computes a rolling mean over a price series in O(n) time."
+ },
+ {
+  "id": "b6f68599c2",
+  "area": "recreation-leisure",
+  "question": "Are you willing to get your lifeguard certification before the season starts?"
+ },
+ {
+  "id": "f45b37e213",
+  "area": "hardware-design-verification",
+  "question": "Have you been through a tape-out, and what process node was it?"
+ },
+ {
+  "id": "296688a8c6",
+  "area": "embedded-firmware",
+  "question": "If a field device had been resetting about once a week and the customer wanted a fix shipped before you'd found the root cause, what would you do?"
+ },
+ {
+  "id": "32b2bde6ed",
+  "area": "embedded-firmware",
+  "question": "Imagine a high-priority task misses its deadline every few minutes, and the hardware lead insists it's a firmware problem while you suspect the board. How would you settle it?"
+ },
+ {
+  "id": "a726f4ca11",
+  "area": "utility-line-telecom-installation",
+  "question": "Imagine you're pulling fiber and hit a crushed section of conduit halfway down the run. What would you do?"
+ },
+ {
+  "id": "2ca74e3674",
+  "area": "utility-line-telecom-installation",
+  "question": "Which fusion splicers or fiber test sets have you used?"
+ },
+ {
+  "id": "a516b341b5",
+  "area": "plant-utility-operations",
+  "question": "Would you rather work in drinking water, wastewater or a power plant?"
+ },
+ {
+  "id": "68d3300d32",
+  "area": "passenger-driving",
+  "question": "Would you rather drive a fixed route or paratransit?"
+ },
+ {
+  "id": "1d83a4ad81",
+  "area": "plant-utility-operations",
+  "question": "What pay range are you expecting?"
+ },
+ {
+  "id": "f9aec1f9da",
+  "area": "utility-line-telecom-installation",
+  "question": "What drew you to line work?"
+ },
+ {
+  "id": "c5df4961da",
+  "area": "quantitative-finance",
+  "question": "Using It\u00f4's lemma, what is d(W_t squared) for a standard Brownian motion?"
+ },
+ {
+  "id": "694abac368",
+  "area": "embedded-firmware",
+  "question": "How do you think AI coding assistants should and shouldn't be used on safety-critical firmware?"
+ },
+ {
+  "id": "fab31b3c4e",
+  "area": "passenger-driving",
+  "question": "If you got back to the yard and found a student had been left asleep on the bus, what would you do?"
+ },
+ {
+  "id": "302db9936d",
+  "area": "hardware-design-verification",
+  "question": "Tell me about the hardest RTL bug you've found."
+ },
+ {
+  "id": "03e8b7bc41",
+  "area": "plant-utility-operations",
+  "question": "What would your shift supervisor say about your logbook entries?"
+ },
+ {
+  "id": "b88c43569d",
+  "area": "heavy-equipment-operation",
+  "question": "Are you willing to travel and stay out of town for pipeline or wind-farm jobs?"
+ },
+ {
+  "id": "c3308b56c2",
+  "area": "passenger-driving",
+  "question": "What kind of clients did you drive as a chauffeur, and for how long?"
+ },
+ {
+  "id": "6faee387de",
+  "area": "construction-management",
+  "question": "A homeowner gets angry after you fail their deck inspection. How would you walk them through the correction notice?"
+ },
+ {
+  "id": "76aad5004b",
+  "area": "passenger-driving",
+  "question": "What drew you to driving a school bus?"
+ },
+ {
+  "id": "18f859d332",
+  "area": "construction-management",
+  "question": "What drew you to construction management rather than staying in the field?"
+ },
+ {
+  "id": "e025c25a94",
+  "area": "recreation-leisure",
+  "question": "What do you hope to get out of this summer?"
+ },
+ {
+  "id": "5c07cb820d",
+  "area": "passenger-driving",
+  "question": "How do you stay on schedule on a route that keeps running late without cutting corners on safety?"
+ },
+ {
+  "id": "a96bc39094",
+  "area": "embedded-firmware",
+  "question": "How much flash and RAM did the microcontroller on your last product have?"
+ },
+ {
+  "id": "6c1ff40efb",
+  "area": "utility-line-telecom-installation",
+  "question": "What was the longest storm deployment you've been on, and what was your role?"
+ },
+ {
+  "id": "bb11d5f863",
+  "area": "embedded-firmware",
+  "question": "Tell me about the worst bug you've ever shipped."
+ },
+ {
+  "id": "62673537d1",
+  "area": "recreation-leisure",
+  "question": "What compression rate and depth do you use for adult CPR?"
+ },
+ {
+  "id": "27b9ade97c",
+  "area": "passenger-driving",
+  "question": "Are you willing to work nights, weekends and holidays on the extra board?"
+ },
+ {
+  "id": "bf7a526531",
+  "area": "embedded-firmware",
+  "question": "Are you willing to travel occasionally to the contract manufacturer for production bring-up?"
+ },
+ {
+  "id": "ddf05e463a",
+  "area": "construction-management",
+  "question": "Do you hold an ICC certification, and if so, which one?"
+ },
+ {
+  "id": "0969b94d4c",
+  "area": "embedded-firmware",
+  "question": "How do you handle a bug report from the test team that you can't reproduce?"
+ },
+ {
+  "id": "f056f9d042",
+  "area": "recreation-leisure",
+  "question": "If a camper had been homesick for three days and wasn't eating, what would you do?"
+ },
+ {
+  "id": "d7a173bed3",
+  "area": "quantitative-finance",
+  "question": "What drew you to quant finance rather than big tech or academia?"
+ },
+ {
+  "id": "3cf82ab9c4",
+  "area": "passenger-driving",
+  "question": "A parent insists you drop their child at a different stop than the assigned one. How would you handle it?"
+ },
+ {
+  "id": "d796f0ea28",
+  "area": "passenger-driving",
+  "question": "Have you driven a 40-foot or articulated bus?"
+ },
+ {
+  "id": "dc4b257587",
+  "area": "heavy-equipment-operation",
+  "question": "Have you ever refused to make a lift, and what happened?"
+ },
+ {
+  "id": "f9f90f2f36",
+  "area": "utility-line-telecom-installation",
+  "question": "Suppose the crew lead wants to skip grounding because the line was opened at the recloser and tagged. What would you do?"
+ },
+ {
+  "id": "0210405023",
+  "area": "embedded-firmware",
+  "question": "What's your view on using C++ instead of C for microcontroller firmware?"
+ },
+ {
+  "id": "7efdbe46c2",
+  "area": "passenger-driving",
+  "question": "What do you think is the hardest part of serving riders with disabilities well?"
+ },
+ {
+  "id": "c63daacf21",
+  "area": "utility-line-telecom-installation",
+  "question": "A 25 kVA single-phase transformer is fed at 7,200 volts. Roughly what's the full-load primary current?"
+ },
+ {
+  "id": "3d0853647b",
+  "area": "construction-management",
+  "question": "Where do you want to be in five years: project executive, chief estimator or something else?"
+ },
+ {
+  "id": "59e60fbcb3",
+  "area": "plant-utility-operations",
+  "question": "Are you willing to work rotating 12-hour shifts, including nights and holidays?"
+ },
+ {
+  "id": "0b74cd7db4",
+  "area": "construction-management",
+  "question": "What was the largest contract value you've managed, and what was the delivery method?"
+ },
+ {
+  "id": "e723505f7a",
+  "area": "quantitative-finance",
+  "question": "How do you decide when to stop working on a signal that isn't panning out?"
+ },
+ {
+  "id": "16592ece0e",
+  "area": "construction-management",
+  "question": "What would your superintendents say about how you run the weekly OAC meeting?"
+ },
+ {
+  "id": "bc73537d40",
+  "area": "plant-utility-operations",
+  "question": "Are you willing to earn your Grade II treatment license before the end of probation?"
+ },
+ {
+  "id": "716f8adfd9",
+  "area": "heavy-equipment-operation",
+  "question": "What grade tolerance were you holding on the last site you finished, and was it with GPS machine control?"
+ },
+ {
+  "id": "128e51df6c",
+  "area": "construction-management",
+  "question": "Have you ever issued a stop-work order?"
+ },
+ {
+  "id": "ed1d6bcfad",
+  "area": "quantitative-finance",
+  "question": "Walk me through a research project on your resume, from hypothesis to result."
+ },
+ {
+  "id": "f593441d45",
+  "area": "heavy-equipment-operation",
+  "question": "How do you handle a truck driver who keeps pulling into the wrong spot under your bucket?"
+ },
+ {
+  "id": "292381c9e7",
+  "area": "plant-utility-operations",
+  "question": "How big was the plant you ran, in million gallons per day?"
+ },
+ {
+  "id": "c2922ec75c",
+  "area": "heavy-equipment-operation",
+  "question": "At what depth does OSHA require a protective system in a trench, and what are the options?"
+ },
+ {
+  "id": "bcadff1320",
+  "area": "quantitative-finance",
+  "question": "Are you authorized to work in the US, or will you need visa sponsorship now or in the future?"
+ },
+ {
+  "id": "4e97c7c59f",
+  "area": "quantitative-finance",
+  "question": "How large was the dataset in your thesis, and how did you clean it?"
+ },
+ {
+  "id": "57909a1936",
+  "area": "heavy-equipment-operation",
+  "question": "The foreman wants you to swing a load over the crew to save time. How would you respond?"
+ },
+ {
+  "id": "600fc60fb8",
+  "area": "construction-management",
+  "question": "Are you willing to earn your ICC residential building inspector certification within your first year?"
+ },
+ {
+  "id": "8a9a88b2ba",
+  "area": "plant-utility-operations",
+  "question": "How do you handle shift turnover when the operator you're relieving is in a hurry to leave?"
+ },
+ {
+  "id": "b3aa1c56eb",
+  "area": "embedded-firmware",
+  "question": "When would you use a mutex versus a counting semaphore?"
+ },
+ {
+  "id": "ad2204d8a7",
+  "area": "construction-management",
+  "question": "How did closeout go on your last project, and how long was the punch list?"
+ },
+ {
+  "id": "5502ef5712",
+  "area": "recreation-leisure",
+  "question": "Have you ever made a rescue?"
+ },
+ {
+  "id": "07e25fd7d6",
+  "area": "heavy-equipment-operation",
+  "question": "What drew you to running heavy equipment?"
+ },
+ {
+  "id": "8ee4feca51",
+  "area": "embedded-firmware",
+  "question": "Do you think Rust is ready for production embedded work?"
+ },
+ {
+  "id": "eede1e99a4",
+  "area": "heavy-equipment-operation",
+  "question": "Under OSHA's crane standard, what clearance do you keep from a power line up to 350 kV if you don't use the Table A procedure, and what does Table A allow for a line up to 50 kV?"
+ },
+ {
+  "id": "2a90361105",
+  "area": "construction-management",
+  "question": "Tell me about yourself."
+ },
+ {
+  "id": "792526b8af",
+  "area": "quantitative-finance",
+  "question": "Imagine a teammate presented a signal you had found as their own idea in the weekly research meeting. How would you handle it?"
+ },
+ {
+  "id": "97a660ad65",
+  "area": "utility-line-telecom-installation",
+  "question": "How would you keep yourself and your crew safe in the sixteenth hour of a storm restoration shift?"
+ },
+ {
+  "id": "a9a176151a",
+  "area": "recreation-leisure",
+  "question": "What are some warning signs of grooming that camp staff should watch for in another adult?"
+ }
+]

@@ -3,8 +3,22 @@
   "title": "Embedded systems and firmware",
   "soc": "17-0000",
   "sources": [
-    {"title": "Wind River: Interview questions for embedded systems developers", "url": "https://www.windriver.com/blog/Internal-Job-Interview-Questions-for-Embedded-Systems-Developers"},
-    {"title": "Toptal: 10 essential embedded software engineering interview questions", "url": "https://www.toptal.com/developers/embedded/interview-questions"}
+    {
+      "title": "Wind River: Interview questions for embedded systems developers",
+      "url": "https://www.windriver.com/blog/Internal-Job-Interview-Questions-for-Embedded-Systems-Developers"
+    },
+    {
+      "title": "Toptal: 10 essential embedded software engineering interview questions",
+      "url": "https://www.toptal.com/developers/embedded/interview-questions"
+    },
+    {
+      "title": "SEI CERT C Coding Standard (Carnegie Mellon University): DCL22-C, Use volatile for data that cannot be cached",
+      "url": "https://wiki.sei.cmu.edu/confluence/display/c/DCL22-C.+Use+volatile+for+data+that+cannot+be+cached"
+    },
+    {
+      "title": "MathWorks Polyspace documentation: MISRA C:2023 Directive 4.12, Dynamic memory allocation shall not be used",
+      "url": "https://www.mathworks.com/help/bugfinder/ref/misrac2023d4.12.html"
+    }
   ],
   "topics": [
     "C fundamentals for embedded: volatile, static, bitwise operations, endianness",
@@ -27,7 +41,7 @@
       "Write a C function that reverses the byte order of a 32-bit value without calling a library function.",
       "How would you design a firmware update scheme that can't brick the device if power is lost partway through?",
       "What does a watchdog timer do, and where in your code should you kick it?",
-      "Why do many embedded coding standards forbid malloc after initialization?"
+      "Why do embedded coding standards such as MISRA C forbid or tightly restrict dynamic memory allocation with malloc?"
     ],
     "hypothetical": [
       "If a field device had been resetting about once a week and the customer wanted a fix shipped before you'd found the root cause, what would you do?",

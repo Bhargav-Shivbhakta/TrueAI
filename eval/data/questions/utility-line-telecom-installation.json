@@ -3,12 +3,38 @@
   "title": "Utility line and telecom installation",
   "soc": "49-0000",
   "sources": [
-    {"title": "Seattle City Light Powerlines: Q&A with City Light's pre-apprentice lineworkers", "url": "https://powerlines.seattle.gov/2017/04/21/qa-with-city-lights-pre-apprentice-lineworkers/"},
-    {"title": "LG&E and KU: Pre-employment testing (EEI CAST for transmission and distribution)", "url": "https://lge-ku.com/careers/getting-started/pre-employment-testing"},
-    {"title": "OSHA eTool: Electric power generation, transmission and distribution (29 CFR 1910.269)", "url": "https://www.osha.gov/etools/electric-power"},
-    {"title": "O*NET OnLine: Electrical power-line installers and repairers (49-9051.00)", "url": "https://www.onetonline.org/link/summary/49-9051.00"},
-    {"title": "The Fiber Optic Association: Tech topic, testing fiber optic cable plants", "url": "https://FoA.org/tech/guides/TT3.pdf"},
-    {"title": "O*NET OnLine: Security and fire alarm systems installers (49-2098.00)", "url": "https://www.onetonline.org/link/summary/49-2098.00"}
+    {
+      "title": "Seattle City Light Powerlines: Q&A with City Light's pre-apprentice lineworkers",
+      "url": "https://powerlines.seattle.gov/2017/04/21/qa-with-city-lights-pre-apprentice-lineworkers/"
+    },
+    {
+      "title": "LG&E and KU: Pre-employment testing (EEI CAST for transmission and distribution)",
+      "url": "https://lge-ku.com/careers/getting-started/pre-employment-testing"
+    },
+    {
+      "title": "OSHA eTool: Electric power generation, transmission and distribution (29 CFR 1910.269)",
+      "url": "https://www.osha.gov/etools/electric-power"
+    },
+    {
+      "title": "O*NET OnLine: Electrical power-line installers and repairers (49-9051.00)",
+      "url": "https://www.onetonline.org/link/summary/49-9051.00"
+    },
+    {
+      "title": "The Fiber Optic Association: Tech topic, testing fiber optic cable plants",
+      "url": "https://FoA.org/tech/guides/TT3.pdf"
+    },
+    {
+      "title": "O*NET OnLine: Security and fire alarm systems installers (49-2098.00)",
+      "url": "https://www.onetonline.org/link/summary/49-2098.00"
+    },
+    {
+      "title": "OSHA: 29 CFR 1910.137, Electrical protective equipment (Table I-4, maximum use voltage by glove class)",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.137"
+    },
+    {
+      "title": "OSHA: 29 CFR 1910.269, Electric power generation, transmission and distribution (paragraph (n), grounding)",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.269"
+    }
   ],
   "topics": [
     "pole climbing, aerial lifts and working at heights",
@@ -26,7 +52,7 @@
       "What is an equipotential zone, and why do you set grounds to create one?",
       "After testing a line dead, in what order do you install and remove protective grounds, and why?",
       "What does minimum approach distance mean under OSHA 1910.269, and what does it depend on?",
-      "What maximum use voltage is a Class 2 rubber glove rated for, and why do you air-test gloves before each use?",
+      "What maximum use voltage is a Class 2 rubber glove rated for, and why do you air-test gloves before each day's use?",
       "A 25 kVA single-phase transformer is fed at 7,200 volts. Roughly what's the full-load primary current?",
       "What's the difference between testing a fiber link with an optical loss test set and with an OTDR, and why doesn't the OTDR replace the loss test?",
       "Why should you inspect and clean a fiber connector before testing, even if it had a dust cap on?",
@@ -38,7 +64,7 @@
       "A customer comes out during a big outage and yells at you for not restoring their street first. How would you respond?",
       "If a homeowner asked you to skip the central-station test signal because they were in a hurry, how would you handle it?",
       "Imagine you're pulling fiber and hit a crushed section of conduit halfway down the run. What would you do?",
-      "How do you keep yourself and your crew safe on the sixteenth hour of a storm restoration shift?",
+      "Sixteen hours into a storm restoration shift, you notice a crew member starting to skip steps on their cover-up. What would you do?",
       "If your groundman sent up the wrong tool twice in a row, how would you handle it?",
       "What would you do if a customer wanted a security camera aimed straight into the neighbor's backyard?"
     ],

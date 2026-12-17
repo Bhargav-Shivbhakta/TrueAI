@@ -3,14 +3,38 @@
   "title": "Bus, shuttle and passenger driving",
   "soc": "53-0000",
   "sources": [
-    {"title": "APTA Recommended Practice: Transit bus operator selection, hiring and training (APTA-BTS-BO-RP-003-09)", "url": "https://www.apta.com/wp-content/uploads/Standards_Documents/APTA-BTS-BO-RP-003-009.pdf"},
-    {"title": "Community Transit: Our bus driver hiring process", "url": "https://www.communitytransit.org/HiringProcess"},
-    {"title": "New Hampshire DMV: School bus drivers (S and P endorsements, tests, ELDT)", "url": "https://dmv.nh.gov/drivers-licensenon-driver-ids/commercial-driver-licenses/school-bus-drivers"},
-    {"title": "Missouri Department of Revenue: School bus endorsement FAQs", "url": "https://dor.mo.gov/faq/driver-license/school-bus.html"},
-    {"title": "Oregon DMV Commercial Driver Manual, Section 10: School buses", "url": "https://www.oregon.gov/odot/dmv/pages/online_cdl_manual/section_10.aspx"},
-    {"title": "eCFR: 49 CFR 392.10, Railroad grade crossings; stopping required", "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-392/subpart-B/section-392.10"},
-    {"title": "eCFR: 49 CFR 395.5, Maximum driving time for passenger-carrying vehicles", "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/section-395.5"},
-    {"title": "Georgia DDS Commercial Driver's Manual, Section 2.7: Managing space (following distance)", "url": "https://dds.georgia.gov/section-27"}
+    {
+      "title": "APTA Recommended Practice: Transit bus operator selection, hiring and training (APTA-BTS-BO-RP-003-09)",
+      "url": "https://www.apta.com/wp-content/uploads/Standards_Documents/APTA-BTS-BO-RP-003-009.pdf"
+    },
+    {
+      "title": "Community Transit: Our bus driver hiring process",
+      "url": "https://www.communitytransit.org/HiringProcess"
+    },
+    {
+      "title": "New Hampshire DMV: School bus drivers (S and P endorsements, tests, ELDT)",
+      "url": "https://dmv.nh.gov/drivers-licensenon-driver-ids/commercial-driver-licenses/school-bus-drivers"
+    },
+    {
+      "title": "Missouri Department of Revenue: School bus endorsement FAQs",
+      "url": "https://dor.mo.gov/faq/driver-license/school-bus.html"
+    },
+    {
+      "title": "eCFR: 49 CFR 392.10, Railroad grade crossings; stopping required",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-392/subpart-B/section-392.10"
+    },
+    {
+      "title": "eCFR: 49 CFR 395.5, Maximum driving time for passenger-carrying vehicles",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/section-395.5"
+    },
+    {
+      "title": "Georgia DDS Commercial Driver's Manual, Section 2.7: Managing space (following distance)",
+      "url": "https://dds.georgia.gov/section-27"
+    },
+    {
+      "title": "Oregon DMV Commercial Driver Manual, Section 10: School buses (danger zones, railroad crossings, evacuation)",
+      "url": "https://www.oregon.gov/odot/DMV/Pages/Online_CDL_Manual_2/Section_10.aspx"
+    }
   ],
   "topics": [
     "CDL passenger (P) and school bus (S) endorsements, ELDT and air brakes",

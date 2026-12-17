@@ -3,13 +3,38 @@
   "title": "Recreation, amusement and attractions",
   "soc": "39-0000",
   "sources": [
-    {"title": "American Camp Association, Camping Magazine: Thurber's 14 screening questions for camp staff (worksheet)", "url": "https://www.acacamps.org/sites/default/files/resource_library/camping_magazine/thurber-14-questions-table-worksheet.pdf"},
-    {"title": "University of Houston Campus Recreation: American Red Cross Lifeguarding course fact sheet", "url": "https://www.uh.edu/recreation/aquatics/_files/lifeguard_fact_sheet.pdf"},
-    {"title": "O*NET OnLine: Amusement and recreation attendants (39-3091.00)", "url": "https://www.onetonline.org/link/summary/39-3091.00"},
-    {"title": "O*NET OnLine: Recreation workers (39-9032.00)", "url": "https://www.onetonline.org/link/summary/39-9032.00"},
-    {"title": "American Heart Association: Summary of high-quality CPR components for BLS providers", "url": "https://cpr.heart.org/-/media/CPR2-Files/Course-Materials/2020-BLS/2020-Course-Materials/Summary-of-HighQuality-CPR-Components-for-BLS-Providers_ucm_506678.pdf"},
-    {"title": "Utah State University Campus Recreation: Aquatics lightning policy", "url": "https://www.usu.edu/campusrec/files/aquatics/Aquatics-Lightning-Policy.pdf"},
-    {"title": "National Weather Service: Lightning safety for sports and recreation", "url": "https://www.weather.gov/safety/lightning-sports"}
+    {
+      "title": "American Camp Association, Camping Magazine: Thurber's 14 screening questions for camp staff (worksheet)",
+      "url": "https://www.acacamps.org/sites/default/files/resource_library/camping_magazine/thurber-14-questions-table-worksheet.pdf"
+    },
+    {
+      "title": "University of Houston Campus Recreation: American Red Cross Lifeguarding course fact sheet",
+      "url": "https://www.uh.edu/recreation/aquatics/_files/lifeguard_fact_sheet.pdf"
+    },
+    {
+      "title": "O*NET OnLine: Amusement and recreation attendants (39-3091.00)",
+      "url": "https://www.onetonline.org/link/summary/39-3091.00"
+    },
+    {
+      "title": "O*NET OnLine: Recreation workers (39-9032.00)",
+      "url": "https://www.onetonline.org/link/summary/39-9032.00"
+    },
+    {
+      "title": "Utah State University Campus Recreation: Aquatics lightning policy",
+      "url": "https://www.usu.edu/campusrec/files/aquatics/Aquatics-Lightning-Policy.pdf"
+    },
+    {
+      "title": "National Weather Service: Lightning safety for sports and recreation",
+      "url": "https://www.weather.gov/safety/lightning-sports"
+    },
+    {
+      "title": "American Heart Association: 2025 Guidelines for CPR and ECC, Part 7: Adult basic life support (compression rate and depth)",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+    },
+    {
+      "title": "American Red Cross: AED steps",
+      "url": "https://www.redcross.org/take-a-class/aed/using-an-aed/aed-steps"
+    }
   ],
   "topics": [
     "child protection: boundaries, limit-setting and spotting grooming behavior",
@@ -31,7 +56,7 @@
       "What compression rate and depth do you use for adult CPR?",
       "When would you suspect a head, neck or spinal injury in the water, and how does it change the rescue?",
       "What are some warning signs of grooming that camp staff should watch for in another adult?",
-      "When a group runs from 6- to 12-year-olds, what makes an activity age-appropriate for both ends of that range?",
+      "Before you put AED pads on a swimmer you've just pulled out of the pool, what do you have to do first, and why?",
       "At an outdoor pool, how long after the last thunder or lightning do you wait before letting swimmers back in, and what restarts the wait?"
     ],
     "hypothetical": [

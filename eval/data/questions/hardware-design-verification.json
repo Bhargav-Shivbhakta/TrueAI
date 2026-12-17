@@ -3,10 +3,26 @@
   "title": "Chip and hardware design",
   "soc": "17-0000",
   "sources": [
-    {"title": "Glassdoor: ASIC design engineer interview questions (candidate reports)", "url": "https://www.glassdoor.com/Interview/asic-design-engineer-interview-questions-SRCH_KO0,20.htm"},
-    {"title": "Glassdoor: Design verification engineer interview questions (candidate reports)", "url": "https://www.glassdoor.com/Interview/design-verification-engineer-interview-questions-SRCH_KO0,28.htm"},
-    {"title": "Nandland: How to get a job in FPGA, part 2: the interview", "url": "https://nandland.com/part-2-the-interview/"},
-    {"title": "Siemens Verification Academy: Coverage Cookbook", "url": "https://verificationacademy.com/cookbook/coverage"}
+    {
+      "title": "Glassdoor: ASIC design engineer interview questions (candidate reports)",
+      "url": "https://www.glassdoor.com/Interview/asic-design-engineer-interview-questions-SRCH_KO0,20.htm"
+    },
+    {
+      "title": "Glassdoor: Design verification engineer interview questions (candidate reports)",
+      "url": "https://www.glassdoor.com/Interview/design-verification-engineer-interview-questions-SRCH_KO0,28.htm"
+    },
+    {
+      "title": "Nandland: How to get a job in FPGA, part 2: the interview",
+      "url": "https://nandland.com/part-2-the-interview/"
+    },
+    {
+      "title": "Siemens Verification Academy: Coverage Cookbook",
+      "url": "https://verificationacademy.com/cookbook/coverage"
+    },
+    {
+      "title": "IEEE Standards Association: IEEE 1800.2-2020, Universal Verification Methodology language reference manual",
+      "url": "https://standards.ieee.org/ieee/1800.2/7567/"
+    }
   ],
   "topics": [
     "digital logic design puzzles (muxes, counters, clock dividers, bit widths)",

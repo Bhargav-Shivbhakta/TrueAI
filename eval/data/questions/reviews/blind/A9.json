@@ -1,0 +1,1282 @@
+[
+ {
+  "id": "26cc916c95",
+  "area": "religious-ministry",
+  "question": "A member reveals a serious personal matter about another member of the clergy. How do you respond, and with whom would you share it?"
+ },
+ {
+  "id": "bc0da3f452",
+  "area": "dispatch",
+  "question": "What skills and qualities do you think make a good dispatcher?"
+ },
+ {
+  "id": "b090460d46",
+  "area": "dispatch",
+  "question": "Have you worked with a computer-aided dispatch system? Which one?"
+ },
+ {
+  "id": "ba3a976aa8",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Why can it backfire when an aide sits right next to the same student all day, and what does fading support look like?"
+ },
+ {
+  "id": "87bb2ac96d",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Under ESSA, what qualifications does an instructional paraprofessional in a Title I program need beyond a high school diploma?"
+ },
+ {
+  "id": "944a1bb651",
+  "area": "education-administration",
+  "question": "How would you design a master schedule for a middle school so every grade-level team gets common planning time?"
+ },
+ {
+  "id": "1cbc1e61d1",
+  "area": "military-selection-boards",
+  "question": "What would your first sergeant say is your biggest area for improvement?"
+ },
+ {
+  "id": "0091c52b81",
+  "area": "corrections",
+  "question": "What experience do you have working with people who have a mental illness?"
+ },
+ {
+  "id": "15a17f40b7",
+  "area": "religious-ministry",
+  "question": "What's your view on including children with disabilities in regular religious education classes rather than separate ones?"
+ },
+ {
+  "id": "145b347f21",
+  "area": "military-selection-boards",
+  "question": "In your opinion, what is the most important trait of a noncommissioned officer?"
+ },
+ {
+  "id": "01faebf1d7",
+  "area": "tutoring-enrichment-instruction",
+  "question": "Are you available weekday evenings and Saturday mornings during the school year?"
+ },
+ {
+  "id": "d26a85fa8c",
+  "area": "education-administration",
+  "question": "Which administrative credential or license do you hold, and in which state?"
+ },
+ {
+  "id": "8cc1c6e9d4",
+  "area": "military-selection-boards",
+  "question": "Tell the board about yourself and your career so far."
+ },
+ {
+  "id": "744ccec5e9",
+  "area": "education-administration",
+  "question": "Describe a time you disagreed with your principal's decision-making and what you did about it."
+ },
+ {
+  "id": "25515a7f8a",
+  "area": "postal-service",
+  "question": "What experience do you have working outdoors in all kinds of weather?"
+ },
+ {
+  "id": "83f2803d67",
+  "area": "religious-ministry",
+  "question": "Tell us about a time someone came to you in distress. How did you respond?"
+ },
+ {
+  "id": "f6f4730ede",
+  "area": "tutoring-enrichment-instruction",
+  "question": "Describe a challenging goal you set for a student and whether they reached it."
+ },
+ {
+  "id": "39fc6b2a65",
+  "area": "postal-service",
+  "question": "Describe your past customer service experience."
+ },
+ {
+  "id": "6b814f63f4",
+  "area": "religious-ministry",
+  "question": "What theological training or degree do you hold, such as an MDiv, rabbinic ordination or a traditional Islamic degree?"
+ },
+ {
+  "id": "48bcd873f2",
+  "area": "religious-ministry",
+  "question": "After services, a congregant tells you they have been hitting their spouse. How would you respond, what would you do about the spouse's safety, and where would you refer them?"
+ },
+ {
+  "id": "cdffc54652",
+  "area": "dispatch",
+  "question": "Walk us through your background and the accomplishments that prepared you for this job."
+ },
+ {
+  "id": "2ab68ce55c",
+  "area": "dispatch",
+  "question": "A driver calls at 2 a.m. broken down on the interstate with a load due at the customer at 7 a.m. What do you do?"
+ },
+ {
+  "id": "3f6baf6b6a",
+  "area": "tutoring-enrichment-instruction",
+  "question": "On the digital SAT, how is the second module of each section chosen, and what does that mean for how you coach a student through the first module?"
+ },
+ {
+  "id": "635f1201e5",
+  "area": "postal-service",
+  "question": "A customer's dog charged at you yesterday, and today the owner tells you it's harmless and to just walk up. What would you do?"
+ },
+ {
+  "id": "c4f7595577",
+  "area": "military-selection-boards",
+  "question": "Describe a time you counseled a subordinate on substandard performance."
+ },
+ {
+  "id": "c02e6acf84",
+  "area": "tutoring-enrichment-instruction",
+  "question": "Why is it usually better to ask guiding questions than to explain the solution, and what does a good guiding question sound like?"
+ },
+ {
+  "id": "ee33b8139a",
+  "area": "education-administration",
+  "question": "Tell me about a decision you made using student data and what changed because of it."
+ },
+ {
+  "id": "055e486974",
+  "area": "postal-service",
+  "question": "Have you used a handheld scanner or GPS device on a previous job?"
+ },
+ {
+  "id": "bf26d745cc",
+  "area": "paraeducator-teaching-assistant",
+  "question": "A student hits you during a transition in the hallway. What do you do in the moment, and what do you do afterward?"
+ },
+ {
+  "id": "2670287be8",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Tell me about a time you calmed down a student who was very upset."
+ },
+ {
+  "id": "917234d429",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Which age group or grade level would you most like to work with?"
+ },
+ {
+  "id": "4d2ba92e5f",
+  "area": "military-selection-boards",
+  "question": "If you're selected, are you prepared to report for the next available OCS class date?"
+ },
+ {
+  "id": "dd0352c7fc",
+  "area": "religious-ministry",
+  "question": "How does preaching from a lectionary that follows the church year differ from preaching straight through one book of the Bible, and what are the trade-offs?"
+ },
+ {
+  "id": "dbfe96357f",
+  "area": "military-selection-boards",
+  "question": "Why do you want to become an officer?"
+ },
+ {
+  "id": "7c33b341db",
+  "area": "tutoring-enrichment-instruction",
+  "question": "Should test prep focus more on content knowledge or on test-taking strategy?"
+ },
+ {
+  "id": "89dcad3117",
+  "area": "religious-ministry",
+  "question": "What is the difference between a Friday khutbah and a halaqa, and what does each ask of an imam?"
+ },
+ {
+  "id": "964753e5ca",
+  "area": "military-selection-boards",
+  "question": "What are the four stages of the counseling process?"
+ },
+ {
+  "id": "e7dae95379",
+  "area": "paraeducator-teaching-assistant",
+  "question": "What would you do if you disagreed with how the lead teacher wanted you to handle a student's behavior?"
+ },
+ {
+  "id": "0a06696cea",
+  "area": "tutoring-enrichment-instruction",
+  "question": "How many students were you working with each week at your last tutoring job?"
+ },
+ {
+  "id": "33ca8d3f92",
+  "area": "military-selection-boards",
+  "question": "Tell us about a time you led your Soldiers through a difficult mission or training event."
+ },
+ {
+  "id": "3af0dc33e7",
+  "area": "dispatch",
+  "question": "How many trucks were on your board at your last carrier?"
+ },
+ {
+  "id": "d0f6c39719",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Have you ever taken part in an IEP meeting?"
+ },
+ {
+  "id": "9126dae908",
+  "area": "religious-ministry",
+  "question": "Are clergy mandatory reporters of child abuse in every state, and how does clergy-penitent privilege affect that duty?"
+ },
+ {
+  "id": "8f14ffdfe5",
+  "area": "tutoring-enrichment-instruction",
+  "question": "Which subjects are you most interested in tutoring, and why?"
+ },
+ {
+  "id": "06efcfa029",
+  "area": "tutoring-enrichment-instruction",
+  "question": "What do you think the role of a tutor is?"
+ },
+ {
+  "id": "f94198f9dc",
+  "area": "religious-ministry",
+  "question": "What drew you to ministry?"
+ },
+ {
+  "id": "e718df4f8d",
+  "area": "tutoring-enrichment-instruction",
+  "question": "What is self-regulated learning, and how can a tutor build it so the student needs them less over time?"
+ },
+ {
+  "id": "5774d71c45",
+  "area": "dispatch",
+  "question": "How would you help a caller who is panicking and can't tell you where they are?"
+ },
+ {
+  "id": "dfe57531f3",
+  "area": "dispatch",
+  "question": "Tell me about a time you calmed down an upset person over the phone."
+ },
+ {
+  "id": "a453dd49f4",
+  "area": "education-administration",
+  "question": "How does the assistant principal's role differ from the principal's?"
+ },
+ {
+  "id": "a306864e44",
+  "area": "postal-service",
+  "question": "How would you protect yourself from heat illness on a walking route in July?"
+ },
+ {
+  "id": "93802489c3",
+  "area": "paraeducator-teaching-assistant",
+  "question": "What is positive reinforcement in behavior support, and how is it different from bribing a student?"
+ },
+ {
+  "id": "42cf49d3f7",
+  "area": "dispatch",
+  "question": "Do you think call-takers should stick strictly to a scripted protocol for medical calls, or use their own judgment? Why?"
+ },
+ {
+  "id": "4f72e1f19a",
+  "area": "tutoring-enrichment-instruction",
+  "question": "How do you handle a student who clearly only shows up because a parent makes them?"
+ },
+ {
+  "id": "c9c8044a77",
+  "area": "postal-service",
+  "question": "Do you plan to bid on a full-time regular route once you're eligible?"
+ },
+ {
+  "id": "0fd19e7085",
+  "area": "military-selection-boards",
+  "question": "One of your Soldiers fails a record fitness test the week before their promotion board. How would you counsel them?"
+ },
+ {
+  "id": "b05aeace40",
+  "area": "military-selection-boards",
+  "question": "How would you report to the board president when you enter the board room?"
+ },
+ {
+  "id": "c02a790dd8",
+  "area": "corrections",
+  "question": "Tell me about a time you used your observation skills to spot a problem before it got worse."
+ },
+ {
+  "id": "e568e08ddb",
+  "area": "religious-ministry",
+  "question": "What is a d'var torah, and what makes one work for a Shabbat morning congregation?"
+ },
+ {
+  "id": "5db607d7a9",
+  "area": "education-administration",
+  "question": "How is a restorative conference different from a traditional suspension, and what has to happen for it to work?"
+ },
+ {
+  "id": "83a6bc655e",
+  "area": "military-selection-boards",
+  "question": "Name the seven Army Values."
+ },
+ {
+  "id": "f9fec4f8c9",
+  "area": "religious-ministry",
+  "question": "Tell us about your faith journey."
+ },
+ {
+  "id": "a8eccedd6f",
+  "area": "tutoring-enrichment-instruction",
+  "question": "We pay per session, and families sometimes cancel on short notice. Does that arrangement work for you?"
+ },
+ {
+  "id": "b79b7f91d9",
+  "area": "dispatch",
+  "question": "Why do you want to work as a 9-1-1 dispatcher?"
+ },
+ {
+  "id": "a6fc26857d",
+  "area": "postal-service",
+  "question": "Do you have a valid driver's license and a safe driving record?"
+ },
+ {
+  "id": "45714680c1",
+  "area": "postal-service",
+  "question": "If a package arrived at your case torn open and leaking, what would you do?"
+ },
+ {
+  "id": "89740c8511",
+  "area": "education-administration",
+  "question": "A parent comes into the front office convinced a teacher is targeting their child, and nothing in the gradebook or referrals supports it. How would you run that meeting?"
+ },
+ {
+  "id": "8733979adf",
+  "area": "postal-service",
+  "question": "How would you lift and carry a heavy tub of mail or a bulky parcel without hurting your back?"
+ },
+ {
+  "id": "4e5bc5c8d9",
+  "area": "education-administration",
+  "question": "In a licensed child care center, what are the options for staying in ratio when two teachers call out on the same morning?"
+ },
+ {
+  "id": "4bd359516d",
+  "area": "military-selection-boards",
+  "question": "Why do you want to be a warrant officer rather than a commissioned officer?"
+ },
+ {
+  "id": "5c397d557c",
+  "area": "military-selection-boards",
+  "question": "As a new second lieutenant, your platoon sergeant, who has fifteen years in, disagrees with your plan in front of the platoon. How would you handle it?"
+ },
+ {
+  "id": "56598b2e4e",
+  "area": "education-administration",
+  "question": "What would you focus on in your first 90 days as our assistant principal?"
+ },
+ {
+  "id": "bebc0c0678",
+  "area": "postal-service",
+  "question": "Would you rather work out on a route or inside a processing plant, and why?"
+ },
+ {
+  "id": "08fd9866e9",
+  "area": "dispatch",
+  "question": "Do you hold any dispatch certifications, such as a public safety telecommunicator or emergency medical dispatch certificate?"
+ },
+ {
+  "id": "a90318c6bc",
+  "area": "military-selection-boards",
+  "question": "What do you think is the biggest challenge facing junior leaders today?"
+ },
+ {
+  "id": "19c48e7c88",
+  "area": "military-selection-boards",
+  "question": "What are the three attributes and the three competencies in the Army Leadership Requirements Model?"
+ },
+ {
+  "id": "ff24dd5f7b",
+  "area": "tutoring-enrichment-instruction",
+  "question": "Why do some music students who learned by ear struggle to read notation, and what approaches help them catch up?"
+ },
+ {
+  "id": "29e68a48d6",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Do you have an associate degree or 48 college credits, or have you passed a paraprofessional assessment like the ParaPro?"
+ },
+ {
+  "id": "387a621739",
+  "area": "education-administration",
+  "question": "What's the difference between an informal walkthrough and a formal evaluation observation, and what makes the feedback conversation afterward useful to the teacher?"
+ },
+ {
+  "id": "4afac3f2d4",
+  "area": "corrections",
+  "question": "Have you completed a corrections academy, or do you hold a state corrections officer certification?"
+ },
+ {
+  "id": "2428ce84ba",
+  "area": "tutoring-enrichment-instruction",
+  "question": "What strategies help a student with dyslexia get through a reading-heavy session, for example in history or biology?"
+ },
+ {
+  "id": "ab536cd1db",
+  "area": "postal-service",
+  "question": "If a loose dog keeps a carrier from safely reaching a house, what can the Postal Service do about delivery to that address?"
+ },
+ {
+  "id": "085f81d026",
+  "area": "paraeducator-teaching-assistant",
+  "question": "A student with autism starts melting down when the fire alarm goes off for a drill. What would you do?"
+ },
+ {
+  "id": "cc3549cf84",
+  "area": "postal-service",
+  "question": "After a customer files a permanent change of address, how long is First-Class Mail forwarded, how long are magazines and other periodicals forwarded, and what happens to their mail once forwarding ends?"
+ },
+ {
+  "id": "42f1e0a37d",
+  "area": "postal-service",
+  "question": "How do you handle a long line at the retail window when a customer starts yelling about the wait?"
+ },
+ {
+  "id": "f3ed4ea10c",
+  "area": "paraeducator-teaching-assistant",
+  "question": "How do you split your time when the teacher needs you with a reading group and your assigned student also needs you?"
+ },
+ {
+  "id": "445c0640b9",
+  "area": "tutoring-enrichment-instruction",
+  "question": "How would you structure a 60-minute session for a ninth grader who is behind in algebra?"
+ },
+ {
+  "id": "5b45563f63",
+  "area": "corrections",
+  "question": "How would your coworkers describe the way you handle stress?"
+ },
+ {
+  "id": "22a68e0572",
+  "area": "dispatch",
+  "question": "How would you choose between two backhaul loads for a driver who is 300 miles from home?"
+ },
+ {
+  "id": "f1e7b9ad77",
+  "area": "education-administration",
+  "question": "Under IDEA, when does a school have to hold a manifestation determination review, and what two questions does the team have to answer?"
+ },
+ {
+  "id": "b40070d86b",
+  "area": "military-selection-boards",
+  "question": "Which regulation governs the wear and appearance of Army uniforms and insignia?"
+ },
+ {
+  "id": "7a06f32b3c",
+  "area": "corrections",
+  "question": "Under the PREA standards, what does an officer of the opposite gender have to do before entering a housing unit?"
+ },
+ {
+  "id": "8ef99d310c",
+  "area": "dispatch",
+  "question": "How do you keep your composure when a bad call ends and the next line is already ringing?"
+ },
+ {
+  "id": "08f0f3a03d",
+  "area": "tutoring-enrichment-instruction",
+  "question": "A parent paying for SAT prep expects a 200-point increase in one month. How would you handle that conversation?"
+ },
+ {
+  "id": "bb6c144d8f",
+  "area": "dispatch",
+  "question": "How do you imagine a typical shift in a communications center?"
+ },
+ {
+  "id": "27fc0d7ad9",
+  "area": "education-administration",
+  "question": "A student with an IEP brought a hunting knife with a six-inch blade to school. Under IDEA, how long can the student be placed in an interim alternative educational setting, and does the manifestation finding change that?"
+ },
+ {
+  "id": "7d38af6dc6",
+  "area": "corrections",
+  "question": "If you noticed tools were missing at the end of an inmate work crew's shift, what would you do?"
+ },
+ {
+  "id": "932ba23464",
+  "area": "tutoring-enrichment-instruction",
+  "question": "What's your view on in-person versus online tutoring, and which kinds of students do you think each format suits best?"
+ },
+ {
+  "id": "a60d48fa80",
+  "area": "religious-ministry",
+  "question": "When should a minister refer a congregant to a licensed counselor instead of continuing pastoral counseling?"
+ },
+ {
+  "id": "4784b49905",
+  "area": "religious-ministry",
+  "question": "How would you design a training program for volunteer catechists or Sunday school teachers in a congregation of 300 families?"
+ },
+ {
+  "id": "3d1d0be711",
+  "area": "military-selection-boards",
+  "question": "What would you focus on in your first 30 days as a new squad leader?"
+ },
+ {
+  "id": "67f5505823",
+  "area": "corrections",
+  "question": "What did you think of the facility tour?"
+ },
+ {
+  "id": "30e90e8afb",
+  "area": "corrections",
+  "question": "How many cases were on your caseload at your last agency?"
+ },
+ {
+  "id": "938d054e3a",
+  "area": "corrections",
+  "question": "Walk me through how a formal count works and what happens when the count doesn't clear."
+ },
+ {
+  "id": "6ce31bd7f7",
+  "area": "postal-service",
+  "question": "What is postage due, and how does a carrier collect it from a customer?"
+ },
+ {
+  "id": "55db46ce0d",
+  "area": "corrections",
+  "question": "Describe a report you have written, and list the steps you followed."
+ },
+ {
+  "id": "38165b6463",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Suppose a parent volunteer asked you how a classmate was doing on his IEP goals. What would you say?"
+ },
+ {
+  "id": "76c823177d",
+  "area": "paraeducator-teaching-assistant",
+  "question": "What do you think is the most important part of a paraprofessional's job?"
+ },
+ {
+  "id": "d6bc9ccdc3",
+  "area": "corrections",
+  "question": "Why does chain of custody matter for a urinalysis sample, and how is it kept intact from collection to the lab?"
+ },
+ {
+  "id": "73154aa1f3",
+  "area": "dispatch",
+  "question": "What do you think dispatchers need from their supervisors after a traumatic call?"
+ },
+ {
+  "id": "dffb6989ea",
+  "area": "religious-ministry",
+  "question": "Tell us about a time you were part of a conflict in a congregation and how you handled it."
+ },
+ {
+  "id": "fc0eac95b7",
+  "area": "religious-ministry",
+  "question": "How do you care for a family when one of them is in hospice care?"
+ },
+ {
+  "id": "ec6725a80a",
+  "area": "corrections",
+  "question": "What are the risk, need and responsivity principles in community supervision?"
+ },
+ {
+  "id": "5cbd26b365",
+  "area": "religious-ministry",
+  "question": "A teenager in the youth group confides that he thinks he's gay and is frightened of how his parents will react. How would you respond in that conversation, and how would you make sure he is safe and has support, including a referral if he needs one?"
+ },
+ {
+  "id": "8c52497a81",
+  "area": "corrections",
+  "question": "If the opening we offered you were at a facility three hours from here, would you be willing to relocate?"
+ },
+ {
+  "id": "fcc776a27d",
+  "area": "religious-ministry",
+  "question": "How important do you think preaching is to the life of a congregation?"
+ },
+ {
+  "id": "73e9269231",
+  "area": "paraeducator-teaching-assistant",
+  "question": "What is ABC data, and how would you record it after a student incident?"
+ },
+ {
+  "id": "c250e431c3",
+  "area": "tutoring-enrichment-instruction",
+  "question": "For a beginning piano student, which fundamentals should the first few months of lessons cover?"
+ },
+ {
+  "id": "715abfbfdb",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Are you willing to complete the state educational aide certification within your first year?"
+ },
+ {
+  "id": "32d4abcf1b",
+  "area": "military-selection-boards",
+  "question": "What are the three categories of developmental counseling, and when would each one be used?"
+ },
+ {
+  "id": "20b0eef7fe",
+  "area": "education-administration",
+  "question": "What benchmarks will you hold yourself to at the end of your first year?"
+ },
+ {
+  "id": "3470cd48bf",
+  "area": "dispatch",
+  "question": "How would your former supervisor describe your accuracy under pressure?"
+ },
+ {
+  "id": "87b8d84382",
+  "area": "corrections",
+  "question": "What draws you to probation work rather than working inside a facility?"
+ },
+ {
+  "id": "9c69e853f3",
+  "area": "military-selection-boards",
+  "question": "Imagine you're a warrant officer and a commander wants to push equipment past a maintenance limit to make a mission. What do you do?"
+ },
+ {
+  "id": "fd8bc2fefa",
+  "area": "religious-ministry",
+  "question": "How do you see the relationship between the clergy and the lay board in a congregation like ours?"
+ },
+ {
+  "id": "9949b3cffd",
+  "area": "corrections",
+  "question": "What goes into a presentence investigation report, and what is the court using it for?"
+ },
+ {
+  "id": "2d4588fc2b",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Some students in this program need help with toileting, feeding or transfers. Are you comfortable providing that kind of personal care?"
+ },
+ {
+  "id": "3517dd58b4",
+  "area": "dispatch",
+  "question": "Are you comfortable working 12-hour shifts, nights and holidays, and being held over when the next shift is short?"
+ },
+ {
+  "id": "9d5d1b8f05",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Which instructional duties can a Title I paraprofessional perform, and under whose supervision?"
+ },
+ {
+  "id": "1522f45dcb",
+  "area": "dispatch",
+  "question": "A caller is yelling profanity at you and is hard to understand. What do you do?"
+ },
+ {
+  "id": "b2e08fcda2",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Are you planning to go on to become a certified teacher?"
+ },
+ {
+  "id": "d70b0e636b",
+  "area": "postal-service",
+  "question": "A coworker on the dock tells you to skip the safety check on a powered cart to save time. How do you respond?"
+ },
+ {
+  "id": "35044030f6",
+  "area": "dispatch",
+  "question": "A child calls and says their mom won't wake up. Walk me through how you would handle the call."
+ },
+ {
+  "id": "da39cb4335",
+  "area": "education-administration",
+  "question": "What happened to the suspension numbers after that restorative program launched?"
+ },
+ {
+  "id": "3f6bd316f0",
+  "area": "paraeducator-teaching-assistant",
+  "question": "As a substitute, how would you handle a student who challenges your authority in front of the class?"
+ },
+ {
+  "id": "8ad49b79d8",
+  "area": "tutoring-enrichment-instruction",
+  "question": "What was your own score on the SAT or ACT?"
+ },
+ {
+  "id": "d9e74169ca",
+  "area": "religious-ministry",
+  "question": "Would you be willing to complete our safe-environment training and background check before you start?"
+ },
+ {
+  "id": "b0157b44d0",
+  "area": "education-administration",
+  "question": "What does schoolwide PBIS look like in non-classroom settings like hallways, buses and the cafeteria?"
+ },
+ {
+  "id": "841759dda0",
+  "area": "tutoring-enrichment-instruction",
+  "question": "Tell me about a time you made a mistake in a tutoring session and how you recovered from it."
+ },
+ {
+  "id": "55a056a544",
+  "area": "religious-ministry",
+  "question": "What is the Order of Christian Initiation of Adults, the process formerly called RCIA, and what are its periods for an adult preparing to be received into the Catholic Church?"
+ },
+ {
+  "id": "a1664049de",
+  "area": "tutoring-enrichment-instruction",
+  "question": "What would you do if a student you were helping became very rude, or was about to burst into tears?"
+ },
+ {
+  "id": "e6f3596bd2",
+  "area": "dispatch",
+  "question": "If a caller hung up before you got any information, what would you do next?"
+ },
+ {
+  "id": "8cc265f1c2",
+  "area": "tutoring-enrichment-instruction",
+  "question": "A guitar student hasn't practiced for the third week in a row and wants to quit. How would you handle the lesson?"
+ },
+ {
+  "id": "dcb1aa1b9e",
+  "area": "postal-service",
+  "question": "What are carriers trained to do before entering a yard where there might be a dog?"
+ },
+ {
+  "id": "9a67ba6a0d",
+  "area": "postal-service",
+  "question": "Why do carriers case mail in delivery sequence before they leave the station?"
+ },
+ {
+  "id": "eddb6eece3",
+  "area": "religious-ministry",
+  "question": "How have you introduced changes to worship practice in your current congregation?"
+ },
+ {
+  "id": "e9b93a2516",
+  "area": "tutoring-enrichment-instruction",
+  "question": "What are some quick ways to check whether a student actually understood a concept before you move on?"
+ },
+ {
+  "id": "8f298f774a",
+  "area": "military-selection-boards",
+  "question": "If you discovered a peer had falsified his squad's training records, what would you do?"
+ },
+ {
+  "id": "0d38e2c8ed",
+  "area": "military-selection-boards",
+  "question": "How do you handle a subordinate who is continually late to formation?"
+ },
+ {
+  "id": "2f96ad91cb",
+  "area": "postal-service",
+  "question": "What is accountable mail, like certified or registered mail, and what has to happen before it counts as delivered?"
+ },
+ {
+  "id": "a1c35c1d90",
+  "area": "postal-service",
+  "question": "What would you do if you suspected someone had been stealing mail from a cluster box unit on your route?"
+ },
+ {
+  "id": "33165f3b5f",
+  "area": "dispatch",
+  "question": "How many calls did you typically handle in a shift at your last call-center job?"
+ },
+ {
+  "id": "37a08c3008",
+  "area": "tutoring-enrichment-instruction",
+  "question": "Tell me about a time you changed your teaching approach in the middle of a session."
+ },
+ {
+  "id": "3605cc0605",
+  "area": "dispatch",
+  "question": "A cell call came in plotting at the tower instead of at the caller. What is a rebid, and why do you wait between rebids?"
+ },
+ {
+  "id": "893d956b21",
+  "area": "dispatch",
+  "question": "Tell me about a time you had to juggle several urgent problems at once."
+ },
+ {
+  "id": "3fede2f9e7",
+  "area": "postal-service",
+  "question": "How would you handle a customer who is upset that a package shows as delivered but they never got it?"
+ },
+ {
+  "id": "af6333fd05",
+  "area": "postal-service",
+  "question": "What do you think makes a mail carrier trusted by the people on their route?"
+ },
+ {
+  "id": "177b718596",
+  "area": "education-administration",
+  "question": "This role supervises evening games, dances and concerts several nights a month. Are you comfortable with that schedule?"
+ },
+ {
+  "id": "44c3011a5b",
+  "area": "education-administration",
+  "question": "If you disagreed with a decision the principal had already announced to the staff, what would you do?"
+ },
+ {
+  "id": "64dc92ef60",
+  "area": "dispatch",
+  "question": "On an open-line 9-1-1 call where nobody is speaking, why does it matter whether it came from a landline or a cell phone?"
+ },
+ {
+  "id": "e315d6f2bd",
+  "area": "religious-ministry",
+  "question": "How large was the youth group you led?"
+ },
+ {
+  "id": "7b9a58a003",
+  "area": "military-selection-boards",
+  "question": "How many Soldiers are you responsible for in your current position?"
+ },
+ {
+  "id": "d43dea3cc3",
+  "area": "dispatch",
+  "question": "You're working a structure fire on the fire channel when a deputy keys up asking for emergency backup. How do you prioritize?"
+ },
+ {
+  "id": "5e9848e0d8",
+  "area": "paraeducator-teaching-assistant",
+  "question": "If the teacher you were covering for had left no lesson plan, what would you do with the class?"
+ },
+ {
+  "id": "72369ac5e2",
+  "area": "postal-service",
+  "question": "Would you be willing to use your own vehicle on a rural route if a postal vehicle isn't available?"
+ },
+ {
+  "id": "5806bd14cf",
+  "area": "corrections",
+  "question": "Why does putting low-risk probationers into intensive treatment often do little to reduce reoffending, and what does that mean for how supervision levels are set?"
+ },
+ {
+  "id": "87742161a7",
+  "area": "postal-service",
+  "question": "Can you work weekends and holidays, including Sunday package delivery?"
+ },
+ {
+  "id": "3ef34170ec",
+  "area": "military-selection-boards",
+  "question": "What were your last fitness test and rifle qualification scores?"
+ },
+ {
+  "id": "501da53a6f",
+  "area": "corrections",
+  "question": "Tell me about your most difficult client and how you handled it."
+ },
+ {
+  "id": "2bc09edb4d",
+  "area": "tutoring-enrichment-instruction",
+  "question": "A college student brings you a take-home exam and asks you to help with it. What do you do?"
+ },
+ {
+  "id": "363e882fbe",
+  "area": "religious-ministry",
+  "question": "What do you see as the most important issue facing your faith community today?"
+ },
+ {
+  "id": "ce7b7e6a4a",
+  "area": "tutoring-enrichment-instruction",
+  "question": "What age group of music students would you most like to teach?"
+ },
+ {
+  "id": "688b20dd40",
+  "area": "religious-ministry",
+  "question": "What did attendance look like after that adult study program started?"
+ },
+ {
+  "id": "df4289a124",
+  "area": "corrections",
+  "question": "How would you plan a shakedown of a housing unit so contraband can't be passed or flushed before officers reach it?"
+ },
+ {
+  "id": "b7f1ff5cde",
+  "area": "dispatch",
+  "question": "This position requires a polygraph, a psychological exam and a full background investigation. Are you willing to go through that process?"
+ },
+ {
+  "id": "1f4b1ca9cc",
+  "area": "postal-service",
+  "question": "Have you driven a delivery van or a right-hand-drive vehicle before?"
+ },
+ {
+  "id": "a9ac32f2b7",
+  "area": "education-administration",
+  "question": "What does a positive school climate look like to you, for students and for staff?"
+ },
+ {
+  "id": "876d9f1e38",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Which grade levels were in the classrooms you supported last year?"
+ },
+ {
+  "id": "e7e958eea0",
+  "area": "postal-service",
+  "question": "It's 4 p.m., you have two hours of route left, and you just learned you're expected back by 5:30. What do you do?"
+ },
+ {
+  "id": "22ed192455",
+  "area": "paraeducator-teaching-assistant",
+  "question": "How would the teacher you worked with last year describe you?"
+ },
+ {
+  "id": "54a05137e5",
+  "area": "tutoring-enrichment-instruction",
+  "question": "Suppose a student's practice-test score had dropped since your last session. What would you do in today's session?"
+ },
+ {
+  "id": "bdf21c4915",
+  "area": "tutoring-enrichment-instruction",
+  "question": "Have you completed CRLA tutor training, and at what level?"
+ },
+ {
+  "id": "ee21755bbf",
+  "area": "religious-ministry",
+  "question": "This position includes most evenings and weekends, plus on-call hospital visits. Is that schedule workable for you?"
+ },
+ {
+  "id": "e5f59a1e05",
+  "area": "postal-service",
+  "question": "Tell me about a time you had to adapt to a sudden schedule change."
+ },
+ {
+  "id": "7c81925014",
+  "area": "religious-ministry",
+  "question": "What questions do you have for the search committee about our congregation?"
+ },
+ {
+  "id": "149c023f7e",
+  "area": "tutoring-enrichment-instruction",
+  "question": "Why do you want to be a tutor?"
+ },
+ {
+  "id": "c63e4adf4d",
+  "area": "religious-ministry",
+  "question": "Suppose the worship committee had already voted down a change you proposed to the service. How would you move forward?"
+ },
+ {
+  "id": "244cbc0bd6",
+  "area": "corrections",
+  "question": "An inmate you've gotten along with for months asks you to mail a letter for him on your way home. What do you do?"
+ },
+ {
+  "id": "bf6cf451fc",
+  "area": "postal-service",
+  "question": "Suppose your scanner died halfway through your route. How would you handle the rest of your deliveries?"
+ },
+ {
+  "id": "be99abc2ac",
+  "area": "religious-ministry",
+  "question": "How would the lay leaders at your current congregation describe your leadership?"
+ },
+ {
+  "id": "bd9997d4a9",
+  "area": "paraeducator-teaching-assistant",
+  "question": "As a substitute, are there any subjects you would rather not be assigned to cover?"
+ },
+ {
+  "id": "ac013ffba3",
+  "area": "corrections",
+  "question": "What was the outcome for that client after you referred them to treatment?"
+ },
+ {
+  "id": "182c7d7536",
+  "area": "postal-service",
+  "question": "How many stops were on your delivery route at your last job?"
+ },
+ {
+  "id": "9d4c152a54",
+  "area": "military-selection-boards",
+  "question": "What are the five events of the Army Fitness Test, and how does the combat standard differ from the general standard?"
+ },
+ {
+  "id": "efcb9b2070",
+  "area": "education-administration",
+  "question": "Why do you want to move from the classroom into administration?"
+ },
+ {
+  "id": "221e7544ca",
+  "area": "dispatch",
+  "question": "Would you rather dispatch for a regional fleet where drivers are home every night, or for an over-the-road fleet?"
+ },
+ {
+  "id": "c2ce4b9e90",
+  "area": "corrections",
+  "question": "Suppose an inmate quietly told you another inmate had been threatening him for his commissary. How would you handle it?"
+ },
+ {
+  "id": "5e4855b660",
+  "area": "military-selection-boards",
+  "question": "Where do you see yourself in the Army ten years from now?"
+ },
+ {
+  "id": "7ba33bc5f9",
+  "area": "tutoring-enrichment-instruction",
+  "question": "How did that student do on the exam after you finished working together?"
+ },
+ {
+  "id": "c13f478431",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Why do you want to be a paraprofessional?"
+ },
+ {
+  "id": "5ef2e94571",
+  "area": "dispatch",
+  "question": "What's the difference between a primary PSAP and a secondary PSAP?"
+ },
+ {
+  "id": "389d183c0f",
+  "area": "postal-service",
+  "question": "Why do you want to work for the Postal Service?"
+ },
+ {
+  "id": "71dcf212f9",
+  "area": "corrections",
+  "question": "How should an officer balance strict enforcement of the rules with treating inmates with dignity?"
+ },
+ {
+  "id": "85f2e9bb4d",
+  "area": "education-administration",
+  "question": "Have you ever led an IEP meeting or served as the district representative at one?"
+ },
+ {
+  "id": "d6e5a4d539",
+  "area": "paraeducator-teaching-assistant",
+  "question": "The student you support one-on-one keeps asking you to just write the answers for them. How do you respond?"
+ },
+ {
+  "id": "98c78a2a53",
+  "area": "dispatch",
+  "question": "Suppose a driver told you he planned to keep driving past his hours to make a delivery appointment. How would you handle it?"
+ },
+ {
+  "id": "04d395c184",
+  "area": "corrections",
+  "question": "How do you stay calm when an inmate is shouting insults at you to get a reaction?"
+ },
+ {
+  "id": "014b4ee0f6",
+  "area": "tutoring-enrichment-instruction",
+  "question": "If the video kept freezing halfway through an online session, how would you keep the session going?"
+ },
+ {
+  "id": "62d4ba13a9",
+  "area": "corrections",
+  "question": "In your view, what is the main purpose of corrections: punishment, public safety or rehabilitation?"
+ },
+ {
+  "id": "443337760f",
+  "area": "education-administration",
+  "question": "How would students at your current school describe you?"
+ },
+ {
+  "id": "9de21b7746",
+  "area": "corrections",
+  "question": "An inmate refuses a direct order to return to his cell for lockdown. Walk us through your steps."
+ },
+ {
+  "id": "90f9622531",
+  "area": "paraeducator-teaching-assistant",
+  "question": "How do you take frequency data versus duration data on a student's behavior?"
+ },
+ {
+  "id": "57b07168c5",
+  "area": "military-selection-boards",
+  "question": "Suppose a Soldier told you they had been sexually harassed by a senior NCO in another unit. What are your next steps?"
+ },
+ {
+  "id": "c8b0662e65",
+  "area": "tutoring-enrichment-instruction",
+  "question": "What would you do if a student still wasn't making progress after six weeks of sessions?"
+ },
+ {
+  "id": "c2656329f0",
+  "area": "paraeducator-teaching-assistant",
+  "question": "What is a behavior intervention plan, and what part does a paraprofessional usually play in carrying it out?"
+ },
+ {
+  "id": "08e0b5486c",
+  "area": "corrections",
+  "question": "Your probationer has tested positive for methamphetamine three times in two months but has kept a steady job. What would you recommend to the court?"
+ },
+ {
+  "id": "9495b7585e",
+  "area": "education-administration",
+  "question": "How would you give critical feedback to a 25-year veteran teacher whose walkthroughs show the same lecture-only lesson every time?"
+ },
+ {
+  "id": "6cba4fa127",
+  "area": "paraeducator-teaching-assistant",
+  "question": "What experience do you have working with children with disabilities, and with which disabilities?"
+ },
+ {
+  "id": "d43478e212",
+  "area": "military-selection-boards",
+  "question": "Which professional military education courses have you completed?"
+ },
+ {
+  "id": "3cc7c00d99",
+  "area": "military-selection-boards",
+  "question": "Do you have a four-year degree, and what was your GPA?"
+ },
+ {
+  "id": "04da4d726d",
+  "area": "postal-service",
+  "question": "How would your last supervisor rate your attendance?"
+ },
+ {
+  "id": "f814681403",
+  "area": "corrections",
+  "question": "Officers here are often held over for mandatory overtime, including holidays. Are you able to work that kind of schedule?"
+ },
+ {
+  "id": "97af5bdb22",
+  "area": "military-selection-boards",
+  "question": "Under the Leads competency, what does 'extends influence beyond the chain of command' mean in practice?"
+ },
+ {
+  "id": "323606abc9",
+  "area": "military-selection-boards",
+  "question": "If selected, would you accept any branch the Army assigns you?"
+ },
+ {
+  "id": "57f370d450",
+  "area": "dispatch",
+  "question": "What's the difference between ANI and ALI, and why should you still verify the address with the caller?"
+ },
+ {
+  "id": "4eb81bb224",
+  "area": "dispatch",
+  "question": "On a wireless 9-1-1 call, what's the difference between a Phase I and a Phase II class of service, and what does each tell you about the location on your screen?"
+ },
+ {
+  "id": "6cbb03b802",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Have you ever carried out a behavior intervention plan for a student?"
+ },
+ {
+  "id": "bd84976c2a",
+  "area": "education-administration",
+  "question": "Describe a time you suggested a way to cut costs so a program or activity could keep running."
+ },
+ {
+  "id": "e19e9d8732",
+  "area": "corrections",
+  "question": "Why do you want to be a correctional officer?"
+ },
+ {
+  "id": "5e7ec2ce0b",
+  "area": "postal-service",
+  "question": "As an RCA you might be guaranteed only one day a week but need to be available for up to six. Does that work for you?"
+ },
+ {
+  "id": "98c58d3a77",
+  "area": "education-administration",
+  "question": "Imagine you're a preschool director and you learn at pickup that a toddler was left unsupervised on the playground for a few minutes. What do you do that evening and the next morning?"
+ },
+ {
+  "id": "c045449de5",
+  "area": "religious-ministry",
+  "question": "If a local TV station asked you to comment that afternoon on a controversial film about our faith, how would you prepare?"
+ },
+ {
+  "id": "cce9951082",
+  "area": "corrections",
+  "question": "A colleague reports that one of your probationers skipped court-ordered community service, but the probationer shows you a signed log saying it was completed. How do you sort it out?"
+ },
+ {
+  "id": "1f7f401f1a",
+  "area": "education-administration",
+  "question": "Is your long-term goal to become a principal or move into a district office role?"
+ },
+ {
+  "id": "9b4956a15a",
+  "area": "paraeducator-teaching-assistant",
+  "question": "Talk about a time you had to provide structure and routine for a group of children."
+ },
+ {
+  "id": "6e10d599be",
+  "area": "education-administration",
+  "question": "What is your philosophy of student discipline, and how is discipline different from punishment?"
+ },
+ {
+  "id": "edffaf266e",
+  "area": "religious-ministry",
+  "question": "A family's child has weekend soccer games that conflict with religious education classes. What would you do?"
+ },
+ {
+  "id": "bdebbd7b0e",
+  "area": "religious-ministry",
+  "question": "What would you focus on in your first six months with our congregation?"
+ },
+ {
+  "id": "59e48f9b6d",
+  "area": "education-administration",
+  "question": "Should out-of-school suspension ever be used in elementary school? Why or why not?"
+ },
+ {
+  "id": "9d512515d5",
+  "area": "education-administration",
+  "question": "A fight breaks out in the cafeteria, the fire alarm goes off, and a substitute hasn't shown up for third period, all within ten minutes. What do you do first?"
+ },
+ {
+  "id": "bb79fe821c",
+  "area": "paraeducator-teaching-assistant",
+  "question": "This position follows the student calendar and isn't paid over the summer. Does that work for you?"
+ },
+ {
+  "id": "51065773e2",
+  "area": "corrections",
+  "question": "Why can't staff search a transgender or intersex inmate just to determine their genital status, and how is that information obtained instead?"
+ },
+ {
+  "id": "0464a5c8b6",
+  "area": "military-selection-boards",
+  "question": "Two of your Soldiers got into a fistfight in the barracks on Saturday night. Walk the board through what you do Monday morning."
+ },
+ {
+  "id": "43a7c4a297",
+  "area": "education-administration",
+  "question": "How do you handle a staff member who keeps missing their morning duty post?"
+ },
+ {
+  "id": "14c29841bf",
+  "area": "corrections",
+  "question": "Would you rather supervise a juvenile caseload or an adult caseload, and why?"
+ },
+ {
+  "id": "39c680461a",
+  "area": "tutoring-enrichment-instruction",
+  "question": "Which instruments do you play, and how many years have you studied them?"
+ },
+ {
+  "id": "8afb227488",
+  "area": "education-administration",
+  "question": "Tell us about your professional experience in education."
+ },
+ {
+  "id": "4351c6d949",
+  "area": "corrections",
+  "question": "What would you do if you saw a fellow officer taunting an inmate who was already in restraints?"
+ },
+ {
+  "id": "87825a32b0",
+  "area": "postal-service",
+  "question": "This job involves lifting and carrying heavy trays and parcels and walking your route in all weather. Are you able to do that, with or without reasonable accommodation?"
+ },
+ {
+  "id": "aa3d4392a2",
+  "area": "education-administration",
+  "question": "In your view, where should an assistant principal spend most of their time?"
+ },
+ {
+  "id": "52733daeec",
+  "area": "education-administration",
+  "question": "Suppose a student told you a teacher had made an inappropriate comment to them in class last week. What are your next steps?"
+ },
+ {
+  "id": "b63d673b91",
+  "area": "dispatch",
+  "question": "A long-haul driver has driven 8 hours straight without a break. Can you send him on a 40-minute run to the next customer right now? Why or why not?"
+ },
+ {
+  "id": "e6e97b0a7a",
+  "area": "religious-ministry",
+  "question": "What does a two-adult rule require in a children's religious education program, and why does it matter?"
+ },
+ {
+  "id": "3ecfd41e30",
+  "area": "paraeducator-teaching-assistant",
+  "question": "What's the difference between a low-tech and a high-tech AAC system for a non-verbal student?"
+ },
+ {
+  "id": "2b742a7ab0",
+  "area": "military-selection-boards",
+  "question": "Why should you be selected over the other candidates on this board?"
+ },
+ {
+  "id": "8a69602b00",
+  "area": "dispatch",
+  "question": "One of your drivers has 66 on-duty hours in the last eight days and runs on the 70-hour/8-day schedule. How does that limit the loads you can give him, and what would reset his clock?"
+ }
+]

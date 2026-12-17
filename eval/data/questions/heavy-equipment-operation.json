@@ -3,13 +3,34 @@
   "title": "Heavy equipment and crane operation",
   "soc": "47-0000",
   "sources": [
-    {"title": "NCCCO: Mobile Crane Operator written exam (core exam domains)", "url": "https://nccco.org/nccco/certifications/mobile-crane-operator/written-exam"},
-    {"title": "29 CFR 1926 Subpart CC, Appendix C: Operator certification written examination technical knowledge criteria", "url": "https://www.law.cornell.edu/cfr/text/29/appendix-C_to_subpart_CC_of_part_1926"},
-    {"title": "OSHA: Trenching and excavation safety fact sheet", "url": "https://www.osha.gov/sites/default/files/publications/trench_excavation_fs.pdf"},
-    {"title": "Betterteam: Heavy equipment operator interview questions", "url": "https://www.betterteam.com/heavy-equipment-operator-interview-questions"},
-    {"title": "eCFR: 29 CFR 1926.651, Specific excavation requirements", "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-P/section-1926.651"},
-    {"title": "eCFR: 29 CFR 1926.1408, Power line safety (up to 350 kV), equipment operations", "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1408"},
-    {"title": "American Public Works Association: Uniform color code for utility marking", "url": "https://www.apwa.org/wp-content/uploads/Uniform-Color-Code-1.pdf"}
+    {
+      "title": "NCCCO: Mobile Crane Operator written exam (core exam domains)",
+      "url": "https://nccco.org/nccco/certifications/mobile-crane-operator/written-exam"
+    },
+    {
+      "title": "29 CFR 1926 Subpart CC, Appendix C: Operator certification written examination technical knowledge criteria",
+      "url": "https://www.law.cornell.edu/cfr/text/29/appendix-C_to_subpart_CC_of_part_1926"
+    },
+    {
+      "title": "OSHA: Trenching and excavation safety fact sheet",
+      "url": "https://www.osha.gov/sites/default/files/publications/trench_excavation_fs.pdf"
+    },
+    {
+      "title": "Betterteam: Heavy equipment operator interview questions",
+      "url": "https://www.betterteam.com/heavy-equipment-operator-interview-questions"
+    },
+    {
+      "title": "eCFR: 29 CFR 1926.651, Specific excavation requirements",
+      "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-P/section-1926.651"
+    },
+    {
+      "title": "American Public Works Association: Uniform color code for utility marking",
+      "url": "https://www.apwa.org/wp-content/uploads/Uniform-Color-Code-1.pdf"
+    },
+    {
+      "title": "OSHA: 29 CFR 1926.1408, Power line safety (up to 350 kV), equipment operations",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1408"
+    }
   ],
   "topics": [
     "reading load charts: net capacity, radius, structural versus stability-limited capacity",
@@ -28,7 +49,7 @@
       "The chart says 18,000 pounds at your radius. What do you have to subtract to get your net capacity?",
       "What is two-blocking, and what device is supposed to prevent it?",
       "At what depth does OSHA require a protective system in a trench, and what are the options?",
-      "How far back from the edge do spoils have to be kept, and in a trench 4 feet or deeper, how far can a worker have to travel to reach a ladder or other way out?",
+      "How far back from the edge do spoils have to be kept, and in a trench 4 feet or deeper, what's the farthest a worker should have to travel to reach a ladder or other way out?",
       "Under OSHA's crane standard, what clearance do you keep from a power line up to 350 kV if you don't use the Table A procedure, and what does Table A allow for a line up to 50 kV?",
       "Before you dig, what do the red, yellow, orange and blue utility locate marks stand for?",
       "How would you check whether the ground can hold your outrigger loads before setting up a crane?"
@@ -45,7 +66,7 @@
     ],
     "views": [
       "What drew you to running heavy equipment?",
-      "Would you rather be on a dozer doing finish grade or on an excavator doing utility work?",
+      "Which kind of work would you rather be assigned to here: finish grading or utility trenching?",
       "Are you willing to earn an NCCCO certification for another crane type?",
       "Are you okay with long days in the seat during the busy season and fewer hours in winter?",
       "Are you willing to travel and stay out of town for pipeline or wind-farm jobs?",

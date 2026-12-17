@@ -18,7 +18,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
-include = ["copilot_core*", "live*"]
+include = ["copilot_core*", "live*", "mock*"]
 
 [tool.setuptools.package-data]
 live = ["grounding_model.json"]
@@ -32,7 +32,7 @@ select = ["E", "F", "W", "I", "B", "UP", "RUF"]
 ignore = ["RUF001", "RUF005", "E741"]
 
 [tool.coverage.run]
-source = ["copilot_core", "live"]
+source = ["copilot_core", "live", "mock"]
 omit = ["tools/*", "live/audio_windows.py", "live/capture_os.py"]  # OS capture: tested by hand on Windows and macOS
 
 [tool.coverage.report]

@@ -1,0 +1,65 @@
+{
+  "area": "financial-analysis-banking",
+  "title": "Financial analysis and banking",
+  "soc": "13-0000",
+  "sources": [
+    {"title": "Please Walk Me Through the Three Financial Statements (Wall Street Prep)", "url": "https://www.wallstreetprep.com/knowledge/please-walk-me-through-the-three-financial-statements/"},
+    {"title": "How to Ace a DCF Analysis in Your Investment Banking Interview (Corporate Finance Institute)", "url": "https://corporatefinanceinstitute.com/resources/careers/interviews/walk-me-through-a-dcf"},
+    {"title": "FP&A Interview Questions (Corporate Finance Institute)", "url": "https://corporatefinanceinstitute.com/resources/career/fpa-interview-questions/"},
+    {"title": "Credit Analyst Interview Questions (Corporate Finance Institute)", "url": "https://corporatefinanceinstitute.com/resources/careers/interviews/credit-analyst-interview-questions/"}
+  ],
+  "topics": [
+    "three-statement linkages",
+    "DCF valuation and unlevered free cash flow",
+    "WACC and terminal value (perpetual growth vs. exit multiple)",
+    "enterprise value vs. equity value",
+    "comparable companies and precedent transactions",
+    "budgeting vs. forecasting, rolling forecasts and variance analysis",
+    "modeling revenue, operating expenses and working capital",
+    "Excel model structure and error checks",
+    "credit analysis: 5 Cs, leverage and coverage ratios"
+  ],
+  "notes": "Technical rounds lean hard on accounting and valuation, often with scripted prompts like 'walk me through a DCF'; FP&A interviews focus on forecasting and partnering with business leaders, and credit interviews on repayment capacity and downside risk.",
+  "questions": {
+    "knowledge": [
+      "Walk me through the three financial statements and how they link together.",
+      "Walk me through a DCF.",
+      "Depreciation goes up by $10. Walk me through the impact on all three statements, assuming a 40% tax rate.",
+      "How do you get from enterprise value to equity value, and why are cash and debt treated the way they are?",
+      "What's the difference between budgeting and forecasting, and how does a rolling forecast work?",
+      "How would you build the working capital section of a model for a retailer?",
+      "What are the 5 Cs of credit, and which ratios would you look at to judge a borrower's capacity to repay?",
+      "Which is usually cheaper for a company, debt or equity, and why?"
+    ],
+    "hypothetical": [
+      "Suppose marketing spend came in 20% over budget for the quarter. How would you investigate the variance and explain it to the department head?",
+      "If you discovered at 1 a.m. that a formula error in the model you sent the MD had overstated EBITDA, what would you do?",
+      "Imagine a long-standing client asks for a $10 million loan, but their debt to EBITDA has climbed to 5x. How would you approach the credit decision?",
+      "What would you do if your DCF and your trading comps gave valuation ranges that didn't overlap?",
+      "How do you handle a business leader who pushes back on your forecast because they think it's too conservative?",
+      "If an associate had given you instructions that contradicted what the VP asked for, how would you handle it?",
+      "You've been asked to cut 10% from next year's operating budget with two days' notice. Where would you start?",
+      "Suppose a borrower trips its leverage covenant by a small margin. What would you recommend to the credit committee?"
+    ],
+    "views": [
+      "Why investment banking rather than corporate finance or sales and trading?",
+      "Which industry or product group are you most interested in, and why?",
+      "Pitch me a stock you think is undervalued right now.",
+      "Are you comfortable with analyst hours, including weekends when a deal is live?",
+      "Where do you see yourself in five years: staying in FP&A or moving toward a controller or CFO track?",
+      "What do you think is the biggest risk for banks if interest rates stay elevated?",
+      "When could you start, and are you open to relocating to New York?",
+      "What questions do you have for me about the team?"
+    ],
+    "experience": [
+      "Walk me through your resume.",
+      "Tell me about a financial model you built from scratch. What was it used for?",
+      "Have you ever presented a variance analysis to senior leadership?",
+      "What was the size of the largest deal you worked on during your internship?",
+      "How did the forecast you built compare with the actual results?",
+      "Which tools have you used besides Excel, for example Capital IQ, FactSet or Bloomberg?",
+      "Tell me about a time you recommended against a loan or an investment.",
+      "Describe a time you caught a mistake in someone else's numbers before it went out."
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "area": "receptionist-front-office",
+  "title": "Reception and front office",
+  "soc": "43-0000",
+  "sources": [
+    {"title": "Workable: Receptionist interview questions", "url": "https://resources.workable.com/receptionist-interview-questions"},
+    {"title": "Monster Hiring: Medical office receptionist sample interview questions", "url": "https://hiring.monster.com/resources/recruiting-strategies/interviewing-candidates/medical-office-receptionist-sample-interview-questions"}
+  ],
+  "topics": [
+    "first impressions and greeting visitors and callers",
+    "multitasking and prioritizing phones versus walk-ins",
+    "handling difficult or angry callers",
+    "confidentiality (including HIPAA at medical front desks)",
+    "visitor screening, safety and security",
+    "scheduling appointments and organizing the day",
+    "front-desk and practice-management software",
+    "medical terminology, insurance and patient accounts",
+    "availability and schedule"
+  ],
+  "notes": "Front-office interviews test composure and judgment in short, concrete scenarios: two phones ringing with a guest at the desk, a caller fishing for private information, a late host. Medical front desks add HIPAA, insurance verification and check-in workflow, and availability is asked directly.",
+  "questions": {
+    "knowledge": [
+      "What information should you capture every time you take a phone message?",
+      "What's the right way to transfer a call, and what should you tell the caller before you do?",
+      "What should a good visitor sign-in and badge process capture, and why does it matter?",
+      "What does HIPAA's minimum necessary standard mean for someone working a medical front desk?",
+      "What does it mean to verify a patient's insurance eligibility, and which details do you check?",
+      "What's the difference between a copay, coinsurance and a deductible?",
+      "How would you set up an appointment schedule to cut down on no-shows and double-booking?",
+      "Walk me through checking in a new patient, from the front door to the exam room."
+    ],
+    "hypothetical": [
+      "Several lines are ringing and a guest is standing in front of you. Who do you help first?",
+      "An employee is running late for a meeting and their guest has already arrived. What would you do?",
+      "If a caller said they were a doctor's spouse and asked for the doctor's cell number, how would you handle it?",
+      "A visitor without an appointment insists on walking straight back to the offices. What would you do?",
+      "What would you do if a patient's insurance came back inactive while they were checking in?",
+      "How do you handle a full waiting room when the provider is running 45 minutes behind?",
+      "Suppose you smell smoke near the lobby while visitors are waiting. What would you do?",
+      "If a delivery driver dropped off a package addressed to someone who left the company months ago, what would you do with it?"
+    ],
+    "views": [
+      "Why do you want to work as a receptionist?",
+      "Front desk work can be repetitive. What keeps you motivated?",
+      "Do you prefer a busy front desk or a quieter office?",
+      "What do you think makes a great first impression on a visitor?",
+      "Our desk is staffed from 7:30 a.m. to 5 p.m. Which shifts are you available for?",
+      "Would you be willing to cover occasional Saturday clinic hours?",
+      "What's the earliest date you could start?",
+      "What would make you want to stay in a front office job for the long term?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Tell me about a time you dealt with an angry caller.",
+      "How many visitors or patients did you check in on a typical day?",
+      "Which scheduling or practice-management software have you used, such as Epic, eClinicalWorks or Dentrix?",
+      "Tell me about a time someone pressed you to share confidential information.",
+      "How many lines did the phone system at your last job have?",
+      "Did you collect copays or handle cash at your last front desk?",
+      "What was the most hectic day you've had at a front desk, and how did it end?"
+    ]
+  }
+}

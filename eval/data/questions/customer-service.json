@@ -1,0 +1,65 @@
+{
+  "area": "customer-service",
+  "title": "Customer service and call centers",
+  "soc": "43-0000",
+  "sources": [
+    {"title": "Workable: Customer Service Representative interview questions", "url": "https://resources.workable.com/customer-service-representative-interview-questions"},
+    {"title": "Zendesk: Customer service interview questions and answers", "url": "https://www.zendesk.com/dk/blog/customer-service/support/customer-service-interview-questions/"},
+    {"title": "Monster: Sample call center interview questions and answers", "url": "https://www.monster.com/career-advice/interviewing/call-center-interview-questions"},
+    {"title": "TechTarget: What is first call resolution (FCR)?", "url": "https://www.techtarget.com/enterprise-software/definition/What-is-first-call-resolution-FCR"}
+  ],
+  "topics": [
+    "empathy and active listening",
+    "de-escalating angry or upset customers",
+    "handling questions you can't answer and knowing when to escalate",
+    "saying no and delivering bad news within policy",
+    "prioritizing a queue and multitasking across calls or chats",
+    "contact-center metrics (first call resolution, handle time, CSAT)",
+    "clear, conversational communication and explaining processes",
+    "passing customer feedback to the business",
+    "motivation and resilience in repetitive work"
+  ],
+  "notes": "Interviews are dominated by situational and behavioral questions about angry customers, refusals and not knowing the answer, often with a role-play. Interviewers also check that candidates understand how they will be measured (FCR, handle time, CSAT) and can stay motivated in repetitive work and shift schedules.",
+  "questions": {
+    "knowledge": [
+      "What is first call resolution, and how is it usually calculated?",
+      "What makes up average handle time, and why can pushing it down too hard hurt customer satisfaction?",
+      "What's the difference between CSAT and Net Promoter Score?",
+      "What's the difference between tier 1 and tier 2 support, and what typically triggers an escalation?",
+      "In a support SLA, what's the difference between first response time and resolution time?",
+      "How would you structure a support call from greeting to close so the customer leaves with a clear next step?",
+      "Walk me through what active listening actually sounds like on a phone call.",
+      "What makes a good knowledge-base article for customers?"
+    ],
+    "hypothetical": [
+      "What would you do if a customer demanded a refund that's outside our policy?",
+      "If a caller told you they had already called three times about the same problem and nobody fixed it, how would you handle the call?",
+      "Suppose you don't know the answer to a customer's question and your team lead is unavailable. What would you do?",
+      "How do you handle a customer who starts swearing at you?",
+      "Imagine you have 15 chats in the queue and a caller on hold. How would you prioritize?",
+      "What would you do if you realized you'd given a customer wrong information on a call earlier that day?",
+      "A customer asks to speak to your supervisor before you've even had a chance to help. How would you respond?",
+      "If you noticed that a lot of customers were calling about the same bug, what would you do?"
+    ],
+    "views": [
+      "Why do you want to work in customer service?",
+      "What does great customer service mean to you?",
+      "What keeps you motivated in a job where many calls are similar?",
+      "Are you able to work rotating shifts, including weekends and some holidays?",
+      "Do you prefer phone, chat or email support, and why?",
+      "How do you feel about being measured on metrics like handle time and CSAT?",
+      "When would you be available to start the new-hire training class?",
+      "What would you like to be doing two years from now?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Tell me about a time you turned an upset customer around.",
+      "How many contacts a day were you handling in your last role?",
+      "What was your CSAT score at your last job?",
+      "Which ticketing or CRM systems have you used, like Zendesk, Salesforce Service Cloud or Freshdesk?",
+      "Tell me about a time you had to tell a customer no.",
+      "Describe a piece of customer feedback you passed along. What happened next?",
+      "Tell me about your biggest mistake with a customer and what you learned from it."
+    ]
+  }
+}

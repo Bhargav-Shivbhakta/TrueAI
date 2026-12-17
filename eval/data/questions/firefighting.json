@@ -1,0 +1,65 @@
+{
+  "area": "firefighting",
+  "title": "Firefighting",
+  "soc": "33-0000",
+  "sources": [
+    {"title": "MTAS (University of Tennessee): Oral Interview Questions, Entry Level Firefighter (PDF)", "url": "https://mtas.tennessee.edu/system/files/mrln/mknowledge/main/Oral%20Interview%20Questions%20Entry%20Level%20Firefighter.pdf"},
+    {"title": "Salt Lake City Fire Department: Employment Oral Board Assessment", "url": "https://fire.slc.gov/employment-oral-board-assessment/"},
+    {"title": "FireRescue1: 20 great firefighter job oral interview questions", "url": "https://firerescue1.com/career-1/articles/20-great-firefighter-job-oral-interview-questions-6RwEjL6i78XwEazs"}
+  ],
+  "topics": [
+    "motivation and commitment to community service",
+    "teamwork and living and working with a crew",
+    "following orders and the chain of command, including unsafe orders",
+    "situational reasoning and safety judgment",
+    "emotional self-control under stress",
+    "physical fitness for the job",
+    "integrity: drugs and alcohol, off-duty conduct",
+    "conflict resolution with co-workers",
+    "dependability, flexibility and initiative",
+    "knowledge of the fire service and the issues it faces"
+  ],
+  "notes": "Firefighter hiring centers on a structured, behavior-based oral board scored by fire officers and firefighters on set attributes (teamwork, self-control, situational reasoning, dependability); boards care as much about how a candidate will fit into station life and follow the chain of command as about technical knowledge.",
+  "questions": {
+    "knowledge": [
+      "What are the elements of the fire tetrahedron?",
+      "Explain the difference between an offensive and a defensive fire attack.",
+      "What is flashover, and what are the warning signs that it's coming?",
+      "What does PASS stand for when you're using a portable fire extinguisher?",
+      "Walk me through what the 'two-in, two-out' rule requires and why it exists.",
+      "What do the four colored sections of an NFPA 704 diamond tell you?",
+      "How would you size up a residential structure fire on arrival, and what would you be looking for?",
+      "Why did the fire service adopt the Incident Command System, and what problems does it solve on a large incident?"
+    ],
+    "hypothetical": [
+      "What would you do if an officer gave you a reasonable order that you believed put you in danger?",
+      "You're on probation and you smell alcohol on a senior firefighter at the start of shift. What do you do?",
+      "Suppose you found out a crew member had taken something from a victim's home during overhaul. How would you handle it?",
+      "How do you handle a personality conflict with someone you have to live with at the station for 24 hours at a time?",
+      "If the captain told you to clean the station bathroom right after you'd already cleaned it, what would you do?",
+      "You're first in on a medical call and a family member is screaming at you to hurry up. How would you deal with that?",
+      "Imagine the department rolls out a new policy on station duties that you disagree with. How would you respond?",
+      "A resident stops the crew at the grocery store to complain that the department wastes tax money. How would you respond?"
+    ],
+    "views": [
+      "Why do you want to be a firefighter?",
+      "What attributes should a firefighter have, and which do you think matters most?",
+      "What are your short-term and long-term goals in the fire service?",
+      "What is your attitude toward drugs and alcohol in the fire service?",
+      "Are you comfortable working 24-hour shifts and living at the station with your crew?",
+      "Should firefighters be held to a higher standard of conduct off duty? Why?",
+      "What do you see as the three biggest issues facing the fire service today?",
+      "If you were offered a position, would you be able to start the academy in January?"
+    ],
+    "experience": [
+      "Tell us about yourself and how your education, training and experience have prepared you for this job.",
+      "Describe a past experience that shows you're committed to serving your community.",
+      "When did you first decide to become a firefighter?",
+      "What have you done to prepare yourself for this job?",
+      "Tell me about a time you didn't know the answer to something at work and how you handled it.",
+      "Do you currently hold an EMT certification, and is it state or National Registry?",
+      "Tell us about a conflict you had with a co-worker and how it was resolved.",
+      "What would your current supervisor say about your work ethic?"
+    ]
+  }
+}

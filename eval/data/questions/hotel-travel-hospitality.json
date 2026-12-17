@@ -1,0 +1,65 @@
+{
+  "area": "hotel-travel-hospitality",
+  "title": "Hotels, travel and hospitality",
+  "soc": "39-0000",
+  "sources": [
+    {"title": "SiteMinder: Interview questions and answers for the hotel industry", "url": "https://www.siteminder.com/r/interview-questions-answers-hotel-industry/"},
+    {"title": "Workable: Hotel Concierge interview questions", "url": "https://resources.workable.com/hotel-concierge-interview-questions"},
+    {"title": "Workable: Travel Agent interview questions", "url": "https://resources.workable.com/travel-agent-interview-questions"}
+  ],
+  "topics": [
+    "check-in and check-out procedures and coordinating with housekeeping",
+    "property management, reservation and POS systems",
+    "GDS booking systems and finding the best fares",
+    "planning complex itineraries",
+    "guest service, making guests feel welcome and service recovery",
+    "handling stressful situations and upset guests while multitasking",
+    "local knowledge and personalized recommendations",
+    "discretion and handling sensitive guest information",
+    "sales: meeting targets, handling price objections",
+    "teamwork under tight deadlines"
+  ],
+  "notes": "Hospitality interviews weigh service attitude and composure over credentials: front desk and concierge candidates get many guest-scenario questions (upset callers, impossible requests, privacy), while travel agent interviews add GDS experience, itinerary planning and sales targets.",
+  "questions": {
+    "knowledge": [
+      "What does it mean to 'walk' a guest, and how should it be done properly?",
+      "What's the difference between a guaranteed and a non-guaranteed reservation?",
+      "What are ADR and RevPAR, and how is each calculated?",
+      "What is a GDS, and how is booking through one different from booking directly on an airline's website?",
+      "Walk me through a standard hotel check-in from greeting the guest to handing over the key.",
+      "What is a minimum connection time, and why does it matter when you build an itinerary?",
+      "How would you plan a ten-day, three-city itinerary in Europe for a family on a tight budget?",
+      "Why do hotels place a pre-authorization on a guest's card at check-in?"
+    ],
+    "hypothetical": [
+      "A guest calls the desk upset while you're swamped checking in a line of arrivals. How would you handle it?",
+      "The hotel is oversold and a guest with a confirmed reservation arrives at 11 p.m. What do you do?",
+      "What would you do if a guest asked you to get them a table at a restaurant that was fully booked?",
+      "Suppose a guest found that their room hadn't been cleaned when they arrived. How would you recover the situation?",
+      "How do you handle a caller who asks for another guest's room number?",
+      "Imagine a client can't afford the vacation package you suggested. What would you do next?",
+      "A guest mentions they're celebrating an anniversary. What could you do to make their stay special?",
+      "If a client's connecting flight were cancelled while they were overseas, how would you get them rebooked?"
+    ],
+    "views": [
+      "What excites you about working in hospitality?",
+      "How do you feel about working in a sales-driven role?",
+      "Are you available for night audit shifts and holidays?",
+      "When do you think it's acceptable to say no to a guest?",
+      "What would motivate you to spend your own time learning about local restaurants and attractions?",
+      "Would you rather work at a large convention hotel or a small boutique property?",
+      "What are your salary expectations?",
+      "Where do you see yourself in the hospitality industry in five years?"
+    ],
+    "experience": [
+      "How has your training or work experience prepared you for this position?",
+      "Which property management systems have you used?",
+      "What GDS systems have you worked in?",
+      "What's the most unusual request you've received from a guest, and how did you handle it?",
+      "Describe a typical day in your current job and how you prioritize your work.",
+      "What percentage of your bookings are air, hotel and car?",
+      "Tell me about a time you impressed a customer and what you learned from it.",
+      "How many rooms did your last property have?"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "area": "environmental-science",
+  "title": "Environmental science",
+  "soc": "19-0000",
+  "sources": [
+    {"title": "Teal: Environmental Consultant Interview Questions", "url": "https://www.tealhq.com/interview-questions/environmental-consultant"},
+    {"title": "ResumeGeni: Environmental Scientist Interview Questions & Answers", "url": "https://resumegeni.com/blog/environmental-scientist-interview-questions"},
+    {"title": "SERC InTeGrate (Carleton College, NSF-funded): Outlook for Environmental Consulting Jobs", "url": "https://serc.carleton.edu/integrate/programs/workforceprep/outlook_consulting.html"},
+    {"title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Environmental Scientists and Specialists", "url": "https://www.bls.gov/ooh/life-physical-and-social-science/environmental-scientists-and-specialists.htm"}
+  ],
+  "topics": [
+    "Phase I and Phase II environmental site assessments (ASTM E1527-21, E1903)",
+    "federal environmental law (CWA, CAA, RCRA, CERCLA, NEPA, ESA)",
+    "hydrogeology and contaminant fate and transport (LNAPL/DNAPL)",
+    "field sampling design and QA/QC (blanks, duplicates, holding times)",
+    "human health and ecological risk assessment and cleanup standards",
+    "remediation approaches",
+    "GIS and environmental data management",
+    "communicating findings to clients, regulators and the public",
+    "field safety and HAZWOPER"
+  ],
+  "notes": "Interviews lean heavily on regulatory fluency and field judgment: candidates are expected to know ESA standards and the main statutes, to defend sampling and QA/QC choices, and to show they can push back on clients or budgets without compromising data or ethics.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a Phase I and a Phase II Environmental Site Assessment, and what usually triggers a Phase II?",
+      "What is a recognized environmental condition under ASTM E1527-21?",
+      "Explain how a DNAPL like TCE behaves differently from an LNAPL like gasoline in the subsurface.",
+      "How would you design a groundwater monitoring network for a suspected solvent plume at a former dry cleaner?",
+      "What are trip blanks, field duplicates and equipment rinsate blanks, and what does each one tell you?",
+      "If a risk assessment gives you a hazard quotient of 3 for one contaminant, what does that tell you, and what doesn't it tell you?",
+      "Under NEPA, when does a project need an Environmental Impact Statement rather than an Environmental Assessment?",
+      "What are the three parameters used to delineate a wetland under the Army Corps of Engineers manual?"
+    ],
+    "hypothetical": [
+      "What would you do if a soil sample came back above the cleanup standard but its field duplicate was non-detect?",
+      "Suppose the project manager wants to cut two monitoring wells from the plan to stay under budget. How would you respond?",
+      "If you were doing a site reconnaissance and found drums that weren't in any of the historical records, what would you do?",
+      "Imagine a resident at a public meeting demands to know whether the brownfield next to the local elementary school is safe. How would you answer?",
+      "A client wants to develop a parcel that you suspect contains a jurisdictional wetland. How would you advise them?",
+      "How do you handle a client who asks you to leave a finding out of a report?",
+      "If a colleague had already submitted a report to the state agency and you then discovered a data error in it, what would you do?",
+      "What would you do if field conditions turned out to be worse than the scope assumed, say free product showing up in a well?"
+    ],
+    "views": [
+      "Why environmental consulting rather than working for a regulatory agency?",
+      "Which area of environmental work interests you most: remediation, permitting, ecology or compliance?",
+      "Are you comfortable doing field work in all weather, including long days at remote sites?",
+      "This position involves about 40 percent travel. Does that work for you?",
+      "What do you think will be the biggest environmental issue for our clients over the next five years?",
+      "What are your salary expectations?",
+      "Long term, would you rather move into project management or stay on the technical side?",
+      "What questions do you have about our firm or this team?"
+    ],
+    "experience": [
+      "Tell me about yourself and your background in environmental science.",
+      "How many Phase I ESAs have you written or contributed to?",
+      "Tell me about a time field results contradicted your conceptual site model.",
+      "Which GIS or environmental data management tools have you used on real projects?",
+      "Describe a time you had to explain technical findings to a non-technical client or community group.",
+      "Do you hold a current 40-hour HAZWOPER certification?",
+      "What was the outcome of the remediation project listed on your resume?",
+      "What groundwater sampling method did your last field team use, low-flow or traditional purging?"
+    ]
+  }
+}

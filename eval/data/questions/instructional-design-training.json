@@ -1,0 +1,65 @@
+{
+  "area": "instructional-design-training",
+  "title": "Instructional design and corporate training",
+  "soc": "25-0000",
+  "sources": [
+    {"title": "ATD Blog: 10 Questions to Ask When Interviewing Instructional Designers", "url": "https://www.td.org/atd-blog/10-questions-to-ask-when-interviewing-instructional-designers"},
+    {"title": "Cathy Moore: 25 Instructional Design Job Interview Questions and Answers", "url": "https://blog.cathy-moore.com/instructional-design-job-interview-questions/"},
+    {"title": "University of San Diego (LDT faculty): 10 Common Instructional Designer Interview Questions", "url": "https://onlinedegrees.sandiego.edu/instructional-design-interview-questions/"}
+  ],
+  "topics": [
+    "needs analysis and performance analysis",
+    "design models (ADDIE, SAM, action mapping)",
+    "learning objectives aligned with business goals",
+    "adult learning principles and learning theory",
+    "eLearning authoring tools, LMSs and standards (SCORM, xAPI)",
+    "evaluation and measuring impact (Kirkpatrick levels, completion and engagement)",
+    "working with SMEs and stakeholders",
+    "virtual and in-person facilitation",
+    "project management and prioritization",
+    "accessibility and learner engagement"
+  ],
+  "notes": "Interviews center on the candidate's design process and portfolio: hiring managers ask for a walk-through of a recent project, how needs analysis shaped it, how difficult SMEs and overruled decisions were handled, and how impact was measured beyond completion rates.",
+  "questions": {
+    "knowledge": [
+      "Walk me through the phases of the ADDIE model.",
+      "What's the difference between ADDIE and SAM, and when is SAM the better fit?",
+      "Explain Kirkpatrick's four levels of evaluation.",
+      "How would you write a measurable learning objective for a customer service course?",
+      "What are the core principles of adult learning, or andragogy?",
+      "What questions does a performance analysis ask to determine whether training is the right solution?",
+      "What is SCORM, and how is xAPI different from it?",
+      "Which WCAG accessibility considerations matter most when building an eLearning module?"
+    ],
+    "hypothetical": [
+      "What would you do if a subject matter expert kept missing review deadlines?",
+      "If a stakeholder had already promised leadership a one-hour course and you thought a job aid would work better, how would you handle it?",
+      "Suppose completion rates for a required module dropped to 40 percent. How would you investigate?",
+      "How do you keep participants engaged in a three-hour virtual training?",
+      "Imagine the business sponsor overrules one of your design decisions. What would you do?",
+      "If you were given two weeks to build compliance training that normally takes two months, how would you prioritize?",
+      "What would you do if post-training surveys were great but managers said behavior on the job hadn't changed?",
+      "How would you handle a participant who openly challenges the content in front of the group?"
+    ],
+    "views": [
+      "Why instructional design, and what draws you to corporate learning?",
+      "Which learning theories or design philosophies guide your work?",
+      "Do you prefer facilitating live sessions or building self-paced content?",
+      "What's your opinion of designing around learning styles?",
+      "This role is hybrid, with three days a week in the office. Does that work for you?",
+      "Are you willing to travel to regional offices a few times a quarter to deliver training?",
+      "What are your personal and professional goals for the next few years?",
+      "What questions do you have about our L&D team?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Tell me about a time you completed a needs analysis and how you used the findings.",
+      "Walk me through a recent project of yours from idea to implementation.",
+      "Which authoring tools have you used, such as Storyline, Rise or Captivate, and how proficient are you in each?",
+      "Describe a time a stakeholder was unhappy with a course you delivered.",
+      "What results did your last training program show at Kirkpatrick Level 3 or 4?",
+      "How many learners did your largest rollout reach?",
+      "Which piece in your portfolio best shows your design process?"
+    ]
+  }
+}

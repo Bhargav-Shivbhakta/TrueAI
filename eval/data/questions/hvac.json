@@ -1,0 +1,63 @@
+{
+  "area": "hvac",
+  "title": "Heating, air conditioning and refrigeration",
+  "soc": "49-0000",
+  "sources": [
+    {"title": "Jobber Academy: HVAC interview questions", "url": "https://www.getjobber.com/academy/hvac/hvac-interview-questions/"},
+    {"title": "US EPA: Types of Section 608 technician certification", "url": "https://www.epa.gov/section608/types-technician-certification"}
+  ],
+  "topics": [
+    "refrigeration cycle, refrigerant charge, superheat and subcooling",
+    "EPA Section 608 certification and refrigerant handling",
+    "leak detection, recovery, evacuation and recharge",
+    "heat pumps, furnaces and air conditioners",
+    "load calculation (Manual J) and airflow/static pressure",
+    "electrical and controls troubleshooting (thermostats, contactors, capacitors)",
+    "safety: LOTO, PPE, carbon monoxide, electrical hazards",
+    "customer communication and recommending repairs without overselling",
+    "seasonal peaks and on-call work"
+  ],
+  "notes": "HVAC interviews check refrigeration fundamentals and EPA 608 compliance directly, then test troubleshooting logic out loud. Employers also probe honesty in recommendations and willingness to work peak-season hours and on-call shifts.",
+  "questions": {
+    "knowledge": [
+      "Explain the four main components of the refrigeration cycle and what each one does.",
+      "What's the difference between superheat and subcooling, and which do you use to check charge on a TXV system versus a fixed orifice?",
+      "What are the four types of EPA Section 608 certification, and what equipment does each cover?",
+      "Why is it illegal to vent refrigerant, and what counts as a de minimis release?",
+      "How does a heat pump's reversing valve change the system between heating and cooling?",
+      "Why do you pull a deep vacuum after a system has been opened, and what micron reading are you aiming for?",
+      "How would you troubleshoot a thermostat that's calling for cooling when the outdoor unit won't start?",
+      "Walk me through what a Manual J load calculation takes into account."
+    ],
+    "hypothetical": [
+      "If you found that the last tech had topped off a system without ever fixing the leak, what would you tell the customer?",
+      "A homeowner asks you to just add refrigerant because it's 100 degrees out and they can't afford a leak search today. What would you do?",
+      "Suppose your CO detector goes off when you walk into a basement on a no-heat call. What would you do?",
+      "How do you handle it when you're running two hours behind on a July day with five calls left?",
+      "What would you do if a sales manager pushed you to recommend a full replacement when a repair would do the job?",
+      "Imagine you're on a rooftop unit and realize you didn't bring a recovery cylinder. How would you handle it?",
+      "If a customer called to say the system you installed last month was short-cycling, how would you approach the callback?",
+      "What would you do if you were sent to a system running an A2L refrigerant you hadn't been trained on yet?"
+    ],
+    "views": [
+      "What got you interested in HVAC?",
+      "Do you prefer residential service, commercial service or new installs?",
+      "Are you willing to be on call during heat waves and cold snaps?",
+      "Are you comfortable working in hot attics and on rooftops?",
+      "Where do you want to take your HVAC career over the next five years?",
+      "How do you feel about offering maintenance agreements to customers?",
+      "What hourly rate are you looking for?",
+      "What questions do you have about our service team?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Which EPA 608 certification do you hold?",
+      "Have you worked on rooftop units, VAV systems or building automation?",
+      "Which tools did you use every day at your last job, such as digital manifolds, recovery machines or micron gauges?",
+      "Tell me about a tough diagnostic call you solved.",
+      "How many service calls a day were you running in the summer?",
+      "Have you done installs that involved brazing with a nitrogen purge?",
+      "Tell me about a time a customer was unhappy with your recommendation."
+    ]
+  }
+}

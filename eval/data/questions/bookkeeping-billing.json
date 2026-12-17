@@ -1,0 +1,65 @@
+{
+  "area": "bookkeeping-billing",
+  "title": "Bookkeeping, billing and payroll",
+  "soc": "43-0000",
+  "sources": [
+    {"title": "Workable: Bookkeeper interview questions", "url": "https://resources.workable.com/bookkeeper-interview-questions"},
+    {"title": "Fit Small Business: Bookkeeper interview questions and assessment test", "url": "https://fitsmallbusiness.com/bookkeeper-interview-questions-test/"},
+    {"title": "Robert Half: Best payroll interview questions to ask job candidates", "url": "https://www.roberthalf.com/us/en/insights/landing-job/best-payroll-interview-questions-to-ask-job-candidates"},
+    {"title": "Purdue Global: Common interview questions for medical billing and coding", "url": "https://www.purdueglobal.edu/blog/health-sciences/common-interview-questions-medical-billing-coding/"}
+  ],
+  "topics": [
+    "double-entry fundamentals and the accounting equation",
+    "cash versus accrual basis",
+    "bank reconciliation and finding discrepancies",
+    "accounts payable and accounts receivable",
+    "accounting software (QuickBooks, Xero, ERP)",
+    "payroll law and taxes (FLSA, withholding, year-end)",
+    "medical coding and claims (CPT, ICD-10, denials)",
+    "accuracy, internal controls and confidentiality",
+    "ethics when asked to misstate records"
+  ],
+  "notes": "Interviews mix short technical checks (accrual entries, reconciliations, overtime, claim codes), often backed by a written skills test, with questions about accuracy and ethics. Payroll and medical billing add a compliance layer: wage-and-hour law, tax withholding, HIPAA and payer rules.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between cash basis and accrual basis accounting?",
+      "Explain the accounting equation, and tell me how buying supplies on credit affects it.",
+      "Walk me through a bank reconciliation. What kinds of reconciling items usually show up?",
+      "How do you record a prepaid annual insurance premium under accrual accounting, and what happens each month after that?",
+      "How would you track down why a trial balance doesn't balance?",
+      "Under the FLSA, what's the difference between exempt and non-exempt employees, and how is overtime figured for a non-exempt worker?",
+      "On a medical claim, what's the difference between a CPT code and an ICD-10-CM code?",
+      "What's the difference between a rejected claim and a denied claim?"
+    ],
+    "hypothetical": [
+      "An employee is angry about a deduction error on their paycheck. What would your next steps be?",
+      "If you found that a coworker had entered a vendor invoice twice and both had already been paid, what would you do?",
+      "Suppose your manager asks you to hold some expenses until next month so this quarter looks better. How would you respond?",
+      "How do you handle month-end close when receipts from the field are still missing?",
+      "Imagine payroll has to be submitted in two hours and the timeclock export is missing one department's hours. What would you do?",
+      "If a large claim was denied for missing prior authorization, how would you go about getting it paid?",
+      "A long-time client is 90 days past due and keeps saying the check is in the mail. How would you follow up?",
+      "What would you do if a patient called upset about a bill they believed insurance should have covered?"
+    ],
+    "views": [
+      "Why did you choose bookkeeping or payroll as a career?",
+      "Would you rather keep one company's books or juggle several clients?",
+      "What draws you to medical billing compared with other accounting work?",
+      "Are you able to work extra hours during month-end close and W-2 season?",
+      "Are you interested in earning a credential like the Certified Bookkeeper or Certified Payroll Professional?",
+      "What pay range are you looking for?",
+      "Would you be open to working on-site three days a week?",
+      "What questions do you have about our accounting team?"
+    ],
+    "experience": [
+      "Tell me about your previous bookkeeping experience.",
+      "Which accounting software have you used, such as QuickBooks Online, Xero or Sage?",
+      "How many employees were on the payroll you processed?",
+      "Tell me about a time you found an error in the books. What was the impact?",
+      "What financial reports did you prepare each month in your last role?",
+      "Have you handled year-end tasks like W-2s or 1099s?",
+      "What was the denial rate on the claims you worked at your last billing job?",
+      "Describe a process you improved that saved time or money."
+    ]
+  }
+}

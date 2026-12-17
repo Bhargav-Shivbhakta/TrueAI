@@ -1,0 +1,65 @@
+{
+  "area": "it-support-sysadmin",
+  "title": "IT support and systems administration",
+  "soc": "15-0000",
+  "sources": [
+    {"title": "Coursera: 8 IT Support Interview Questions and How to Answer Them", "url": "https://www.coursera.org/articles/it-support-interview-questions"},
+    {"title": "TechTarget: 15 server and networking interview questions and answers", "url": "https://www.techtarget.com/WhatIs/Prepare-Your-Answers-for-15-Server-and-Networking-Interview-Questions"},
+    {"title": "CompTIA: A Day in the Life of an IT Pro, Tier 1 Help Desk Specialist", "url": "https://www.comptia.org/en-us/blog/a-day-in-the-life-of-an-it-pro-tier-1-help-desk-specialist/"}
+  ],
+  "topics": [
+    "structured troubleshooting methodology (CompTIA six-step)",
+    "customer service and calming frustrated users",
+    "ticket prioritization and escalation",
+    "Active Directory accounts, password resets and domain controllers",
+    "Windows Server and Group Policy",
+    "networking basics: DNS, DHCP, IP addressing, routers and switches",
+    "hardware, peripheral and software break/fix",
+    "backups and file recovery",
+    "documentation and the knowledge base",
+    "scripting and automation with PowerShell"
+  ],
+  "notes": "Help desk and sysadmin interviews weigh people skills as heavily as technical ones: expect role-play scenarios with an upset user and a 'walk me through your troubleshooting' prompt, alongside fundamentals checks on Windows, Active Directory and basic networking.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a router, a switch and a hub?",
+      "A Windows PC is showing a 169.254.x.x address. What does that tell you?",
+      "Explain what Group Policy is and the order in which GPOs are applied.",
+      "What's the difference between DNS and DHCP, and what breaks for users when each one fails?",
+      "What are the six steps of the CompTIA troubleshooting methodology?",
+      "How would you set up backups for a file server so you can restore any day's version from the last month?",
+      "What are the FSMO roles, and which one is involved in password changes and account lockouts?",
+      "What PowerShell cmdlet would you use to find a user's last logon in Active Directory, and why can the LastLogon value differ between domain controllers?"
+    ],
+    "hypothetical": [
+      "A user calls and says the internet is down, but everyone around them is working fine. How would you troubleshoot it?",
+      "How would you calm down a manager who is furious that their laptop crashed right before a big presentation?",
+      "If a user who had locked themselves out three times asked you to reset their password over the phone, how would you verify who they are?",
+      "How do you prioritize when you have a department-wide email outage, an executive's printer problem and ten password resets in the queue?",
+      "Suppose you pushed a Group Policy change and now half the office can't map their network drives. What's your next move?",
+      "What would you do if you couldn't solve a ticket and the senior admin was out for the day?",
+      "Imagine a user insists on keeping local admin rights on their workstation. How would you handle that conversation?",
+      "If a file server's system drive hit 98% and the alerts kept firing, how would you free up space safely?"
+    ],
+    "views": [
+      "Why do you want to work in IT support?",
+      "What do you enjoy most about helping non-technical users?",
+      "Do you prefer working the phones on a help desk or doing hands-on desktop support?",
+      "Are you able to work a rotating shift that includes some evenings?",
+      "Are you willing to travel between our three branch offices during the week?",
+      "Which certification are you planning to go for next, Network+ or something else?",
+      "In your opinion, what separates a great help desk technician from an average one?",
+      "When would you be available to start?"
+    ],
+    "experience": [
+      "Tell me about a time you had to explain a technical fix to someone who wasn't comfortable with computers.",
+      "Which ticketing systems have you worked in, such as ServiceNow or Jira Service Management?",
+      "Roughly how many tickets a day were you closing at your last help desk job?",
+      "How many users and endpoints did that environment have?",
+      "Walk me through the laptop imaging process you set up that's listed on your resume.",
+      "Have you ever administered Active Directory, or only used it as an end user?",
+      "What's the most stubborn hardware problem you've had to diagnose?",
+      "What happened after you escalated that ticket to tier 2?"
+    ]
+  }
+}

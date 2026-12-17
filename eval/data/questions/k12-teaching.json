@@ -1,0 +1,63 @@
+{
+  "area": "k12-teaching",
+  "title": "K-12 teaching",
+  "soc": "25-0000",
+  "sources": [
+    {"title": "UW-Madison School of Education Career Center: Teaching Interview Questions", "url": "https://careercenter.education.wisc.edu/wp-content/uploads/sites/532/2025/02/Teaching-Interview-Questions.docx.pdf"},
+    {"title": "Edutopia: 11 Questions You'll Be Asked at a Teaching Interview", "url": "https://www.edutopia.org/article/11-questions-youll-be-asked-teaching-interview/"}
+  ],
+  "topics": [
+    "lesson planning and standards alignment",
+    "classroom management and behavior",
+    "differentiated instruction",
+    "assessment and using data to guide instruction",
+    "special education, IEPs and least restrictive environment",
+    "supporting English language learners and literacy",
+    "student engagement and social-emotional learning",
+    "communication with parents and guardians",
+    "collaboration with colleagues and paraprofessionals"
+  ],
+  "notes": "School panels (principals, teachers, sometimes parents) ask a predictable core of classroom management, differentiation, data and family-communication questions and expect concrete classroom examples; special education roles add detailed IEP, inclusion and LRE questions.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between formative and summative assessment? Give an example of each.",
+      "What does least restrictive environment mean under IDEA?",
+      "How would you design a unit using backward design?",
+      "Walk me through the gradual release of responsibility model, from 'I do' to 'you do.'",
+      "What are some evidence-based scaffolds for English learners at an emerging proficiency level?",
+      "What's the difference between an accommodation and a modification for a student with an IEP?",
+      "What's a common misconception students have about slope, and how does it show up in their work?",
+      "What is MTSS, and how do Tier 1, Tier 2 and Tier 3 supports differ?"
+    ],
+    "hypothetical": [
+      "How would you handle a student who refuses to follow directions and keeps disrupting the class?",
+      "If a parent emailed you angry that their child had failed a test, how would you respond?",
+      "Suppose half of your class failed the unit assessment. What would you do next?",
+      "How do you keep students engaged during independent work time?",
+      "What would you do if you suspected a student was being bullied online?",
+      "Imagine you learn that a student's IEP accommodations aren't being provided in another teacher's class. What would you do?",
+      "If a paraprofessional with fifteen years of experience disagreed with how you run your room, how would you handle it?",
+      "A student tells you something that makes you suspect abuse at home. What do you do?"
+    ],
+    "views": [
+      "Why did you decide to become a teacher?",
+      "What role should diversity, equity and inclusion play in your classroom?",
+      "Should students with disabilities spend as much time as possible in general education classrooms?",
+      "Which grade levels or subjects would you most like to teach?",
+      "Would you be willing to coach or sponsor an extracurricular activity?",
+      "Are you available to start in early August for new-teacher orientation?",
+      "Which area of your teaching would you most like to grow in?",
+      "What questions do you have for us about our school?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Describe a lesson you taught that went well and why.",
+      "Tell me about a time you handled difficult student behavior.",
+      "What experience do you have writing or implementing IEPs?",
+      "Do you hold a current teaching credential in this state, and in which subject areas?",
+      "How did your students do on the state assessment the year you taught eighth grade?",
+      "What classroom data did you collect during student teaching, and how did you use it?",
+      "Describe how you handled a stressful IEP meeting."
+    ]
+  }
+}

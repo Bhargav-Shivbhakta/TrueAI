@@ -1,0 +1,70 @@
+{
+  "area": "retail-sales",
+  "title": "Retail sales",
+  "soc": "41-0000",
+  "sources": [
+    {
+      "title": "LinkedIn Talent Solutions: Retail Sales Associate interview questions",
+      "url": "https://business.linkedin.com/hire/resources/how-to-hire-guides/retail-sales-associate-interview-questions"
+    },
+    {
+      "title": "Monster: 5 of the toughest retail interview questions and how to answer them",
+      "url": "https://www.monster.com/career-advice/interviewing/toughest-retail-interview-questions"
+    }
+  ],
+  "topics": [
+    "customer service fundamentals",
+    "selling on the floor (needs discovery, upselling, cross-selling, closing)",
+    "cash handling and point-of-sale",
+    "loss prevention and integrity",
+    "handling angry or difficult customers",
+    "product knowledge and escalating questions",
+    "multitasking during rushes and teamwork",
+    "store metrics (conversion, units per transaction, average transaction value)",
+    "merchandising and stock rotation",
+    "availability and motivation for the specific store"
+  ],
+  "notes": "Retail associate and cashier interviews are short and behavioral, focused on customer handling, accuracy and honesty around cash and theft, and schedule availability; candidates are often asked to back up selling claims with a concrete example.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between upselling and cross-selling? Give me an example in a shoe store.",
+      "What is units per transaction, and how is it different from average transaction value?",
+      "A customer pays with a $50 bill for a $32.47 purchase. How much change is due, and how do you count it back?",
+      "What does a store's conversion rate measure, and how is it calculated?",
+      "What are the steps of a good sales interaction, from the greeting to the close?",
+      "How would you set up a front-of-store display for a seasonal promotion?",
+      "What is shrink, and what are its main causes?",
+      "Why do stores rotate stock first in, first out, and what does it protect against?"
+    ],
+    "hypothetical": [
+      "What would you do if you saw a coworker slip merchandise into their bag?",
+      "A customer is yelling at the register because a coupon won't scan and the line is ten deep. How do you handle it?",
+      "If a customer asked about a product you knew nothing about, what would you do?",
+      "Suppose your drawer was $20 short at the end of a shift. What would you do?",
+      "How do you handle a customer who's just browsing and clearly doesn't want help?",
+      "Imagine you're the only one on the floor, the phone is ringing and two customers need help. What do you do first?",
+      "If a customer wanted to return an item that was obviously worn and outside the return policy, how would you handle it?",
+      "Say you noticed someone hiding items in a stroller near the exit. What would you do?"
+    ],
+    "views": [
+      "Why do you want to work at our store in particular?",
+      "What does great customer service mean to you?",
+      "Are you available to work nights, weekends and holidays, including Black Friday?",
+      "How many hours a week are you looking for?",
+      "Which of our product lines would you most enjoy selling?",
+      "What pay are you expecting for this position?",
+      "In a year, would you like to still be on the sales floor or moving toward a key holder role?",
+      "What do you think of the way our store is laid out?"
+    ],
+    "experience": [
+      "Tell me about a time you dealt with an angry customer.",
+      "Have you handled cash or run a POS system before?",
+      "Can you give me an example of how you increased sales for a store?",
+      "How did your sales numbers compare to the store's goal?",
+      "Tell me about a time a sale fell through.",
+      "How long were you at your last job, and why did you leave?",
+      "Tell me about a time you had to juggle several tasks during a rush.",
+      "Tell me a bit about yourself."
+    ]
+  }
+}

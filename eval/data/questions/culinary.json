@@ -1,0 +1,65 @@
+{
+  "area": "culinary",
+  "title": "Cooking and culinary",
+  "soc": "35-0000",
+  "sources": [
+    {"title": "Toast: Interview Questions for Line Cook Candidates", "url": "https://pos.toasttab.com/blog/on-the-line/line-cook-interview-questions"},
+    {"title": "Workable: Sous Chef interview questions and answers", "url": "https://resources.workable.com/sous-chef-interview-questions"},
+    {"title": "ServSafe: ServSafe Manager - What You'll Learn", "url": "https://www.servsafe.com/ServSafe-Manager/What-Youll-Learn"}
+  ],
+  "topics": [
+    "food safety: time and temperature control, cross-contamination, cooling and reheating",
+    "knife skills and cooking fundamentals",
+    "kitchen hierarchy and taking direction from chefs",
+    "speed and composure on the line during a rush",
+    "receiving, storage, labeling and FIFO",
+    "food and labor cost control",
+    "quality control and handling sent-back dishes",
+    "allergens, special diets and substitutions",
+    "training and disciplining kitchen staff",
+    "kitchen safety, including grease fires"
+  ],
+  "notes": "Culinary interviews are short and practical: they mix food-safety and technique questions with how a cook handles pressure and criticism from the chefs above them in the kitchen hierarchy; sous chef interviews add cost control and leading a crew.",
+  "questions": {
+    "knowledge": [
+      "What is the temperature danger zone, and how long can TCS food safely sit in it?",
+      "What minimum internal temperature does poultry need to reach?",
+      "Explain the two-stage method for cooling a large batch of stock.",
+      "What's the difference between a brunoise, a julienne and a small dice?",
+      "Walk me through the five mother sauces and how each one is thickened.",
+      "How do you calculate the plate cost and food cost percentage for a dish?",
+      "How would you set up a HACCP plan for a sous vide program?",
+      "What does FIFO mean, and how should raw proteins be shelved in a walk-in from top to bottom?"
+    ],
+    "hypothetical": [
+      "What would you do if you caught a co-worker violating food safety standards?",
+      "You're on sauté during a Friday rush and the ticket rail is backing up. How do you catch up?",
+      "Suppose a server told you a guest has a severe peanut allergy after you'd already started their entrée. What would you do?",
+      "A grease fire starts on the range next to you. What are your immediate actions?",
+      "If the chef criticized your plating in front of the whole line, how would you respond?",
+      "How do you handle it when a guest sends back a steak saying it's overcooked?",
+      "Imagine the fish delivery arrives and the product is reading 50°F. What would you do?",
+      "The chef calls out sick on a sold-out night and you're running the kitchen as sous. How would you set up the line?"
+    ],
+    "views": [
+      "What made you want to apply to this restaurant?",
+      "What's your favorite thing to cook, and why?",
+      "What's your philosophy on food safety and cleanliness in a kitchen?",
+      "Are you available for doubles, weekends and holidays?",
+      "What would keep you at one restaurant for the long term?",
+      "Where do you see your culinary career in five years?",
+      "What do you think are the essential skills of a great line cook?",
+      "If you could work any station on the line, which would you pick and why?"
+    ],
+    "experience": [
+      "Tell me about your kitchen experience.",
+      "What stations have you worked, and which one are you strongest on?",
+      "What actions have you taken to bring food and labor costs in line?",
+      "Describe a time a guest sent food back while you were running the pass.",
+      "Have you had to discipline a cook on your team? How did it go?",
+      "How many covers a night did your last kitchen do?",
+      "Do you have a ServSafe Manager or food handler certification?",
+      "What techniques have you taught line cooks, and how did they pick them up?"
+    ]
+  }
+}

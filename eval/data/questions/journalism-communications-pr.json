@@ -1,0 +1,66 @@
+{
+  "area": "journalism-communications-pr",
+  "title": "Journalism, communications and PR",
+  "soc": "27-0000",
+  "sources": [
+    {"title": "Workable: Journalist/Reporter interview questions", "url": "https://resources.workable.com/journalist-reporter-interview-questions"},
+    {"title": "Workable: Communications Specialist interview questions", "url": "https://resources.workable.com/communications-specialist-interview-questions"},
+    {"title": "Teal: Public Relations Specialist Interview Questions", "url": "https://www.tealhq.com/interview-questions/public-relations-specialist"},
+    {"title": "SPJ Code of Ethics (copy hosted by UTEP Student Publications)", "url": "https://www.utep.edu/student-affairs/student-publications/publications/journalism-ethics1/journalism-ethics.html"}
+  ],
+  "topics": [
+    "news judgment and pitching original story ideas",
+    "accuracy, verification and corrections",
+    "journalism ethics (SPJ code: seek truth, minimize harm, act independently, be accountable)",
+    "sourcing and anonymous sources",
+    "media relations, media lists and pitching reporters",
+    "press releases and writing on deadline",
+    "crisis communication and holding statements",
+    "PR measurement (share of voice, sentiment, referral traffic) and ROI",
+    "social media and internal communications",
+    "knowing the outlet or company, its audience and competitors"
+  ],
+  "notes": "Reporter interviews test news judgment, clips and ethics (sourcing, corrections, conflicts), while PR and communications interviews test media relations, crisis response and measurement; both often include a timed writing test such as a lede or a mock press release.",
+  "questions": {
+    "knowledge": [
+      "What is the inverted pyramid, and why do news stories and press releases use it?",
+      "What's the difference between 'off the record,' 'on background' and 'not for attribution'?",
+      "What is a holding statement, and what should it say in the first hour of a crisis?",
+      "Why do most PR measurement standards reject advertising value equivalency, and what should be measured instead?",
+      "How would you build a media list for a B2B fintech product launch?",
+      "Write a lede for this: the city council voted 5 to 2 last night to raise parking fines by $20, starting March 1.",
+      "Under the SPJ Code of Ethics, when is it acceptable to grant a source anonymity?",
+      "What does it mean to send a press release under embargo, and what can go wrong?"
+    ],
+    "hypothetical": [
+      "If you discovered that a story you published yesterday had the wrong figure in the headline, what would you do?",
+      "A reporter calls at 6 p.m. asking for comment on a leaked layoff memo and needs an answer within the hour. What do you do?",
+      "What would you do if your editor wanted to run a story based on a single anonymous source?",
+      "Suppose an executive wants to say 'no comment' to a damaging story. How would you advise them?",
+      "How do you handle a negative post about the company that's starting to go viral?",
+      "Imagine a source offers you documents but only if you let them review the story before it runs. How would you respond?",
+      "If our next product launch had nothing truly new in it, how would you get it coverage?",
+      "Say a journalist got a key fact about our company wrong in a story that already ran. What would you do?"
+    ],
+    "views": [
+      "Which news outlet do you think covers our industry best, and why?",
+      "Would you rather work in-house or at a PR agency?",
+      "What did you think of the way our company's recall was covered in the press?",
+      "Are you comfortable being on call for breaking news on weekends?",
+      "What beat would you most like to cover, and why?",
+      "What are your salary expectations?",
+      "Why do you want to work in a local newsroom?",
+      "What questions do you have for me about the newsroom?"
+    ],
+    "experience": [
+      "Tell me about a story you found and pitched yourself.",
+      "What was your specific role on this investigative piece?",
+      "Tell me about a time you managed communications during a crisis.",
+      "Which media databases and content management systems have you used?",
+      "How much coverage did that launch end up getting?",
+      "Which reporters and outlets on our beat do you already follow?",
+      "Tell me about a time you had to correct an error in your work.",
+      "Tell me about yourself and how you got into communications."
+    ]
+  }
+}

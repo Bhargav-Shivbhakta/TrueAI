@@ -1,0 +1,64 @@
+{
+  "area": "nursing",
+  "title": "Nursing",
+  "soc": "29-0000",
+  "sources": [
+    {"title": "Rutgers School of Nursing Career Development: General Interview Questions", "url": "https://nursing.rutgers.edu/students/career-development/interviews/general-questions"},
+    {"title": "University of Rhode Island: Interviewing Guide for Nursing Majors", "url": "https://web.uri.edu/career/wp-content/uploads/sites/1069/Interviewing-Guide-for-Nursing-Majors.pdf"}
+  ],
+  "topics": [
+    "prioritizing multiple patients, admissions and discharges",
+    "recognizing and responding to a change in patient condition or a code",
+    "clinical knowledge: post-op complications, EKG rhythms, the nursing process",
+    "delegation to and oversight of CNAs",
+    "patient advocacy",
+    "teamwork, gossip and conflict with coworkers and physicians",
+    "end-of-life and emotional care",
+    "stress, burnout and coping with patient loss",
+    "shift availability and logistics",
+    "fit with the unit and support for new graduates"
+  ],
+  "notes": "Nursing interviews mix clinical scenario and prioritization questions (often NCLEX-style) with behavioral STAR questions; new-grad interviews focus on clinical rotations, safety and orientation needs, and almost always ask about shift availability.",
+  "questions": {
+    "knowledge": [
+      "Walk me through the steps of the nursing process.",
+      "What are the five rights of delegation, and which nursing tasks can an RN never delegate to a CNA?",
+      "How does treatment differ for ventricular tachycardia with a pulse versus pulseless ventricular tachycardia?",
+      "What complications do you monitor for in the first 24 to 48 hours after abdominal surgery?",
+      "What isolation precautions does a patient with C. diff need, and why isn't alcohol-based hand rub enough?",
+      "On a rhythm strip, how do you tell a second-degree type I block from a type II block, and why is type II more concerning?",
+      "Using ABCs and Maslow, rank these four patients: a fresh post-op with an SpO2 of 88 percent, a diabetic due for scheduled insulin, a patient asking for pain medication for 6 out of 10 pain, and a discharge waiting for teaching. Who do you see first, and why?",
+      "How does a nurse practitioner's prescriptive authority differ between full, reduced and restricted practice states?"
+    ],
+    "hypothetical": [
+      "You have two discharges and two admissions arriving at the same time, and you're short a CNA. How would you organize your shift?",
+      "If a patient told you that a CNA had been rough with them during their bath last night, what would you do?",
+      "Your patient is in severe pain, and the physician won't order more medication. What would you do?",
+      "You walk into a room and find your patient unresponsive. Walk me through your first actions.",
+      "Suppose you heard from another nurse that a coworker was diverting narcotics. How would you handle it?",
+      "How do you handle gossip on your unit?",
+      "A patient who just learned they are dying asks you whether they're going to be okay. How would you respond?",
+      "If the CNA you're working with keeps falling behind on vital signs and turns, what would you say to them?"
+    ],
+    "views": [
+      "Why do you want to work on this unit specifically?",
+      "Where do you see yourself in five to ten years: at the bedside, in a specialty certification, or in advanced practice?",
+      "Are you available to work all shifts, including nights, weekends and holidays?",
+      "How would you feel about floating to other units when we're short-staffed?",
+      "What kind of orientation and preceptor support are you looking for as a new graduate?",
+      "What are your salary expectations for this position?",
+      "When would you be able to start if we made you an offer?",
+      "What questions do you have for us about the unit?"
+    ],
+    "experience": [
+      "Tell me about a time you advocated for a patient.",
+      "Describe a time you witnessed an emergency and how you responded.",
+      "Tell me about a time a patient's condition changed during your shift. What did you notice first?",
+      "Which unit was your capstone preceptorship on, and how many patients were you carrying by the end?",
+      "How did that patient do in the end?",
+      "Have you used a Hoyer lift or other mechanical lift?",
+      "Tell me about a time you disagreed with a coworker.",
+      "Are you BLS and ACLS certified, and when do your cards expire?"
+    ]
+  }
+}

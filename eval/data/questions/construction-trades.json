@@ -1,0 +1,66 @@
+{
+  "area": "construction-trades",
+  "title": "Carpentry and general construction",
+  "soc": "47-0000",
+  "sources": [
+    {"title": "Workable: Carpenter interview questions", "url": "https://resources.workable.com/carpenter-interview-questions"},
+    {"title": "JLC (Journal of Light Construction): A hiring test for carpenters", "url": "https://www.jlconline.com/how-to/interiors/a-hiring-test-for-carpenters_o"},
+    {"title": "NCCER: Carpentry curriculum (craft catalog)", "url": "https://www.nccer.org/craft-catalog/carpentry/"},
+    {"title": "Workable: Real-life construction foreman interview questions", "url": "https://resources.workable.com/real-life-construction-foreman-interview-questions"},
+    {"title": "OSHA: Focus Four hazards (construction outreach training)", "url": "https://osha.gov/training/outreach/construction/focus-four"}
+  ],
+  "topics": [
+    "reading construction plans and blueprints",
+    "site and building layout, measurement accuracy",
+    "floor, wall and roof framing; headers and stairs",
+    "concrete and formwork",
+    "drywall and interior and exterior finish",
+    "tools, materials and fasteners",
+    "jobsite safety and OSHA Focus Four hazards (falls, struck-by, caught-in, electrocution)",
+    "speaking up about unsafe coworkers",
+    "crew leadership, scheduling and working with superintendents"
+  ],
+  "notes": "Carpentry interviews often include practical checks like print reading, layout math, stair calculations and tool and material identification, alongside a hard look at safety habits. Site supervisor and foreman interviews shift toward running crews, coordinating subs and enforcing safety.",
+  "questions": {
+    "knowledge": [
+      "What does 'NTS' mean on a set of plans, and how do you find a drawing's scale?",
+      "Explain how the 3-4-5 method is used to check that a layout is square.",
+      "With a total rise of 108 inches and a 7-3/4-inch maximum riser, how many risers do you need and how tall is each one?",
+      "How would you size a header over a 6-foot opening in a bearing wall?",
+      "At what height does OSHA require fall protection on most construction work?",
+      "Walk me through how drywall is hung and finished, from the first sheet to ready-for-paint.",
+      "When cutting plywood with a circular saw, which face goes up and why?",
+      "What does a concrete slump test tell you, and why does curing matter?"
+    ],
+    "hypothetical": [
+      "What would you do if a coworker wasn't tied off while working on a roof?",
+      "If you realized you had cut a whole stack of studs an inch short, what would you do?",
+      "Suppose the superintendent wants framing to start before the foundation inspection has been signed off. How would you handle it?",
+      "How do you handle a crew member who keeps showing up late?",
+      "Imagine the window delivered for a framed opening doesn't match the size on the drawings. What would you do?",
+      "If your safety harness restricted your movement on a difficult cut, what would you do?",
+      "Two subcontractors both need the same part of the site on the same morning. How would you sort it out?",
+      "What would you do if heavy rain was forecast for the day you planned to pour a slab?"
+    ],
+    "views": [
+      "Why do you want to work in construction?",
+      "Do you prefer rough framing or finish carpentry?",
+      "Are you okay working outdoors in heat, cold and rain?",
+      "Are you available for 6 a.m. starts and occasional Saturdays?",
+      "Would you like to move into a foreman or superintendent role down the road?",
+      "What do you like most about working on a crew?",
+      "What hourly rate are you looking for?",
+      "Are you willing to travel to job sites outside the metro area?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "How long have you been doing carpentry, and has it been residential, commercial or both?",
+      "Do you have your OSHA 10 or OSHA 30 card?",
+      "What was the biggest project you've worked on, and how many people were on the crew?",
+      "Tell me about a time you disagreed with instructions from a foreman.",
+      "Have you done concrete formwork, and what kind?",
+      "Tell me about a time you coached an apprentice or new laborer.",
+      "On the last job you worked that ran behind schedule, what caused the delay?"
+    ]
+  }
+}

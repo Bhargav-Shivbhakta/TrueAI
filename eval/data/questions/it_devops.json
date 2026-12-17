@@ -1,0 +1,65 @@
+{
+  "area": "it_devops",
+  "title": "DevOps, cloud and site reliability",
+  "soc": "15-0000",
+  "sources": [
+    {"title": "Wiz Academy: Site reliability engineer interview questions", "url": "https://www.wiz.io/academy/cloud-careers/site-reliability-engineer-interview-questions"},
+    {"title": "roadmap.sh: Top 50 DevOps interview questions", "url": "https://roadmap.sh/questions/devops"},
+    {"title": "Google SRE Book: Service Level Objectives", "url": "https://sre.google/sre-book/service-level-objectives/"}
+  ],
+  "topics": [
+    "SLIs, SLOs, SLAs and error budgets",
+    "incident response and blameless postmortems",
+    "observability and the four golden signals",
+    "CI/CD pipelines and deployment strategies (blue-green, canary, rollback)",
+    "infrastructure as code with Terraform",
+    "containers and Kubernetes",
+    "high availability and disaster recovery in the cloud",
+    "toil reduction and automation",
+    "secrets management and DevSecOps",
+    "networking and Linux fundamentals"
+  ],
+  "notes": "DevOps and SRE loops mix system design, live troubleshooting and on-call judgment: interviewers expect reliability to be argued in numbers (SLOs, error budgets, MTTR) and probe incident stories in depth, including what changed in the postmortem.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between an SLI, an SLO and an SLA?",
+      "If a service has a 99.9% availability SLO over 30 days, how many minutes of downtime does the error budget allow?",
+      "How would you design a CI/CD pipeline that builds a container image once and promotes the same artifact from staging to production?",
+      "Name the four golden signals of monitoring and explain what saturation tells you that latency doesn't.",
+      "What is Terraform state, and why do teams keep it in a remote backend with locking?",
+      "In Kubernetes, what's the difference between a liveness probe and a readiness probe?",
+      "Walk me through how a canary release differs from a blue-green deployment.",
+      "What's wrong with baking secrets into a Docker image as environment variables, and what should you use instead?"
+    ],
+    "hypothetical": [
+      "Your team has burned 80% of its monthly error budget in the first week. What would you do about the releases planned for this sprint?",
+      "Suppose a deploy went out an hour ago and p99 latency on the checkout service has doubled. Walk me through how you'd triage it.",
+      "If you discovered that a teammate had pushed an AWS access key to a public repo last week, what would you do first?",
+      "How do you decide whether a recurring manual task is worth automating?",
+      "Imagine terraform plan says it will destroy and recreate the production database. How would you proceed?",
+      "What would you do if you kept getting paged at 3 a.m. by an alert that never turns out to need action?",
+      "A product manager wants a 99.99% SLO for an internal reporting tool. How would you respond?",
+      "Say finance asks you to cut the cloud bill by a quarter next quarter. Where would you look first?"
+    ],
+    "views": [
+      "What draws you to site reliability engineering rather than pure software development?",
+      "Do you think development teams should be on call for their own services, or should that sit with a central ops team?",
+      "What's your opinion on running Kubernetes at a startup that only has three services?",
+      "What's your take on going multi-cloud versus committing to a single cloud provider?",
+      "Are you comfortable with a weekly on-call rotation that includes weekends?",
+      "What are your salary expectations for this role?",
+      "Will you now or in the future require visa sponsorship to work in the US?",
+      "What would you most want to learn in your first year on our platform team?"
+    ],
+    "experience": [
+      "Tell me about the worst production incident you were on call for.",
+      "Have you written Helm charts from scratch, or mostly edited existing ones?",
+      "How big was the largest Kubernetes cluster you were responsible for?",
+      "What was the root cause of that outage, and what changed afterward?",
+      "Walk me through the Terraform module layout you used at your last company.",
+      "What did the on-call rotation look like in your previous role?",
+      "Describe a piece of toil you automated away and how much time it saved.",
+      "By how much did deployment frequency go up after the pipeline rework on your resume?"
+    ]
+  }
+}

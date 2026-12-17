@@ -1,0 +1,65 @@
+{
+  "area": "dental",
+  "title": "Dentistry and dental hygiene",
+  "soc": "29-0000",
+  "sources": [
+    {"title": "UCSF Career Center: Dentistry Employment Interview Questions", "url": "https://career.ucsf.edu/document/dentistry-employment-interview-questions"},
+    {"title": "Gusto: Dental Hygienist Interview Questions", "url": "https://gusto.com/resources/hiring/interview-questions/dental-hygienist"},
+    {"title": "American Dental Association: Ace your interview, tips for hiring dentists and candidates", "url": "https://www.ada.org/resources/careers/career-planning/articles/ace-your-interview-tips-for-hiring-dentists-and-candidates"}
+  ],
+  "topics": [
+    "clinical procedures and equipment experience",
+    "infection control and sterilization",
+    "taking and reading radiographs",
+    "periodontal assessment and maintenance",
+    "anxious patients and patient education",
+    "late, frustrated or disagreeing patients and disruptive parents",
+    "teamwork and disagreements with staff",
+    "schedule and time management",
+    "compensation model, production and practice fit",
+    "continuing education and clinical growth"
+  ],
+  "notes": "Dental interviews are often with the practice owner and are two-way: alongside clinical and patient-management questions, they cover production pace, compensation (salary versus percentage of production or collections) and long-term practice plans.",
+  "questions": {
+    "knowledge": [
+      "How do you verify that the autoclave is actually sterilizing, and how often should biological spore testing be done?",
+      "Walk me through how the 2017 AAP/EFP classification stages and grades periodontitis.",
+      "Which patients still need antibiotic prophylaxis before dental treatment under the current AHA guidelines?",
+      "How do you decide how often a patient needs bitewings under the ADA/FDA radiographic selection criteria?",
+      "What is the most common medical emergency in the dental chair, and how is it managed?",
+      "What's the difference between probing depth and clinical attachment level, and why does attachment level matter more for diagnosis?",
+      "How would you sequence a treatment plan for a patient with a symptomatic tooth, multiple active carious lesions and generalized periodontitis?",
+      "Why do you aspirate before injecting local anesthetic, and what does a positive aspiration look like?"
+    ],
+    "hypothetical": [
+      "A patient arrives 20 minutes late for a 60-minute appointment. What would you do?",
+      "A patient insists on extracting a tooth you believe is restorable. How would you respond?",
+      "A parent keeps interrupting and distracting their child during treatment. What would you do?",
+      "If you noticed during a prophy that a lesion charted six months ago had grown, how would you raise it with the dentist and the patient?",
+      "Suppose you learned that an assistant had skipped a sterilization cycle to save time. What would you do?",
+      "A new patient is visibly anxious and says they haven't been to a dentist in ten years. How would you build trust?",
+      "How do you handle a day when you're running 20 minutes behind and the rest of the schedule is periodontal maintenance?",
+      "A patient declines radiographs. How would you handle it, and what would you document?"
+    ],
+    "views": [
+      "What do you find most rewarding about dentistry?",
+      "What are you looking for in a practice?",
+      "Would you prefer to be paid a salary or a percentage of production or collections?",
+      "Are you open to working Saturdays and one late evening a week?",
+      "Which continuing-education courses would you like to take in your first year, and why?",
+      "Where do you see yourself in five years: associate, partner or owner?",
+      "What do you think are the keys to a thriving dental practice?",
+      "What questions do you have about our patient population and the procedures you'd be doing?"
+    ],
+    "experience": [
+      "Walk me through your resume.",
+      "Which procedures are you comfortable doing independently, and which do you still want more experience with?",
+      "Tell me about a time you spotted a possible problem during a cleaning and how you reported it.",
+      "What's your experience taking and reading radiographs, including digital sensors and panoramic units?",
+      "Are you certified to administer local anesthesia in this state?",
+      "Tell me about a disagreement you had with a staff member and how it was resolved.",
+      "Describe a new procedure or system you introduced in a practice. How did it work out?",
+      "How many patients a day were you seeing at your last office?"
+    ]
+  }
+}

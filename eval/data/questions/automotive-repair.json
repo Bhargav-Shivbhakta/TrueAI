@@ -1,0 +1,65 @@
+{
+  "area": "automotive-repair",
+  "title": "Automotive service and repair",
+  "soc": "49-0000",
+  "sources": [
+    {"title": "UTI: Entry-level auto mechanic jobs interview prep guide", "url": "https://www.uti.edu/blog/tips/auto-mechanic-job-prep"},
+    {"title": "Hireology: 10 interview questions to ask auto technician candidates", "url": "https://hireology.com/blog/10-interview-questions-to-ask-auto-technician-candidates"},
+    {"title": "ASE: Automobile and light truck certification tests (A1-A9)", "url": "https://ase.com/?p=2385"},
+    {"title": "ASE: Medium-heavy truck certification tests (T1-T8)", "url": "https://ase.com/tests/t1-t8/"}
+  ],
+  "topics": [
+    "step-by-step diagnostic process (verify the concern, check basics, use service information)",
+    "engine performance and drivability codes",
+    "electrical and electronic systems",
+    "brakes, suspension and steering",
+    "diesel engines and aftertreatment (DPF, SCR/DEF)",
+    "scan tools, multimeters and oscilloscopes",
+    "shop safety and lift safety",
+    "explaining repairs to customers and service advisors",
+    "ASE certifications and keeping up with new technology"
+  ],
+  "notes": "Shops want to hear a disciplined diagnostic process rather than parts-swapping, and they ask which ASE tests a candidate holds and which makes and scan tools they know. Pay structure (flat rate) and tool ownership come up in nearly every interview.",
+  "questions": {
+    "knowledge": [
+      "What does a sound diagnostic process look like for a check-engine light, from verifying the concern to confirming the fix?",
+      "What does a P0300 code mean, and what are some common causes?",
+      "What do short-term and long-term fuel trims tell you about an engine?",
+      "How do you perform a voltage drop test on a starter circuit, and what reading would concern you?",
+      "What causes a pulsating brake pedal, and how would you fix it properly?",
+      "Walk me through how to do a parasitic draw test on a battery that keeps going dead.",
+      "Why does a diesel particulate filter need to regenerate, and what's the difference between passive and active regeneration?",
+      "What does DEF do in an SCR system?"
+    ],
+    "hypothetical": [
+      "If you found the customer's brake pads were metal-to-metal but they only came in for an oil change, what would you do?",
+      "Suppose a car comes back because a part you installed last week has already failed. How would you handle it?",
+      "How do you handle a flat-rate job that's going to take much longer than book time?",
+      "What would you do if the service advisor had promised the customer their car by 3 p.m. and you just hit a seized bolt?",
+      "Imagine you've been chasing an intermittent electrical problem for two hours with no luck. What would you do next?",
+      "A customer asks you to clear the check-engine light so they can pass inspection. How would you respond?",
+      "What would you do if you saw a coworker working under a car held up only by a floor jack?",
+      "If a vehicle came in with a hybrid system you'd never worked on, how would you get up to speed safely?"
+    ],
+    "views": [
+      "Why do you want to work as an automotive technician?",
+      "Which vehicle systems do you most enjoy working on?",
+      "Would you rather be paid flat rate or hourly, and why?",
+      "Are you able to work Saturdays?",
+      "Are you willing to keep investing in your own tools?",
+      "Do you plan to work toward ASE Master Technician status?",
+      "How interested are you in EV and hybrid training?",
+      "What pay are you expecting?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Which ASE certifications do you hold?",
+      "What scan tools have you used, such as Snap-on, Autel or factory tools?",
+      "Which makes and models have you worked on the most?",
+      "Tell me about the toughest diagnosis you've made.",
+      "How many flat-rate hours were you turning in a typical week?",
+      "Do you have your own toolbox and hand tools?",
+      "Tell me about a time you had to explain a repair to an upset customer."
+    ]
+  }
+}

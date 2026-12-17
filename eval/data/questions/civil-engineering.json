@@ -1,0 +1,73 @@
+{
+  "area": "civil-engineering",
+  "title": "Civil and structural engineering",
+  "soc": "17-0000",
+  "sources": [
+    {
+      "title": "TARGETjobs: Technical interviews for civil and structural engineering graduates",
+      "url": "https://targetjobs.co.uk/careers-advice/engineering/technical-interviews-show-your-civils-degree"
+    },
+    {
+      "title": "NCEES PE Civil: Structural exam specifications (April 2024)",
+      "url": "https://ncees.org/wp-content/uploads/2023/10/Civ-Str-April-202441.pdf"
+    },
+    {
+      "title": "Workable: Civil engineer interview questions",
+      "url": "https://resources.workable.com/civil-engineer-interview-questions"
+    }
+  ],
+  "topics": [
+    "loads, load paths and load combinations (ASCE 7)",
+    "shear, moment and deflection analysis of beams and frames",
+    "steel, concrete, timber and masonry component design (AISC, ACI 318, NDS)",
+    "shallow and deep foundations, retaining walls and ground investigation",
+    "construction safety, temporary works, submittals and special inspections",
+    "applying building codes and preparing drawings and specifications",
+    "hydraulics, drainage and transportation basics",
+    "problem-solving approach and communicating with clients and contractors",
+    "path to licensure (FE, EIT, PE)"
+  ],
+  "notes": "Interviews mix code-based technical questions, often with a sketch or quick hand calc such as a shear and moment diagram, with questions on site judgment and safety; interviewers care more about the reasoning than the exact number, and licensure (FE/PE) comes up as both a credential and a career goal.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between dead load and live load, and why does ASCE 7 give them different load factors in the LRFD combinations?",
+      "For a simply supported beam with a uniformly distributed load, what's the maximum bending moment and where does it occur?",
+      "Suppose you have a cantilever retaining wall holding back 12 feet of granular backfill. What failure modes do you check, and how does active earth pressure enter the design?",
+      "How would you design the lateral load path for wind on a two-story wood-framed building, from the cladding down to the foundation?",
+      "Explain the difference between a shallow and a deep foundation, and what soil conditions would push you toward driven piles or drilled shafts.",
+      "Walk me through why lateral-torsional buckling can govern the flexural strength of a long unbraced steel beam, and what you can do to increase its capacity.",
+      "Under ACI 318, what does it mean for a reinforced concrete section to be tension-controlled, and why does the code allow a higher strength reduction factor for it?",
+      "What factors control the capacity of a gravity storm sewer flowing full, and how does Manning's equation account for them?"
+    ],
+    "hypothetical": [
+      "What would you do if the contractor called from site saying the rebar placed in a footing doesn't match your drawings and they want to pour this afternoon?",
+      "If you found out that a calculation package you had already submitted for permit used the wrong wind exposure category, how would you handle it?",
+      "Imagine the client wants to cut the geotechnical investigation to save money. How would you respond?",
+      "How do you handle it when the architect's floor plan leaves no room for the shear walls the building needs?",
+      "Suppose a resident at a public meeting asks you to guarantee that a proposed roundabout will eliminate all crashes at the intersection. What would you say?",
+      "Your senior engineer is out of the office and the special inspector has just flagged a crack in a freshly stripped elevated slab. What's your first step?",
+      "What would you do if your load rating showed that an existing bridge girder was overstressed under current legal truck loads?",
+      "How would you prioritize if three projects all had submittal reviews due in the same week?"
+    ],
+    "views": [
+      "What drew you to structural engineering rather than geotechnical or water resources?",
+      "Do you plan to pursue your PE license, and on what timeline?",
+      "Are you comfortable spending part of the week on active construction sites, including in bad weather?",
+      "Would you rather work on public infrastructure or private development, and why?",
+      "What are your salary expectations for this role?",
+      "Are you authorized to work in the United States?",
+      "Where do you see your career in five years: technical specialist, project manager, or something else?",
+      "What questions do you have for us about the firm or the team?"
+    ],
+    "experience": [
+      "Tell me about yourself and how you got into civil engineering.",
+      "Tell me about a time you caught an error in someone else's design before it went out the door.",
+      "Which analysis and design software have you used, for example RISA, SAP2000, ETABS or Civil 3D?",
+      "Have you passed the FE exam?",
+      "How big was the construction budget on the largest project on your resume?",
+      "What was the outcome of the value-engineering redesign you mentioned earlier?",
+      "Walk me through a set of calculations you prepared and how you checked them against the governing code.",
+      "Describe a situation where you had to explain a design decision to a client or a member of the public who disagreed with it."
+    ]
+  }
+}

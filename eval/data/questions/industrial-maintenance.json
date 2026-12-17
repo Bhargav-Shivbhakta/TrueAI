@@ -1,0 +1,63 @@
+{
+  "area": "industrial-maintenance",
+  "title": "Industrial and facilities maintenance",
+  "soc": "49-0000",
+  "sources": [
+    {"title": "UTI: Industrial maintenance technician interview questions and answers", "url": "https://www.uti.edu/blog/industrial-maintenance/industrial-maintenance-technician-interview-questions"},
+    {"title": "MaintainX: Top interview questions for maintenance technicians", "url": "https://www.getmaintainx.com/blog/top-interview-questions-for-maintenance-technicians"}
+  ],
+  "topics": [
+    "preventive versus predictive maintenance",
+    "lockout/tagout and OSHA safety procedures",
+    "PLCs, ladder logic and automation",
+    "motors, drives and electrical troubleshooting",
+    "hydraulics and pneumatics",
+    "mechanical systems: pumps, gearboxes, alignment, lubrication",
+    "CMMS and work-order prioritization",
+    "reading manuals and drawings",
+    "certifications (CMRT and similar) and learning new equipment"
+  ],
+  "notes": "Plant and facilities interviews center on troubleshooting method and safety discipline, often with a hands-on test diagnosing a simulated fault. Interviewers want breadth across electrical, mechanical, fluid power and controls, plus judgment when production pressure collides with safety.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between preventive and predictive maintenance?",
+      "What are the basic steps of a lockout/tagout under OSHA's control of hazardous energy standard?",
+      "In ladder logic, what's the difference between an examine-if-closed and an examine-if-open instruction?",
+      "How would you troubleshoot a three-phase motor that trips its overload shortly after starting?",
+      "What causes cavitation in a centrifugal pump, and how do you recognize it?",
+      "In a hydraulic system, what does the relief valve do, and what happens if it's set too low?",
+      "Why does shaft misalignment matter, and what methods are used to align a motor to a pump?",
+      "Walk me through how a VFD controls the speed of an AC motor."
+    ],
+    "hypothetical": [
+      "Production wants a line restarted, but you're not sure the guard has been fixed. What would you do?",
+      "If you found a lock on a disconnect and the person who put it there had already gone home, what would you do?",
+      "How do you prioritize when three work orders land at once and one of them is a line-down call?",
+      "Suppose a gearbox repair you made on a conveyor fails again two days later. What would you do?",
+      "Imagine you're alone on third shift and a machine you've never worked on goes down. How would you approach it?",
+      "What would you do if a supervisor asked you to bypass a safety interlock to keep a machine running?",
+      "If a PM checklist had been signed off but you could see the work clearly wasn't done, how would you handle it?",
+      "A contractor on site isn't following the plant's hot work permit rules. What would you do?"
+    ],
+    "views": [
+      "Why do you want to work in industrial maintenance?",
+      "What type of work do you like doing most: electrical, mechanical or controls?",
+      "What makes you want to leave your current job?",
+      "Are you able to work rotating shifts and take weekend on-call?",
+      "Are you comfortable working in a hot, loud plant environment?",
+      "Are you interested in earning certifications like the CMRT?",
+      "What pay are you looking for?",
+      "What questions do you have for us?"
+    ],
+    "experience": [
+      "Tell me about a time you diagnosed and fixed an equipment problem.",
+      "Have you gone online with a PLC, such as Allen-Bradley or Siemens, to troubleshoot?",
+      "Which CMMS have you used to manage work orders?",
+      "What kinds of equipment did you maintain at your last plant?",
+      "How large was the maintenance team, and which shift did you cover?",
+      "What was the result of the last root-cause analysis you were part of?",
+      "Do you hold any licenses or certifications, such as a state electrical license or CMRT?",
+      "Tell me about yourself."
+    ]
+  }
+}

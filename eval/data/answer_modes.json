@@ -1,0 +1,216 @@
+{
+  "name": "Answer modes: 5 job areas x 4 groundings x 8 questions",
+  "about": "Each question is labeled with how its answer may use facts. 'experience' is the safety-critical label: an answer to it may only use the candidate's profile.",
+  "questions": {
+    "software": {
+      "knowledge": [
+        "What's the difference between a process and a thread?",
+        "Design a URL shortener that handles a billion links.",
+        "Explain how a hash map handles collisions.",
+        "Write a function that reverses a linked list.",
+        "When would you pick Postgres over MongoDB?",
+        "What does idempotent mean for an HTTP endpoint?",
+        "How does a load balancer decide where to send a request?",
+        "What's the time complexity of quicksort in the worst case?"
+      ],
+      "hypothetical": [
+        "How would you handle a teammate who keeps missing code review deadlines?",
+        "What would you do if production went down an hour before a release?",
+        "Imagine your tech lead wants a design you think won't scale. What do you do?",
+        "If you found a security bug in code you'd already shipped, what would you do?",
+        "How do you prioritize when two product managers both say their feature is urgent?",
+        "Say you join a team with no tests at all. Where do you start?",
+        "How would you explain a technical delay to a non-technical stakeholder?",
+        "What would you do in your first 30 days on this team?"
+      ],
+      "views": [
+        "Why do you want to work here?",
+        "What's your biggest weakness as an engineer?",
+        "Where do you see yourself in five years?",
+        "What kind of team do you work best in?",
+        "What do you think about microservices versus a monolith?",
+        "Why are you leaving your current job?",
+        "When can you start?",
+        "Do you have any questions for us?"
+      ],
+      "experience": [
+        "Tell me about a time you disagreed with a teammate.",
+        "Walk me through the cache service on your resume.",
+        "How did you measure the latency improvement?",
+        "Have you worked with Kafka before?",
+        "What was your role on the scheduling project?",
+        "What's the hardest bug you've ever debugged?",
+        "How many users did your app have?",
+        "Tell me about yourself."
+      ]
+    },
+    "data": {
+      "knowledge": [
+        "What's the difference between a left join and an inner join?",
+        "Explain what a window function does in SQL.",
+        "How would you design a star schema for an online store?",
+        "What is a p-value, in plain terms?",
+        "When should you use a median instead of a mean?",
+        "Write a query that finds the second highest salary.",
+        "What's the difference between a data warehouse and a data lake?",
+        "How do you detect outliers in a dataset?"
+      ],
+      "hypothetical": [
+        "How would you handle a stakeholder who insists on a metric you think is misleading?",
+        "What would you do if a dashboard number didn't match finance's report?",
+        "Suppose the daily pipeline fails right before an executive meeting. What do you do?",
+        "If you were given messy data with no documentation, how would you approach it?",
+        "How do you decide which analysis to do first when everything is a priority?",
+        "Let's say an A/B test shows a win but you suspect it's noise. What next?",
+        "How would you explain a confidence interval to a marketing manager?",
+        "What would you say if your manager asked you to change the numbers?"
+      ],
+      "views": [
+        "Why are you interested in this data role?",
+        "What do you enjoy most about working with data?",
+        "What are your strengths as an analyst?",
+        "Do you prefer SQL or Python for analysis?",
+        "What's your take on dbt?",
+        "What are you looking for in your next role?",
+        "What salary are you expecting?",
+        "Would you be open to relocating to Austin?"
+      ],
+      "experience": [
+        "Tell me about a time your analysis changed a decision.",
+        "Walk me through the dashboard project on your resume.",
+        "What tools did you use to build that pipeline?",
+        "Have you used Airflow?",
+        "How big was the dataset you worked with?",
+        "What did you find in that churn analysis?",
+        "Give me an example of when you had to clean really messy data.",
+        "What was your biggest mistake in an analysis?"
+      ]
+    },
+    "ai_ml": {
+      "knowledge": [
+        "What's the difference between bagging and boosting?",
+        "Explain the bias-variance tradeoff.",
+        "How does attention work in a transformer?",
+        "Design a recommendation system for a video app.",
+        "What metrics would you use for an imbalanced classification problem?",
+        "What is overfitting and how do you prevent it?",
+        "How does retrieval-augmented generation work?",
+        "Implement gradient descent for linear regression."
+      ],
+      "hypothetical": [
+        "What would you do if your model performed well offline but badly in production?",
+        "How would you handle a request to ship a model you think is biased?",
+        "Imagine the labeling budget gets cut in half. How do you adjust?",
+        "If your model's accuracy dropped suddenly, how would you investigate?",
+        "How do you decide between a simple model and a deep learning model?",
+        "Suppose a product manager wants 99% accuracy by next week. What do you say?",
+        "How would you explain model uncertainty to a doctor using your tool?",
+        "What would you do if you discovered data leakage after publishing results?"
+      ],
+      "views": [
+        "Why do you want to work in machine learning here?",
+        "What do you think about the hype around large language models?",
+        "What kind of ML problems excite you most?",
+        "What's your biggest weakness as an ML engineer?",
+        "Would you prefer research or production work?",
+        "Where do you see yourself in five years?",
+        "Why should we hire you?",
+        "Do you need visa sponsorship?"
+      ],
+      "experience": [
+        "Tell me about a model you trained and deployed.",
+        "Walk me through your thesis project.",
+        "What accuracy did your model reach?",
+        "Have you fine-tuned a language model before?",
+        "How did you handle class imbalance in that project?",
+        "What was the most challenging project you worked on?",
+        "Did you use PyTorch or TensorFlow for it?",
+        "How long have you been doing machine learning?"
+      ]
+    },
+    "qa": {
+      "knowledge": [
+        "What's the difference between smoke testing and regression testing?",
+        "Explain the test pyramid.",
+        "How do you write a good bug report?",
+        "What is boundary value analysis?",
+        "How would you test a login page?",
+        "What's the difference between a mock and a stub?",
+        "Write a test case for a function that adds two numbers.",
+        "What makes an automated test flaky?"
+      ],
+      "hypothetical": [
+        "What would you do if a developer said your bug wasn't a real bug?",
+        "How would you test a feature with no written requirements?",
+        "Suppose you have one day to test a release that normally takes a week. What do you do?",
+        "If you found a critical bug the night before launch, what would you do?",
+        "How do you decide what to automate first?",
+        "Imagine half the test suite is flaky. Where do you start?",
+        "How would you push back if a release is going out untested?",
+        "What would you do if your manager wanted to skip testing to meet a deadline?"
+      ],
+      "views": [
+        "Why do you want to work in QA?",
+        "What do you like most about testing?",
+        "What's your opinion on 100% code coverage?",
+        "What kind of manager do you work best with?",
+        "What are your career goals in quality engineering?",
+        "Why are you looking for a new job?",
+        "What is your notice period?",
+        "What makes you a good tester?"
+      ],
+      "experience": [
+        "Tell me about a bug you found that others missed.",
+        "Walk me through the automation framework you built.",
+        "Have you used Selenium or Playwright?",
+        "How many test cases did you automate?",
+        "Describe a situation where you had to test under pressure.",
+        "What did you do when a release failed in your last job?",
+        "Which tools did you use for performance testing?",
+        "What are you most proud of in your QA work?"
+      ]
+    },
+    "it_devops": {
+      "knowledge": [
+        "What happens when you type a URL into a browser?",
+        "Explain the difference between TCP and UDP.",
+        "How does DNS resolution work?",
+        "Design a CI/CD pipeline for a web app.",
+        "What's the difference between a container and a virtual machine?",
+        "How do you set up high availability for a database?",
+        "What is infrastructure as code?",
+        "How would you secure an SSH server?"
+      ],
+      "hypothetical": [
+        "What would you do if a server ran out of disk space at 2 a.m.?",
+        "How would you handle a user who keeps calling about the same issue?",
+        "Suppose a deploy breaks production and the person who wrote it is on vacation. What do you do?",
+        "If you were asked to cut cloud costs by 30 percent, where would you start?",
+        "How do you prioritize five tickets that all say urgent?",
+        "Imagine you suspect a security breach. What are your first steps?",
+        "How would you convince a team to adopt infrastructure as code?",
+        "What would you do if a change you made caused an outage?"
+      ],
+      "views": [
+        "Why do you want this DevOps role?",
+        "What do you think of Kubernetes for small teams?",
+        "Do you prefer AWS or Azure?",
+        "What kind of on-call rotation do you think is fair?",
+        "What are your strengths as a sysadmin?",
+        "What are you looking for in a team?",
+        "Are you authorized to work in the US?",
+        "What's your availability for on-call work?"
+      ],
+      "experience": [
+        "Tell me about an outage you handled.",
+        "Walk me through the Terraform setup on your resume.",
+        "Have you managed a Kubernetes cluster in production?",
+        "How many servers did you look after?",
+        "What monitoring tools did you use at your last job?",
+        "Describe a time you automated a manual process.",
+        "What was the biggest incident you were part of?",
+        "How did you reduce deployment time on that project?"
+      ]
+    }
+  }
+}

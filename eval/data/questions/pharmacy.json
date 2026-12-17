@@ -1,0 +1,65 @@
+{
+  "area": "pharmacy",
+  "title": "Pharmacy",
+  "soc": "29-0000",
+  "sources": [
+    {"title": "UWorld: Top Pharmacy Residency Interview Questions and Tips", "url": "https://pharmacy.uworld.com/blog/top-pharmacy-residency-interview-questions/"},
+    {"title": "Indeed for Employers: Pharmacist Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/pharmacist"},
+    {"title": "Workable: Pharmacy Technician Interview Questions", "url": "https://resources.workable.com/pharmacy-technician-interview-questions"}
+  ],
+  "topics": [
+    "clinical cases: anticoagulation, atrial fibrillation, diabetes, hypertension",
+    "antimicrobial stewardship and IV-to-oral conversion",
+    "patient counseling and medication side effects",
+    "prescription processing, sig codes and prescription validity",
+    "insurance claim rejections",
+    "controlled substances, early refills and drug-seeking behavior",
+    "handling a recommendation the medical team rejects",
+    "supervising technicians and resolving staff conflict",
+    "inventory, pharmacy software and high-volume workflow",
+    "residency motivation, career goals and board certification"
+  ],
+  "notes": "Pharmacist and residency interviews usually include a clinical case (anticoagulation, stewardship, diabetes) plus behavioral questions, while technician interviews test workflow, sig codes, insurance and customer service in a high-volume, controlled-substance environment.",
+  "questions": {
+    "knowledge": [
+      "What are the key counseling points for a patient starting warfarin?",
+      "Which commonly prescribed antibiotics can raise the INR in a patient on warfarin, and how should monitoring change?",
+      "What criteria do you look for before recommending an IV-to-oral conversion?",
+      "Walk me through the process of filling a prescription, from drop-off to pickup.",
+      "What do sig codes like prn, NR, bid and ac mean?",
+      "What are the most common reasons a pharmacy claim is rejected, such as refill too soon or prior authorization required, and how is each one resolved?",
+      "How would you set up a stewardship protocol for de-escalating broad-spectrum antibiotics once culture results come back?",
+      "How do you calculate a CHA2DS2-VASc score for a patient with new-onset atrial fibrillation, and how does the score guide the anticoagulation decision?"
+    ],
+    "hypothetical": [
+      "A customer demands an early refill on a controlled substance and becomes aggressive when you refuse. What would you do?",
+      "What would you do if you suspected a prescription brought in by a patient was forged?",
+      "If you found that a technician had filled a prescription with the wrong strength and it had already been picked up, what would you do?",
+      "Suppose the medical team rejects your recommendation to switch a patient to oral antibiotics. How would you respond?",
+      "A patient says the medication they bought last week doesn't work and wants to return the partly used bottle. How would you handle it?",
+      "How would you handle two technicians who aren't getting along in front of customers?",
+      "How do you handle a day when the queue is backed up and the phones won't stop ringing?",
+      "A patient newly diagnosed with type 2 diabetes is hesitant to start insulin. How would you counsel them?"
+    ],
+    "views": [
+      "Why did you choose pharmacy as a career?",
+      "Why do you want to complete a PGY1 residency rather than go straight into practice?",
+      "Do you plan to pursue board certification or a PGY2, and in what area?",
+      "What do you see as the most important business aspect of being a community pharmacist?",
+      "Are you comfortable working weekends and rotating holidays at a 24-hour location?",
+      "What appeals to you about our program's rotations?",
+      "What does excellent customer service mean to you as a pharmacy technician?",
+      "What questions do you have for us about the program structure and mentorship?"
+    ],
+    "experience": [
+      "Tell me about a time you made an impact on a patient's care.",
+      "Have you ever disagreed with a pharmacist's instructions? What did you do?",
+      "Are you certified to administer immunizations, and have you given flu shots in a pharmacy setting?",
+      "Which pharmacy management systems have you used?",
+      "Tell me about a clinical mistake you made and what you learned from it.",
+      "How many prescriptions a day did your last pharmacy fill?",
+      "Describe a time you helped a customer who didn't speak English well.",
+      "What were the results of the project you presented at Midyear?"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "area": "lab-research-science",
+  "title": "Laboratory research (biology and chemistry)",
+  "soc": "19-0000",
+  "sources": [
+    {"title": "ResumeGeni: Research Scientist Interview Questions & Answers", "url": "https://resumegeni.com/interview-questions/research-scientist"},
+    {"title": "The Interview Guys: Top 10 Lab Technician Interview Questions", "url": "https://blog.theinterviewguys.com/lab-technician-interview-questions/"},
+    {"title": "Indeed Career Advice: Analytical Chemist Interview Questions (With Sample Answers)", "url": "https://ca.indeed.com/career-advice/interviewing/analytical-chemist-interview"},
+    {"title": "Rutgers School of Graduate Studies iJOBS Blog: From Bench to Offer: Mastering the Art of the Interview", "url": "https://grad.rutgers.edu/node/3314"},
+    {"title": "The Rockefeller University Human Resources: Best Practices for Research Assistant Interviews", "url": "https://www.rockefeller.edu/human-resources/uploads/www.rockefeller.edu/sites/91/2025/09/Best-Practices-for-RA-Interviews_092225_Final.pdf"}
+  ],
+  "topics": [
+    "experimental design, controls and replicates",
+    "molecular and cell biology techniques (PCR/qPCR, western blot, CRISPR, cell culture)",
+    "analytical chemistry and chromatography (HPLC, purity, buffers)",
+    "lab safety, PPE, biosafety and hazardous waste",
+    "GLP, SOPs and lab notebook documentation",
+    "quality control, calibration and contamination prevention",
+    "statistics and data analysis (replicates, multiple-testing correction)",
+    "troubleshooting and reproducibility"
+  ],
+  "notes": "Interviews mix a technical screen on bench techniques, controls and safety with behavioral questions about failed experiments and data integrity; many labs also ask candidates to present past research and to say exactly which techniques they ran independently.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a biological replicate and a technical replicate, and why does it matter for your statistics?",
+      "In qPCR, what does the Ct value represent, and why do you need a reference gene?",
+      "What is a buffer, and how does it resist changes in pH?",
+      "How would you design an experiment to show that the phenotype comes from knocking out your gene and not from an off-target effect of the CRISPR guide?",
+      "Walk me through the principle of reversed-phase HPLC. What determines the elution order?",
+      "What's the difference between a biosafety cabinet and a chemical fume hood, and which one do you use for volatile solvents?",
+      "If you're testing 20,000 genes for differential expression, why would you use Benjamini-Hochberg rather than Bonferroni correction?",
+      "What are the core principles of Good Laboratory Practice, and what does an auditor expect to see in a lab notebook?"
+    ],
+    "hypothetical": [
+      "What would you do if your no-template control in a PCR came up positive the night before a deadline?",
+      "If you found out that a labmate had used a reagent lot that expired last month on the samples you're about to analyze, how would you handle it?",
+      "Suppose your western blot shows no bands at all, not even the loading control. How would you troubleshoot it?",
+      "How do you handle a spill of a chemical you don't recognize at your bench?",
+      "Imagine the PI asks you to drop two outlier data points before a figure goes into a grant. What would you do?",
+      "If a cell line you'd been culturing for weeks tested positive for mycoplasma, what would your next steps be?",
+      "What would you do if you noticed an error in a report you had already submitted to QA?",
+      "How would you prioritize if three researchers each needed samples run on the only HPLC this week?"
+    ],
+    "views": [
+      "What drew you to this lab's research, and which project here interests you most?",
+      "Do you prefer bench work, or are you hoping to move toward data analysis over time?",
+      "Are you comfortable working with animal models and human-derived samples?",
+      "Some experiments need weekend timepoints for cell culture. Would that work for your schedule?",
+      "Where do you see your career going: a PhD, industry, or staying a research associate long term?",
+      "What are your salary expectations for this position?",
+      "What do you look for in a PI or lab manager?",
+      "Do you have any questions for us about the lab or the team?"
+    ],
+    "experience": [
+      "Tell me about yourself and your research background.",
+      "Which molecular biology techniques have you performed independently, without supervision?",
+      "Tell me about a time an experiment gave results that contradicted your hypothesis.",
+      "Have you worked in a BSL-2 lab, and what training did you complete for it?",
+      "Which instruments were part of your day-to-day work in your last position?",
+      "What came of your thesis project? Did it lead to a publication or a poster?",
+      "How many samples per week was your last lab processing?",
+      "Walk me through a protocol you optimized and how you measured the improvement."
+    ]
+  }
+}

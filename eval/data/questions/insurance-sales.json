@@ -1,0 +1,65 @@
+{
+  "area": "insurance-sales",
+  "title": "Insurance and financial services sales",
+  "soc": "41-0000",
+  "sources": [
+    {"title": "Workable: Insurance Agent interview questions", "url": "https://resources.workable.com/insurance-agent-interview-questions"},
+    {"title": "Monster: Insurance sales interview tips", "url": "https://www.monster.com/career-advice/article/insurance-sales-interview-tips"},
+    {"title": "NAIC: Government Affairs Brief - Annuity Suitability and Best Interest Model", "url": "https://content.naic.org/sites/default/files/government-affairs-brief-annuity-suitability-best-interest-model.pdf"},
+    {"title": "FINRA: Qualification Exams", "url": "https://www.finra.org/registration-exams-ce/qualification-exams"}
+  ],
+  "topics": [
+    "needs analysis and fact-finding",
+    "product knowledge (term, whole, universal and variable life; property and casualty; annuities)",
+    "policy terms clients ask about (face amount, beneficiaries, free look)",
+    "licensing (state producer license; FINRA and NASAA exams for advisor roles)",
+    "suitability, best interest and compliance",
+    "prospecting (cold calling, referrals, social media, advertising)",
+    "objection handling and closing",
+    "client service, policy problems and record-keeping",
+    "balancing the client's needs with company profitability"
+  ],
+  "notes": "Insurance and advisor-trainee interviews screen hard for comfort with prospecting and commission pay, and they check licensing status and product basics; because the work is regulated, ethics and suitability scenarios carry real weight.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between term and whole life insurance?",
+      "What's the difference between a revocable and an irrevocable beneficiary?",
+      "Sell me a term life policy as if I were a new homeowner with a 30-year mortgage.",
+      "What is twisting in insurance sales, and why is it prohibited?",
+      "What does the NAIC best-interest standard for annuity sales require of an agent?",
+      "How would you use the DIME method to estimate how much life insurance a family needs?",
+      "What's the difference between the Series 7 and the Series 66?",
+      "What is the free look period on a new life insurance policy?"
+    ],
+    "hypothetical": [
+      "If a client told you they'd left their smoking off the application, what would you do?",
+      "A prospect says, 'Let me think about it and I'll call you back.' What do you say?",
+      "What would you do if the coverage a client needs is out of their budget?",
+      "Suppose a client wants to surrender a whole life policy to buy a boat. How would you advise them?",
+      "How do you handle a client who's angry that their claim was denied?",
+      "Imagine your manager pushes you to sell an annuity to a client you don't think it suits. What do you do?",
+      "If a client pushed for terms that wouldn't be profitable for the company, what would you do?",
+      "Say you noticed after the policy was issued that you'd entered the wrong beneficiary name. What would you do?"
+    ],
+    "views": [
+      "Why do you want to work in insurance?",
+      "How do you feel about making 60 cold calls a day?",
+      "Are you comfortable with a commission-heavy compensation plan?",
+      "Would you rather focus on life insurance or property and casualty?",
+      "Are you willing to get your state license within your first 60 days?",
+      "What do you think is the biggest misconception people have about life insurance?",
+      "Do you want to own your own agency someday?",
+      "What questions do you have about our training program?"
+    ],
+    "experience": [
+      "Are you currently licensed for life and health in this state?",
+      "Have you passed the SIE exam yet?",
+      "Tell me about a time you persuaded someone to buy after they first said no.",
+      "What's the most successful sale you've made?",
+      "How many policies did you write last quarter?",
+      "Tell me about a time you helped a client fix a problem with their policy.",
+      "What was the retention rate on your book at your last agency?",
+      "Tell me about yourself."
+    ]
+  }
+}

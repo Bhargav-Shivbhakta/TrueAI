@@ -1,0 +1,65 @@
+{
+  "area": "psychology",
+  "title": "Psychology",
+  "soc": "19-0000",
+  "sources": [
+    {"title": "APA gradPSYCH: Internship interviews (common questions)", "url": "https://www.apa.org/gradpsych/features/2010/internship-interviews"},
+    {"title": "Time2Track: Sample APPIC Internship Interview Questions", "url": "https://time2track.com/wp-content/uploads/2015/10/Sample-APPIC-Internship-Interview-Questions.pdf"},
+    {"title": "Millersville University: School Psychology Internship Sample Interview Questions", "url": "https://www.millersville.edu/psychology/graduate-programs-webpages/school-psychology/internship/sample-interview-questions/website-sample-interview-questions1.pdf"},
+    {"title": "Marks, Brandes & Emery: From Scratch to Match: Guide to Internship Interviews, 2nd ed. (hosted by Colorado State University)", "url": "https://psychlabs.colostate.edu/emery/wp-content/uploads/sites/8/2022/11/From-Scratch-to-Match-Russ-Noahs-Guide-to-Internship-Interviews-2nd-Edition-FINAL-22.pdf"}
+  ],
+  "topics": [
+    "psychological assessment and test selection (cognitive, achievement, personality)",
+    "case conceptualization and theoretical orientation",
+    "evidence-based interventions",
+    "ethics and confidentiality (APA Ethics Code, duty to warn, multiple relationships)",
+    "diversity, cultural humility and countertransference",
+    "supervision and self-reflection",
+    "special education law and school practice (IDEA, IEP, 504, RTI/MTSS)",
+    "consultation with teachers and families",
+    "psychometrics and research methods"
+  ],
+  "notes": "Interviews, especially APPIC internship and school psychology interviews, probe self-reflection as much as knowledge: candidates discuss cases that went well and badly, their theoretical orientation, ethical dilemmas and supervision, alongside factual questions on assessment, ethics and special education law.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a 504 plan and an IEP?",
+      "Under IDEA, how often must a student with an IEP be re-evaluated?",
+      "What's the difference between reliability and validity, and can a test be reliable but not valid?",
+      "Explain the limits of confidentiality that should be covered with a new therapy client.",
+      "Compare the RTI model with the ability-achievement discrepancy model for identifying a specific learning disability.",
+      "How would you design a functional behavior assessment for a student who becomes aggressive during transitions?",
+      "What are the core components of cognitive behavioral therapy for panic disorder?",
+      "If a student earns a standard score of 70 on a test with a mean of 100 and a standard deviation of 15, roughly what percentile is that?"
+    ],
+    "hypothetical": [
+      "What would you do if a client disclosed a specific plan to harm an identifiable person?",
+      "If you found out that a former client had started going to your gym, how would you handle the boundary issues?",
+      "Suppose a teacher refers a student for acting out, and you learn the student's parents recently separated. How would you approach the consultation?",
+      "How would you respond if you disagreed with your supervisor about a child's diagnosis?",
+      "Imagine a client from a cultural background you're less familiar with seems disengaged after two sessions. What would you do?",
+      "How do you handle strong countertransference toward a client?",
+      "What would you do if a parent demanded to know what their teenager said in session?",
+      "If a research participant became distressed halfway through a study session, what would you do?"
+    ],
+    "views": [
+      "Why do you want this internship specifically?",
+      "What is your theoretical orientation, and why does it fit you?",
+      "Which populations are you most interested in working with?",
+      "Where do you see yourself in five years?",
+      "What supervision style works best for you?",
+      "This position has evening clinic hours twice a week. Will that work for your schedule?",
+      "Do you plan to pursue licensure in this state, and when do you expect to sit for the EPPP?",
+      "What questions do you have about our training program?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "Which assessment instruments have you administered and scored, for example the WISC-V or the MMPI-3?",
+      "How many integrated assessment reports have you written?",
+      "Tell me about a case that went well and one that didn't.",
+      "Describe an ethical dilemma you faced during training and how you resolved it.",
+      "Tell me about a time you disagreed with a supervisor.",
+      "What stage is your dissertation at?",
+      "What was the client population at your last practicum site?"
+    ]
+  }
+}

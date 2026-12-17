@@ -1,0 +1,66 @@
+{
+  "area": "security-guard",
+  "title": "Security services",
+  "soc": "33-0000",
+  "sources": [
+    {"title": "Indeed for Employers: Security Officer Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/security-officer"},
+    {"title": "Workable: Security Guard / Security Officer interview questions", "url": "https://resources.workable.com/security-guard-security-officer-interview-questions"},
+    {"title": "Chron: Loss Prevention Interview Tips", "url": "https://work.chron.com/loss-prevention-interview-tips-14345.html"},
+    {"title": "Climb the Ladder: 25 Loss Prevention Officer Interview Questions and Answers", "url": "https://climbtheladder.com/loss-prevention-officer-interview-questions/"}
+  ],
+  "topics": [
+    "understanding of a security officer's duties and limits of authority",
+    "de-escalation of unruly or aggressive people",
+    "knowing when to involve law enforcement and avoid unnecessary risk",
+    "building emergencies and medical response",
+    "access control and visitor screening",
+    "CCTV and surveillance technology",
+    "integrity and professional conduct on post",
+    "incident documentation and evidence",
+    "loss prevention law and shoplifting apprehension procedures",
+    "staying alert on long or overnight shifts"
+  ],
+  "notes": "Security interviews lean on scenario questions about non-compliant visitors, theft and emergencies, testing whether the candidate knows the limits of a private officer's authority; loss prevention interviews add 'what if' questions on the laws governing shoplifting stops.",
+  "questions": {
+    "knowledge": [
+      "What does 'observe and report' mean for a security officer, and where are its limits?",
+      "How is a private security officer's authority different from a police officer's?",
+      "What should a good incident report include?",
+      "In loss prevention, what elements do you need to establish before you stop a suspected shoplifter?",
+      "How would you design a patrol route for a large parking structure so it isn't predictable?",
+      "Walk me through the steps for responding to a fire alarm in a high-rise office building.",
+      "What is tailgating in access control, and what are the ways to prevent it?",
+      "What is shrink in retail, and what are its main sources?"
+    ],
+    "hypothetical": [
+      "A visitor refuses to go through metal-detector screening. What would you do?",
+      "What would you do if you found a fellow officer asleep at their post?",
+      "Suppose an executive you'd seen in the building many times showed up after hours without a badge. How would you handle it?",
+      "Imagine you're on the lobby post when a medical emergency is called on the tenth floor and a group of guests is waiting for you to check them in. What do you prioritize?",
+      "How do you handle a customer who becomes verbally aggressive when you ask them to leave?",
+      "If you watched someone conceal merchandise but lost sight of them for a few seconds before they walked out, what would you do?",
+      "An employee you're friendly with asks you to let them carry a box out the back door without checking it. What do you do?",
+      "You find a door propped open in a restricted area at 2 a.m. What are your next steps?"
+    ],
+    "views": [
+      "Why are you interested in security work?",
+      "Are you available for overnight and weekend shifts?",
+      "What do you think are the most important duties of a security officer?",
+      "Do you prefer a fixed post or a roving patrol, and why?",
+      "This post requires standing and walking for most of a 12-hour shift. Are you able to do that, with or without reasonable accommodation?",
+      "If you could work in any setting, such as a hospital, retail store, corporate campus or events, which would you choose?",
+      "Where do you see yourself in the security field in five years?",
+      "What questions do you have about the site or the post orders?"
+    ],
+    "experience": [
+      "Tell me about your security experience so far.",
+      "Do you hold a current guard card or state security license?",
+      "Which CCTV or video management systems have you worked with?",
+      "Tell me about a time you were in physical danger on the job and how you handled it.",
+      "Describe the most difficult situation you've faced on a post.",
+      "How many cameras were you responsible for monitoring at your last site?",
+      "Have you worked with police after an incident, such as giving a statement or handing over footage?",
+      "What were your daily duties at your previous job?"
+    ]
+  }
+}

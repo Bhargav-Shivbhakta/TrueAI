@@ -1,0 +1,73 @@
+{
+  "area": "industrial-manufacturing-engineering",
+  "title": "Industrial and manufacturing engineering",
+  "soc": "17-0000",
+  "sources": [
+    {
+      "title": "NCEES PE Industrial and Systems exam specifications (updated 2025)",
+      "url": "https://ncees.org/wp-content/uploads/2026/01/PE-Ind-Oct-2020_updated-2025.pdf"
+    },
+    {
+      "title": "ASQ Certified Quality Engineer (CQE) Body of Knowledge",
+      "url": "https://asq.org/cert/resource/pdf/certification/CQE-BOK-2015.pdf"
+    },
+    {
+      "title": "Teal: Manufacturing engineer interview questions",
+      "url": "https://www.tealhq.com/interview-questions/manufacturing-engineer"
+    }
+  ],
+  "topics": [
+    "Lean and Six Sigma continuous improvement",
+    "statistical process control and process capability (Cpk, Ppk)",
+    "measurement system analysis (Gage R&R)",
+    "FMEA and risk management",
+    "root cause analysis and corrective action (8D, CAPA, 5 Whys, fishbone)",
+    "acceptance sampling and incoming inspection",
+    "line balancing, takt time and capacity planning",
+    "automation business cases and cost analysis",
+    "working with production staff and training on new processes"
+  ],
+  "notes": "Industrial, manufacturing and quality interviews revolve around numbers from the floor (scrap, Cpk, cycle time, savings), so candidates are expected to quantify past improvements and to reason through statistics and root-cause problems on the spot.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between Cpk and Ppk?",
+      "Explain takt time and how it differs from cycle time.",
+      "How would you design a sampling plan for incoming inspection of a high-volume fastener?",
+      "What does a Gage R&R study tell you, and what percent of study variation is generally considered acceptable?",
+      "Walk me through the steps of a PFMEA and how severity, occurrence and detection drive which actions get taken.",
+      "What are the Western Electric rules for spotting an out-of-control process on a control chart?",
+      "Suppose a line has four stations with task times of 40, 55, 35 and 50 seconds. Which station is the bottleneck, and what's the balance efficiency based on the bottleneck cycle time?",
+      "What's the difference between a corrective action and a preventive action in a CAPA system?"
+    ],
+    "hypothetical": [
+      "What would you do if scrap on a CNC cell suddenly jumped from 2 percent to 9 percent?",
+      "If you found that an inspector had been signing off parts without actually measuring them, how would you handle it?",
+      "A customer complains about dimensional variation on a part that passed final inspection. How would you investigate?",
+      "Imagine leadership wants to automate a manual assembly station, but the payback looks marginal and the operators are worried about their jobs. How would you approach it?",
+      "How do you handle production supervisors who resist a new standard work procedure?",
+      "What would you focus on in your first 30 days in this role?",
+      "Suppose a supplier's parts are all in spec but your assembly still fails. What would you look at?",
+      "If shipping a lot on time meant releasing parts with an open nonconformance, what would you do?"
+    ],
+    "views": [
+      "Long term, do you see yourself more on the quality side or the production engineering side?",
+      "Are you comfortable spending most of your day on the shop floor rather than at a desk?",
+      "Would you be available to cover second shift during the launch of a new line?",
+      "In your opinion, are Six Sigma belt certifications worth the time they take?",
+      "Which do you find more rewarding: designing a new process or improving an existing one?",
+      "Would you be open to traveling to supplier sites for audits and first-article inspections?",
+      "What attracted you to a role in medical device manufacturing?",
+      "Do you have any questions about how our plant is organized?"
+    ],
+    "experience": [
+      "Tell me about a Lean or Six Sigma project you led and what it saved.",
+      "Have you earned a Green Belt or Black Belt certification?",
+      "Tell me about a time you solved a manufacturing problem using root cause analysis.",
+      "Which ERP or MES systems have you worked in?",
+      "How much did scrap drop after the changes went in?",
+      "Walk me through a production process you set up for a new product launch.",
+      "Tell me about a time you persuaded people to adopt an idea you believed in.",
+      "How many technicians and operators were on the line you supported?"
+    ]
+  }
+}

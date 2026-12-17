@@ -1,0 +1,63 @@
+{
+  "area": "physicians-residency",
+  "title": "Physicians and residency",
+  "soc": "29-0000",
+  "sources": [
+    {"title": "AAMC: Questions Frequently Asked of Applicants During Interviews", "url": "https://students-residents.aamc.org/interviewing-residency-positions/questions-frequently-asked-applicants-during-interviews"},
+    {"title": "AAMC: Common Residency Interview Topics", "url": "https://students-residents.aamc.org/applying-residencies-eras/publication-chapters/common-residency-interview-topics"}
+  ],
+  "topics": [
+    "motivation for the specialty, including lifestyle",
+    "fit with the specific program and what the applicant wants from it",
+    "career goals: fellowship, academic versus clinical medicine, research",
+    "behavioral questions about medical school experiences and cases",
+    "situational ethics and professionalism scenarios (for example an impaired attending)",
+    "explaining deficiencies or red flags on the application",
+    "handling criticism, feedback and attendings",
+    "readiness for the rigors of residency and work-life balance",
+    "challenges facing the specialty in the next 5 to 10 years"
+  ],
+  "notes": "Residency interviews are mostly behavioral, situational-ethics and fit questions rather than pure clinical quizzing; programs probe professionalism, specialty commitment and any red flags in the ERAS application, with occasional clinical, patient-safety or evidence-based-medicine questions.",
+  "questions": {
+    "knowledge": [
+      "What are the four elements you assess when deciding whether a patient has decision-making capacity?",
+      "Walk me through the I-PASS handoff format and explain why structured sign-out reduces errors.",
+      "How would you design a quality-improvement project to reduce 30-day readmissions for heart failure on an inpatient service?",
+      "What's the difference between relative risk reduction and absolute risk reduction, and how do you calculate the number needed to treat?",
+      "What are the qSOFA criteria, and why do current sepsis guidelines advise against using qSOFA alone as a screening tool?",
+      "Under EMTALA, what does a hospital owe a patient who comes to the emergency department, regardless of insurance status?",
+      "What's the difference between an adverse event, a medical error and a near miss, and which of them should be disclosed to the patient?",
+      "What's on your differential for a 55-year-old with acute chest pain, and which can't-miss diagnoses do you rule out first?"
+    ],
+    "hypothetical": [
+      "You notice your attending smells of alcohol on morning rounds but seems to be performing well. What would you do?",
+      "If you discovered that a co-resident had copied forward a physical exam they never performed into a progress note, how would you handle it?",
+      "A patient's family insists that you not tell the patient about a new cancer diagnosis. How would you respond?",
+      "Suppose a patient who was told yesterday that they need surgery now refuses and wants to leave against medical advice. What would you do?",
+      "It's 3 a.m., you're cross-covering 40 patients, and you get pages about new chest pain, a fever of 38.5 and a potassium of 5.9 at the same time. How would you prioritize?",
+      "How do you handle receiving harsh feedback from an attending in front of the whole team?",
+      "Imagine you realize you entered the wrong medication order and the nurse already gave the first dose. What would you do next?",
+      "How would you support a member of your team who is in crisis after an unexpected patient death?"
+    ],
+    "views": [
+      "Why are you interested in this specialty?",
+      "How much did lifestyle factor into your choice of specialty?",
+      "What are you looking for in a residency program?",
+      "Do you see yourself in academic medicine or community practice, and are you planning to pursue a fellowship?",
+      "What do you think are the biggest problems this specialty will face in the next five to ten years?",
+      "If you couldn't be a physician, what career would you choose?",
+      "Are you comfortable with a program that uses 24-hour call on some rotations and a night float system on others?",
+      "What questions do you have for us about the program?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "What was the most difficult situation you encountered in medical school, and how did you handle it?",
+      "Your application shows that you repeated a clerkship. Can you tell me what happened?",
+      "What's the most interesting case you've worked on?",
+      "Who was the best attending you worked with, and what did you learn from them?",
+      "What came of the research project listed on your CV, and what was your role in it?",
+      "How many patients were you carrying on your sub-internship?",
+      "What leadership roles have you held during medical school?"
+    ]
+  }
+}

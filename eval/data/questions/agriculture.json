@@ -1,0 +1,66 @@
+{
+  "area": "agriculture",
+  "title": "Agriculture and farm work",
+  "soc": "45-0000",
+  "sources": [
+    {"title": "Top 30 Farm Manager Interview Questions and Answers (How2Become)", "url": "https://www.how2become.com/farm-manager-interview-questions/"},
+    {"title": "Farm Manager Interview Questions (Betterteam)", "url": "https://www.betterteam.com/farm-manager-interview-questions"},
+    {"title": "Agricultural Workers, Occupational Outlook Handbook (U.S. Bureau of Labor Statistics)", "url": "https://www.bls.gov/ooh/farming-fishing-and-forestry/agricultural-workers.htm"},
+    {"title": "Agricultural Worker Protection Standard (U.S. EPA)", "url": "https://www.epa.gov/pesticide-worker-safety/agricultural-worker-protection-standard-wps"}
+  ],
+  "topics": [
+    "planting, irrigation and harvest scheduling",
+    "pest, weed and disease control",
+    "pesticide safety and the Worker Protection Standard (REIs, PPE, application exclusion zones)",
+    "livestock care and animal health",
+    "operating and maintaining farm machinery",
+    "precision agriculture, GPS and automated equipment",
+    "soil health and sustainable practices",
+    "farm records, budgeting and cost control",
+    "hiring, training and supervising farmworkers",
+    "handling weather, equipment failure and poor yields"
+  ],
+  "notes": "Farm interviews are practical: they check equipment and safety know-how, physical readiness for outdoor seasonal work and long hours at planting and harvest, and for managers, planning, budgeting and crew supervision.",
+  "questions": {
+    "knowledge": [
+      "What is a restricted-entry interval, and where do you find the REI for a particular pesticide?",
+      "Why do farmers rotate crops, and what's a common rotation in this area?",
+      "What's the difference between a pre-emergent and a post-emergent herbicide?",
+      "What should a pre-operation check on a tractor include before you take it out for the day?",
+      "How do you calibrate a boom sprayer?",
+      "What are the signs that a dairy cow may be developing mastitis?",
+      "How would you set up an irrigation schedule for a field during a long dry stretch?",
+      "What is integrated pest management, and how is it different from spraying on a fixed calendar?"
+    ],
+    "hypothetical": [
+      "What would you do if you saw a coworker walk into a field that was still under a restricted-entry interval?",
+      "If a tractor broke down in the middle of harvest, how would you keep the work moving?",
+      "Suppose the farm had a poor crop yield this year. What would your plan be for next season?",
+      "Imagine a storm is forecast for tomorrow and half the crop is still in the field. How would you prioritize?",
+      "If you noticed a calf had stopped eating and seemed lethargic, what would you do?",
+      "How do you handle two crew members who aren't getting along during a busy harvest week?",
+      "What would you do if someone walked into the application exclusion zone while you were spraying?",
+      "If input costs like fertilizer rose 25% just before planting, how would you adjust the budget?"
+    ],
+    "views": [
+      "Why do you want to work in agriculture?",
+      "Are you comfortable working outdoors in heat, cold and rain for long shifts?",
+      "Are you available for early mornings, weekends and longer hours during planting and harvest?",
+      "Are you looking for seasonal work or a year-round position?",
+      "How do you think a farm should balance productivity with long-term soil health?",
+      "What's your opinion on adopting precision agriculture technology on an operation our size?",
+      "What hourly pay are you expecting?",
+      "Do you have any questions for us about the operation?"
+    ],
+    "experience": [
+      "Tell me about yourself and how you got into farming.",
+      "What equipment have you operated: tractors, combines, balers, sprayers?",
+      "Do you hold a pesticide applicator license?",
+      "How many acres or head of livestock were you responsible for at your last job?",
+      "Tell me about a difficult decision you made on a farm. What was the outcome?",
+      "Have you used GPS guidance, auto-steer or yield monitors?",
+      "Describe a time you improved efficiency or productivity on an operation.",
+      "What records did you keep at your last job, and how did you keep them?"
+    ]
+  }
+}

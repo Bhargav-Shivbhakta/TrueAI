@@ -1,0 +1,66 @@
+{
+  "area": "fitness-training",
+  "title": "Fitness training",
+  "soc": "39-0000",
+  "sources": [
+    {"title": "National Federation of Professional Trainers: Personal Trainer Interview Questions - What to Anticipate", "url": "https://nfpt.com/personal-trainer-interview-questions-what-to-anticipate/"},
+    {"title": "American Council on Exercise: ACE Personal Trainer Manual, Chapter 1 - Role and Scope of Practice (PDF)", "url": "https://www.acefitness.org/academy/AcademyElitePDFs/ACE_PT5th_Manual_Ch1.pdf"},
+    {"title": "Human Kinetics: Interview tips to land a personal training job", "url": "https://us.humankinetics.com/blogs/excerpt/interview-tips-to-land-a-personal-training-job"},
+    {"title": "Betterteam: Fitness Instructor Interview Questions", "url": "https://www.betterteam.com/fitness-instructor-interview-questions"}
+  ],
+  "topics": [
+    "health screening, medical clearance and client assessment",
+    "program design and choosing the right training for a client's goal",
+    "scope of practice: no diagnosing, prescribing diets or recommending supplements; referral",
+    "resistance versus cardiovascular training knowledge",
+    "client motivation and retention",
+    "handling challenging clients",
+    "CPR/AED and emergency readiness",
+    "training philosophy and preferred populations",
+    "customer service and the sales side of training",
+    "schedule, hours and session cancellation policies"
+  ],
+  "notes": "Fitness interviews test exercise-science knowledge indirectly (a weight-loss question may really be checking resistance-versus-cardio understanding) and check that the trainer stays within scope of practice, alongside motivation, retention and willingness to sell and work early or late hours.",
+  "questions": {
+    "knowledge": [
+      "What does the PAR-Q+ screen for, and what should happen when a client answers 'yes' to one of its questions?",
+      "Explain progressive overload.",
+      "How do rep ranges, sets and rest periods differ between training for hypertrophy and training for muscular endurance?",
+      "Can a personal trainer write a client a specific meal plan? Why or why not?",
+      "For a client whose main goal is fat loss, where does resistance training fit compared with cardio?",
+      "How would you design a 12-week program for a deconditioned beginner?",
+      "Walk me through an overhead squat assessment and the compensations you'd look for.",
+      "What are the pros and cons of using RPE versus heart-rate zones to monitor intensity?"
+    ],
+    "hypothetical": [
+      "A client tells you their surgeon hasn't cleared them since knee surgery, but they want to start squatting today. What do you do?",
+      "How would you motivate a client who keeps cancelling sessions?",
+      "What would you do if a participant collapsed in the middle of your cycling class?",
+      "Suppose a client asked you to recommend a fat-burning supplement they'd seen online. How would you respond?",
+      "How do you handle a group class that has both first-timers and advanced members?",
+      "Imagine a client has reached their goal and is thinking about stopping training. How would you keep them?",
+      "If a client said their lower back hurt during deadlifts, what would you do?",
+      "A gym member who isn't your client is using a machine in a way that looks unsafe. What do you do?"
+    ],
+    "views": [
+      "What's your training philosophy?",
+      "Is there a population you're especially drawn to, such as athletes, older adults or beginners?",
+      "What hours do you prefer to work, and can you cover 5 a.m. sessions?",
+      "How do you feel about the sales side of personal training?",
+      "What are your professional goals for the next five to ten years?",
+      "What would you hope to gain by working here?",
+      "Are you comfortable being paid per session rather than a salary?",
+      "If you could teach any class format on our schedule, which would you pick?"
+    ],
+    "experience": [
+      "Tell us a little about yourself and your experience in the fitness industry.",
+      "Which certification do you hold, and is your CPR/AED current?",
+      "Tell me about a client you helped reach a goal. What was the result?",
+      "Describe a time you worked with a challenging client.",
+      "How many clients were you training per week at your last gym?",
+      "Have you had to refer a client to a physician or physical therapist? What happened?",
+      "Which group fitness formats have you taught, such as HIIT, cycling, yoga or bootcamp?",
+      "How would your colleagues describe you?"
+    ]
+  }
+}

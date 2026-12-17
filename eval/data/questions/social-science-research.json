@@ -1,0 +1,66 @@
+{
+  "area": "social-science-research",
+  "title": "Economics and social science research",
+  "soc": "19-0000",
+  "sources": [
+    {"title": "Teal: Economic Analyst Interview Questions", "url": "https://www.tealhq.com/interview-questions/economic-analyst"},
+    {"title": "Indeed for Employers: Economist Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/economist"},
+    {"title": "Amstat News: Survey Research Scientists Tell Us What It Takes to Design a Survey", "url": "https://magazine.amstat.org/?p=38836"},
+    {"title": "Stats NZ: A Guide to Good Survey Design (6th edition)", "url": "https://www.stats.govt.nz/assets/Methods/A-guide-to-good-survey-design-sixth-edition.pdf"},
+    {"title": "O*NET OnLine: Survey Researchers (19-3022.00)", "url": "https://www.onetonline.org/link/summary/19-3022.00"}
+  ],
+  "topics": [
+    "econometrics and causal inference (OLS, omitted variables, difference-in-differences, instrumental variables)",
+    "economic indicators and forecasting",
+    "seasonality and time-series data",
+    "survey sampling, sampling frames and total survey error",
+    "questionnaire design, cognitive interviewing and pretesting",
+    "nonresponse and data quality",
+    "statistical software (Stata, R, SAS, SPSS, Python)",
+    "policy analysis",
+    "communicating findings to non-technical stakeholders"
+  ],
+  "notes": "Interviews combine a methods screen (identification strategy, survey error, indicator timing) with questions about defending results under pressure from clients or policymakers; candidates are often asked to walk through a writing sample and to explain uncertainty in plain language.",
+  "questions": {
+    "knowledge": [
+      "What is omitted variable bias, and how can it make an OLS coefficient misleading?",
+      "Explain the parallel trends assumption in a difference-in-differences design and how you'd check it.",
+      "What's the difference between leading, lagging and coincident indicators? Give an example of each.",
+      "What makes a good instrumental variable?",
+      "How would you design a sampling plan for a statewide survey of small business owners when no complete list of them exists?",
+      "What are the main components of total survey error?",
+      "Why is 'How satisfied are you with your pay and benefits?' a weak survey item, and how would you rewrite it?",
+      "How do you account for seasonality when comparing monthly retail sales figures?"
+    ],
+    "hypothetical": [
+      "Suppose your survey's response rate came in at 8 percent. How would you judge whether nonresponse bias is a problem?",
+      "What would you do if a client wanted you to report only the model specifications that supported their preferred policy?",
+      "If you discovered that a dataset you'd already used in a published brief had a coding error, how would you handle it?",
+      "Imagine a policymaker asks you for one number for next year's job growth. How would you present the uncertainty?",
+      "Suppose a client is excited about a coefficient that's statistically significant but economically tiny and wants it in the headline. How would you handle that conversation?",
+      "If cognitive interviews showed respondents were reading a key question three different ways, what would you change?",
+      "What would you do if a senior colleague challenged your methodology the day before the report was due?",
+      "Suppose your forecast missed badly last quarter. How would you explain it to the leadership team?"
+    ],
+    "views": [
+      "What economic issue or research question are you most excited about right now?",
+      "Which economist or research tradition has most shaped how you think?",
+      "Do you prefer applied policy work or more methods-driven academic research?",
+      "Why do you want to work at a nonpartisan research organization like ours?",
+      "Are you open to occasional travel to oversee field data collection?",
+      "What's your ideal balance between independent analysis and team projects?",
+      "When could you start, and how much notice do you need to give?",
+      "Is there anything you'd like to ask us about the team's research agenda?"
+    ],
+    "experience": [
+      "Tell me about yourself and your research background.",
+      "Which statistical packages are you most proficient in: Stata, R, SAS or Python?",
+      "Tell me about a time your analysis changed a decision.",
+      "Describe a time you had to work with incomplete or messy data. What did you do?",
+      "What were the sample size and response rate on the survey you ran for your thesis?",
+      "Have you ever designed a questionnaire from scratch?",
+      "How did the audience react when you presented findings that contradicted their expectations?",
+      "What identification strategy does your writing sample use?"
+    ]
+  }
+}

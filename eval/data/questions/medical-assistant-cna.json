@@ -1,0 +1,65 @@
+{
+  "area": "medical-assistant-cna",
+  "title": "Medical assistants and nursing assistants",
+  "soc": "31-0000",
+  "sources": [
+    {"title": "Indeed for Employers: Medical Assistant Interview Questions", "url": "https://www.indeed.com/hire/interview-questions/medical-assistant"},
+    {"title": "Monster: Sample CNA Interview Questions and Answers", "url": "https://www.monster.com/career-advice/article/cna-interview-questions"},
+    {"title": "Glassdoor: Certified Nursing Assistant Interview Questions", "url": "https://clear.glassdoor.nl/Interview/certified-nursing-assistant-interview-questions-SRCH_KO0,27_IP2.htm"}
+  ],
+  "topics": [
+    "taking accurate vital signs",
+    "HIPAA and patient privacy",
+    "bedside manner and patient dignity",
+    "prioritizing several patients when busy",
+    "role duties, scope and chain of command",
+    "emergencies such as fainting during a blood draw or a DNR patient who stops breathing",
+    "ADLs and safe care, such as dressing a stroke patient",
+    "EHR use and correcting chart errors",
+    "front-office duties and patient complaints",
+    "certification, CPR and continuing education"
+  ],
+  "notes": "MA and CNA interviews are short and practical: quick clinical-skills checks (vitals, dressing a hemiplegic patient, chart corrections), privacy and safety scenarios, and reliability questions about shifts and career plans toward LPN or RN.",
+  "questions": {
+    "knowledge": [
+      "What are the vital signs, and what are the normal adult ranges for heart rate and respiratory rate?",
+      "A resident who had a stroke has right-sided weakness. Which arm do you start with when dressing them, and why?",
+      "How does using a blood pressure cuff that's too small affect the reading?",
+      "What does HIPAA's minimum necessary standard mean for a medical assistant?",
+      "Walk me through the correct order for putting on and taking off PPE.",
+      "How would you correct an error on a patient's chart?",
+      "Which tasks are outside a medical assistant's scope, even when the provider is busy?",
+      "What steps should a CNA take when entering a patient's room for the first time?"
+    ],
+    "hypothetical": [
+      "If you were managing several patients and things got busy, who would you attend to first?",
+      "A patient faints while you're drawing their blood. What would you do?",
+      "A resident with a DNR order stops breathing while you're in the room. How would you respond?",
+      "You hear a coworker speaking in an unkind tone to an agitated resident. What would you do?",
+      "If a resident told you that someone on night shift had hit them, what would you do?",
+      "Suppose you realized you had charted vital signs on the wrong patient. What would you do?",
+      "How do you handle a patient who's upset about a long wait in the lobby?",
+      "A patient asks you whether their lab results look normal before the provider has reviewed them. How would you respond?"
+    ],
+    "views": [
+      "Why do you want to be a CNA?",
+      "Are there any duties you're unwilling to perform?",
+      "Are you thinking about going on to become an LPN or RN?",
+      "What does good bedside manner mean to you?",
+      "Are you available for rotating weekends and holidays?",
+      "Which part of medical assisting do you enjoy least?",
+      "Our infection-control policy doesn't allow artificial nails in patient care. Is that a problem for you?",
+      "When could you start, and what pay rate are you looking for?"
+    ],
+    "experience": [
+      "Describe your previous experience as a medical assistant.",
+      "Which EHR systems have you used?",
+      "Is your CPR certification up to date?",
+      "Tell me about a time you handled a difficult patient.",
+      "How long have you been a certified nurse aide?",
+      "Have you completed phlebotomy training, and roughly how many draws have you done?",
+      "Tell me about a time you noticed a change in a resident's condition and reported it.",
+      "Have you performed 12-lead EKGs?"
+    ]
+  }
+}

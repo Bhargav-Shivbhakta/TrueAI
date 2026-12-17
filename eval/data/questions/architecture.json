@@ -1,0 +1,78 @@
+{
+  "area": "architecture",
+  "title": "Architecture",
+  "soc": "17-0000",
+  "sources": [
+    {
+      "title": "Teal: Architect interview questions",
+      "url": "https://www.tealhq.com/interview-questions/architect"
+    },
+    {
+      "title": "NCARB ARE 5.0 Guidelines (hosted by MIT Architecture)",
+      "url": "https://architecture.mit.edu/sites/default/files/2022-07/ARE-5-Guidelines.pdf"
+    },
+    {
+      "title": "AIA Best Practices: Tips for a successful job interview",
+      "url": "https://www.aia.org/sites/default/files/2025-10/AIA_BestPractices_Tipsforasuccessfuljobinterview.pdf"
+    },
+    {
+      "title": "Syracuse University School of Architecture: How to create a portfolio for employment interviews",
+      "url": "https://soa.syr.edu/resources/career-services/faqs-students/portfolio/"
+    }
+  ],
+  "topics": [
+    "design process and portfolio presentation",
+    "building codes, egress and fire separation (IBC)",
+    "accessibility and universal design (ADA)",
+    "building envelope, energy performance and daylighting",
+    "structural and MEP systems integration",
+    "construction documents and specifications (CSI MasterFormat)",
+    "construction administration: submittals, RFIs and site observation",
+    "BIM and design software (Revit, Rhino)",
+    "client management, budget and sustainability",
+    "licensure path (ARE, AXP)"
+  ],
+  "notes": "Architecture interviews are built around a portfolio walkthrough, where the interviewer separates the candidate's own role from the team's, followed by questions on codes, documentation and construction administration that test whether the candidate can deliver buildable work as well as design.",
+  "questions": {
+    "knowledge": [
+      "Under the IBC, what's the difference between a fire wall, a fire barrier and a fire partition?",
+      "How do occupancy classification and construction type together determine allowable building height and area?",
+      "How would you design a building envelope to reduce thermal bridging at slab edges and balconies?",
+      "What running slope, cross slope and clear width does the ADA require for an accessible route, and when does a route become a ramp?",
+      "Walk me through the phases of architectural services from schematic design through construction administration.",
+      "What's the difference between a submittal, a shop drawing and an RFI during construction?",
+      "Suppose you're siting a building in a hot, dry climate. How should shading strategies differ on the east and west facades compared with the south?",
+      "What's the role of the project manual, and how are specifications organized under CSI MasterFormat?"
+    ],
+    "hypothetical": [
+      "What would you do if a client wanted to add a floor late in design development but keep the budget the same?",
+      "If you realized that a detail you had issued in the CD set conflicted with the structural drawings, how would you handle it?",
+      "How do you balance aesthetics against a tight construction budget?",
+      "Imagine the contractor proposes a substitution for the specified curtain wall system. How would you evaluate it?",
+      "Suppose the building official rejects your egress layout at plan review a week before the permit deadline. What would you do?",
+      "During a site observation you notice window flashing installed in a way that will trap water. What's your next step?",
+      "How would you present a design to a skeptical neighborhood planning board?",
+      "If a client asked you to drop the accessible entrance to save money, what would you tell them?"
+    ],
+    "views": [
+      "What inspired you to become an architect?",
+      "Which buildings or architects have influenced how you think about design?",
+      "What role do you think sustainability should play in every project, regardless of the client's goals?",
+      "Are you planning to complete the ARE and become licensed, and on what timeline?",
+      "Would you rather focus on design or move toward project management over time?",
+      "Are you comfortable with regular site visits and occasional evening client meetings?",
+      "Which project types would you most like to work on: healthcare, housing, education or something else?",
+      "Do you have questions about our studio culture or how projects are staffed?"
+    ],
+    "experience": [
+      "Walk me through your portfolio, starting with the project you're proudest of.",
+      "What was your specific role on that project, as opposed to the rest of the team?",
+      "How much of your work has been in Revit versus Rhino or SketchUp?",
+      "How many ARE divisions have you passed so far?",
+      "Tell me about a time you had to modify a design in the middle of a project.",
+      "Have you done construction administration work, such as reviewing submittals or writing field reports?",
+      "What were the square footage and construction budget of the largest project on your resume?",
+      "Tell me about a time you worked through a coordination conflict with the MEP consultants."
+    ]
+  }
+}

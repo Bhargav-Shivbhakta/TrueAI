@@ -1,0 +1,65 @@
+{
+  "area": "supply-chain-procurement",
+  "title": "Supply chain, logistics and procurement",
+  "soc": "13-0000",
+  "sources": [
+    {"title": "Supply Chain Analyst Interview Questions (Teal)", "url": "https://www.tealhq.com/interview-questions/supply-chain-analyst"},
+    {"title": "Procurement Manager interview questions and answers (Workable)", "url": "https://resources.workable.com/procurement-manager-interview-questions"},
+    {"title": "Supply Chain Analyst Interview Questions and How to Answer Them (Coursera)", "url": "https://www.coursera.org/articles/supply-chain-analyst-interview-questions"}
+  ],
+  "topics": [
+    "demand forecasting",
+    "inventory management: safety stock, service level, ABC analysis",
+    "the purchasing process and purchase orders",
+    "supplier selection, evaluation and scorecards",
+    "negotiation and cost reduction",
+    "supply chain risk management and disruptions",
+    "logistics, lead times and transportation costs",
+    "KPIs such as on-time delivery and quality acceptance rate",
+    "ERP and supply chain software",
+    "total cost of ownership"
+  ],
+  "notes": "Interviewers check that candidates can do the inventory and cost math and know the purchasing process, then spend much of the time on disruption scenarios such as supplier delays, demand spikes and defective shipments.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a purchase requisition and a purchase order?",
+      "How do you calculate safety stock, and which inputs drive it up or down?",
+      "What is total cost of ownership, and why isn't the lowest unit price always the best buy?",
+      "What is ABC analysis, and how would you use it to set cycle-count frequency?",
+      "What is the bullwhip effect, and what causes it?",
+      "What's the difference between an RFI, an RFQ and an RFP?",
+      "How would you design a supplier scorecard for a contract manufacturer?",
+      "Annual demand is 12,000 units, each order costs $50 to place, and holding cost is $3 per unit per year. What's the economic order quantity?"
+    ],
+    "hypothetical": [
+      "A key supplier just announced a three-week shipping delay on a component you need for production. What would you do?",
+      "If a department asked you to buy equipment that was over their budget, how would you handle it?",
+      "Suppose demand for one product jumps 40% above forecast with no warning. How would you respond?",
+      "What would you do if a supplier offered you a gift during contract negotiations?",
+      "If you discovered that a shipment you had already approved contained defective parts, what would your next steps be?",
+      "How do you handle a supplier who keeps missing on-time delivery targets?",
+      "Imagine your only supplier for a critical part is in a region just hit by a natural disaster. How would you reduce that risk going forward?",
+      "If the forecast you were handed had been built from last year's sales without accounting for a big promotion, what would you do?"
+    ],
+    "views": [
+      "What interests you about supply chain work?",
+      "Do you prefer the strategic sourcing side or the planning and analytics side, and why?",
+      "Are you comfortable spending time on the warehouse floor and visiting supplier sites?",
+      "Are you willing to be on call for urgent shipment problems outside normal hours?",
+      "Do you plan to pursue a certification such as APICS CPIM, CSCP or ISM's CPSM?",
+      "What do you think is the biggest risk to global supply chains right now?",
+      "What salary are you looking for?",
+      "Why do you want to work in procurement for a manufacturer rather than a retailer?"
+    ],
+    "experience": [
+      "Tell me about a time you had to find a new supplier quickly.",
+      "Which ERP or supply chain planning systems have you used, such as SAP or Oracle?",
+      "Describe a negotiation where you got a discount. How much did it save?",
+      "How much annual spend were you managing in your last role?",
+      "Have you ever had to cancel a vendor contract? Walk me through what happened.",
+      "Tell me about a bottleneck you found in a supply chain and how you fixed it.",
+      "What was your forecast accuracy last year, and how did you measure it?",
+      "Describe a time you used data analysis to cut costs or improve a process."
+    ]
+  }
+}

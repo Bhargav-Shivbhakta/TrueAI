@@ -1,0 +1,63 @@
+{
+  "area": "electrician",
+  "title": "Electricians",
+  "soc": "47-0000",
+  "sources": [
+    {"title": "Electrical Training ALLIANCE (IBEW/NECA): The Application Process for apprenticeship", "url": "https://www.electricaltrainingalliance.org/SamplePage/ApplyingforApprenticeship"},
+    {"title": "Jobber Academy: Electrician interview questions with example answers", "url": "https://www.getjobber.com/academy/electrical/electrician-interview-questions/"}
+  ],
+  "topics": [
+    "National Electrical Code: conductor sizing, overcurrent protection, grounding and bonding",
+    "electrical theory and math (Ohm's law, power formula, algebra)",
+    "protective devices (breakers, fuses, GFCI)",
+    "wiring methods and materials (NM, UF, THHN/THWN, conduit)",
+    "systematic troubleshooting",
+    "test equipment (multimeter, voltage tester, thermal imaging)",
+    "electrical safety: lockout/tagout, PPE, testing before touching",
+    "speaking up about unsafe acts and holding safety under pressure",
+    "commitment to a multi-year apprenticeship"
+  ],
+  "notes": "Union apprenticeship applicants face an algebra and reading aptitude test and then an oral interview with a joint IBEW/NECA committee that ranks them, so motivation and reliability carry weight. Journeyman and contractor interviews focus on NEC knowledge, troubleshooting method and a strict de-energize-and-verify safety mindset.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a circuit breaker and a fuse?",
+      "Using Ohm's law and the power formula, how much current does a 1,500-watt heater draw at 120 volts?",
+      "What's the difference between grounding and bonding?",
+      "Where does the NEC require GFCI protection in a dwelling unit? Name as many locations as you can.",
+      "What's the difference between NM-B, UF-B and THHN/THWN, and where is each one used?",
+      "How would you size the breaker for a circuit that carries a continuous load, and why does the 125 percent rule matter?",
+      "Walk me through how to verify a circuit is de-energized before you put your hands on it.",
+      "Why is the neutral bonded to ground at the service disconnect but kept separate in a subpanel?"
+    ],
+    "hypothetical": [
+      "If you found that another electrician had left a panel energized with the cover off and walked away, what would you do?",
+      "Suppose the foreman tells you to work a circuit hot so a customer's office doesn't lose power. What would you do?",
+      "What would you do if the plans called for a device location you knew would violate code?",
+      "How do you handle it when a journeyman tells you to do something differently from how you learned it in class?",
+      "Imagine you opened a wall on a remodel and found knob-and-tube wiring that wasn't in the scope. How would you handle it with the homeowner?",
+      "If you weren't sure which breaker fed the circuit you were assigned to disconnect, what would you do?",
+      "A homeowner asks you to add a few receptacles without pulling a permit to save money. How would you respond?",
+      "What would you do if you were behind on a rough-in and the inspector was due first thing in the morning?"
+    ],
+    "views": [
+      "Why do you want to become an electrician?",
+      "Which interests you more: residential, commercial or industrial work?",
+      "Why are you ready to commit to a five-year apprenticeship with classroom nights on top of full-time work?",
+      "Are you comfortable working in attics, crawl spaces and on ladders and lifts?",
+      "Are you willing to travel to job sites an hour or more away?",
+      "Where do you see yourself once you top out as a journeyman?",
+      "What hourly wage are you expecting?",
+      "Do you have any questions for the committee?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "What electrical work have you done so far, paid or unpaid?",
+      "Which meters and testers have you used, such as a multimeter, clamp meter or insulation tester?",
+      "Tell me about the hardest troubleshooting problem you've solved.",
+      "How many hours have you logged toward your journeyman license?",
+      "Have you bent EMT or run conduit on a commercial job?",
+      "What was the biggest job you've worked on, and how big was the crew?",
+      "Do you hold an OSHA 10 or OSHA 30 card?"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "area": "home-health-aide",
+  "title": "Home health and personal care aides",
+  "soc": "31-0000",
+  "sources": [
+    {"title": "Workable: Home Health Aide Interview Questions", "url": "https://resources.workable.com/home-health-aide-interview-questions"},
+    {"title": "CareAcademy: 76 Best Caregiver Interview Questions for Agency Owners", "url": "https://careacademy.com/blog/caregiver-interview-questions/"}
+  ],
+  "topics": [
+    "safe transfers and lifting",
+    "personal care, privacy and dignity",
+    "dementia, Alzheimer's and chronic illness care",
+    "handling medical emergencies alone",
+    "keeping the client's family informed and resolving family conflict",
+    "clients who refuse to eat, bathe or take medication",
+    "medications and special diets",
+    "documentation and confidentiality",
+    "reliability: availability, transportation and covering shifts",
+    "emotional resilience and coping with client loss"
+  ],
+  "notes": "Home care interviews stress working alone in the client's home: safety, emergencies without backup, refusals of care, family dynamics and boundaries, plus heavy screening on reliability, transportation and schedule.",
+  "questions": {
+    "knowledge": [
+      "Describe, step by step, how to move a client safely from a wheelchair into bed.",
+      "What's the difference between reminding a client to take their medication and administering it, and why does it matter for a home health aide?",
+      "What are the warning signs of a stroke, and what's the first thing you should do?",
+      "What are common fall hazards in a client's home, and how would you reduce them?",
+      "What signs of elder abuse or neglect should an aide report, and to whom?",
+      "How do you prevent pressure injuries in a client who spends most of the day in bed?",
+      "What changes in a client's condition should be reported to the supervising nurse right away?",
+      "What infection-control steps should you take when giving a client a bed bath?"
+    ],
+    "hypothetical": [
+      "A client refuses to take a bath. What would you do?",
+      "Your shift ended, but your replacement is 15 minutes late. What would you do?",
+      "If you arrived at a visit and found your client on the floor, what would you do?",
+      "A client's daughter shouts at you because she didn't like the meal you made her father. How would you respond?",
+      "A client with dementia keeps trying to leave the house at night. How would you keep them safe?",
+      "A client offers you an expensive piece of jewelry as a thank-you. What would you do?",
+      "How do you handle a client who gets frustrated and refuses your help?",
+      "Suppose you noticed that a client's pain pills were running out faster than they should. What would you do?"
+    ],
+    "views": [
+      "Why have you chosen to work in home care?",
+      "What do you enjoy about working with older adults?",
+      "Are you available for overnight and weekend shifts?",
+      "How far are you willing to travel between client homes?",
+      "Are you comfortable working in homes with pets?",
+      "What are your pay expectations?",
+      "How do you feel about working with little direct supervision?",
+      "What kind of clients would you most like to work with?"
+    ],
+    "experience": [
+      "Describe your experience with elderly clients.",
+      "How was your time split between personal care and household tasks at your last job?",
+      "Have you cared for clients with Alzheimer's or other dementias?",
+      "Tell me about a time a client refused care and how you handled it.",
+      "Do you have current CPR and first aid certifications?",
+      "Tell me about a time you resolved a conflict with a client's family.",
+      "Why did you leave your last position?",
+      "This role involves driving clients to appointments. Do you have a valid driver's license and a clean driving record?"
+    ]
+  }
+}

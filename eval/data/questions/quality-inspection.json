@@ -1,0 +1,70 @@
+{
+  "area": "quality-inspection",
+  "title": "Quality control and inspection",
+  "soc": "51-0000",
+  "sources": [
+    {
+      "title": "ASQ: Certified Quality Inspector (CQI) Body of Knowledge, 2025",
+      "url": "https://asq.org/cert/resource/pdf/certification/2025-CQI-Body-of-Knowledge.pdf"
+    },
+    {
+      "title": "startup.jobs: Quality Inspector interview questions",
+      "url": "https://startup.jobs/interview-questions/quality-inspector"
+    }
+  ],
+  "topics": [
+    "blueprint reading and GD&T (datums, true position, bonus tolerance)",
+    "metrology and gauge selection (variable vs attribute gauges, CMM)",
+    "calibration control and measurement system analysis (gauge R&R)",
+    "sampling plans and AQL (ANSI/ASQ Z1.4)",
+    "first article inspection",
+    "nonconforming material, NCRs, MRB and disposition",
+    "statistical process control and process capability (Cp, Cpk)",
+    "root cause and corrective action (5 Whys, fishbone, 8D, CAPA)",
+    "traceability and inspection records",
+    "holding the line on specs under production pressure"
+  ],
+  "notes": "Interviews test measurement math and print reading closely, often with a print or a gauge in hand, and they press hard on integrity: what the candidate does when production wants a borderline part accepted.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between a variable gauge and an attribute gauge? Give an example of each.",
+      "What does a gauge R&R study tell you, and what percent of study variation is generally considered acceptable?",
+      "If a process is in statistical control, does that mean every part it makes is in spec? Why or why not?",
+      "What's the difference between Cp and Cpk, and what does a Cpk of 1.33 tell you?",
+      "How does an AQL sampling plan under ANSI/ASQ Z1.4 work, and what triggers a switch from normal to tightened inspection?",
+      "What is a datum reference frame, and why does the order of the datums in a feature control frame matter?",
+      "How would you structure a first article inspection report for a new machined part with 120 ballooned dimensions?",
+      "What's the 10-to-1 rule for choosing a measuring instrument, and why does it matter?"
+    ],
+    "hypothetical": [
+      "A production supervisor asks you to accept a borderline part because the customer needs it today. How do you respond?",
+      "If you discovered that a lot you had already signed off on was measured with an out-of-calibration micrometer, what would you do?",
+      "Suppose you find a critical defect at final inspection on a part that's already been through three operations. Walk me through your next steps.",
+      "How do you handle an operator who gets defensive when you reject their parts?",
+      "What would you do if the drawing and the inspection plan disagree on a tolerance?",
+      "Imagine receiving inspection keeps finding the same defect from one supplier. How would you handle it?",
+      "If two lines both need a first-piece inspection from you at the same time, how would you prioritize?",
+      "What would you do if your CMM results and your hand measurement on the same feature don't agree?"
+    ],
+    "views": [
+      "What drew you to quality work instead of production or engineering?",
+      "Do you see quality as the department that catches bad parts, or as something bigger? Why?",
+      "Are you comfortable being the person who stops the line when parts are out of spec?",
+      "Are you planning to go for an ASQ certification like the CQI or CQT?",
+      "Are you available for second shift, and can you work the occasional Saturday for audits?",
+      "Which kind of inspection work do you enjoy most: receiving, in-process, or final?",
+      "What are your salary expectations for this role?",
+      "What would you want to know about our quality system before accepting an offer?"
+    ],
+    "experience": [
+      "What measuring equipment are you comfortable with, and have you programmed a CMM?",
+      "Tell me about a time you caught a defect that others had missed.",
+      "Have you led a corrective action using 8D or 5 Whys? What was the root cause?",
+      "Which quality standards have you worked under, such as ISO 9001, AS9100, or IATF 16949?",
+      "What was the biggest nonconformance you dealt with, and how was it dispositioned?",
+      "Walk me through a first article inspection you completed from start to finish.",
+      "Tell me about a time you had to push back on an engineer or supervisor about a spec.",
+      "How many inspectors were on your shift, and who did you report to?"
+    ]
+  }
+}

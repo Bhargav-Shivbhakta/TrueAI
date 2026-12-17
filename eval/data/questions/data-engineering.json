@@ -1,0 +1,69 @@
+{
+  "area": "data-engineering",
+  "title": "Data engineering",
+  "soc": "15-0000",
+  "sources": [
+    {
+      "title": "Duke Career Hub: Ace Your Data Engineering Interview (2025 Guide)",
+      "url": "https://careerhub.students.duke.edu/blog/2025/09/19/ace-your-data-engineering-interview-2025-guide/"
+    },
+    {
+      "title": "DataCamp: Top 21 Data Engineering Interview Questions and Answers",
+      "url": "https://www.datacamp.com/blog/top-21-data-engineering-interview-questions-and-answers"
+    }
+  ],
+  "topics": [
+    "SQL (window functions, CTEs, deduplication, query performance)",
+    "data modeling (star vs snowflake schemas, fact and dimension tables, slowly changing dimensions)",
+    "ETL/ELT pipeline design (ingestion, transformation, storage)",
+    "batch vs streaming processing (Kafka)",
+    "distributed processing with Spark and data skew",
+    "orchestration (Airflow) and idempotent backfills",
+    "lakehouse table formats (Iceberg, Delta Lake) and schema evolution",
+    "data quality, integrity and governance",
+    "Python coding and data structures"
+  ],
+  "notes": "Data engineering loops pair standard coding and SQL rounds with a pipeline design round and a data modeling round, and interviewers probe operational concerns like backfills, late data, cost and reliability rather than just correctness.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between an OLTP and an OLAP system?",
+      "Explain a Type 2 slowly changing dimension and how you'd implement it for customer addresses.",
+      "How would you design a pipeline that ingests clickstream events from Kafka and makes them queryable in the warehouse within five minutes?",
+      "What causes data skew in a Spark join, and how does salting help?",
+      "What is a watermark in stream processing, and how does it deal with late-arriving events?",
+      "Write a SQL query that deduplicates an events table, keeping the latest row per event_id by ingestion time.",
+      "What does it mean for a pipeline task to be idempotent, and why does that matter for backfills?",
+      "How do table formats like Iceberg or Delta Lake handle schema evolution and concurrent writes?"
+    ],
+    "hypothetical": [
+      "If an upstream team renamed a column without telling anyone and your nightly job failed, what would you do?",
+      "Suppose a daily Airflow DAG has been silently writing duplicate rows for a week. How would you clean it up?",
+      "How do you handle a request to backfill three years of data on a cluster that's already near capacity?",
+      "Imagine the analysts tell you the warehouse bill doubled this month. Where would you look?",
+      "What would you do if a stakeholder asked for real-time data but the use case only needs a daily refresh?",
+      "Say you need to move a legacy ETL job to dbt without breaking the reports that depend on it. How would you plan it?",
+      "If a source system started sending personal data you weren't supposed to receive, how would you respond?",
+      "How would you prioritize between fixing a flaky pipeline and building the new one the business is asking for?"
+    ],
+    "views": [
+      "Why data engineering instead of software engineering or analytics?",
+      "What's your view on ELT versus ETL for a cloud warehouse?",
+      "Do you prefer batch or streaming work?",
+      "What's your favorite orchestration tool, and what do you dislike about it?",
+      "Are you comfortable being paged for pipeline failures outside business hours?",
+      "Will you now or in the future require visa sponsorship to work for us?",
+      "What does a well-run data platform team look like to you?",
+      "What's the earliest date you could start?"
+    ],
+    "experience": [
+      "Walk me through a data pipeline you built, from source to the dashboard that used it.",
+      "How many terabytes a day did that pipeline process?",
+      "Have you run Spark jobs on Databricks or EMR?",
+      "Tell me about a time bad data made it into production reports.",
+      "What orchestration tool did your last team use?",
+      "Describe the data model you designed for the inventory warehouse on your resume.",
+      "How much did that migration save in compute cost?",
+      "Tell me about a time you had to say no to a data request."
+    ]
+  }
+}

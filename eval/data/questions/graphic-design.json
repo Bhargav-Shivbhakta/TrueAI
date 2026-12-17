@@ -1,0 +1,65 @@
+{
+  "area": "graphic-design",
+  "title": "Graphic and visual design",
+  "soc": "27-0000",
+  "sources": [
+    {"title": "Workable: Graphic Designer interview questions", "url": "https://resources.workable.com/graphic-designer-interview-questions"},
+    {"title": "Toptal: 15 Essential Graphic Design Interview Questions", "url": "https://www.toptal.com/designers/graphic/interview-questions"},
+    {"title": "Coursera: 10 Graphic Design Interview Questions + How to Answer Them", "url": "https://www.coursera.org/articles/graphic-design-interview-questions"}
+  ],
+  "topics": [
+    "typography (kerning, tracking, leading, hierarchy)",
+    "color theory and color modes (RGB, CMYK, spot color)",
+    "core design principles (contrast, balance, alignment, white space, repetition)",
+    "brand identity, brand adaptation and style guides",
+    "preparing files for production (bleed, resolution, preflight, front-end handoff)",
+    "software proficiency (Illustrator, Photoshop, InDesign, Figma; vector vs raster)",
+    "creative briefs and the creative process from start to finish",
+    "presenting work and handling client or stakeholder feedback",
+    "portfolio review: the candidate's role, timeline and results on each piece",
+    "deadlines and prioritization across several projects"
+  ],
+  "notes": "Interviews center on a portfolio walk-through, so many questions probe the candidate's exact role, brief and time on a specific piece, and agency and in-house roles are asked different questions (range across clients versus long-term care of one brand). Technical questions test print-production and typography basics that a portfolio alone does not show.",
+  "questions": {
+    "knowledge": [
+      "What's the difference between kerning, tracking and leading?",
+      "Why would a logo be built in Illustrator rather than Photoshop?",
+      "Walk me through how you'd set up the print file for a tri-fold brochure: bleed, safe zone, color mode and image resolution.",
+      "When would you specify a Pantone spot color instead of building the color in CMYK?",
+      "Explain how you'd build a visual hierarchy on an event poster that has a headline, a date, three sponsor logos and a block of body copy.",
+      "What does a preflight check catch before a file goes to the printer?",
+      "Why does a large area of 100% K print differently from a rich black, and why shouldn't you use rich black for small body text?",
+      "What contrast ratio does WCAG AA require for normal body text on the web, and what does that mean for using light brand colors on white?"
+    ],
+    "hypothetical": [
+      "If a client approved the final proof and then found a typo after 5,000 copies were printed, how would you handle it?",
+      "Suppose the marketing director and the CEO give you opposite feedback on the same layout. What would you do?",
+      "How do you handle a client who keeps asking for 'just one more round' of revisions beyond what the scope covers?",
+      "Imagine you're two hours from a deadline and the copy you were sent is 40 percent longer than the space allows. What do you do?",
+      "What would you do if a stakeholder asked you to use a font the company doesn't have a license for?",
+      "If you were asked to refresh our brand without losing the recognition our current logo has built, where would you start?",
+      "A client looks at your concept and says it 'just doesn't pop.' How would you figure out what they actually mean?",
+      "Say you noticed a teammate had used a stock photo outside its license terms in a campaign that already went live. What would you do?"
+    ],
+    "views": [
+      "Which do you enjoy more, print or digital work, and why?",
+      "Whose work do you admire most as a designer, and what do you take from it?",
+      "What did you think of the rebrand we launched last spring?",
+      "Are you comfortable working on-site in our studio three days a week?",
+      "What are your salary expectations for this role?",
+      "Would you rather work in-house on one brand or at an agency across many clients?",
+      "What kind of design project would you most like to own here in your first year?",
+      "What questions do you have for us about the team or the work?"
+    ],
+    "experience": [
+      "Walk me through a project in your portfolio from the brief to the final files.",
+      "What was your role on this packaging project, and who else worked on it?",
+      "How much time did you have to produce this piece?",
+      "Tell me about a time a client rejected your first concept.",
+      "Which Adobe apps do you use every day, and how comfortable are you in Figma?",
+      "What were the results of that campaign once it launched?",
+      "How big was the in-house design team at your last job?",
+      "Tell me about yourself and how you got into design."
+    ]
+  }
+}

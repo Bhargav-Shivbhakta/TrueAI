@@ -1,0 +1,74 @@
+{
+  "area": "warehouse-logistics",
+  "title": "Warehouse and material handling",
+  "soc": "53-0000",
+  "sources": [
+    {
+      "title": "Workable: Warehouse Associate interview questions",
+      "url": "https://resources.workable.com/warehouse-associate-interview-questions"
+    },
+    {
+      "title": "X0PA: Inventory Clerk interview questions hiring guide",
+      "url": "https://x0pa.com/hiring/inventory-clerk-interview-questions/"
+    },
+    {
+      "title": "OSHA: Powered Industrial Trucks (Forklifts)",
+      "url": "https://www.osha.gov/powered-industrial-trucks"
+    }
+  ],
+  "topics": [
+    "forklift and powered industrial truck operation and OSHA operator training",
+    "warehouse safety (pedestrians, dock edges, lifting, PPE)",
+    "inventory accuracy, cycle counts and discrepancies",
+    "receiving and matching goods to POs and packing slips",
+    "picking, packing and order accuracy",
+    "RF scanners and warehouse management systems",
+    "damaged, obsolete and misplaced inventory",
+    "stock rotation (FIFO/FEFO) and slotting",
+    "prioritizing during peak volume",
+    "physical demands and shift availability"
+  ],
+  "notes": "Interviews are short and practical, mixing availability and physical-demand screening with equipment and safety questions and scenario questions about inventory that doesn't match the system.",
+  "questions": {
+    "knowledge": [
+      "What is FIFO, and when does a warehouse use FEFO instead?",
+      "What should be checked on a forklift's pre-use inspection at the start of a shift?",
+      "If a forklift's data plate says 5,000 pounds at a 24-inch load center, can it safely lift a 5,000-pound load with a 36-inch load center? Why?",
+      "What's the difference between a cycle count and a full physical inventory?",
+      "How does ABC classification decide how often an item gets cycle counted?",
+      "When a shipment is received, which documents should it be checked against, and why?",
+      "What does OSHA require before someone can operate a forklift on their own?",
+      "How would you design a slotting layout so the fastest-moving SKUs take the least travel to pick?"
+    ],
+    "hypothetical": [
+      "If you found a pallet that had been put away in the wrong location and the system shows it somewhere else, what would you do?",
+      "A rush order comes in for an item the system says is in stock, but the bin is empty. What do you do?",
+      "Suppose you're driving a forklift and a pedestrian walks into your aisle without looking. How would you react?",
+      "What would you do if you saw a coworker who was riding on the forks to reach a high shelf?",
+      "Imagine a truck shows up with no packing slip or paperwork. How would you handle receiving it?",
+      "How do you handle it when you're pushed to hit a pick rate you think isn't safe?",
+      "If your count doesn't match the system during a cycle count, what are your next steps?",
+      "During peak season, how do you prioritize when three leads give you different urgent tasks?"
+    ],
+    "views": [
+      "Why do you want to work in a warehouse, and why here?",
+      "Are you available for overnight shifts or a four-tens schedule?",
+      "Are you comfortable working in a freezer section or in a building without air conditioning in summer?",
+      "Would you rather be on the floor picking and packing, or on equipment like a reach truck?",
+      "Are you interested in getting forklift certified with us if you aren't already?",
+      "What hourly rate are you looking for, and are you open to mandatory overtime in the fourth quarter?",
+      "What does a well-run warehouse look like to you?",
+      "Are you legally authorized to work in the United States?"
+    ],
+    "experience": [
+      "What powered equipment have you operated: sit-down forklift, reach truck, order picker, electric pallet jack?",
+      "Do you currently hold a forklift certification, and when was your last evaluation?",
+      "Tell me about a time you found a big inventory discrepancy. What turned out to be the cause?",
+      "Which WMS or RF scanner systems are you used to?",
+      "Tell me about a time you improved how something was done at a warehouse you worked in.",
+      "What was your pick rate and accuracy at your last job?",
+      "Have you ever had a near miss or an incident on a forklift? What did you learn from it?",
+      "Tell me about yourself and your warehouse background."
+    ]
+  }
+}

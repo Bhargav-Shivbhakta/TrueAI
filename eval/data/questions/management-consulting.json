@@ -1,0 +1,64 @@
+{
+  "area": "management-consulting",
+  "title": "Management consulting",
+  "soc": "13-0000",
+  "sources": [
+    {"title": "Interview Type: Case (Northeastern University Career Design)", "url": "https://careers.northeastern.edu/resources/interview-type-case/"},
+    {"title": "McKinsey Interview Overview: Case, PEI, What to Expect (WashU Olin McKelvey Connect)", "url": "https://mckelveyconnect.washu.edu/blog/2025/01/31/mckinsey-interview-overview-case-pei-what-to-expect/"}
+  ],
+  "topics": [
+    "market sizing and estimation",
+    "profitability cases (revenue vs. cost breakdown)",
+    "market entry strategy",
+    "acquisition cases: strategic fit, valuation, integration",
+    "operational and cost-reduction cases",
+    "MECE structuring and issue trees",
+    "mental math and data interpretation",
+    "synthesis and a clear recommendation",
+    "personal impact, leadership and entrepreneurial drive (behavioral / PEI)",
+    "motivation for consulting and the firm"
+  ],
+  "notes": "Most of the interview is a live case where the interviewer scores structure, math and synthesis more than the final answer; behavioral rounds (such as McKinsey's PEI) dig deep into one story per question, asking what the candidate personally did.",
+  "questions": {
+    "knowledge": [
+      "Estimate the annual revenue of the electric scooter rental market in a mid-sized US city.",
+      "Our client is a regional grocery chain whose profits fell 15% over two years while revenue stayed flat. How would you structure the problem?",
+      "A private equity firm is considering buying a chain of dental clinics. What would you want to know before recommending the deal?",
+      "What does MECE mean, and why does it matter when you build an issue tree?",
+      "A manufacturer has $4 million in annual fixed costs and a $40 contribution margin per unit. How many units does it need to sell to break even?",
+      "Our client, a US coffee chain, wants to enter the Mexican market. What factors would go into your framework?",
+      "If revenue is $200 million and EBITDA margin moves from 12% to 15%, how much does EBITDA increase?",
+      "This chart shows customer churn by segment over the last four quarters. What are the two or three most important takeaways?"
+    ],
+    "hypothetical": [
+      "Imagine the client's CEO openly disagrees with your team's recommendation in a steering committee meeting. How would you respond?",
+      "If you learned that the data the client team had given you was two years out of date, what would you do?",
+      "Suppose your engagement manager asks you to drop a key finding from the deck because the client won't like it. What would you do?",
+      "What would you do if a client employee wouldn't share information because they feared the project would lead to layoffs?",
+      "How do you handle a teammate who keeps missing internal deadlines?",
+      "Two weeks into an engagement, your analysis shows the client's starting hypothesis was wrong. How would you bring that to the client?",
+      "If you were staffed on a project in an industry you knew nothing about, how would you get up to speed in the first 48 hours?",
+      "Suppose two partners each need your time on the same day before a client deadline. How would you handle it?"
+    ],
+    "views": [
+      "Why do you want to go into consulting?",
+      "Why our firm rather than another strategy firm?",
+      "Which industries or functional practices interest you most?",
+      "Are you comfortable traveling to client sites Monday through Thursday most weeks?",
+      "What do you think is the biggest challenge facing consulting firms as clients adopt AI tools?",
+      "Where do you see yourself after two or three years in consulting?",
+      "Do you have a preference for which office you'd join?",
+      "What would you want to get out of your first engagement?"
+    ],
+    "experience": [
+      "Tell me about a time you persuaded someone more senior than you to change their mind.",
+      "Describe a situation where you led a team toward a difficult goal. What did you personally do?",
+      "Tell me about a time you worked closely with someone whose opinion was the opposite of yours.",
+      "What was the hardest analytical problem in your last role?",
+      "Walk me through your resume and how you ended up interested in consulting.",
+      "How large was the team you led, and what was your role on it?",
+      "Tell me about a time you took the initiative on something nobody asked you to do.",
+      "Have you done a consulting internship or a client-facing project before?"
+    ]
+  }
+}

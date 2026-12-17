@@ -1,0 +1,65 @@
+{
+  "area": "plumbing-pipefitting",
+  "title": "Plumbing and pipefitting",
+  "soc": "47-0000",
+  "sources": [
+    {"title": "Workable: Plumber interview questions", "url": "https://resources.workable.com/plumber-interview-questions"},
+    {"title": "Jobber Academy: Plumbing interview questions", "url": "https://getjobber.com/academy/plumbing/plumbing-interview-questions/"},
+    {"title": "Indeed Career Guide: Interview questions and answers for a pipefitter", "url": "https://ca.indeed.com/career-advice/interviewing/pipefitter-interview-questions"},
+    {"title": "United Association (UA): Pipefitters", "url": "https://ua.org/pipefitters/"}
+  ],
+  "topics": [
+    "drainage, traps and venting",
+    "pipe materials and joining (PVC, copper, PEX, steel, corrosion)",
+    "water heaters and relief valves",
+    "diagnosing leaks, clogs and low water pressure",
+    "reading blueprints and isometrics, fitting math and offsets",
+    "welding, brazing and rigging (pipefitting)",
+    "steam, gas and process piping systems; testing and commissioning",
+    "codes, permits and licensing",
+    "safety and customer communication on service calls"
+  ],
+  "notes": "Service-plumbing interviews probe diagnosis and material choices in a customer's home and how the plumber deals with surprises like rotted subfloors. Pipefitting interviews add print reading, fitting math, welding qualifications and high-pressure systems, and licensing level is always asked.",
+  "questions": {
+    "knowledge": [
+      "What does a P-trap do, and why does every trap need a vent?",
+      "What are the pros and cons of PEX, CPVC and copper for water supply lines?",
+      "Why shouldn't galvanized steel be connected directly to copper, and what do you use between them?",
+      "What does a backflow preventer protect against, and what's the difference between backpressure and back-siphonage?",
+      "What slope is typically required on a 2-inch horizontal drain, and what goes wrong if it's too flat?",
+      "How would you diagnose low water pressure throughout a whole house?",
+      "How would you figure the travel on a 45-degree offset with a 10-inch offset?",
+      "What is a T&P relief valve on a water heater, and how should its discharge line be run?"
+    ],
+    "hypothetical": [
+      "If you realized the day after a job that you had forgotten to tighten a compression fitting, what would you do?",
+      "Suppose you pull a toilet for a replacement and find the subfloor is rotted. What would you do?",
+      "What would you do if a customer wanted you to install a fixture they bought online that you knew wasn't code-compliant?",
+      "How do you handle a homeowner who hovers and questions every step you take?",
+      "Imagine you have three service calls lined up and an emergency burst-pipe call comes in. How would you prioritize?",
+      "If your foreman told you to skip the pressure test because the inspector had already signed off on the rough-in, how would you respond?",
+      "What would you do if you smelled gas as you walked in for a water heater service call?",
+      "A run of pipe was cut too short and there's no more material on site. How would you handle it?"
+    ],
+    "views": [
+      "What made you want to go into the pipe trades?",
+      "Do you prefer service work or new construction?",
+      "Are you willing to be in the on-call rotation for nights and weekends?",
+      "Are you comfortable working in tight crawl spaces and wet conditions?",
+      "What are your long-term goals: journeyman, master, or running your own shop someday?",
+      "What pay range are you looking for?",
+      "When could you start?",
+      "What would you like to know about how we run our service department?"
+    ],
+    "experience": [
+      "Tell me about yourself.",
+      "What plumbing license do you currently hold?",
+      "Have you worked on commercial jobs, like an office building or a hospital?",
+      "Tell me about the toughest leak you've ever chased down.",
+      "How long have you been fitting pipe, and on which systems: steam, gas or process?",
+      "Which welding processes are you certified in?",
+      "Tell me about a time you had to work from incomplete drawings or instructions.",
+      "What was the largest crew you've been part of, and what was your role on it?"
+    ]
+  }
+}

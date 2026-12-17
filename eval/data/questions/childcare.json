@@ -1,0 +1,66 @@
+{
+  "area": "childcare",
+  "title": "Childcare",
+  "soc": "39-0000",
+  "sources": [
+    {"title": "Workable: Child Care Teacher interview questions and answers", "url": "https://resources.workable.com/child-care-teacher-interview-questions"},
+    {"title": "Care.com: Nanny job interview tips", "url": "https://www.care.com/c/nanny-job-interview-tips/"},
+    {"title": "University of Utah Child Care: Nanny interview questions", "url": "https://childcare.utah.edu/care-options/nanny-interview-questions.php"},
+    {"title": "Georgia DECAL (Civitas Strategies): Interviewing guide for child care programs (PDF)", "url": "https://www.decal.ga.gov/documents/attachments/Interviewing.pdf"}
+  ],
+  "topics": [
+    "child development and age-appropriate care for infants, toddlers and preschoolers",
+    "positive guidance and handling challenging behavior such as biting or hitting",
+    "safety, emergencies, CPR and first aid",
+    "allergies, medication and special needs",
+    "communicating with parents, including saying no to a parent",
+    "classroom management and learning activities",
+    "following a family's or program's rules and routines",
+    "handling competing demands at the same time",
+    "teamwork with co-teachers and assistants",
+    "confidentiality and background checks"
+  ],
+  "notes": "Childcare interviews focus on safety and judgment with children (emergencies, biting, allergies) and on how the candidate works with parents; because the work involves families, interviewers must avoid asking about the candidate's own family, children or age and ask about availability instead.",
+  "questions": {
+    "knowledge": [
+      "What's the safe sleep position for an infant, and what should and shouldn't be in the crib?",
+      "How does a typical day for an infant differ from a toddler's day in a child care setting?",
+      "What developmental milestones would you expect to see around age two?",
+      "Walk me through proper diapering and handwashing steps in a child care setting.",
+      "What are the signs of anaphylaxis in a child, and how is an epinephrine auto-injector used?",
+      "How would you design a toddler play area that supports learning and stays safe?",
+      "Why do licensing rules set staff-to-child ratios, and why are they tighter for infants?",
+      "What does it mean that child care workers are mandated reporters?"
+    ],
+    "hypothetical": [
+      "What would you do if two toddlers got into a fight and one bit the other?",
+      "A parent asks you to skip their child's nap, but the child is exhausted by noon. How would you handle it?",
+      "Suppose you noticed bruises on a child that didn't match the explanation you were given. What would you do?",
+      "How do you comfort a child who cries every morning at drop-off?",
+      "Imagine the child you're watching starts choking on a grape. What are your steps?",
+      "If the family's rule is no screen time but the child begs for a tablet all afternoon, what would you do?",
+      "A toddler needs a diaper change at the same moment another child is due for a scheduled medication. How would you handle it?",
+      "A preschooler keeps hitting classmates during circle time. What's your approach?"
+    ],
+    "views": [
+      "What drew you to working with children?",
+      "Which age group do you most enjoy working with, and why?",
+      "What's your philosophy on guiding children's behavior?",
+      "Which hours and days are you available to work?",
+      "Are you comfortable with occasional overnights or traveling with the family?",
+      "How do you feel about following a family's rules when they differ from your own approach?",
+      "What would you hope to get out of this job?",
+      "What questions do you have about our program?"
+    ],
+    "experience": [
+      "How long have you worked as a nanny, and what ages have you cared for?",
+      "Are you currently certified in infant and child CPR and first aid?",
+      "Tell me about a time you handled an emergency while caring for a child.",
+      "Describe a time you resolved an issue with an unhappy parent.",
+      "Have you cared for a child with food allergies or other medical needs?",
+      "Tell me about a time a child pushed you to your limits. What did you do?",
+      "Why did your last nanny position end?",
+      "What's the most important thing you learned at your last child care job?"
+    ]
+  }
+}

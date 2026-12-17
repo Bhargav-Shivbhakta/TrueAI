@@ -1,0 +1,64 @@
+{
+  "area": "higher-education",
+  "title": "Higher education teaching and teaching assistants",
+  "soc": "25-0000",
+  "sources": [
+    {"title": "University of Washington Career & Internship Center: Academic Interviews", "url": "https://careers.uw.edu/resources/academic-careers-interviews/"},
+    {"title": "Loyola University Chicago HR: Sample Interview Questions for Faculty", "url": "https://www.luc.edu/hr/recruitmentguide_fac_interviewQ's.shtml"},
+    {"title": "Johns Hopkins University Center for Teaching Excellence and Innovation: Teaching Assistant Manual (2023)", "url": "https://ctei.jhu.edu/files_ta/TA_Manual_-_Updated_8-17-2023interactive.pdf"}
+  ],
+  "topics": [
+    "teaching philosophy and what makes a good teacher",
+    "course design, learning outcomes and assessment",
+    "student engagement and active learning, including with non-majors",
+    "inclusive teaching for diverse and under-prepared students",
+    "grading, feedback and student evaluations",
+    "academic integrity and student privacy (FERPA)",
+    "research and how it connects to teaching",
+    "service, collegiality and department fit",
+    "teaching demonstrations"
+  ],
+  "notes": "Search committees weigh teaching philosophy, evidence of effectiveness (evaluations, course design) and department fit, and campus visits usually include a teaching demonstration; TA and lecturer interviews focus more on section leadership, grading and handling student situations than on research.",
+  "questions": {
+    "knowledge": [
+      "What is constructive alignment in course design?",
+      "Under FERPA, can you discuss a college student's grades with a parent who calls you? Why or why not?",
+      "What's the difference between norm-referenced and criterion-referenced grading?",
+      "How would you design a rubric for a semester research paper in an introductory course?",
+      "What active learning techniques work in a 200-person lecture hall?",
+      "What is Universal Design for Learning, and how does it apply to a college course?",
+      "Explain Bloom's revised taxonomy and how it's used to write measurable learning outcomes.",
+      "What does the research on retrieval practice and spacing suggest about how to structure quizzes and exams?"
+    ],
+    "hypothetical": [
+      "What would you do if you suspected a student had used AI to write an essay but couldn't prove it?",
+      "If a student emailed you the night before the final saying they'd been sick all week, how would you respond?",
+      "Suppose your midterm evaluations said your lectures move too fast. What would you change?",
+      "How do you handle a student who dominates discussion section?",
+      "Imagine the professor you TA for grades much more harshly than the other sections. How would you raise it?",
+      "What would you do if a student in office hours told you they were in crisis?",
+      "If you were asked to teach a course outside your specialty with three weeks' notice, how would you prepare?",
+      "How would you adapt this course if half your students were non-majors with weak math preparation?"
+    ],
+    "views": [
+      "What is your teaching philosophy?",
+      "Why do you want to teach at a teaching-focused institution like ours?",
+      "Which courses in our catalog would you most like to teach, and is there a new one you'd propose?",
+      "How do you see the balance between teaching, research and service?",
+      "Are you comfortable teaching evening or weekend sections?",
+      "Would you be open to teaching online or hybrid sections?",
+      "In your view, what makes a good teacher?",
+      "Do you have any questions for the search committee?"
+    ],
+    "experience": [
+      "Tell me about yourself and your teaching background.",
+      "Which courses have you taught or TA'd, and in what formats?",
+      "Tell me about the most difficult situation you've had in a classroom and how you handled it.",
+      "What did your student evaluations say, and what did you change because of them?",
+      "How big were the sections you led?",
+      "Describe an assignment you created and how students performed on it.",
+      "Have you involved undergraduates in your research?",
+      "What's your dissertation topic, and how far along is it?"
+    ]
+  }
+}

@@ -1,8 +1,15 @@
 """Text-to-speech: a small protocol, a Deepgram Aura-2 adapter, an on-device stub and a fake.
 
-`synthesize_stream(text, voice)` yields SpeechChunk objects. The first chunk carries estimated word timings
-so captions and lip sync can start at once (Aura returns audio only, no word timestamps, as far as we know:
-check this against Deepgram's docs). The last chunk carries the measured audio length.
+`synthesize_stream(text, voice)` yields SpeechChunk objects. The first chunk carries word timings estimated
+from the persona's pace so captions and lip sync can start at once. The last chunk carries the measured
+audio length.
+
+TODO(word timings): we could not confirm (2026-12-17) whether Deepgram's /v1/speak returns word timestamps.
+Until someone checks the current docs, keep the pace-based estimate below; if it does, use the provider's
+timings on the first chunk instead.
+
+Aura-2 is the default. Deepgram's docs now call it the previous generation and recommend Flux TTS for new
+work ($0.045 vs $0.030 per 1,000 characters, see pricing.py); moving means a new adapter and price constant.
 """
 
 import re
@@ -26,7 +33,7 @@ class Persona:
     pace_wpm: int         # speaking pace used for timing estimates and the fake voice
 
 
-# Voice ids are Aura-2 model names: confirm each against Deepgram's current voice list before release.
+# Voice ids are Aura-2 model names; all four confirmed in Deepgram's voice list on 2026-12-17.
 PERSONAS = {
     p.id: p for p in (
         Persona("maya", "Maya", "engineering manager", "aura-2-thalia-en", 150),

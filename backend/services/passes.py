@@ -105,7 +105,9 @@ class Passes:
                            "You haven't been charged.") from e
         self.db.add(Pass(id=pass_id, account_id=account.id, status="pending", checkout_session_id=co.id,
                          amount_cents=PASS_PRICE_CENTS, hours_cap_seconds=PASS_SECONDS_CAP,
-                         created_at=self.clock()))
+                         created_at=self.clock(), terms_version=accepted_terms_version,
+                         refund_grace_days=st.refund_grace_days, min_ai_cost_per_hour_usd=st.min_ai_cost_per_hour_usd,
+                         min_ai_cost_per_hour_mock_usd=st.min_ai_cost_per_hour_mock_usd))
         self.db.commit()
         return co
 
@@ -138,7 +140,7 @@ class Passes:
                 owed.append((p, cents))
         if owed:
             p, cents = owed[0]
-            closes = p.expires_at + timedelta(days=self.settings.refund_grace_days)
+            closes = p.expires_at + timedelta(days=p.refund_grace_days)
             more = (f" You have {len(owed) - 1} more refundable pass{'' if len(owed) == 2 else 'es'}."
                     if len(owed) > 1 else "")
             raise ApiError(409, "refund_available",
@@ -179,10 +181,10 @@ class Passes:
 
     def refundable_passes(self, account_id: str) -> list[Pass]:
         """Every paid, not-refunded pass still inside its refund window, newest first."""
-        days, now = self.settings.refund_grace_days, self.clock()
+        now = self.clock()
         rows = self.db.execute(select(Pass).where(Pass.account_id == account_id, Pass.status == "active")
                                .order_by(Pass.activated_at.desc())).scalars().all()
-        return [p for p in rows if now < p.expires_at + timedelta(days=days)]
+        return [p for p in rows if now < p.expires_at + timedelta(days=p.refund_grace_days)]
 
     def refundable_pass(self, account_id: str, pass_id: str | None = None) -> Pass:
         """The pass a refund can still be asked for: open, or ended less than refund_grace_days ago. The newest
@@ -195,7 +197,7 @@ class Passes:
                                                    Pass.status == "active")).scalar_one_or_none()
         if p is None:
             raise ApiError(404, "no_pass", "You don't have an open pass to refund.")
-        days = self.settings.refund_grace_days
+        days = p.refund_grace_days
         if self.clock() >= p.expires_at + timedelta(days=days):
             raise ApiError(409, "refund_window_over", f"Your pass ended more than {_days(days)} "
                            "ago, so it can no longer be refunded.")

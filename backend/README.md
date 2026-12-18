@@ -32,6 +32,10 @@ error if a required setting is wrong.
 | `TRUEAI_MIN_AI_COST_PER_HOUR_MOCK_USD` | `0.54` | same for mock interviews |
 | `TRUEAI_DATABASE_URL`, `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | see above | as before |
 
+The refund rules are stored on each pass when its checkout starts (migration 0006): the terms version the person
+accepted, the refund grace days and both floors. Quotes, refunds, the refund window and the account-deletion check use the
+pass's own values, so changing these settings only affects passes bought afterwards.
+
 The two floors are capped at the $3.11 live-hour AI cost target (`docs/QUALITY_METRICS.md`). The checkout
 return URL variables `TRUEAI_CHECKOUT_SUCCESS_URL` and `TRUEAI_CHECKOUT_CANCEL_URL` are gone: set
 `TRUEAI_PUBLIC_BASE_URL` instead.

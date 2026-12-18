@@ -46,12 +46,13 @@ def test_window_closes_after_the_grace_days(env):
     assert env.stripe.refunds == []
 
 
-def test_window_follows_the_setting(env):
+def test_window_is_the_one_the_pass_was_sold_with(env):
     from backend.services.passes import Passes
     h, account_id = env.sign_in()
+    env.settings = env.settings.__class__(**{**env.settings.__dict__, "refund_grace_days": 1})
+    env.app.state.settings = env.settings
     env.buy_pass(h)
     env.clock.now = _expiry(env) + timedelta(days=2)
-    env.settings = env.settings.__class__(**{**env.settings.__dict__, "refund_grace_days": 1})
     with env.app.state.session_factory() as db:
         from backend.errors import ApiError
         try:

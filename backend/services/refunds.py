@@ -29,7 +29,7 @@ class Refunds:
     settings: Settings
 
     def quote(self, p: Pass) -> dict:
-        floors = Floors(self.settings.min_ai_cost_per_hour_usd, self.settings.min_ai_cost_per_hour_mock_usd)
+        floors = Floors(p.min_ai_cost_per_hour_usd, p.min_ai_cost_per_hour_mock_usd)   # the pass's own
         usage = pass_usage(self.db, p.id, floors)
         cost, now = usage.cost_micro, self.clock()
         per_hour = {"live": floors.live_usd_per_hour, "mock": floors.mock_usd_per_hour}
@@ -39,7 +39,7 @@ class Refunds:
         return {"paid_cents": p.amount_cents, "ai_cost_micro_usd": cost, "breakdown": breakdown,
                 "refund_cents": refund_cents(p.amount_cents, cost),
                 "pass_open": now < p.expires_at,
-                "refund_open_until": (p.expires_at + timedelta(days=self.settings.refund_grace_days)).isoformat(),
+                "refund_open_until": (p.expires_at + timedelta(days=p.refund_grace_days)).isoformat(),
                 # Leases stop at expiry; a lease issued just before it lasts at most lease_seconds, and a report
                 # for that last session is accepted for the same time. After that nothing can be added.
                 "final": now >= p.expires_at + timedelta(seconds=self.settings.lease_seconds)}

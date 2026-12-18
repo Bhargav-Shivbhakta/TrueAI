@@ -3,7 +3,7 @@ prompts or answers; tests/test_backend_privacy.py fails if one is added."""
 
 from datetime import datetime
 
-from sqlalchemy import BigInteger, ForeignKey, Index, Integer, String, UniqueConstraint
+from sqlalchemy import BigInteger, Float, ForeignKey, Index, Integer, String, UniqueConstraint
 from sqlalchemy import true as sa_true
 from sqlalchemy.orm import Mapped, mapped_column
 
@@ -55,6 +55,12 @@ class Pass(Base):
     created_at: Mapped[datetime] = mapped_column(UTCDateTime)
     activated_at: Mapped[datetime | None] = mapped_column(UTCDateTime)
     expires_at: Mapped[datetime | None] = mapped_column(UTCDateTime)
+    # The refund rules this pass was sold under, fixed when the checkout starts (the terms the person accepted).
+    # Refund quotes, refunds and the deletion check read these, never the current settings.
+    terms_version: Mapped[str] = mapped_column(String(40))
+    refund_grace_days: Mapped[int] = mapped_column(Integer)
+    min_ai_cost_per_hour_usd: Mapped[float] = mapped_column(Float)        # live
+    min_ai_cost_per_hour_mock_usd: Mapped[float] = mapped_column(Float)
 
 
 class Payment(Base):

@@ -119,16 +119,16 @@ def test_floor_does_not_change_hours_used(env):
     assert env.client.get("/v1/hours", headers=h).json()["hours_left_seconds"] == 49 * 3600
 
 
-def test_floor_values_come_from_settings(env):
+def test_a_pass_bought_under_changed_settings_stores_and_uses_those_floors(env):
     from backend.services.refunds import Refunds
     h, account_id = env.sign_in()
+    env.app.state.settings = env.settings.__class__(**{**env.settings.__dict__, "min_ai_cost_per_hour_usd": 2.0})
     env.buy_pass(h)
     env.usage(h, "a", 3600, 0.0)
-    s = env.settings.__class__(**{**env.settings.__dict__, "min_ai_cost_per_hour_usd": 2.0})
     with env.app.state.session_factory() as db:
         from backend.services.passes import Passes
-        p = Passes(db, s, env.clock, env.stripe).latest_pass(account_id)
-        assert Refunds(db, env.clock, env.stripe, s).quote(p)["ai_cost_micro_usd"] == 2_000_000
+        p = Passes(db, env.settings, env.clock, env.stripe).latest_pass(account_id)
+        assert Refunds(db, env.clock, env.stripe, env.settings).quote(p)["ai_cost_micro_usd"] == 2_000_000
 
 
 def test_terms_say_it_in_plain_words(env):

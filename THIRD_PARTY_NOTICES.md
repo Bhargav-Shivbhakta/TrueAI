@@ -80,6 +80,12 @@ Library Exception 3.1**. The exception allows distributing it with closed-source
 switches it off (`ORT_DISABLE_TELEMETRY=1` before the runtime starts, then `disable_telemetry_events()`), so the
 voice sends nothing to Microsoft.
 
+**Sign-in storage.** `keyring` (MIT, Copyright Jason R. Coombs and contributors) keeps the sign-in token in the
+operating system's credential store. Its dependencies are MIT (jaraco.classes, jaraco.functools, jaraco.context,
+more-itertools, jeepney), BSD-3-Clause (SecretStorage on Linux, pywin32-ctypes on Windows) and, on Python 3.11 and
+older, Apache-2.0 (importlib_metadata). When the engine is frozen, include `keyring.backends.Windows` and
+`keyring.backends.macOS` as hidden imports.
+
 **MPL-2.0 (file-level copyleft, used unmodified):** certifi and tqdm. Keep their licence files; do not change them.
 
 ## 4. LGPL-2.1: num2words

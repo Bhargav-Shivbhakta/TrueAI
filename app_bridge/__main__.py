@@ -9,16 +9,26 @@ from pathlib import Path
 from copilot_core import config
 
 from . import PROTOCOL_VERSION, demo
-from .backend_client import BackendClient, FakeBackendClient
+from .accounts import AccountService
+from .backend_client import FakeBackendClient
 from .engine import choose_engine
 from .service import Bridge
 from .transport import StdioTransport, serve_dev_websocket
 
+BACKEND_URL_ENV = "TRUEAI_BACKEND_URL"
 
-def build_backend(demo_pass: bool = True) -> BackendClient:
-    """The fake until sign-in is built: HttpBackendClient (backend_http.py) needs the bearer token that
-    /v1/auth/verify-code returns, kept in the OS keychain. `demo_pass=False` is the state before buying a pass."""
-    return FakeBackendClient(has_pass=demo_pass)
+
+def build_accounts(emit, engine_name: str, demo_pass: bool = True, url: str | None = None, store=None):
+    """Demo (the in-memory fake, signed in as the sample person) unless the real engine has a backend address:
+    then sign-in is real and the token lives in the OS credential store. `demo_pass=False` is "before buying"."""
+    url = (os.getenv(BACKEND_URL_ENV, "") if url is None else url).strip()
+    if engine_name == "fake" or not url:
+        return AccountService(demo=FakeBackendClient(has_pass=demo_pass), emit=emit)
+    from .backend_http import urllib_transport  # raises ValueError for an address that isn't https
+    from .session_store import KeyringStore
+    svc = AccountService.live(urllib_transport(url), store or KeyringStore())
+    svc.emit = emit
+    return svc
 
 
 def make_bridge(emit, engine_name: str | None = None, demo_pass: bool = True) -> Bridge:
@@ -27,7 +37,7 @@ def make_bridge(emit, engine_name: str | None = None, demo_pass: bool = True) ->
         data_dir = Path(tempfile.gettempdir()) / "trueai-demo-data"   # demo data never mixes with a real profile
     else:
         data_dir = Path(config.DATA_DIR)
-    bridge = Bridge(emit, build_backend(demo_pass), engine, data_dir)
+    bridge = Bridge(emit, None, engine, data_dir, accounts=build_accounts(emit, engine.name, demo_pass))
     if engine.name == "fake":
         demo.seed(bridge.store, bridge.data)
         demo.seed_sessions(bridge.data)
@@ -50,7 +60,11 @@ def main(argv=None) -> int:
         stream.reconfigure(encoding="utf-8", newline="\n") if stream is out else stream.reconfigure(encoding="utf-8")
     sys.stdout = sys.stderr   # a stray print() in any library must never corrupt the protocol stream
     transport = StdioTransport(stdout=out)
-    bridge = make_bridge(transport.emit, args.engine, not args.demo_no_pass)
+    try:
+        bridge = make_bridge(transport.emit, args.engine, not args.demo_no_pass)
+    except ValueError as e:   # for example a TRUEAI_BACKEND_URL that isn't https
+        print(f"TrueAI can't start: {e}", file=sys.stderr)
+        return 2
     transport.emit("ready", {**bridge.call("app.hello", {}), "protocol": PROTOCOL_VERSION})
     transport.serve(bridge)
     return 0

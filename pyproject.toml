@@ -3,7 +3,8 @@ name = "copilot-core"
 version = "0.1.0"
 description = "Interview copilot - profile engine"
 requires-python = ">=3.10"
-dependencies = ["anthropic>=0.40", "requests>=2.31", "python-docx>=1.1", "websockets>=13", "numpy>=1.26", "Pillow>=10.0"]
+dependencies = ["anthropic>=0.40", "requests>=2.31", "python-docx>=1.1", "websockets>=13", "numpy>=1.26", "Pillow>=10.0",
+                "keyring>=25"]   # MIT: the sign-in token goes in the OS credential store (app_bridge/session_store.py)
 
 [project.optional-dependencies]
 windows = ["PyAudioWPatch>=0.2.12"]

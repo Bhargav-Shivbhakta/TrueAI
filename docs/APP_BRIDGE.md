@@ -49,6 +49,8 @@ Error `message` is always plain language that can be shown to the user as is. `c
 | Coding help | `coding.target`, `coding.windows`, `coding.choose`, `coding.request` (`kind`: `capture`, `upload`, `clipboard`, `text`) |
 | Mock interview | `mock.options`, `mock.start`, `mock.stop`, `mock.mic` (notification, 100 ms of 16 kHz 16-bit PCM) |
 | Past sessions | `sessions.list`, `sessions.get`, `sessions.delete`, `sessions.export` |
+| Account | `auth.status`, `auth.request_code`, `auth.verify_code`, `auth.sign_out`, `account.delete`, `privacy.get` |
+| Pass | `checkout.terms`, `checkout.start` (returns the Stripe page address; the shell opens it), `checkout.status` (polled), `refund.request` |
 
 ### Events
 
@@ -56,7 +58,7 @@ Error `message` is always plain language that can be shown to the user as is. `c
 `coding.begin`, `coding.status`, `coding.token`, `coding.done`, `coding.failed`;
 `mock.event` (the interviewer's caption, speaking start/stop with word times, listening, state), `mock.audio`
 (24 kHz PCM of the interviewer's voice), `mock.heard`, `mock.status`, `mock.tick`, `mock.finished`, `mock.failed`;
-`engine.lost` is raised by the app side when the pipe closes.
+`auth.changed` (signed in or out, also when the server ends the session); `engine.lost` is raised by the app side when the pipe closes.
 
 ## Rules the bridge enforces
 
@@ -89,11 +91,21 @@ mock interviews with the real interviewer logic, debriefs, and the backend clien
 holds the typed interface, one type per backend response (`Hours`, `PassTerms`, `RefundQuote`, `FreeMockStatus`,
 `FreeMockFinish`, `UsageReport`, `SessionCredentials` with `lease_seconds`/`renew_after_seconds`), and
 `app_bridge/backend_http.py` implements it over `backend/api/routes.py` (tested against the FastAPI app in process).
-The engine still uses `FakeBackendClient` by default, because sign-in (the emailed code and the keychain token) has
-no screen yet. Both implementations follow the backend's rules: live sessions and paid mock interviews count
+Sign-in is real: with `TRUEAI_BACKEND_URL` set (https; loopback http for development) the engine signs in with the
+emailed code, keeps the token in the OS credential store through the Python `keyring` package (MIT) and uses
+`HttpBackendClient` with it; the token never reaches the screens. Only the operating system's own stores are used
+(Windows Credential Locker, macOS Keychain, Secret Service/libsecret, KWallet: `SECURE_BACKENDS` in
+`session_store.py`), never keyring's chainer, a file or a plugin; without one the sign-in lasts until the app closes.
+The engine never follows a redirect (it would carry the token elsewhere). A release shell starts the engine with
+`TRUEAI_BUILD=release` (and a packaged engine counts as release): it then refuses a backend on this computer. Unset, or with `--engine fake`, it runs the fake,
+signed in as the sample person (signing out and in works: any email, code 123456; `offline@example.com`,
+`limit@example.com` and code `111111` show the error states). A backend error reaches the app as
+`backend_refused` with `data.backend_code` (the backend's own code, such as `bad_code` with `tries_left`,
+`too_many_codes` with `retry_after_seconds`, `pass_open`, `checkout_pending`; and for `account.delete`
+`refund_available` with `refund_cents`/`refund_open_until`, `payment_in_progress`) and its plain message. Both implementations follow the backend's rules: live sessions and paid mock interviews count
 toward the 50 hours, the free mock doesn't, each session reports its seconds and AI cost once, and provider keys
 are leased per session and renewed only when the backend says (`app_bridge/leases.py`).
 
-Stand-ins: `FakeEngine` (demo mode), the silent demo voice. Not built yet: the sign-in screen, macOS system-audio
+Stand-ins: `FakeEngine` (demo mode), the silent demo voice. Not built yet: macOS system-audio
 capture for live sessions (Windows uses WASAPI loopback), handing renewed keys to a stream that is already open,
-packaging the engine as a single executable the shell finds next to itself, and the real payment checkout.
+packaging the engine as a single executable the shell finds next to itself.

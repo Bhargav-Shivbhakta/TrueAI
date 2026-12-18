@@ -13,7 +13,6 @@ from app_bridge.backend_client import (
     FakeBackendClient,
     FreeMockUnavailable,
     Hours,
-    RefundQuote,
 )
 from app_bridge.backend_http import HttpBackendClient, urllib_transport
 from app_bridge.billing_view import refund_view, usage_view
@@ -67,9 +66,14 @@ def test_pass_hours_usage_and_refund_quote(env, http):
     # a paid mock interview counts toward the 50 hours as well
     assert c.report_usage("mock-1", "mock", 1800, 0.5).hours.left_seconds == 48 * 3600 + 1800
     q = c.refund_quote()
-    assert q == RefundQuote(25000, 3_500_000, 24650)
-    assert refund_view(q) == {"paid_usd": 250.0, "ai_cost_usd": 3.5, "refund_usd": 246.5,
-                              "formula": refund_view(q)["formula"]}
+    assert (q.paid_cents, q.ai_cost_micro_usd, q.refund_cents) == (25000, 3_500_000, 24650)
+    v = refund_view(q)
+    assert (v["paid_usd"], v["ai_cost_usd"], v["refund_usd"]) == (250.0, 3.5, 246.5)
+    # the merged backend (PR #23) sends the per-kind breakdown, the window and the floors
+    assert [(r["kind"], r["hours"], r["reported_usd"], r["counted_usd"], r["floor_usd_per_hour"], r["floor_applied"])
+            for r in v["breakdown"]] == [("live", 1.0, 3.0, 3.0, 1.25, False), ("mock", 0.5, 0.5, 0.5, 0.54, False)]
+    assert v["pass_open"] and v["open_until"] and not v["final"]
+    assert "$1.25" in v["formula"] and "$0.54" in v["formula"]
     assert usage_view(c.hours())["hours_left"] == 48.5
 
 

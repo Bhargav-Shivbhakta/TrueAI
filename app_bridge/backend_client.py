@@ -14,6 +14,14 @@ from typing import Protocol
 from mock_interview.pricing import STT_USD_PER_MINUTE
 from mock_interview.quota import FREE_MINUTES, QuotaError, claim_free_session
 
+from .fake_account import FakeAccountMixin
+
+DEMO_FLOOR_LIVE, DEMO_FLOOR_MOCK = 1.25, 0.54   # the demo's stand-ins for the backend's refund floors
+DEMO_PRIVACY = ("What we keep: your email address, your sign-in sessions, your pass and payment records, and how many "
+                "hours you used. That is all.\n\nWhat we never keep: audio, transcripts, resumes, project cards, "
+                "prompts, answers and screenshots stay on your device. Our servers never store them.\n\nWhen you "
+                "delete your account we delete your email address, sessions, passes and hours. We keep payment "
+                "records, without any link to you, because tax law requires it.")
 HOURLY_AI_COST_USD = 3.11            # the demo's AI cost per live hour (docs/ARCHITECTURE.md); the backend measures
 FREE_GIVE_BACK_UNDER_SECONDS = 120   # backend/config.py: a free mock under two minutes is given back
 KINDS = ("live", "mock", "free_mock")
@@ -64,23 +72,80 @@ class PassTerms:
     hours: int
     days: int
     refund_formula: str
+    refund_grace_days: int | None = None            # None: an older backend that doesn't say
+    floors_usd_per_hour: dict = field(default_factory=dict)   # {"live": 1.25, "mock": 0.54}; {} when not stated
 
     @classmethod
     def from_json(cls, d: dict) -> "PassTerms":
+        floors = d.get("min_ai_cost_per_hour_usd")
+        grace = d.get("refund_grace_days")
         return cls(str(d["version"]), str(d["text"]), int(d["price_cents"]), int(d["hours"]), int(d["days"]),
-                   str(d["refund_formula"]))
+                   str(d["refund_formula"]), int(grace) if isinstance(grace, int) else None,
+                   {k: float(v) for k, v in floors.items()} if isinstance(floors, dict) else {})
+
+
+@dataclass(frozen=True)
+class KindBreakdown:
+    """One kind of paid use ("live" or "mock") in a refund quote."""
+    kind: str
+    seconds: int
+    reported_micro_usd: int      # the AI cost the app reported (at least the speech-to-text cost)
+    counted_micro_usd: int       # what the refund counts: never below reported or the hourly floor
+    floor_usd_per_hour: float
 
 
 @dataclass(frozen=True)
 class RefundQuote:
-    """GET /v1/refunds/quote: refund = paid - AI cost of the time used, never below 0, never above paid."""
+    """GET /v1/refunds/quote: refund = paid - AI cost counted for the time used, never below 0, never above paid.
+    An older backend sends only the first three fields; the rest then keep their defaults."""
     paid_cents: int
     ai_cost_micro_usd: int
     refund_cents: int
+    breakdown: tuple[KindBreakdown, ...] = ()
+    pass_open: bool = True
+    refund_open_until: str | None = None    # the last moment a refund can be asked for (ISO time)
+    final: bool = False                     # the pass is over and nothing more can be added: the amount is final
 
     @classmethod
     def from_json(cls, d: dict) -> "RefundQuote":
-        return cls(int(d["paid_cents"]), int(d["ai_cost_micro_usd"]), int(d["refund_cents"]))
+        parts = d.get("breakdown") if isinstance(d.get("breakdown"), dict) else {}
+        rows = tuple(KindBreakdown(k, int(v.get("seconds", 0)), int(v.get("reported_ai_cost_micro_usd", 0)),
+                                   int(v.get("counted_ai_cost_micro_usd", 0)), float(v.get("floor_usd_per_hour", 0)))
+                     for k in ("live", "mock") if isinstance(v := parts.get(k), dict))
+        return cls(int(d["paid_cents"]), int(d["ai_cost_micro_usd"]), int(d["refund_cents"]), rows,
+                   bool(d.get("pass_open", True)), d.get("refund_open_until"), bool(d.get("final", False)))
+
+
+@dataclass(frozen=True)
+class Privacy:
+    """GET /v1/privacy: what TrueAI keeps and never keeps, in the backend's words."""
+    version: str
+    text: str
+
+
+@dataclass(frozen=True)
+class Checkout:
+    """POST /v1/passes/checkout: where to pay (a Stripe Checkout page, opened in the system browser) and its id."""
+    url: str
+    checkout_id: str
+
+    @classmethod
+    def from_json(cls, d: dict) -> "Checkout":
+        return cls(str(d["checkout_url"]), str(d["checkout_id"]))
+
+
+@dataclass(frozen=True)
+class RefundResult:
+    """POST /v1/refunds: what was refunded. The pass ends with it."""
+    paid_cents: int
+    ai_cost_micro_usd: int
+    refund_cents: int
+    pass_ended: bool
+
+    @classmethod
+    def from_json(cls, d: dict) -> "RefundResult":
+        return cls(int(d["paid_cents"]), int(d["ai_cost_micro_usd"]), int(d["refund_cents"]),
+                   bool(d.get("pass_ended", True)))
 
 
 @dataclass(frozen=True)
@@ -157,9 +222,10 @@ class BackendUnavailable(RuntimeError):
 class BackendRefused(RuntimeError):
     """The backend answered with a 4xx. `code` is the backend's; `message` is its plain-language text."""
 
-    def __init__(self, status: int, code: str, message: str):
+    def __init__(self, status: int, code: str, message: str, data: dict | None = None):
         super().__init__(message)
         self.status, self.code, self.message = status, code, message
+        self.data = data or {}   # extra fields the backend sent with the error, such as tries_left
 
 
 class FreeMockUnavailable(QuotaError):
@@ -174,8 +240,18 @@ class BackendClient(Protocol):
     def hours(self) -> Hours: ...
     def current_pass(self) -> Hours: ...
     def terms(self) -> PassTerms: ...
+    def privacy(self) -> Privacy: ...
     def refund_quote(self) -> RefundQuote | None:
         """None when there is no open pass to refund (the backend's 404 no_pass)."""
+        ...
+    def start_checkout(self, terms_version: str) -> Checkout:
+        """Raises BackendRefused: terms_changed, already_active, a payment already in progress, ..."""
+        ...
+    def request_refund(self) -> RefundResult: ...
+    def sign_out(self) -> None: ...
+    def delete_account(self) -> None:
+        """Raises BackendRefused while a pass is still open (pass_open), a refund can still be asked for
+        (refund_available) or a payment is going through (payment_in_progress)."""
         ...
     def free_mock_status(self) -> FreeMockStatus: ...
     def claim_free_mock(self, session_id: str, minutes: int = FREE_MINUTES) -> None:
@@ -188,9 +264,15 @@ class BackendClient(Protocol):
     def session_credentials(self, session_id: str, kind: str) -> SessionCredentials: ...
 
 
-def refund_formula(paid_usd: float) -> str:
-    return (f"Refund = what you paid (${paid_usd:,.0f}) minus the AI cost of the time you used. "
+def refund_formula(paid_usd: float, floors: dict | None = None) -> str:
+    """The formula in words. `floors` ({"live": 1.25, "mock": 0.54}) comes from the backend's quote or terms, never
+    from this file: the floor is the backend's to change."""
+    text = (f"Refund = what you paid (${paid_usd:,.0f}) minus the AI cost of the time you used. "
             "Never below $0, never more than you paid.")
+    if floors and "live" in floors and "mock" in floors:
+        text += (f" For refunds we count at least ${floors['live']:.2f} of AI cost per hour of live sessions and "
+                 f"${floors['mock']:.2f} per hour of mock interviews.")
+    return text
 
 
 def _floor_cost_usd(seconds: int) -> float:
@@ -199,7 +281,7 @@ def _floor_cost_usd(seconds: int) -> float:
 
 
 @dataclass
-class FakeBackendClient:
+class FakeBackendClient(FakeAccountMixin):
     """In-memory stand-in that follows the backend's rules. Defaults match the approved screens: a $250 pass with
     38.5 of 50 hours left. `has_pass=False` is the state before buying."""
     email: str = "alex@example.com"
@@ -217,6 +299,11 @@ class FakeBackendClient:
     reports: list[tuple[str, int, str, float]] = field(default_factory=list)   # (session id, seconds, kind, cost)
     leases: list[tuple[str, str]] = field(default_factory=list)                # (session id, kind)
     ai_cost_usd: float | None = None
+    checkout_pending: bool = False
+    ended_refund_cents: int = 0          # a pass that ended with a refund still open (refund_available on delete)
+    checkout_polls: int | None = 2      # demo: the payment "goes through" after this many checks; None = by hand
+    polls_seen: int = 0
+    deleted: bool = False
     _claims: dict = field(default_factory=dict)
 
     def __post_init__(self):
@@ -239,6 +326,8 @@ class FakeBackendClient:
         return Hours(True, max(0, cap - round(self.hours_used * 3600)), cap, f"{self.pass_ends}T00:00:00+00:00")
 
     def current_pass(self) -> Hours:
+        self._check()
+        self._tick_checkout()
         return self.hours()
 
     def terms(self) -> PassTerms:
@@ -246,7 +335,11 @@ class FakeBackendClient:
         return PassTerms("demo", f"TrueAI pass: ${self.paid_usd:,.0f}, one time. Up to {self.hours_total:g} hours of "
                          "live and mock interview time for 21 days.", round(self.paid_usd * 100),
                          round(self.hours_total), 21,
-                         "refund = paid - AI cost of hours used (never below 0, never above paid)")
+                         "refund = paid - AI cost of hours used (never below 0, never above paid)", 7,
+                         {"live": DEMO_FLOOR_LIVE, "mock": DEMO_FLOOR_MOCK})
+
+    def privacy(self) -> Privacy:
+        return Privacy("demo", DEMO_PRIVACY)
 
     def refund_quote(self) -> RefundQuote | None:
         self._check()
@@ -255,7 +348,11 @@ class FakeBackendClient:
         paid = round(self.paid_usd * 100)
         cost_micro = round(self.ai_cost_usd * 1_000_000)
         cost_cents = -(-cost_micro // 10_000)
-        return RefundQuote(paid, cost_micro, max(0, min(paid, paid - cost_cents)))
+        secs = round(self.hours_used * 3600)
+        live = KindBreakdown("live", secs, cost_micro, cost_micro, DEMO_FLOOR_LIVE) if secs else None
+        until = (dt.date.fromisoformat(self.pass_ends) + dt.timedelta(days=7)).isoformat() + "T00:00:00+00:00"
+        return RefundQuote(paid, cost_micro, max(0, min(paid, paid - cost_cents)), (live,) if live else (), True,
+                           until, False)
 
     # -- the free mock (the same rules as backend/services/free_mock.py) --
     def is_verified(self, account_id: str) -> bool:

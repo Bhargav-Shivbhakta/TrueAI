@@ -34,6 +34,16 @@ class IpLimiter:
         for k in [k for k, q in self._hits.items() if not q or q[-1] < now - window_s]:
             del self._hits[k]
 
+    def retry_after(self, key: str, limit: int, window_s: int) -> float:
+        """Seconds until allow() would let this key through again (0 if it would now)."""
+        now = time.monotonic()
+        with self._lock:
+            q = self._hits.get(key)
+            live = [t for t in (q or ()) if t >= now - window_s]
+            if len(live) < limit:
+                return 0.0
+            return live[len(live) - limit] + window_s - now
+
     def allow(self, key: str, limit: int, window_s: int) -> bool:
         now = time.monotonic()
         with self._lock:
@@ -48,8 +58,10 @@ class IpLimiter:
             return True
 
 
-def _error(status: int, code: str, message: str) -> JSONResponse:
-    return JSONResponse({"error": {"code": code, "message": message}}, status_code=status)
+def _error(status: int, code: str, message: str, extra: dict | None = None,
+           headers: dict[str, str] | None = None) -> JSONResponse:
+    return JSONResponse({"error": {"code": code, "message": message, **(extra or {})}}, status_code=status,
+                        headers=headers)
 
 
 def create_app(settings: Settings, *, stripe: StripeGateway, email: EmailSender | None = None,
@@ -74,7 +86,7 @@ def create_app(settings: Settings, *, stripe: StripeGateway, email: EmailSender 
 
     @app.exception_handler(ApiError)
     async def _api_error(_: Request, e: ApiError):
-        return _error(e.status, e.code, e.message)
+        return _error(e.status, e.code, e.message, e.extra, e.headers)
 
     @app.exception_handler(RequestValidationError)
     async def _invalid(_: Request, e: RequestValidationError):

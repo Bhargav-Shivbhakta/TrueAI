@@ -6,7 +6,7 @@ from fastapi import APIRouter, Depends, Request
 
 from ..config import FREE_GIVE_BACK_UNDER_SECONDS
 from ..emailer import EmailNotConfigured
-from ..errors import ApiError
+from ..errors import ApiError, retry_later
 from ..models import Account
 from ..schemas import (
     CheckoutBody,
@@ -67,7 +67,8 @@ def health():
 def request_code(body: RequestCodeBody, request: Request, ctx: Ctx = Depends(get_ctx)):
     ip = request.client.host if request.client else "?"
     if not request.app.state.ip_limiter.allow(ip, LOGIN_RATE_PER_IP_PER_HOUR, 3600):
-        raise ApiError(429, "too_many_codes", "Too many codes requested from here. Wait a while, then try again.")
+        raise retry_later("too_many_codes", "Too many codes requested from here. Wait a while, then try again.",
+                          request.app.state.ip_limiter.retry_after(ip, LOGIN_RATE_PER_IP_PER_HOUR, 3600))
     try:
         ctx.auth.request_code(body.email)
     except EmailNotConfigured as e:

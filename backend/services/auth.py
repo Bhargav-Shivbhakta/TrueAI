@@ -11,7 +11,7 @@ from sqlalchemy.orm import Session
 from ..config import Settings
 from ..db import Clock
 from ..emailer import EmailSender
-from ..errors import ApiError
+from ..errors import ApiError, retry_later
 from ..models import Account, AuthSession, LoginCode, Pass, Payment
 from ..security import hash_code, hash_token, new_code, new_id, new_token, same
 
@@ -19,7 +19,19 @@ MAX_CODES_PER_HOUR = 5
 MIN_SECONDS_BETWEEN_CODES = 30
 MAX_WRONG_TRIES = 5
 EMAIL_RE = re.compile(r"^[^@\s]{1,64}@[^@\s]{1,189}\.[^@\s.]{2,}$")
-BAD_CODE = ApiError(401, "bad_code", "That code didn't work. Check it, or ask for a new one.")
+# One reply whenever there is no live code for the address: never asked, expired, used, or an address with no
+# account. It must not tell an unknown address from a known one.
+NO_LIVE_CODE = ("That code isn't valid any more, or it went to a different address. Ask for a new code.")
+
+
+def _no_live_code() -> ApiError:
+    return ApiError(401, "bad_code", NO_LIVE_CODE, extra={"tries_left": 0, "expired": True})
+
+
+def _wrong_code(tries_left: int) -> ApiError:
+    msg = (f"That code didn't work. You have {tries_left} {'try' if tries_left == 1 else 'tries'} left."
+           if tries_left else "That code didn't work, and that was the last try. Ask for a new code.")
+    return ApiError(401, "bad_code", msg, extra={"tries_left": tries_left, "expired": False})
 
 
 def normalize_email(email: str) -> str:
@@ -41,9 +53,15 @@ class Auth:
         now = self.clock()
         recent = self.db.execute(select(LoginCode.created_at).where(
             LoginCode.email == email, LoginCode.created_at > now - timedelta(hours=1))).scalars().all()
-        if len(recent) >= MAX_CODES_PER_HOUR or (
-                recent and max(recent) > now - timedelta(seconds=MIN_SECONDS_BETWEEN_CODES)):
-            raise ApiError(429, "too_many_codes", "Too many codes requested. Wait a few minutes, then try again.")
+        wait = 0.0
+        if recent:
+            wait = (max(recent) + timedelta(seconds=MIN_SECONDS_BETWEEN_CODES) - now).total_seconds()
+        if len(recent) >= MAX_CODES_PER_HOUR:   # until enough of them are over an hour old
+            oldest_to_drop = sorted(recent)[len(recent) - MAX_CODES_PER_HOUR]
+            wait = max(wait, (oldest_to_drop + timedelta(hours=1) - now).total_seconds())
+        if wait > 0:
+            raise retry_later("too_many_codes", "Too many codes requested. Wait a few minutes, then try again.",
+                              wait)
         code = new_code()
         self.db.execute(delete(LoginCode).where(LoginCode.email == email, LoginCode.expires_at < now))
         # Any code older than the rate-limit window is expired and no longer counted: drop it, whoever it was for,
@@ -61,20 +79,23 @@ class Auth:
             LoginCode.email == email, LoginCode.used.is_(False), LoginCode.expires_at > now)
             .order_by(LoginCode.id.desc()).limit(1)).scalar_one_or_none()
         if row is None:
-            raise BAD_CODE
+            raise _no_live_code()
         # Count the try first, in one conditional UPDATE, so parallel guesses cannot exceed the limit.
         counted = self.db.execute(update(LoginCode).where(
             LoginCode.id == row.id, LoginCode.used.is_(False), LoginCode.attempts < MAX_WRONG_TRIES)
             .values(attempts=LoginCode.attempts + 1)).rowcount
         self.db.commit()
         if not counted:
-            raise ApiError(429, "too_many_tries", "Too many wrong tries. Ask for a new code.")
+            raise ApiError(429, "too_many_tries", "Too many wrong tries. Ask for a new code.",
+                           extra={"tries_left": 0, "expired": False})
         if not same(row.code_hash, hash_code(self.settings.secret_key, email, code)):
-            raise BAD_CODE
+            # Read the count back: parallel guesses may have used tries since this one was counted.
+            attempts = self.db.execute(select(LoginCode.attempts).where(LoginCode.id == row.id)).scalar()
+            raise _wrong_code(max(0, MAX_WRONG_TRIES - (attempts if attempts is not None else MAX_WRONG_TRIES)))
         used = self.db.execute(update(LoginCode).where(LoginCode.id == row.id, LoginCode.used.is_(False))
                                .values(used=True)).rowcount
         if not used:
-            raise BAD_CODE
+            raise _no_live_code()
         account = self._get_or_create_account(email, now)
         token = new_token()
         self.db.add(AuthSession(id=new_id(), account_id=account.id, token_hash=hash_token(token), created_at=now,

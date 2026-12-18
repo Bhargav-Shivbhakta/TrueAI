@@ -70,7 +70,7 @@ Email (`TRUEAI_EMAIL_PROVIDER`) and provider-key minting are not wired yet: see 
 | Method and path | What it does |
 | --- | --- |
 | GET /health | liveness |
-| POST /auth/request-code, /auth/verify-code, /auth/sign-out | email one-time code sign-in |
+| POST /auth/request-code, /auth/verify-code, /auth/sign-out | email one-time code sign-in. A wrong code: 401 `bad_code` with `tries_left` and `expired: false`; no live code (never asked, expired, used, or no such account): one identical 401 with `tries_left: 0, expired: true`. Too many codes: 429 with `retry_after_seconds` and a `Retry-After` header |
 | DELETE /account | delete everything except payment records and the eligibility code; 409 `pass_open` while a pass is open (ask for the refund first) |
 | GET /privacy | the privacy text |
 | GET /passes/terms | price, hours, days and the refund formula, shown before payment |

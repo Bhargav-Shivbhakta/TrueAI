@@ -5,6 +5,7 @@ import hmac
 import math
 import os
 from dataclasses import dataclass
+from urllib.parse import urlsplit
 
 from mock_interview.light_hour import LIVE_HOUR_AI_COST_TARGET_USD, light_live_hour_usd, light_mock_hour_usd
 
@@ -19,6 +20,7 @@ PASS_HOURS_CAP = 50
 PASS_SECONDS_CAP = PASS_HOURS_CAP * 3600
 FREE_GIVE_BACK_UNDER_SECONDS = 120        # a free mock that ran under 2 minutes is given back
 REFUND_GRACE_DAYS = 7                     # a refund can be asked for while the pass is open and this long after
+MAX_REFUND_GRACE_DAYS = 365               # a sanity bound: a huge value overflows date arithmetic at refund time
 MIN_AI_COST_PER_HOUR_USD = light_live_hour_usd()        # refund floor per hour of live use ($1.26)
 MIN_AI_COST_PER_HOUR_MOCK_USD = light_mock_hour_usd()   # refund floor per hour of mock use ($0.54)
 CHECKOUT_LIFETIME_MINUTES = 35            # a Stripe Checkout page stays payable this long; a new one waits for it
@@ -71,6 +73,8 @@ class Settings:
         without one derives a key from the secret key, so local setups need nothing extra."""
         if self.eligibility_key:
             return self.eligibility_key.encode("utf-8")
+        if self.production:
+            raise ConfigError("Set TRUEAI_ELIGIBILITY_KEY: production never derives it from the secret key.")
         return hmac.new(self.secret_key.encode("utf-8"), b"trueai free-mock eligibility (development only)",
                         hashlib.sha256).digest()
 
@@ -108,6 +112,8 @@ class Settings:
             if env.get(var):
                 kw[field] = env[var]
         kw["refund_grace_days"] = _number(env, "TRUEAI_REFUND_GRACE_DAYS", REFUND_GRACE_DAYS, int)
+        if kw["refund_grace_days"] > MAX_REFUND_GRACE_DAYS:
+            raise ConfigError(f"TRUEAI_REFUND_GRACE_DAYS must be at most {MAX_REFUND_GRACE_DAYS}.")
         kw["min_ai_cost_per_hour_usd"] = _number(env, "TRUEAI_MIN_AI_COST_PER_HOUR_USD",
                                                  MIN_AI_COST_PER_HOUR_USD, float)
         kw["min_ai_cost_per_hour_mock_usd"] = _number(env, "TRUEAI_MIN_AI_COST_PER_HOUR_MOCK_USD",
@@ -142,7 +148,21 @@ def _check_production(kw: dict, secret: str) -> None:
                           "bytes. Without it the free mock interview can't be kept from repeating.")
     if key == secret:
         raise ConfigError("TRUEAI_ELIGIBILITY_KEY must be different from TRUEAI_SECRET_KEY.")
-    url = kw.get("public_base_url", "")
-    if not url.startswith("https://") or "?" in url or "#" in url or len(url.rstrip("/")) <= len("https://"):
-        raise ConfigError("Set TRUEAI_PUBLIC_BASE_URL to the public https address of this backend. "
-                          "Stripe sends people back there after paying.")
+    if not _plain_https_url(kw.get("public_base_url", "")):
+        raise ConfigError("Set TRUEAI_PUBLIC_BASE_URL to the public https address of this backend, such as "
+                          "https://api.example.com (no user name, query or fragment). Stripe sends people back "
+                          "there after paying.")
+
+
+def _plain_https_url(url: str) -> bool:
+    """https, a host name, an optional valid port and path; no spaces or control characters, no user info, no
+    query or fragment. The return URLs Stripe gets are this plus a fixed path."""
+    if not url or any(ch.isspace() or ord(ch) < 32 or ord(ch) == 127 for ch in url):
+        return False
+    try:
+        u = urlsplit(url)
+        port = u.port
+    except ValueError:
+        return False
+    return (u.scheme == "https" and bool(u.hostname) and "@" not in u.netloc and not u.query and not u.fragment
+            and "?" not in url and "#" not in url and (port is None or 0 < port < 65536))

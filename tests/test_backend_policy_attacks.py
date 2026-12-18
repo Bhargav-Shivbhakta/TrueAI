@@ -7,6 +7,7 @@ import pytest
 from sqlalchemy import select
 
 from backend import models as m
+from backend.config import ConfigError, Settings
 from backend.eligibility import normalize_for_eligibility
 
 
@@ -214,3 +215,36 @@ def test_stripe_expires_the_page_before_the_lock_ends(env):
 def test_the_done_page_does_not_promise_the_payment_went_through(env):
     t = env.client.get("/checkout/done").text
     assert "Payment received" not in t and "TrueAI" in t
+
+
+# ---- startup checks ---------------------------------------------------------------------------------------
+
+PROD = {"TRUEAI_SECRET_KEY": "s" * 40, "TRUEAI_ELIGIBILITY_KEY": "e" * 40,
+        "TRUEAI_PUBLIC_BASE_URL": "https://api.trueai.example"}
+
+
+@pytest.mark.parametrize("url", [
+    "https:///checkout", "https://", "https://a b.example", "https://user:pw@api.trueai.example",
+    "https://api.trueai.example/\r\nSet-Cookie: a=b", "https://api.trueai.example:99999",
+    "https://api.trueai.example/x?y=1", "https://api.trueai.example/#x", "http://api.trueai.example",
+])
+def test_production_refuses_a_public_base_url_that_is_not_a_plain_https_address(url):
+    with pytest.raises(ConfigError, match="TRUEAI_PUBLIC_BASE_URL"):
+        Settings.from_env({**PROD, "TRUEAI_PUBLIC_BASE_URL": url})
+
+
+@pytest.mark.parametrize("url", ["https://api.trueai.example", "https://api.trueai.example/",
+                                 "https://x.example:8443/b"])
+def test_production_accepts_a_plain_https_address(url):
+    assert Settings.from_env({**PROD, "TRUEAI_PUBLIC_BASE_URL": url}).public_base_url == url
+
+
+@pytest.mark.parametrize("days", ["99999999999", "366"])
+def test_an_absurd_refund_window_is_refused_at_startup_not_at_the_first_refund(days):
+    with pytest.raises(ConfigError, match="TRUEAI_REFUND_GRACE_DAYS"):
+        Settings.from_env({**PROD, "TRUEAI_REFUND_GRACE_DAYS": days})
+
+
+def test_production_settings_never_fall_back_to_a_derived_eligibility_key():
+    with pytest.raises(ConfigError, match="TRUEAI_ELIGIBILITY_KEY"):
+        _ = Settings(secret_key="s" * 40, production=True).eligibility_key_bytes

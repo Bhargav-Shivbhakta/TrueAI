@@ -6,7 +6,7 @@ Tauri 2 shell (Rust) + a plain TypeScript front end (Vite, no UI framework). It 
 ```
 app/
   src/            screens, state, audio, avatar, bridge client (TypeScript)
-    screens/      pass, profile, projects, views, home, consent, live, debrief, sessions, settings, mock-setup, mock-run
+    screens/      signin, checkout, pass, profile, projects, views, home, consent, live, debrief, sessions, settings, mock-setup, mock-run
     state/        pure reducers for live, coding help and the mock interview (unit-tested)
     lib/bridge.ts the protocol client; transport.ts carries its lines (Tauri events, or a dev-only WebSocket)
     styles/       design.css = the approved screens, verbatim; app.css = what the app adds
@@ -36,6 +36,7 @@ Shipped in the app (all permissive):
 | `@interviewflowai/talking-avatar` | MIT | the interviewer's 3D face, lip-sync driven by the interviewer's audio |
 | `three` | MIT | rendering for the avatar |
 | Microsoft Rocketbox avatars (`public/avatars/*.glb`) | MIT | the two built-in interviewer avatars (see `LICENSE-rocketbox.txt`) |
+| `url` (Rust; checks the payment address) | MIT OR Apache-2.0 | `open_checkout_url` only opens checkout.stripe.com pages |
 | `@tauri-apps/api`, `plugin-global-shortcut`, `plugin-opener` | MIT OR Apache-2.0 | talking to the shell, the capture hotkey, opening system settings |
 | Newsreader, Schibsted Grotesk (`src/assets/fonts`) | SIL OFL 1.1 | type (self-hosted; licence texts alongside) |
 | Rust: `tauri` 2, `tauri-plugin-*`, `serde`, `serde_json` and their dependencies | MIT / Apache-2.0 / Unicode-3.0 / BSD / ISC / Zlib | the shell |

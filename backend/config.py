@@ -150,7 +150,7 @@ def _check_production(kw: dict, secret: str) -> None:
         raise ConfigError("TRUEAI_ELIGIBILITY_KEY must be different from TRUEAI_SECRET_KEY.")
     if not _plain_https_url(kw.get("public_base_url", "")):
         raise ConfigError("Set TRUEAI_PUBLIC_BASE_URL to the public https address of this backend, such as "
-                          "https://api.example.com (no user name, query or fragment). Stripe sends people back "
+                          "https://<your API host> (no user name, query or fragment). Stripe sends people back "
                           "there after paying.")
 
 

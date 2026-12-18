@@ -150,3 +150,24 @@ h1[tabindex="-1"]:focus,main[tabindex="-1"]:focus{outline:none} /* focus moved h
  .panel-foot{position:static}
 }
 .cam{max-height:240px;object-fit:cover}
+
+/* sign-in, checkout, account (same tokens and type as the approved screens) */
+input[type=email],input[type=text].code-input{width:100%;min-height:44px;padding:0 12px;border:1px solid var(--field);border-radius:6px;background:#fff;font:16px 'Schibsted Grotesk',sans-serif;color:var(--ink)}
+input[readonly]{background:var(--sheet);color:var(--graphite)}
+input[aria-invalid=true]{border-color:var(--red);border-width:2px}
+.code-input{min-height:56px !important;font-size:28px !important;font-weight:600;letter-spacing:.35em;font-variant-numeric:tabular-nums;text-align:center;max-width:320px;padding:0 12px 0 calc(12px + .35em) !important}
+.signin{max-width:520px;margin:8px auto 0}
+.signin-actions{display:flex;gap:12px 20px;align-items:center;flex-wrap:wrap;margin-top:22px}
+.signin-actions .linkbtn{min-height:44px}
+.pay-row{display:flex;align-items:center;gap:12px 18px;flex-wrap:wrap;margin-top:22px;padding-top:22px;border-top:1px solid var(--rule)}
+.terms{max-height:min(46vh,380px);overflow:auto;padding:16px 20px;border:1px solid var(--rule);border-radius:8px;background:var(--sheet);font-size:18px;line-height:1.5;margin-top:10px}
+.terms p{margin:0 0 .8em}.terms p:last-child{margin:0}
+.terms-facts{margin-top:24px;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:8px 24px}.terms-facts dd{text-align:left}
+.agree input[type=checkbox]{width:24px;height:24px;margin:3px 0 0;accent-color:var(--green)}
+.agree:has(input:checked){border-color:var(--green);background:var(--green-soft)}
+.state.wait{max-width:600px}
+.acct-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.del-list{margin:14px 0 16px}.del-list dt{font-weight:600;margin-top:12px}.del-list dd{margin:2px 0 0;color:var(--graphite)}
+.rail-account{overflow-wrap:anywhere}
+@media (max-width:359px){.code-input{letter-spacing:.2em !important;font-size:24px !important}.signin-actions .btn,.pay-row .btn,.acct-actions .btn{width:100%}}
+.breakdown{margin:6px 0 0;padding-left:20px}.breakdown li{margin:6px 0}

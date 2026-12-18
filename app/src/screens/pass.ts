@@ -11,8 +11,16 @@ function buyOrContinue(ctx: Ctx) {
     return html`<a class="btn go" href="#/home" style="min-height:52px;padding:0 26px;font-size:16px">Continue</a>
         <span class="small muted">You have a pass: ${hoursLeftLabel(u.hours_left)}${u.pass_ends ? `, until ${dateLabel(u.pass_ends)}` : ""}.</span>`;
   }
-  return html`<a class="btn go" href="#/profile" style="min-height:52px;padding:0 26px;font-size:16px">Get three weeks for $250</a>
+  return html`<a class="btn go" href="#/checkout" style="min-height:52px;padding:0 26px;font-size:16px">Get three weeks for $250</a>
         <span class="small muted">One payment. Nothing renews.<br>Stop early and get back what you didn't use.</span>`;
+}
+
+/** Signed out: the buttons ask for an account first, so say so here. */
+function accountNote(ctx: Ctx) {
+  const a = ctx.auth.get();
+  return a.signed_in
+    ? html`Signed in as ${a.email}.`
+    : html`The pass and the free mock interview need an account: you'll sign in with a code we email you. <a href="#/signin?next=pass" style="font-weight:600">Sign in</a>`;
 }
 
 export const pass = (ctx: Ctx): Screen => (root) => {
@@ -27,6 +35,7 @@ export const pass = (ctx: Ctx): Screen => (root) => {
       <div class="cta"><a class="btn" href="#/mock/setup?free=1" style="min-height:52px;padding:0 26px;font-size:16px">Try a free ${ctx.hello.free_minutes}-minute mock interview</a>
         <span class="small muted">No card needed.<br>You get a debrief at the end.</span></div>
     </div>
+    <p class="small muted" id="acct-note" style="margin:18px 0 0">${accountNote(ctx)}</p>
   </section>
   <figure class="demo" style="margin:0" aria-label="Example: the live panel answering an interview question">
     <div class="bar2"><span><span class="dot" aria-hidden="true"></span>TrueAI, beside your Zoom call</span>
@@ -49,9 +58,13 @@ export const pass = (ctx: Ctx): Screen => (root) => {
     { step: { n: 1, label: "your pass", pct: 20 } },
   ).value;
   // The hours may arrive after the first paint: keep the button right without re-rendering the page.
-  return ctx.hours.subscribe(() => {
+  const refresh = () => {
     const el = root.querySelector("#buy");
     const next = buyOrContinue(ctx).value;
     if (el && el.innerHTML !== next) $(root, "#buy").innerHTML = next;
-  });
+    const note = root.querySelector("#acct-note");
+    if (note && note.innerHTML !== accountNote(ctx).value) note.innerHTML = accountNote(ctx).value;
+  };
+  const stops = [ctx.hours.subscribe(refresh), ctx.auth.subscribe(refresh)];
+  return () => stops.forEach((stop) => stop());
 };

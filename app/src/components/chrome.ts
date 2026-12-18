@@ -52,15 +52,19 @@ const NAV: Array<[NavKey, string, string]> = [
   ["settings", "Settings", "#/settings"],
 ];
 
+/** Shown in the left rail when nobody is signed in. */
+const signInLink = (ctx: Ctx): Raw =>
+  ctx.auth.get().signed_in ? html`` : html`<a href="#/signin?next=home" style="font-weight:600">Sign in</a>`;
+
 /** The signed-in layout from the Home screen: a left rail and the page. */
-export function appShell(ctx: Ctx, active: NavKey, body: Raw, account = ""): Raw {
+export function appShell(ctx: Ctx, active: NavKey, body: Raw, account: string | Raw = ""): Raw {
   const links = NAV.map(([k, label, href]) => html`<a href="${href}" ${k === active ? html`aria-current="page"` : ""}>${label}</a>`);
   return html`<div class="shell">
   <aside class="rail">
     <div><a class="mark" href="#/home">TrueAI</a>
       <nav class="nav" aria-label="Main" style="margin-top:36px">${links}</nav>
       <div style="margin-top:18px">${hoursChip(ctx.hours.get(), freeMock(ctx))}</div></div>
-    <div class="small muted">${account}</div>
+    <div class="small muted rail-account">${account || signInLink(ctx)}</div>
   </aside>
   <main id="main" class="shell-main">${body}</main>
 </div>`;

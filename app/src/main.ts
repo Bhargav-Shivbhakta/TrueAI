@@ -3,10 +3,11 @@ import "./styles/design.css";
 import "./styles/app.css";
 import { Bridge, BridgeError, type Hello } from "./lib/bridge";
 import { inTauri, tauriTransport } from "./lib/transport";
-import { Router, type Route } from "./lib/router";
+import { Router, parseHash, type Route, type Screen } from "./lib/router";
+import { type AuthStatus, authFlags, unknownAuth } from "./lib/auth";
 import { type Ctx, type HoursState, type Prefs, defaultPrefs, freshStores, wireEvents } from "./ctx";
 import { Store } from "./state/store";
-import { mountHoursDialog } from "./components/dialogs";
+import { mountHoursDialog, mountPrivacyDialog } from "./components/dialogs";
 import { paintChips } from "./components/chrome";
 import { unregisterHotkey } from "./tauri/platform";
 import { html } from "./lib/html";
@@ -22,6 +23,8 @@ import { sessions } from "./screens/sessions";
 import { settings } from "./screens/settings";
 import { mockSetup } from "./screens/mock-setup";
 import { mockRun } from "./screens/mock-run";
+import { signin } from "./screens/signin";
+import { checkout } from "./screens/checkout";
 
 const app = document.getElementById("app") as HTMLElement;
 const announcer = document.getElementById("announcer") as HTMLElement;
@@ -61,6 +64,7 @@ async function boot(): Promise<void> {
   const stores = freshStores();
   const hours = new Store<HoursState>({ usage: null, refund: null, error: "" });
   const prefs = new Store<Prefs>(defaultPrefs());
+  const auth = new Store<AuthStatus>(unknownAuth());
   const toast: Ctx["toast"] = (message, kind = "info") => {
     const el = document.createElement("div");
     el.className = `toast ${kind}`;
@@ -70,7 +74,7 @@ async function boot(): Promise<void> {
     setTimeout(() => el.remove(), kind === "error" ? 9000 : 4500);
   };
   const ctx: Ctx = {
-    bridge, hello, ...stores, hours, prefs, toast,
+    bridge, hello, ...stores, hours, prefs, auth, toast,
     go: (path) => { location.hash = `#/${path}`; },
     async refreshHours() {
       try {
@@ -81,14 +85,31 @@ async function boot(): Promise<void> {
       }
     },
     openHours: () => undefined,
+    async refreshAuth() {
+      try {
+        auth.set(await bridge.request<AuthStatus>("auth.status"));
+      } catch { /* keep what we knew */ }
+      return auth.get();
+    },
   };
   wireEvents(bridge, ctx);
   mountHoursDialog(ctx);
+  mountPrivacyDialog(ctx);
   bridge.on("engine.lost", () => {
     void unregisterHotkey(hello.hotkey); // the live panel's cleanup won't run once the page is replaced
   });
   bridge.on("engine.lost", () => fatal("TrueAI's engine stopped", "Your profile and hours are safe. Restart the app to continue."));
+  await ctx.refreshAuth();
   void ctx.refreshHours();
+  // Someone signed in or out (here, or the server ended the session): the hours change with it.
+  bridge.on("auth.changed", (d: AuthStatus) => {
+    const was = auth.get().signed_in;
+    auth.set(d);
+    void ctx.refreshHours();
+    const mine = authFlags.selfInitiated;
+    authFlags.selfInitiated = false;
+    if (was && !d.signed_in && !mine) toast("You're signed out of TrueAI. Sign in again when you need your pass or a free mock interview.");
+  });
   // Refresh the hours chip whenever the screen changes hands or a live session ends.
   hours.subscribe(() => paintChips(ctx));
   ctx.mock.subscribe(() => paintChips(ctx));
@@ -98,19 +119,28 @@ async function boot(): Promise<void> {
     prefs.set((await bridge.request("settings.get")).preferences);
   } catch { /* defaults are fine until Settings loads */ }
 
+  // The free mock, the pass and live sessions need an account: signed out, these go to sign-in first and come back.
+  const needsSignIn = (screen: Screen): Screen => (root, params, query) => {
+    if (auth.get().signed_in) return screen(root, params, query);
+    const { path, query: q } = parseHash(location.hash);
+    const here = q.toString() ? `${path}?${q.toString()}` : path;
+    location.replace(`#/signin?next=${encodeURIComponent(here)}`);
+  };
   const routes: Route[] = [
+    { pattern: "signin", title: "Sign in", screen: signin(ctx) },
+    { pattern: "checkout", title: "Buy a pass", screen: needsSignIn(checkout(ctx)) },
     { pattern: "pass", title: "Your pass", screen: pass(ctx) },
     { pattern: "profile", title: "Your profile", screen: profile(ctx) },
     { pattern: "projects", title: "Your projects", screen: projects(ctx) },
     { pattern: "projects/:id", title: "Project", screen: projects(ctx) },
     { pattern: "views", title: "Your opinions", screen: views(ctx) },
     { pattern: "home", title: "Home", screen: home(ctx) },
-    { pattern: "consent", title: "Before you go live", screen: consent(ctx) },
+    { pattern: "consent", title: "Before you go live", screen: needsSignIn(consent(ctx)) },
     { pattern: "live", title: "Live session", screen: live(ctx) },
     { pattern: "debrief/:id", title: "Debrief", screen: debrief(ctx) },
     { pattern: "sessions", title: "Past sessions", screen: sessions(ctx) },
     { pattern: "settings", title: "Settings", screen: settings(ctx) },
-    { pattern: "mock/setup", title: "Mock interview", screen: mockSetup(ctx) },
+    { pattern: "mock/setup", title: "Mock interview", screen: needsSignIn(mockSetup(ctx)) },
     { pattern: "mock/run", title: "Mock interview", screen: mockRun(ctx) },
   ];
   let start = "pass";

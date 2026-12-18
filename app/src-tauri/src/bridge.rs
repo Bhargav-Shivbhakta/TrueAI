@@ -105,6 +105,15 @@ fn dev_engine_command(env_cmd: Option<String>) -> Command {
     c
 }
 
+/// Which kind of shell started the engine: "debug" (development) or "release".
+pub fn build_kind() -> &'static str {
+    if cfg!(debug_assertions) {
+        "debug"
+    } else {
+        "release"
+    }
+}
+
 /// Starts the engine. If one is already running (the page was reloaded, often because it was stuck), that one
 /// is stopped first, so the page and the engine always start together and the page gets a fresh "ready".
 #[tauri::command]
@@ -115,6 +124,9 @@ pub fn bridge_start(app: AppHandle, engine: State<'_, Engine>) -> Result<(), Str
         std::thread::spawn(move || stop_child(old, GRACE));
     }
     let mut cmd = engine_command()?;
+    // Always set, so a value inherited from the environment can't claim otherwise: a release engine then refuses a
+    // backend on this computer or over plain http (app_bridge/backend_http.py).
+    cmd.env("TRUEAI_BUILD", build_kind());
     cmd.stdin(Stdio::piped()).stdout(Stdio::piped()).stderr(Stdio::inherit());
     #[cfg(windows)]
     {
@@ -164,6 +176,11 @@ pub fn bridge_send(line: String, engine: State<'_, Engine>) -> Result<(), String
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn the_engine_is_told_which_kind_of_build_started_it() {
+        assert_eq!(build_kind(), if cfg!(debug_assertions) { "debug" } else { "release" });
+    }
 
     #[test]
     fn stop_without_an_engine_is_fine() {

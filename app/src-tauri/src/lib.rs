@@ -3,6 +3,7 @@
 //! capture or sharing: the app is meant to be visible.
 
 mod bridge;
+mod checkout;
 mod permissions;
 
 use tauri::Manager;
@@ -15,6 +16,7 @@ pub fn run() {
         .invoke_handler(tauri::generate_handler![
             bridge::bridge_start,
             bridge::bridge_send,
+            checkout::open_checkout_url,
             permissions::permission_status,
             permissions::request_screen_recording,
         ])

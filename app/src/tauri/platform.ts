@@ -44,6 +44,22 @@ export async function requestScreenRecording(): Promise<boolean> {
   return invoke<boolean>("request_screen_recording");
 }
 
+/** Opens Stripe's payment page in the person's own browser (never inside TrueAI's window). The shell checks the
+ * address itself; in a plain browser (development) it opens a new tab. */
+export async function openCheckout(url: string): Promise<{ ok: boolean; message: string }> {
+  try {
+    if (inTauri()) {
+      const { invoke } = await import("@tauri-apps/api/core");
+      await invoke("open_checkout_url", { url });
+    } else {
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+    return { ok: true, message: "" };
+  } catch (e) {
+    return { ok: false, message: typeof e === "string" ? e : "TrueAI couldn't open your browser. Copy the link below and open it yourself." };
+  }
+}
+
 export type SettingsPane = "screen-recording" | "microphone";
 const SETTINGS_URL: Record<Os, Record<SettingsPane, string>> = {
   macos: {

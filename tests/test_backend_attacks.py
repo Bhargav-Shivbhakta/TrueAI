@@ -152,7 +152,7 @@ def test_delayed_payment_activates_on_async_success(env):
     """A delayed payment method (completed + unpaid, then async_payment_succeeded) was paid but never activated."""
     h, _ = env.sign_in()
     cid = _checkout(env, h)
-    assert env.webhook(_paid(cid, "e1", payment_status="unpaid")).json()["result"] == "ignored"
+    assert env.webhook(_paid(cid, "e1", payment_status="unpaid")).json()["result"] == "processing"
     ev = _paid(cid, "e2")
     ev["type"] = "checkout.session.async_payment_succeeded"
     assert env.webhook(ev).json()["result"] == "activated"

@@ -166,3 +166,51 @@ def test_a_checkout_with_the_version_of_other_terms_is_refused(env):
     assert r.status_code == 409 and r.json()["error"]["code"] == "terms_changed"
     v = other.get("/v1/passes/terms").json()["version"]
     assert other.post("/v1/passes/checkout", headers=h, json={"accepted_terms_version": v}).status_code == 200
+
+
+# ---- one checkout at a time, delayed payments included --------------------------------------------------------
+
+def _checkout(env, h):
+    v = env.client.get("/v1/passes/terms").json()["version"]
+    return env.client.post("/v1/passes/checkout", headers=h, json={"accepted_terms_version": v})
+
+
+def _event(env, cid, typ, status):
+    return env.webhook({"id": f"evt_{typ}_{cid}", "type": typ, "data": {"object": {
+        "id": cid, "payment_status": status, "payment_intent": f"pi_{cid}", "amount_total": 25000, "currency": "usd"}}})
+
+
+def test_a_delayed_payment_keeps_the_lock_until_stripe_decides(env):
+    h, _ = env.sign_in()
+    cid = _checkout(env, h).json()["checkout_id"]
+    assert _event(env, cid, "checkout.session.completed", "unpaid").json()["result"] == "processing"
+    env.clock.advance(minutes=36)                    # the checkout page has lapsed, but the bank is still paying
+    r = _checkout(env, h)
+    assert r.status_code == 409 and r.json()["error"]["code"] == "payment_processing"
+    assert len(env.stripe.checkouts) == 1
+    assert _event(env, cid, "checkout.session.async_payment_succeeded", "paid").json()["result"] == "activated"
+    assert env.client.get("/v1/hours", headers=h).json()["has_pass"] is True
+
+
+def test_a_failed_delayed_payment_frees_the_lock(env):
+    h, _ = env.sign_in()
+    cid = _checkout(env, h).json()["checkout_id"]
+    _event(env, cid, "checkout.session.completed", "unpaid")
+    env.clock.advance(minutes=36)
+    assert _event(env, cid, "checkout.session.async_payment_failed", "unpaid").json()["result"] == "failed"
+    assert _checkout(env, h).status_code == 200
+    # a late success for the failed one cannot make a second pass
+    assert _event(env, cid, "checkout.session.async_payment_succeeded", "paid").json()["result"] == "ignored"
+
+
+def test_stripe_expires_the_page_before_the_lock_ends(env):
+    from backend.config import CHECKOUT_LIFETIME_MINUTES
+    h, _ = env.sign_in()
+    _checkout(env, h)
+    stripe_minutes = env.stripe.checkouts[0]["expires_in_minutes"]
+    assert 30 <= stripe_minutes < CHECKOUT_LIFETIME_MINUTES      # Stripe's minimum is 30; a margin for clock skew
+
+
+def test_the_done_page_does_not_promise_the_payment_went_through(env):
+    t = env.client.get("/checkout/done").text
+    assert "Payment received" not in t and "TrueAI" in t

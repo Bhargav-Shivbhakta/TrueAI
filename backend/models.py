@@ -48,7 +48,7 @@ class Pass(Base):
     __tablename__ = "passes"
     id: Mapped[str] = mapped_column(ID, primary_key=True)
     account_id: Mapped[str] = mapped_column(ForeignKey("accounts.id", ondelete="CASCADE"), index=True)
-    status: Mapped[str] = mapped_column(String(12))  # pending | active | refunded
+    status: Mapped[str] = mapped_column(String(12))  # pending | processing | failed | active | refunded
     checkout_session_id: Mapped[str] = mapped_column(String(100), unique=True)
     amount_cents: Mapped[int] = mapped_column(Integer)
     hours_cap_seconds: Mapped[int] = mapped_column(Integer)

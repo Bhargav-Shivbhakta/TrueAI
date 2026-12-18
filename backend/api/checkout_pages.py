@@ -36,7 +36,9 @@ def _page(title: str, text: str) -> HTMLResponse:
 
 @router.get("/checkout/done")
 def checkout_done():
-    return _page("TrueAI: payment received", "Payment received. You can go back to TrueAI.")
+    # Stripe sends people here for delayed payment methods too, before the money arrives: promise nothing.
+    return _page("TrueAI: checkout finished", "Thanks. Go back to TrueAI: your pass shows there as soon as the "
+                 "payment is confirmed.")
 
 
 @router.get("/checkout/cancelled")

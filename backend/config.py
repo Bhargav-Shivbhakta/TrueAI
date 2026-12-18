@@ -22,6 +22,8 @@ REFUND_GRACE_DAYS = 7                     # a refund can be asked for while the 
 MIN_AI_COST_PER_HOUR_USD = light_live_hour_usd()        # refund floor per hour of live use ($1.26)
 MIN_AI_COST_PER_HOUR_MOCK_USD = light_mock_hour_usd()   # refund floor per hour of mock use ($0.54)
 CHECKOUT_LIFETIME_MINUTES = 35            # a Stripe Checkout page stays payable this long; a new one waits for it
+STRIPE_CHECKOUT_MINUTES = CHECKOUT_LIFETIME_MINUTES - 2   # Stripe's own expiry (minimum 30): ends before
+                                         # the lock, with room for clock skew between us and Stripe
 ELIGIBILITY_KEY_MIN_BYTES = 32
 MAX_FREE_GIVE_BACKS = 1                   # ...once per account: otherwise claim/finish loops are free AI for ever
 

@@ -18,6 +18,7 @@ from ..config import (
     PASS_PRICE_CENTS,
     PASS_SECONDS_CAP,
     REFUND_GRACE_DAYS,
+    STRIPE_CHECKOUT_MINUTES,
     Settings,
 )
 from ..db import Clock
@@ -94,7 +95,7 @@ class Passes:
             co = self.stripe.create_checkout(account_id=account.id, pass_id=pass_id, amount_cents=PASS_PRICE_CENTS,
                                              success_url=self.settings.checkout_success_url,
                                              cancel_url=self.settings.checkout_cancel_url,
-                                             expires_in_minutes=CHECKOUT_LIFETIME_MINUTES)
+                                             expires_in_minutes=STRIPE_CHECKOUT_MINUTES)
         except StripeFailure as e:
             raise ApiError(502, "payment_unavailable", "Payments are unavailable right now. Try again soon. "
                            "You haven't been charged.") from e
@@ -108,6 +109,10 @@ class Passes:
         """One checkout at a time: a pending pass can still be paid for CHECKOUT_LIFETIME_MINUTES, and two paid
         checkouts would be two passes. After that Stripe no longer accepts it, so a new one may start."""
         now = self.clock()
+        if self.db.execute(select(Pass.id).where(Pass.account_id == account_id, Pass.status == "processing")
+                           .limit(1)).first():
+            raise ApiError(409, "payment_processing", "Your last payment is still being confirmed. Your pass "
+                           "starts as soon as it is; until then you can't start another checkout.")
         newest = self.db.execute(select(func.max(Pass.created_at)).where(
             Pass.account_id == account_id, Pass.status == "pending")).scalar_one()
         if newest is None:
@@ -165,25 +170,36 @@ class Passes:
             self.db.rollback()
             return "duplicate"
         result = "ignored"
-        # Card payments arrive as completed+paid; delayed methods as completed+unpaid, then async_payment_succeeded.
-        # A missing payment_status is not "paid".
+        # Card payments arrive as completed+paid; delayed methods as completed+unpaid, then async_payment_succeeded
+        # or async_payment_failed. A missing payment_status is not "paid".
         if ev.type in PAID_EVENTS and ev.data.get("payment_status") == "paid":
             result = self._activate(ev.data, now)
+        elif ev.type == "checkout.session.completed" and ev.data.get("payment_status") == "unpaid":
+            result = self._set_status(ev.data, "pending", "processing")
+        elif ev.type == "checkout.session.async_payment_failed":
+            result = self._set_status(ev.data, "processing", "failed")
         self.db.commit()  # the event id and the activation commit together: a crash cannot lose one of them
         return result
+
+    def _set_status(self, obj: dict, before: str, after: str) -> str:
+        """A delayed payment is 'processing' until Stripe says it succeeded or failed: it keeps the one-checkout
+        lock past the page's lifetime, so a second checkout cannot be paid while the bank still pays the first."""
+        won = self.db.execute(update(Pass).where(Pass.checkout_session_id == str(obj.get("id") or ""),
+                                                 Pass.status == before).values(status=after)).rowcount
+        return after if won else "ignored"
 
     def _activate(self, obj: dict, now) -> str:
         p = self.db.execute(select(Pass).where(Pass.checkout_session_id == obj.get("id"))).scalar_one_or_none()
         if p is None:
             return self._record_orphan(obj, now)
-        if p.status != "pending":
+        if p.status not in ("pending", "processing"):
             return "ignored"
         if obj.get("amount_total") != p.amount_cents or str(obj.get("currency", "")).lower() != "usd":
             # Never activate (or later refund against) an amount we did not ask for. Left pending for a human.
             get_logger().warning("stripe_amount_mismatch", extra={"event": "amount_mismatch"})
             return "rejected"
         # Conditional update: two different events for one checkout cannot both activate it.
-        won = self.db.execute(update(Pass).where(Pass.id == p.id, Pass.status == "pending").values(
+        won = self.db.execute(update(Pass).where(Pass.id == p.id, Pass.status == p.status).values(
             status="active", activated_at=now, expires_at=now + timedelta(days=PASS_DAYS))).rowcount
         if not won:
             return "ignored"

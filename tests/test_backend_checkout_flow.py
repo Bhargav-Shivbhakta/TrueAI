@@ -4,7 +4,7 @@ import pytest
 
 from backend.config import CHECKOUT_LIFETIME_MINUTES
 
-PAGES = {"/checkout/done": "Payment received. You can go back to TrueAI.",
+PAGES = {"/checkout/done": "your pass shows there as soon as the payment is confirmed.",
          "/checkout/cancelled": "No payment was taken. You can close this tab."}
 
 
@@ -57,7 +57,7 @@ def test_stripe_is_given_the_pages_built_from_public_base_url(env):
     c = env.stripe.checkouts[0]
     assert c["success_url"] == env.settings.public_base_url.rstrip("/") + "/checkout/done"
     assert c["cancel_url"] == env.settings.public_base_url.rstrip("/") + "/checkout/cancelled"
-    assert c["expires_in_minutes"] == CHECKOUT_LIFETIME_MINUTES
+    assert 30 <= c["expires_in_minutes"] < CHECKOUT_LIFETIME_MINUTES
     assert "account" not in c["success_url"] and "?" not in c["success_url"]
 
 

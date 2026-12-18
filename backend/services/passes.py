@@ -145,9 +145,22 @@ class Passes:
             return self.db.get(Pass, leased_on)
         return self.latest_pass(account_id)
 
-    def refundable_pass(self, account_id: str) -> Pass:
-        """The pass a refund can still be asked for: open, or ended less than refund_grace_days ago."""
-        p = self.latest_pass(account_id)
+    def refundable_passes(self, account_id: str) -> list[Pass]:
+        """Every paid, not-refunded pass still inside its refund window, newest first."""
+        days, now = self.settings.refund_grace_days, self.clock()
+        rows = self.db.execute(select(Pass).where(Pass.account_id == account_id, Pass.status == "active")
+                               .order_by(Pass.activated_at.desc())).scalars().all()
+        return [p for p in rows if now < p.expires_at + timedelta(days=days)]
+
+    def refundable_pass(self, account_id: str, pass_id: str | None = None) -> Pass:
+        """The pass a refund can still be asked for: open, or ended less than refund_grace_days ago. The newest
+        one unless pass_id names another of this account's passes: a newer pass must not hide an older one whose
+        window is still open."""
+        if pass_id is None:
+            p = self.latest_pass(account_id)
+        else:
+            p = self.db.execute(select(Pass).where(Pass.id == pass_id, Pass.account_id == account_id,
+                                                   Pass.status == "active")).scalar_one_or_none()
         if p is None:
             raise ApiError(404, "no_pass", "You don't have an open pass to refund.")
         days = self.settings.refund_grace_days

@@ -2,7 +2,7 @@
 
 from datetime import timedelta
 
-from fastapi import APIRouter, Depends, Request
+from fastapi import APIRouter, Depends, Query, Request
 
 from ..config import FREE_GIVE_BACK_UNDER_SECONDS
 from ..emailer import EmailNotConfigured
@@ -13,6 +13,7 @@ from ..schemas import (
     CredentialsBody,
     FreeMockClaimBody,
     FreeMockFinishBody,
+    RefundBody,
     RequestCodeBody,
     UsageBody,
     VerifyCodeBody,
@@ -173,13 +174,18 @@ def free_mock_finish(body: FreeMockFinishBody, ctx: Ctx = Depends(get_ctx),
 # ---- refunds --------------------------------------------------------------------------------------------
 
 @router.get("/refunds/quote")
-def refund_quote(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
-    return ctx.refunds.quote(ctx.passes.refundable_pass(account.id))
+def refund_quote(pass_id: str | None = Query(default=None, max_length=32, pattern=r"^[A-Za-z0-9]+$"),
+                 ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
+    p = ctx.passes.refundable_pass(account.id, pass_id)
+    return {**ctx.refunds.quote(p), "pass_id": p.id,
+            "refundable_pass_ids": [x.id for x in ctx.passes.refundable_passes(account.id)]}
 
 
 @router.post("/refunds")
-def request_refund(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
-    return ctx.refunds.request(account.id, ctx.passes.refundable_pass(account.id))
+def request_refund(body: RefundBody | None = None, ctx: Ctx = Depends(get_ctx),
+                   account: Account = Depends(current_account)):
+    p = ctx.passes.refundable_pass(account.id, body.pass_id if body else None)
+    return {**ctx.refunds.request(account.id, p), "pass_id": p.id}
 
 
 # ---- provider credentials -------------------------------------------------------------------------------

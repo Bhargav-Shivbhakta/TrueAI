@@ -248,3 +248,36 @@ def test_an_absurd_refund_window_is_refused_at_startup_not_at_the_first_refund(d
 def test_production_settings_never_fall_back_to_a_derived_eligibility_key():
     with pytest.raises(ConfigError, match="TRUEAI_ELIGIBILITY_KEY"):
         _ = Settings(secret_key="s" * 40, production=True).eligibility_key_bytes
+
+
+# ---- a newer pass must not hide an older pass that is still inside its refund window ----------------------
+
+def test_an_older_pass_in_its_refund_window_can_be_refunded_while_a_newer_one_is_open(env):
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    env.usage(h, "a", 3600, 10.0)
+    a, b = _new_pass_after_expiry(env, h)
+    q = env.client.get("/v1/refunds/quote", headers=h).json()
+    assert q["pass_id"] == b.id and q["refundable_pass_ids"] == [b.id, a.id]
+    qa = env.client.get(f"/v1/refunds/quote?pass_id={a.id}", headers=h).json()
+    assert qa["pass_id"] == a.id and qa["refund_cents"] == 25000 - 1000
+    r = env.client.post("/v1/refunds", headers=h, json={"pass_id": a.id})
+    assert r.status_code == 200 and env.stripe.refunds[0]["amount_cents"] == 25000 - 1000
+    assert env.client.get("/v1/hours", headers=h).json()["has_pass"] is True      # B is untouched
+
+
+def test_another_accounts_pass_id_is_not_found(env):
+    h, _ = env.sign_in("one@example.com")
+    env.buy_pass(h)
+    other = _passes(env)[0].id
+    h2, _ = env.sign_in("two@example.com")
+    for r in (env.client.get(f"/v1/refunds/quote?pass_id={other}", headers=h2),
+              env.client.post("/v1/refunds", headers=h2, json={"pass_id": other})):
+        assert r.status_code == 404 and r.json()["error"]["code"] == "no_pass"
+    assert env.stripe.refunds == []
+
+
+def test_post_refunds_without_a_body_still_refunds_the_newest_pass(env):
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    assert env.client.post("/v1/refunds", headers=h).status_code == 200

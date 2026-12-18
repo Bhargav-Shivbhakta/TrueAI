@@ -80,5 +80,5 @@ Email (`TRUEAI_EMAIL_PROVIDER`) and provider-key minting are not wired yet: see 
 | GET /passes/current, /hours | pass and hours left |
 | POST /usage | report one finished session (idempotent per session id) |
 | GET /free-mock; POST /free-mock/claim, /free-mock/finish | the free 15-minute mock |
-| GET /refunds/quote; POST /refunds | refund = paid - AI cost of hours used, with the per-kind breakdown; open while the pass is and for 7 days after |
+| GET /refunds/quote; POST /refunds | refund = paid - AI cost of hours used, with the per-kind breakdown; open while the pass is and for 7 days after. The newest pass by default; `?pass_id=` (quote) or `{"pass_id"}` (refund) picks an older one still in its window, listed in `refundable_pass_ids` |
 | POST /session/credentials | check pass and hours, return short-lived provider credentials |

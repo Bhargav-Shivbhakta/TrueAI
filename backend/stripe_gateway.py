@@ -3,6 +3,7 @@
 import hashlib
 import hmac
 import json
+import time
 from dataclasses import dataclass, field
 from typing import Protocol
 
@@ -32,7 +33,7 @@ class WebhookEvent:
 
 class StripeGateway(Protocol):
     def create_checkout(self, *, account_id: str, pass_id: str, amount_cents: int,
-                        success_url: str, cancel_url: str) -> Checkout: ...
+                        success_url: str, cancel_url: str, expires_in_minutes: int) -> Checkout: ...
     def parse_webhook(self, payload: bytes, signature: str) -> WebhookEvent:
         """Verify the signature and return the event. Raises InvalidSignature."""
         ...
@@ -52,9 +53,12 @@ class FakeStripeGateway:
     checkouts: list[dict] = field(default_factory=list)
     refunds: list[dict] = field(default_factory=list)
 
-    def create_checkout(self, *, account_id, pass_id, amount_cents, success_url, cancel_url) -> Checkout:
+    def create_checkout(self, *, account_id, pass_id, amount_cents, success_url, cancel_url,
+                        expires_in_minutes) -> Checkout:
         cid = f"cs_test_{len(self.checkouts) + 1}"
-        self.checkouts.append({"id": cid, "account_id": account_id, "pass_id": pass_id, "amount_cents": amount_cents})
+        self.checkouts.append({"id": cid, "account_id": account_id, "pass_id": pass_id, "amount_cents": amount_cents,
+                               "success_url": success_url, "cancel_url": cancel_url,
+                               "expires_in_minutes": expires_in_minutes})
         return Checkout(cid, f"fake-checkout://{cid}")
 
     def parse_webhook(self, payload: bytes, signature: str) -> WebhookEvent:
@@ -88,10 +92,12 @@ class StripeSdkGateway:  # pragma: no cover - needs a Stripe test account; exerc
         import stripe
         self._stripe, self._key, self._whsec = stripe, secret_key, webhook_secret
 
-    def create_checkout(self, *, account_id, pass_id, amount_cents, success_url, cancel_url) -> Checkout:
+    def create_checkout(self, *, account_id, pass_id, amount_cents, success_url, cancel_url,
+                        expires_in_minutes) -> Checkout:
         try:
             s = self._stripe.checkout.Session.create(
                 api_key=self._key, mode="payment", success_url=success_url, cancel_url=cancel_url,
+                expires_at=int(time.time()) + expires_in_minutes * 60,  # Stripe's minimum is 30 minutes
                 client_reference_id=pass_id, metadata={"pass_id": pass_id},
                 line_items=[{"quantity": 1, "price_data": {
                     "currency": "usd", "unit_amount": amount_cents,

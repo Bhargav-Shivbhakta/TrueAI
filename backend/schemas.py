@@ -54,3 +54,7 @@ class FreeMockClaimBody(Strict):
 class FreeMockFinishBody(Strict):
     session_id: str = SESSION_ID
     seconds_used: int = Field(ge=0, le=12 * 3600)
+
+
+class RefundBody(Strict):
+    pass_id: str | None = Field(default=None, min_length=1, max_length=32, pattern=r"^[A-Za-z0-9]+$")

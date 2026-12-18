@@ -50,7 +50,7 @@ class Ctx:
 
     @property
     def refunds(self) -> Refunds:
-        return Refunds(self.db, self.state.clock, self.state.stripe)
+        return Refunds(self.db, self.state.clock, self.state.stripe, self.state.settings)
 
     @property
     def free_mock(self) -> FreeMock:

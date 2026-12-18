@@ -3,7 +3,8 @@ prompts or answers; tests/test_backend_privacy.py fails if one is added."""
 
 from datetime import datetime
 
-from sqlalchemy import BigInteger, ForeignKey, Index, Integer, String, UniqueConstraint
+from sqlalchemy import BigInteger, Float, ForeignKey, Index, Integer, String, UniqueConstraint
+from sqlalchemy import true as sa_true
 from sqlalchemy.orm import Mapped, mapped_column
 
 from .db import Base, UTCDateTime
@@ -47,13 +48,19 @@ class Pass(Base):
     __tablename__ = "passes"
     id: Mapped[str] = mapped_column(ID, primary_key=True)
     account_id: Mapped[str] = mapped_column(ForeignKey("accounts.id", ondelete="CASCADE"), index=True)
-    status: Mapped[str] = mapped_column(String(12))  # pending | active | refunded
+    status: Mapped[str] = mapped_column(String(12))  # pending | processing | failed | active | refunded
     checkout_session_id: Mapped[str] = mapped_column(String(100), unique=True)
     amount_cents: Mapped[int] = mapped_column(Integer)
     hours_cap_seconds: Mapped[int] = mapped_column(Integer)
     created_at: Mapped[datetime] = mapped_column(UTCDateTime)
     activated_at: Mapped[datetime | None] = mapped_column(UTCDateTime)
     expires_at: Mapped[datetime | None] = mapped_column(UTCDateTime)
+    # The refund rules this pass was sold under, fixed when the checkout starts (the terms the person accepted).
+    # Refund quotes, refunds and the deletion check read these, never the current settings.
+    terms_version: Mapped[str] = mapped_column(String(40))
+    refund_grace_days: Mapped[int] = mapped_column(Integer)
+    min_ai_cost_per_hour_usd: Mapped[float] = mapped_column(Float)        # live
+    min_ai_cost_per_hour_mock_usd: Mapped[float] = mapped_column(Float)
 
 
 class Payment(Base):
@@ -100,6 +107,16 @@ class FreeMockClaim(Base):
     session_id: Mapped[str] = mapped_column(String(64))
     minutes: Mapped[int] = mapped_column(Integer)
     claimed_at: Mapped[datetime] = mapped_column(UTCDateTime)
+
+
+class FreeMockEligibility(Base):
+    """Survives account deletion, on purpose: it is how a second free mock is refused. email_key is an HMAC of the
+    normalised email under a secret kept outside the database (backend/eligibility.py). No account id, no email."""
+    __tablename__ = "free_mock_eligibility"
+    email_key: Mapped[str] = mapped_column(String(64), primary_key=True)
+    created_at: Mapped[datetime] = mapped_column(UTCDateTime)   # the day only (midnight UTC), not the moment
+    in_use: Mapped[bool] = mapped_column(default=True, server_default=sa_true())   # False once given back
+    give_backs: Mapped[int] = mapped_column(Integer, default=0, server_default="0")  # per person, not account
 
 
 class Refund(Base):

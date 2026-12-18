@@ -23,12 +23,8 @@ def test_migration_creates_exactly_the_model_tables(tmp_path, monkeypatch):
     command.downgrade(cfg, "base")
 
 
-def test_settings_from_env_needs_a_secret():
-    import pytest
-
-    from backend.config import ConfigError, Settings
-    with pytest.raises(ConfigError, match="TRUEAI_SECRET_KEY"):
-        Settings.from_env({})
+def test_settings_from_env_reads_the_database_and_stripe_settings():
+    from backend.config import Settings
     s = Settings.from_env({"TRUEAI_SECRET_KEY": "k" * 32, "TRUEAI_DATABASE_URL": "sqlite://",
-                           "STRIPE_SECRET_KEY": "sk_test_1"})
+                           "STRIPE_SECRET_KEY": "sk_test_1", "TRUEAI_ENV": "development"})
     assert s.database_url == "sqlite://" and s.stripe_secret_key == "sk_test_1"

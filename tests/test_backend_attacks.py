@@ -34,7 +34,7 @@ def test_never_reporting_usage_still_uses_up_hours_and_refund(env):
     hours = env.client.get("/v1/hours", headers=h).json()
     assert hours["hours_left_seconds"] == PASS_SECONDS_CAP - 30 * 240
     q = env.client.get("/v1/refunds/quote", headers=h).json()
-    assert q["ai_cost_micro_usd"] == round(30 * 240 / 60 * 0.0077 * 1_000_000)
+    assert q["ai_cost_micro_usd"] == round(30 * 240 / 3600 * 1.25 * 1_000_000)  # two hours at the live floor
     assert q["refund_cents"] < 25000
 
 
@@ -152,7 +152,7 @@ def test_delayed_payment_activates_on_async_success(env):
     """A delayed payment method (completed + unpaid, then async_payment_succeeded) was paid but never activated."""
     h, _ = env.sign_in()
     cid = _checkout(env, h)
-    assert env.webhook(_paid(cid, "e1", payment_status="unpaid")).json()["result"] == "ignored"
+    assert env.webhook(_paid(cid, "e1", payment_status="unpaid")).json()["result"] == "processing"
     ev = _paid(cid, "e2")
     ev["type"] = "checkout.session.async_payment_succeeded"
     assert env.webhook(ev).json()["result"] == "activated"
@@ -292,6 +292,7 @@ def test_payment_for_a_deleted_account_is_kept_and_flagged(env):
     from backend import models as m
     h, _ = env.sign_in()
     cid = _checkout(env, h)
+    env.clock.advance(minutes=36)       # deletion waits while the checkout can still be paid
     env.client.delete("/v1/account", headers=h)
     assert env.webhook(_paid(cid, "e1")).json()["result"] == "orphaned"
     assert env.webhook(_paid(cid, "e2")).json()["result"] == "ignored"

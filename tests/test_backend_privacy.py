@@ -18,7 +18,7 @@ def test_schema_has_no_columns_for_user_content():
     assert bad == []
     assert {t.name for t in Base.metadata.sorted_tables} == {
         "accounts", "login_codes", "auth_sessions", "passes", "payments", "stripe_events", "usage_records",
-        "free_mock_claims", "refunds", "credential_leases", "workspace_assignments"}
+        "free_mock_claims", "free_mock_eligibility", "refunds", "credential_leases", "workspace_assignments"}
 
 
 def test_no_string_column_is_big_enough_for_content():

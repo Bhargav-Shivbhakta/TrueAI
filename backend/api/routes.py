@@ -2,22 +2,24 @@
 
 from datetime import timedelta
 
-from fastapi import APIRouter, Depends, Request
+from fastapi import APIRouter, Depends, Query, Request
 
 from ..config import FREE_GIVE_BACK_UNDER_SECONDS
 from ..emailer import EmailNotConfigured
-from ..errors import ApiError
+from ..errors import ApiError, retry_later
 from ..models import Account
 from ..schemas import (
     CheckoutBody,
     CredentialsBody,
     FreeMockClaimBody,
     FreeMockFinishBody,
+    RefundBody,
     RequestCodeBody,
     UsageBody,
     VerifyCodeBody,
 )
 from ..services.passes import terms_payload
+from ..services.privacy import privacy_payload
 from ..services.usage import hours_left, require_hours
 from .deps import Ctx, bearer, current_account, get_ctx
 
@@ -66,7 +68,8 @@ def health():
 def request_code(body: RequestCodeBody, request: Request, ctx: Ctx = Depends(get_ctx)):
     ip = request.client.host if request.client else "?"
     if not request.app.state.ip_limiter.allow(ip, LOGIN_RATE_PER_IP_PER_HOUR, 3600):
-        raise ApiError(429, "too_many_codes", "Too many codes requested from here. Wait a while, then try again.")
+        raise retry_later("too_many_codes", "Too many codes requested from here. Wait a while, then try again.",
+                          request.app.state.ip_limiter.retry_after(ip, LOGIN_RATE_PER_IP_PER_HOUR, 3600))
     try:
         ctx.auth.request_code(body.email)
     except EmailNotConfigured as e:
@@ -87,14 +90,20 @@ def sign_out(request: Request, ctx: Ctx = Depends(get_ctx), _a: Account = Depend
 
 @router.delete("/account", status_code=204)
 def delete_account(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
-    ctx.auth.delete_account(account)
+    ctx.auth.delete_account(account, lambda: ctx.passes.refuse_deletion_while_money_is_open(account.id, ctx.refunds))
 
 
 # ---- passes ---------------------------------------------------------------------------------------------
 
 @router.get("/passes/terms")
-def pass_terms():
-    return terms_payload()
+def pass_terms(ctx: Ctx = Depends(get_ctx)):
+    s = ctx.state.settings
+    return terms_payload(s.refund_grace_days, s.min_ai_cost_per_hour_usd, s.min_ai_cost_per_hour_mock_usd)
+
+
+@router.get("/privacy")
+def privacy():
+    return privacy_payload()
 
 
 @router.post("/passes/checkout")
@@ -129,7 +138,13 @@ def report_usage(body: UsageBody, ctx: Ctx = Depends(get_ctx), account: Account 
         # could label paid sessions "free_mock" so they never count against the pass or the refund.
         raise ApiError(409, "not_free_mock", "That session isn't your free mock interview, so it can't be "
                        "recorded as free.")
-    p = ctx.passes.latest_pass(account.id)
+    p = ctx.passes.pass_for_report(account.id, body.session_id)
+    if p is not None and body.kind != "free_mock" and (
+            p.status != "active"
+            or ctx.state.clock() >= p.expires_at + timedelta(seconds=ctx.state.settings.lease_seconds)):
+        # No lease can be issued after expiry and the last one lasts lease_seconds: after that no time can be
+        # added, so the refund quote is final. A refunded pass is final at once.
+        raise ApiError(409, "pass_ended", "Your pass ended, so no more time can be recorded on it.")
     rec, is_new = ctx.usage.report(account.id, p, body.session_id, body.kind, body.seconds, body.ai_cost_usd)
     return {"recorded": is_new, "session_id": rec.session_id, **_hours_json(ctx, account.id)}
 
@@ -159,16 +174,18 @@ def free_mock_finish(body: FreeMockFinishBody, ctx: Ctx = Depends(get_ctx),
 # ---- refunds --------------------------------------------------------------------------------------------
 
 @router.get("/refunds/quote")
-def refund_quote(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
-    p = ctx.passes.active_pass(account.id)
-    if p is None:
-        raise ApiError(404, "no_pass", "You don't have an open pass to refund.")
-    return ctx.refunds.quote(p)
+def refund_quote(pass_id: str | None = Query(default=None, max_length=32, pattern=r"^[A-Za-z0-9]+$"),
+                 ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
+    p = ctx.passes.refundable_pass(account.id, pass_id)
+    return {**ctx.refunds.quote(p), "pass_id": p.id,
+            "refundable_pass_ids": [x.id for x in ctx.passes.refundable_passes(account.id)]}
 
 
 @router.post("/refunds")
-def request_refund(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
-    return ctx.refunds.request(account.id, ctx.passes.active_pass(account.id))
+def request_refund(body: RefundBody | None = None, ctx: Ctx = Depends(get_ctx),
+                   account: Account = Depends(current_account)):
+    p = ctx.passes.refundable_pass(account.id, body.pass_id if body else None)
+    return {**ctx.refunds.request(account.id, p), "pass_id": p.id}
 
 
 # ---- provider credentials -------------------------------------------------------------------------------

@@ -71,7 +71,7 @@ Email (`TRUEAI_EMAIL_PROVIDER`) and provider-key minting are not wired yet: see 
 | --- | --- |
 | GET /health | liveness |
 | POST /auth/request-code, /auth/verify-code, /auth/sign-out | email one-time code sign-in. A wrong code: 401 `bad_code` with `tries_left` and `expired: false`; no live code (never asked, expired, used, or no such account): one identical 401 with `tries_left: 0, expired: true`. Too many codes: 429 with `retry_after_seconds` and a `Retry-After` header |
-| DELETE /account | delete everything except payment records and the eligibility code; 409 `pass_open` while a pass is open (ask for the refund first) |
+| DELETE /account | delete everything except payment records and the eligibility code; 409 `pass_open` while a pass is open, 409 `refund_available` (with `refund_cents`, `refund_open_until`) while an ended pass still has a refund above $0 it can ask for, 409 `payment_in_progress` while a checkout is pending (up to 35 minutes) or processing |
 | GET /privacy | the privacy text |
 | GET /passes/terms | price, hours, days and the refund formula, shown before payment |
 | POST /passes/checkout | start Stripe Checkout (needs the terms version just read); 409 while a pass is active or a checkout can still be paid |

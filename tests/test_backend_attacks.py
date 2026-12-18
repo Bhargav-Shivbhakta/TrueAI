@@ -292,6 +292,7 @@ def test_payment_for_a_deleted_account_is_kept_and_flagged(env):
     from backend import models as m
     h, _ = env.sign_in()
     cid = _checkout(env, h)
+    env.clock.advance(minutes=36)       # deletion waits while the checkout can still be paid
     env.client.delete("/v1/account", headers=h)
     assert env.webhook(_paid(cid, "e1")).json()["result"] == "orphaned"
     assert env.webhook(_paid(cid, "e2")).json()["result"] == "ignored"

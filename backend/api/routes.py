@@ -90,7 +90,7 @@ def sign_out(request: Request, ctx: Ctx = Depends(get_ctx), _a: Account = Depend
 
 @router.delete("/account", status_code=204)
 def delete_account(ctx: Ctx = Depends(get_ctx), account: Account = Depends(current_account)):
-    ctx.auth.delete_account(account)
+    ctx.auth.delete_account(account, lambda: ctx.passes.refuse_deletion_while_money_is_open(account.id, ctx.refunds))
 
 
 # ---- passes ---------------------------------------------------------------------------------------------

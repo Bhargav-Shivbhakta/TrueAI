@@ -176,7 +176,7 @@ def test_account_deletion_cascades_on_postgres(pg_env):  # pragma: no cover
     pg_env.client.post("/v1/free-mock/claim", headers=h, json={"session_id": "m1"})
     pg_env.client.post("/v1/session/credentials", headers=h, json={"session_id": "m1", "kind": "free_mock"})
     pg_env.client.post("/v1/session/credentials", headers=h, json={"session_id": "s2", "kind": "live"})
-    pg_env.clock.advance(days=22)  # an open pass blocks deletion; this one has ended
+    pg_env.clock.advance(days=29)  # an open pass or an open refund window blocks deletion; both are over
     assert pg_env.client.delete("/v1/account", headers=h).status_code == 204
     with pg_env.app.state.session_factory() as db:
         for t in (m.Account, m.AuthSession, m.Pass, m.UsageRecord, m.FreeMockClaim, m.LoginCode,

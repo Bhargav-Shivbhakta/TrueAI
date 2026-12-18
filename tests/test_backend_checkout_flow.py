@@ -132,16 +132,18 @@ def test_deleting_works_after_the_refund(env):
     assert env.client.delete("/v1/account", headers=h).status_code == 204
 
 
-def test_deleting_works_once_the_pass_has_ended(env):
+def test_deleting_works_once_the_refund_window_has_closed(env):
     h, _ = env.sign_in()
     env.buy_pass(h)
-    env.clock.advance(days=21, seconds=1)
+    env.clock.advance(days=28, seconds=1)
     assert env.client.delete("/v1/account", headers=h).status_code == 204
 
 
-def test_deleting_works_with_only_a_pending_checkout(env):
+def test_deleting_waits_for_a_pending_checkout_to_lapse(env):
     h, _ = env.sign_in()
     _start(env, h)
+    assert env.client.delete("/v1/account", headers=h).json()["error"]["code"] == "payment_in_progress"
+    env.clock.advance(minutes=CHECKOUT_LIFETIME_MINUTES + 1)
     assert env.client.delete("/v1/account", headers=h).status_code == 204
 
 
@@ -151,4 +153,7 @@ def test_expiry_window_edge(env):
     env.clock.advance(days=20, hours=23, minutes=59)
     assert env.client.delete("/v1/account", headers=h).status_code == 409
     env.clock.advance(minutes=2)
+    r = env.client.delete("/v1/account", headers=h)            # the pass ended; its refund window is still open
+    assert r.status_code == 409 and r.json()["error"]["code"] == "refund_available"
+    env.clock.advance(days=7)
     assert env.client.delete("/v1/account", headers=h).status_code == 204

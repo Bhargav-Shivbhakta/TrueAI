@@ -1,6 +1,7 @@
 """Email sign-in with a one-time code, opaque session tokens, sign out and account deletion."""
 
 import re
+from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import timedelta
 
@@ -136,13 +137,15 @@ class Auth:
                                                   AuthSession.revoked_at.is_(None)).values(revoked_at=self.clock()))
         self.db.commit()
 
-    def delete_account(self, account: Account) -> None:
+    def delete_account(self, account: Account, also_refuse: Callable[[], None] | None = None) -> None:
         """Remove everything about the person. Payment rows stay for tax law, with the account link cut.
         Not while a pass is open: deleting would cut off the refund they are owed, so they ask for it first."""
         if self.db.execute(select(Pass.id).where(Pass.account_id == account.id, Pass.status == "active",
                                                  Pass.expires_at > self.clock()).limit(1)).first():
             raise ApiError(409, "pass_open", "You still have an open pass. Ask for your refund first (it ends "
                            "the pass and shows you the amount), then delete your account.")
+        if also_refuse is not None:
+            also_refuse()  # raises while a refund can still be asked for or a payment is still going through
         self.db.execute(update(Payment).where(Payment.account_id == account.id).values(account_id=None))
         self.db.execute(delete(LoginCode).where(LoginCode.email == account.email))
         self.db.execute(delete(Account).where(Account.id == account.id))  # cascades to sessions, passes, usage...

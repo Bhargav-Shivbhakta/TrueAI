@@ -4,6 +4,7 @@ import hashlib
 import math
 from dataclasses import dataclass
 from datetime import timedelta
+from typing import TYPE_CHECKING
 
 from sqlalchemy import func, select, update
 from sqlalchemy.exc import IntegrityError
@@ -27,6 +28,9 @@ from ..logging_setup import get_logger
 from ..models import Account, CredentialLease, Pass, Payment, StripeEvent
 from ..security import new_id
 from ..stripe_gateway import Checkout, InvalidSignature, StripeFailure, StripeGateway
+
+if TYPE_CHECKING:
+    from .refunds import Refunds
 
 TERMS_VERSION = "2026-12-17.2"
 PAID_EVENTS = ("checkout.session.completed", "checkout.session.async_payment_succeeded")
@@ -122,6 +126,34 @@ class Passes:
             minutes = max(1, math.ceil(left.total_seconds() / 60))
             raise ApiError(409, "checkout_pending", "You already started a checkout. Finish paying in the tab you "
                            f"opened, or wait {minutes} minute{'' if minutes == 1 else 's'} and start again.")
+
+    def refuse_deletion_while_money_is_open(self, account_id: str, refunds: "Refunds") -> None:
+        """Account deletion would cut the person off from money: a refund they can still ask for, or a payment
+        that may still land. Open passes are refused first, by Auth.delete_account (code pass_open)."""
+        now = self.clock()
+        owed = []
+        for p in self.refundable_passes(account_id):
+            cents = refunds.quote(p)["refund_cents"]
+            if cents > 0:
+                owed.append((p, cents))
+        if owed:
+            p, cents = owed[0]
+            closes = p.expires_at + timedelta(days=self.settings.refund_grace_days)
+            more = (f" You have {len(owed) - 1} more refundable pass{'' if len(owed) == 2 else 'es'}."
+                    if len(owed) > 1 else "")
+            raise ApiError(409, "refund_available",
+                           f"You can still get a refund of ${cents / 100:,.2f} for your pass until "
+                           f"{closes:%B} {closes.day}, {closes.year} (UTC).{more} Ask for your refund first, "
+                           "then delete your account.",
+                           extra={"refund_cents": cents, "refund_open_until": closes.isoformat()})
+        if self.db.execute(select(Pass.id).where(
+                Pass.account_id == account_id,
+                (Pass.status == "processing")
+                | ((Pass.status == "pending")
+                   & (Pass.created_at > now - timedelta(minutes=CHECKOUT_LIFETIME_MINUTES)))).limit(1)).first():
+            raise ApiError(409, "payment_in_progress", "A payment for a pass is still going through. Wait until it "
+                           "is confirmed or has failed, then delete your account. Until then deleting could "
+                           "lose track of your money.")
 
     def active_pass(self, account_id: str) -> Pass | None:
         now = self.clock()

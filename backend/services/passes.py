@@ -32,7 +32,7 @@ from ..stripe_gateway import Checkout, InvalidSignature, StripeFailure, StripeGa
 if TYPE_CHECKING:
     from .refunds import Refunds
 
-TERMS_VERSION = "2026-12-17.2"
+TERMS_VERSION = "2026-12-17.3"
 PAID_EVENTS = ("checkout.session.completed", "checkout.session.async_payment_succeeded")
 
 

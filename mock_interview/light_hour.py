@@ -3,6 +3,9 @@
 The refund counts at least this much per hour used (backend/services/usage.py), so a modified app cannot report
 a tiny cost and get nearly everything back. It is a floor, not an estimate of a typical hour: every number below
 is deliberately modest. Change an assumption here and the terms text, the refund quote and the tests follow.
+
+A call that writes the prompt cache pays the cache-write price for those tokens and does not also pay a cache
+read for them: of N calls, `writes` are charged a write and N - writes are charged a read.
 """
 
 import math
@@ -11,6 +14,11 @@ from dataclasses import dataclass
 from .pricing import HAIKU_5_5, OPUS_5_5, STT_USD_PER_MINUTE, ClaudeRate
 
 LIVE_HOUR_AI_COST_TARGET_USD = 3.11   # docs/QUALITY_METRICS.md: the most an hour of live help may cost us
+
+
+def _refuse_more_writes_than_calls(calls: int, writes: int) -> None:
+    if writes > calls:
+        raise ValueError(f"{writes} cache writes cannot be more than the {calls} calls that make them")
 
 
 def _call_usd(rate: ClaudeRate, *, input_tokens=0, output_tokens=0, cache_read=0, cache_write=0) -> float:
@@ -34,15 +42,21 @@ class LightLiveHour:
     answer_output_tokens: int = 250     # 3-6 short talking points
     answer_cache_writes: int = 6        # cold every ten minutes on average
 
+    def __post_init__(self):
+        _refuse_more_writes_than_calls(self.utterances, self.detect_cache_writes)
+        _refuse_more_writes_than_calls(self.questions, self.answer_cache_writes)
+
     def breakdown_usd(self) -> dict[str, float]:
         stt = self.stt_speakers * 60 * STT_USD_PER_MINUTE
         detect = (self.utterances * _call_usd(HAIKU_5_5, input_tokens=self.detect_new_tokens,
-                                              output_tokens=self.detect_output_tokens,
-                                              cache_read=self.detect_cached_prompt_tokens)
+                                              output_tokens=self.detect_output_tokens)
+                  + (self.utterances - self.detect_cache_writes)
+                  * _call_usd(HAIKU_5_5, cache_read=self.detect_cached_prompt_tokens)
                   + self.detect_cache_writes * _call_usd(HAIKU_5_5, cache_write=self.detect_cached_prompt_tokens))
         answers = (self.questions * _call_usd(OPUS_5_5, input_tokens=self.answer_new_tokens,
-                                              output_tokens=self.answer_output_tokens,
-                                              cache_read=self.answer_cached_prompt_tokens)
+                                              output_tokens=self.answer_output_tokens)
+                   + (self.questions - self.answer_cache_writes)
+                   * _call_usd(OPUS_5_5, cache_read=self.answer_cached_prompt_tokens)
                    + self.answer_cache_writes * _call_usd(OPUS_5_5, cache_write=self.answer_cached_prompt_tokens))
         return {"speech_to_text": stt, "question_detection": detect, "answers": answers}
 
@@ -61,11 +75,15 @@ class LightMockHour:
     debrief_input_tokens: int = 10_000
     debrief_output_tokens: int = 1_200
 
+    def __post_init__(self):
+        _refuse_more_writes_than_calls(self.turns, self.followup_cache_writes)
+
     def breakdown_usd(self) -> dict[str, float]:
         stt = self.stt_speakers * 60 * STT_USD_PER_MINUTE
         follow = (self.turns * _call_usd(HAIKU_5_5, input_tokens=self.followup_new_tokens,
-                                         output_tokens=self.followup_output_tokens,
-                                         cache_read=self.followup_cached_prompt_tokens)
+                                         output_tokens=self.followup_output_tokens)
+                  + (self.turns - self.followup_cache_writes)
+                  * _call_usd(HAIKU_5_5, cache_read=self.followup_cached_prompt_tokens)
                   + self.followup_cache_writes * _call_usd(HAIKU_5_5, cache_write=self.followup_cached_prompt_tokens))
         debrief = self.debriefs * _call_usd(OPUS_5_5, input_tokens=self.debrief_input_tokens,
                                             output_tokens=self.debrief_output_tokens)

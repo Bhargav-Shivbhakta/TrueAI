@@ -15,10 +15,10 @@ GOOD = {"TRUEAI_SECRET_KEY": "k" * 32, "TRUEAI_ELIGIBILITY_KEY": "e" * 32,
 
 def test_approved_defaults():
     assert REFUND_GRACE_DAYS == 7
-    assert MIN_AI_COST_PER_HOUR_USD == light_live_hour_usd() == 1.26
+    assert MIN_AI_COST_PER_HOUR_USD == light_live_hour_usd() == 1.25
     assert MIN_AI_COST_PER_HOUR_MOCK_USD == light_mock_hour_usd() == 0.54
     s = Settings.from_env(GOOD)
-    assert (s.refund_grace_days, s.min_ai_cost_per_hour_usd, s.min_ai_cost_per_hour_mock_usd) == (7, 1.26, 0.54)
+    assert (s.refund_grace_days, s.min_ai_cost_per_hour_usd, s.min_ai_cost_per_hour_mock_usd) == (7, 1.25, 0.54)
 
 
 def test_settings_from_env_needs_a_secret():

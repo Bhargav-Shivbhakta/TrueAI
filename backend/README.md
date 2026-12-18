@@ -28,7 +28,7 @@ error if a required setting is wrong.
 | `TRUEAI_PUBLIC_BASE_URL` | required in production: plain `https://` address, no query; dev default `http://localhost:8000` | Stripe returns people to `<base>/checkout/done` and `<base>/checkout/cancelled` |
 | `TRUEAI_ENV` | `production` | `development` allows the dev defaults above and derives an eligibility key from the secret key |
 | `TRUEAI_REFUND_GRACE_DAYS` | `7` | a refund can be asked for while the pass is open and this many days after it ends |
-| `TRUEAI_MIN_AI_COST_PER_HOUR_USD` | `1.26` | refund floor: AI cost counted per hour of live use at least this much |
+| `TRUEAI_MIN_AI_COST_PER_HOUR_USD` | `1.25` | refund floor: AI cost counted per hour of live use at least this much |
 | `TRUEAI_MIN_AI_COST_PER_HOUR_MOCK_USD` | `0.54` | same for mock interviews |
 | `TRUEAI_DATABASE_URL`, `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | see above | as before |
 
@@ -40,7 +40,7 @@ The two floors are capped at the $3.11 live-hour AI cost target (`docs/QUALITY_M
 return URL variables `TRUEAI_CHECKOUT_SUCCESS_URL` and `TRUEAI_CHECKOUT_CANCEL_URL` are gone: set
 `TRUEAI_PUBLIC_BASE_URL` instead.
 
-### Refund floor: where $1.26 and $0.54 come from
+### Refund floor: where $1.25 and $0.54 come from
 
 `mock_interview/light_hour.py` models a *light, honest* hour from the prices in `mock_interview/pricing.py`
 and rounds up to the cent.
@@ -49,9 +49,13 @@ and rounds up to the cent.
 | --- | --- | --- |
 | Speech-to-text | both speakers: 2 x 60 min x $0.0077 = $0.924 | one speaker: $0.462 |
 | Voice | not used | on the device: $0 |
-| Haiku 5.5 | 120 question checks (1,500 cached + 150 new input tokens, 10 output) and 12 cache writes: $0.0065 | 40 follow-ups (3,000 cached + 400 new, 120 output) and 12 cache writes: $0.0097 |
-| Opus 5.5 | 15 answers (6,000 cached + 800 new input tokens, 250 output) and 6 cache writes: $0.321 | one debrief (10,000 input, 1,200 output): $0.064 |
-| Total | $1.2515, floor **$1.26** (target $3.11) | $0.5357, floor **$0.54** |
+| Haiku 5.5 | 120 question checks (150 new input tokens, 10 output each); 12 of them write the 1,500-token cache, the other 108 read it: $0.00627 | 40 follow-ups (400 new, 120 output each); 12 write the 3,000-token cache, 28 read it: $0.00934 |
+| Opus 5.5 | 15 answers (800 new input tokens, 250 output each); 6 write the 6,000-token cache, 9 read it: $0.3138 | one debrief (10,000 input, 1,200 output): $0.064 |
+| Total | $1.24407, floor **$1.25** (target $3.11) | $0.53534, floor **$0.54** |
+
+A call that writes the cache pays the write price for those tokens and is not also charged a read for them (an
+earlier version charged both, which gave $1.25145 and a $1.26 live floor). Passes sold before that change keep
+their $1.26 (migration 0006 backfills it); terms version `2026-12-17.3` shows the change.
 
 Per session the refund counts `max(reported cost, speech-to-text floor, hours x floor)`, in proportion for
 part hours. A session counts as mock only if every record of it (report and leases) says mock.

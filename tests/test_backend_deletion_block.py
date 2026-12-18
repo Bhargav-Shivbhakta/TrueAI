@@ -40,13 +40,13 @@ def _event(env, cid, typ, status):
 def test_an_ended_pass_still_in_its_refund_window_blocks_deletion(env):
     h, _ = env.sign_in()
     env.buy_pass(h)
-    env.usage(h, "s1", 3600, 1.0)                    # counted at the live floor: $1.26 -> refund $248.74
+    env.usage(h, "s1", 3600, 1.0)                    # counted at the live floor: $1.25 -> refund $248.75
     closes = _end_pass(env)
     e = _error(_delete(env, h))
     assert e["code"] == "refund_available"
-    assert e["refund_cents"] == 24874
+    assert e["refund_cents"] == 24875
     assert e["refund_open_until"] == closes.isoformat()
-    assert "$248.74" in e["message"] and f"{closes:%B} {closes.day}, {closes.year}" in e["message"]
+    assert "$248.75" in e["message"] and f"{closes:%B} {closes.day}, {closes.year}" in e["message"]
     assert "refund" in e["message"].lower() and "delete" in e["message"].lower()
     assert env.client.get("/v1/refunds/quote", headers=h).status_code == 200      # nothing was deleted
 

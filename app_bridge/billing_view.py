@@ -12,8 +12,14 @@ def refund_view(q: RefundQuote | None) -> dict | None:
     if q is None:
         return None
     paid = q.paid_cents / 100
+    rows = [{"kind": b.kind, "hours": round(b.seconds / 3600, 2), "reported_usd": round(b.reported_micro_usd / 1e6, 2),
+             "counted_usd": round(b.counted_micro_usd / 1e6, 2), "floor_usd_per_hour": b.floor_usd_per_hour,
+             "floor_applied": b.counted_micro_usd > b.reported_micro_usd} for b in q.breakdown if b.seconds > 0]
+    floors = {b.kind: b.floor_usd_per_hour for b in q.breakdown}
     return {"paid_usd": paid, "ai_cost_usd": round(q.ai_cost_micro_usd / 1_000_000, 2),
-            "refund_usd": q.refund_cents / 100, "formula": refund_formula(paid)}
+            "refund_usd": q.refund_cents / 100, "formula": refund_formula(paid, floors if len(floors) == 2 else None),
+            "breakdown": rows, "pass_open": q.pass_open, "open_until": (q.refund_open_until or "")[:10] or None,
+            "final": q.final}
 
 
 def billing(backend) -> dict:

@@ -20,6 +20,7 @@ from mock_interview.plan import PlanError
 from mock_interview.quota import QuotaError
 
 from . import protocol
+from .accounts import AccountService
 from .appdata import AppData
 from .backend_client import BackendClient, BackendRefused, BackendUnavailable
 from .engine import Engine
@@ -44,7 +45,9 @@ def to_bridge_error(exc: Exception) -> BridgeError:
     if isinstance(exc, BridgeError):
         return exc
     if isinstance(exc, BackendRefused):
-        return BridgeError(_BACKEND_CODES.get(exc.code, "backend_refused"), exc.message)
+        # `backend_code` is the backend's own word for it (bad_code, terms_changed, ...) for screens that branch on it
+        return BridgeError(_BACKEND_CODES.get(exc.code, "backend_refused"), exc.message,
+                           {"backend_code": exc.code, **exc.data})
     for cls, code in _USER_ERRORS:
         if isinstance(exc, cls):
             return BridgeError(code, str(exc))
@@ -53,8 +56,12 @@ def to_bridge_error(exc: Exception) -> BridgeError:
 
 
 class Bridge:
-    def __init__(self, emit: Emit, backend: BackendClient, engine: Engine, data_dir: Path, workers: int = 8):
-        self.emit, self.backend, self.engine = emit, backend, engine
+    def __init__(self, emit: Emit, backend: BackendClient | None, engine: Engine, data_dir: Path, workers: int = 8,
+                 accounts: AccountService | None = None):
+        """`backend` alone (tests, demo) is a signed-in fake; `accounts` is the real sign-in-aware service."""
+        self.accounts = accounts or AccountService(demo=backend, emit=emit)
+        self.accounts.emit = emit
+        self.emit, self.engine = emit, engine
         self.data = AppData(Path(data_dir))
         self.store = ProfileStore(Path(data_dir))
         self.consent = ConsentLog(Path(data_dir) / "consent_log.jsonl")
@@ -63,9 +70,14 @@ class Bridge:
         self.lock = threading.RLock()
         self.pool = ThreadPoolExecutor(max_workers=workers, thread_name_prefix="bridge")
         self.methods: dict[str, Callable[[dict], Any]] = {}
-        from . import handlers_basic, handlers_live, handlers_mock, handlers_profile
-        for mod in (handlers_basic, handlers_profile, handlers_live, handlers_mock):
+        from . import handlers_account, handlers_basic, handlers_live, handlers_mock, handlers_profile
+        for mod in (handlers_basic, handlers_account, handlers_profile, handlers_live, handlers_mock):
             mod.register(self)
+
+    @property
+    def backend(self) -> BackendClient:
+        """Whoever is signed in right now (or the signed-out stand-in). Read it per call, never keep it."""
+        return self.accounts.current()
 
     # ---- request handling ----
     def call(self, method: str, params: dict) -> Any:

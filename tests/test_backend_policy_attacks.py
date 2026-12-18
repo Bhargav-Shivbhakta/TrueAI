@@ -281,3 +281,68 @@ def test_post_refunds_without_a_body_still_refunds_the_newest_pass(env):
     h, _ = env.sign_in()
     env.buy_pass(h)
     assert env.client.post("/v1/refunds", headers=h).status_code == 200
+
+
+# ---- refund arithmetic: checked by hand ------------------------------------------------------------------
+
+def test_light_hour_floors_match_a_hand_calculation():
+    # live: STT 2 x 60 min x $0.0077 = 0.924; Haiku 120 x (150x0.10 + 10x0.50 + 1500x0.01)/1e6 = 0.0042,
+    # + 12 x 1500 x 0.125/1e6 = 0.00225; Opus 15 x (800x4 + 250x20 + 6000x0.20)/1e6 = 0.141, + 6 x 6000 x 5/1e6
+    # = 0.18. Sum 1.25145 -> $1.26. mock: 0.462 + 0.0052 + 0.0045 + (10000x4 + 1200x20)/1e6 = 0.5357 -> $0.54.
+    from mock_interview.light_hour import LightLiveHour, LightMockHour, light_live_hour_usd, light_mock_hour_usd
+    assert abs(sum(LightLiveHour().breakdown_usd().values()) - 1.25145) < 1e-9
+    assert abs(sum(LightMockHour().breakdown_usd().values()) - 0.5357) < 1e-9
+    assert (light_live_hour_usd(), light_mock_hour_usd()) == (1.26, 0.54)
+
+
+def test_ten_minutes_of_light_live_use_costs_about_a_quarter(env):
+    """A person who barely used it: three leases (renewed every 4 minutes) and a 10-minute report."""
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    for _ in range(3):
+        assert _lease(env, h, "short").status_code == 200
+        env.clock.advance(minutes=4)
+    env.usage(h, "short", 600, 0.05)
+    q = env.client.get("/v1/refunds/quote", headers=h).json()
+    # 12 leased minutes x $1.26/h = $0.252 -> 26 cents; never more than the leased time at the floor rate.
+    assert q["ai_cost_micro_usd"] == 252_000 and q["refund_cents"] == 25000 - 26
+
+
+def test_splitting_an_hour_into_many_sessions_does_not_lower_the_cost(env):
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    for i in range(60):
+        env.usage(h, f"m{i}", 60, 0.0)
+    split = env.client.get("/v1/refunds/quote", headers=h).json()["ai_cost_micro_usd"]
+    assert split >= 1_260_000 - 60          # at most half a millionth of a dollar of rounding per session
+
+
+def test_one_second_of_use_still_costs_at_least_a_cent(env):
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    env.usage(h, "tiny", 1, 0.0)
+    assert env.client.get("/v1/refunds/quote", headers=h).json()["refund_cents"] == 25000 - 1
+
+
+def test_a_live_lease_reported_as_mock_keeps_the_live_floor(env):
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    _lease(env, h, "x", "live")
+    env.usage(h, "x", 3600, 0.0, kind="mock")
+    q = env.client.get("/v1/refunds/quote", headers=h).json()
+    assert q["breakdown"]["mock"]["seconds"] == 0 and q["ai_cost_micro_usd"] == 1_260_000
+
+
+def test_two_refunds_at_once_pay_once(env):
+    from fastapi.testclient import TestClient
+    h, _ = env.sign_in()
+    env.buy_pass(h)
+    out, barrier = [], threading.Barrier(4)
+
+    def go():
+        barrier.wait()
+        out.append(TestClient(env.app).post("/v1/refunds", headers=h).status_code)
+    ts = [threading.Thread(target=go) for _ in range(4)]
+    [t.start() for t in ts]
+    [t.join() for t in ts]
+    assert sorted(out)[0] == 200 and out.count(200) == 1 and len(env.stripe.refunds) == 1
